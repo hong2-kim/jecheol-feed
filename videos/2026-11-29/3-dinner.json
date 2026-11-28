@@ -1,0 +1,439 @@
+{
+ "format": "voice",
+ "layout": "rec",
+ "kind": "저녁",
+ "intro": 7,
+ "length": [
+  20,
+  30
+ ],
+ "narrator": "aoede",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "aoede"
+  ],
+  "why": "월요일을 앞둔 느긋한 일요일 저녁에 부드럽게 권하는 추천이라 Aoede 솔로(어제 Achird 와 다르게)"
+ },
+ "subject": "일요일 저녁 (곰탕·김치찜·훈제오리·꼬막정식)",
+ "title": "일요일 저녁 아직 못 골랐어? 곰탕·김치찜·훈제오리·꼬막정식",
+ "summary": "일요일 저녁 메뉴로 곰탕·김치찜·훈제오리·꼬막정식 넷을 추천해요.",
+ "headline": "일요일 저녁\n[[아직 못 골랐어?]]",
+ "small": "일요일 저녁, 오늘의 넷",
+ "thumb": {
+  "head": "일요일 저녁\n[[아직 못 골랐어?]]",
+  "sub": "추운 날 [[딱 넷]]만 추천",
+  "photo": {
+   "url": "https://tong.visitkorea.or.kr/cms2/website/82/2706782.jpg",
+   "shows": "뚝배기 가득 담긴 돼지고기 김치찜과 옆의 흰밥 한 공기",
+   "match": "정확",
+   "about": "김치찜",
+   "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ알렉스 분도"
+  }
+ },
+ "yt_title": "일요일 저녁 아직 못 골랐어? 곰탕·김치찜·훈제오리·꼬막정식 중에 골라 줄게",
+ "yt_keyword": "일요일 저녁 메뉴",
+ "yt_related": [
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "일요일 저녁",
+  "곰탕",
+  "김치찜",
+  "꼬막정식"
+ ],
+ "yt_tags": [
+  "일요일 저녁 메뉴",
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "일요일 저녁",
+  "곰탕",
+  "김치찜",
+  "훈제오리",
+  "꼬막정식"
+ ],
+ "yt_hashtags": [
+  "일요일저녁메뉴",
+  "오늘뭐먹지",
+  "저녁메뉴추천"
+ ],
+ "yt_lead": "일요일 저녁 메뉴 고민될 때, 곰탕·김치찜·훈제오리·꼬막정식 넷 중에 골라 줄게요.",
+ "caption": "일요일 저녁, 아직 못 골랐다면 이 넷 중에서요.\n\n맑은 국물에 파 송송, 곰탕\n푹 익은 김치찜에 흰밥\n얇게 썬 훈제오리 한 접시\n양념 올린 꼬막 무침, 꼬막정식\n\n넷 중에 오늘은 뭐가 끌려요? 댓글로 알려 주세요.",
+ "tags": [
+  "일요일저녁메뉴",
+  "저녁메뉴추천",
+  "오늘뭐먹지",
+  "김치찜"
+ ],
+ "sources": [],
+ "credits": [
+  "ⓒ한국관광공사 포토코리아-황성훈, 알렉스 분도, 프레임스튜디오, 스튜디오 4cats"
+ ],
+ "dates": {
+  "checked": "2026-11-29"
+ },
+ "menu_pick": {
+  "menus": [
+   "곰탕",
+   "김치찜",
+   "훈제오리",
+   "꼬막정식"
+  ],
+  "from": "dinner_pick(후보 18개 확인, 날씨 cold 기준, 최근 생선구이·우동·보쌈 계열과 겹치지 않게 바꿈)",
+  "why": {
+   "곰탕": "추운 일요일 저녁 따끈한 국물",
+   "김치찜": "익숙한 인기 찜, 13일 전 갈비찜 이후 처음 다시",
+   "훈제오리": "오랜만에 나오는 구이 갈래",
+   "꼬막정식": "제철 꼬막, 후보 1위"
+  },
+  "again": {
+   "곰탕": "14일 전 곰탕 이후 추운 날씨에 어울리는 국물 메뉴라 다시 추천"
+  }
+ },
+ "lines": [
+  {
+   "say": "일요일 저녁, 아직 못 골랐어?",
+   "nosub": true,
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/52/3367852.jpg",
+       "shows": "나주곰탕 한 그릇: 맑은 국물에 고기와 파, 고추채가 올라가고 김치와 양념이 곁들여진 곰탕",
+       "match": "정확",
+       "about": "곰탕",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ황성훈"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/82/2706782.jpg",
+       "shows": "뚝배기 가득 담긴 돼지고기 김치찜과 옆의 흰밥 한 공기",
+       "match": "정확",
+       "about": "김치찜",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ알렉스 분도"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/08/1827108.jpg",
+       "shows": "접시 위에 얇게 썬 훈제오리 슬라이스와 양념 무침이 놓인 모습",
+       "match": "정확",
+       "about": "훈제오리",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ프레임스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/05/2824105.jpg",
+       "shows": "꼬막정식 한 상: 놋그릇에 담은 무침과 꼬막무침 등 반찬이 놓인 모습",
+       "match": "정확",
+       "about": "꼬막정식",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ스튜디오 4cats"
+      }
+     }
+    ],
+    "thumb": true
+   }
+  },
+  {
+   "say": "월요일 전날엔, 든든한 넷이에요.",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/52/3367852.jpg",
+       "shows": "나주곰탕 한 그릇: 맑은 국물에 고기와 파, 고추채가 올라가고 김치와 양념이 곁들여진 곰탕",
+       "match": "정확",
+       "about": "곰탕",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ황성훈"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/82/2706782.jpg",
+       "shows": "뚝배기 가득 담긴 돼지고기 김치찜과 옆의 흰밥 한 공기",
+       "match": "정확",
+       "about": "김치찜",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ알렉스 분도"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/08/1827108.jpg",
+       "shows": "접시 위에 얇게 썬 훈제오리 슬라이스와 양념 무침이 놓인 모습",
+       "match": "정확",
+       "about": "훈제오리",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ프레임스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/05/2824105.jpg",
+       "shows": "꼬막정식 한 상: 놋그릇에 담은 무침과 꼬막무침 등 반찬이 놓인 모습",
+       "match": "정확",
+       "about": "꼬막정식",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ스튜디오 4cats"
+      }
+     }
+    ],
+    "fade": 0.45
+   }
+  },
+  {
+   "say": "맑은 국물에 파 송송, 곰탕 한 그릇 어떠세요?",
+   "subs": [
+    "맑은 국물에 파 송송,",
+    "곰탕 한 그릇 어떠세요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/52/3367852.jpg",
+       "shows": "나주곰탕 한 그릇: 맑은 국물에 고기와 파, 고추채가 올라가고 김치와 양념이 곁들여진 곰탕",
+       "match": "정확",
+       "about": "곰탕",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ황성훈"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/82/2706782.jpg",
+       "shows": "뚝배기 가득 담긴 돼지고기 김치찜과 옆의 흰밥 한 공기",
+       "match": "정확",
+       "about": "김치찜",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ알렉스 분도"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/08/1827108.jpg",
+       "shows": "접시 위에 얇게 썬 훈제오리 슬라이스와 양념 무침이 놓인 모습",
+       "match": "정확",
+       "about": "훈제오리",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ프레임스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/05/2824105.jpg",
+       "shows": "꼬막정식 한 상: 놋그릇에 담은 무침과 꼬막무침 등 반찬이 놓인 모습",
+       "match": "정확",
+       "about": "꼬막정식",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ스튜디오 4cats"
+      }
+     }
+    ],
+    "hl": 0
+   }
+  },
+  {
+   "say": "푹 익은 김치찜에, 흰밥 한 숟갈이면!",
+   "subs": [
+    "푹 익은 김치찜에,",
+    "흰밥 한 숟갈이면!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/52/3367852.jpg",
+       "shows": "나주곰탕 한 그릇: 맑은 국물에 고기와 파, 고추채가 올라가고 김치와 양념이 곁들여진 곰탕",
+       "match": "정확",
+       "about": "곰탕",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ황성훈"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/82/2706782.jpg",
+       "shows": "뚝배기 가득 담긴 돼지고기 김치찜과 옆의 흰밥 한 공기",
+       "match": "정확",
+       "about": "김치찜",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ알렉스 분도"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/08/1827108.jpg",
+       "shows": "접시 위에 얇게 썬 훈제오리 슬라이스와 양념 무침이 놓인 모습",
+       "match": "정확",
+       "about": "훈제오리",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ프레임스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/05/2824105.jpg",
+       "shows": "꼬막정식 한 상: 놋그릇에 담은 무침과 꼬막무침 등 반찬이 놓인 모습",
+       "match": "정확",
+       "about": "꼬막정식",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ스튜디오 4cats"
+      }
+     }
+    ],
+    "hl": 1
+   }
+  },
+  {
+   "say": "얇게 썬 훈제오리 한 접시, 오늘은 이걸로 갈까요?",
+   "subs": [
+    "얇게 썬 훈제오리 한 접시,",
+    "오늘은 이걸로 갈까요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/52/3367852.jpg",
+       "shows": "나주곰탕 한 그릇: 맑은 국물에 고기와 파, 고추채가 올라가고 김치와 양념이 곁들여진 곰탕",
+       "match": "정확",
+       "about": "곰탕",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ황성훈"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/82/2706782.jpg",
+       "shows": "뚝배기 가득 담긴 돼지고기 김치찜과 옆의 흰밥 한 공기",
+       "match": "정확",
+       "about": "김치찜",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ알렉스 분도"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/08/1827108.jpg",
+       "shows": "접시 위에 얇게 썬 훈제오리 슬라이스와 양념 무침이 놓인 모습",
+       "match": "정확",
+       "about": "훈제오리",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ프레임스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/05/2824105.jpg",
+       "shows": "꼬막정식 한 상: 놋그릇에 담은 무침과 꼬막무침 등 반찬이 놓인 모습",
+       "match": "정확",
+       "about": "꼬막정식",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ스튜디오 4cats"
+      }
+     }
+    ],
+    "hl": 2
+   }
+  },
+  {
+   "say": "양념 올린 꼬막 무침까지, 꼬막정식 한 상!",
+   "subs": [
+    "양념 올린 꼬막 무침까지,",
+    "꼬막정식 한 상!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/52/3367852.jpg",
+       "shows": "나주곰탕 한 그릇: 맑은 국물에 고기와 파, 고추채가 올라가고 김치와 양념이 곁들여진 곰탕",
+       "match": "정확",
+       "about": "곰탕",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ황성훈"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/82/2706782.jpg",
+       "shows": "뚝배기 가득 담긴 돼지고기 김치찜과 옆의 흰밥 한 공기",
+       "match": "정확",
+       "about": "김치찜",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ알렉스 분도"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/08/1827108.jpg",
+       "shows": "접시 위에 얇게 썬 훈제오리 슬라이스와 양념 무침이 놓인 모습",
+       "match": "정확",
+       "about": "훈제오리",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ프레임스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/05/2824105.jpg",
+       "shows": "꼬막정식 한 상: 놋그릇에 담은 무침과 꼬막무침 등 반찬이 놓인 모습",
+       "match": "정확",
+       "about": "꼬막정식",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ스튜디오 4cats"
+      }
+     }
+    ],
+    "hl": 3
+   }
+  },
+  {
+   "say": "일요일 저녁은 어느 쪽이에요? 댓글로 알려 주세요.",
+   "subs": [
+    "일요일 저녁은 어느 쪽이에요?",
+    "댓글로 알려 주세요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/52/3367852.jpg",
+       "shows": "나주곰탕 한 그릇: 맑은 국물에 고기와 파, 고추채가 올라가고 김치와 양념이 곁들여진 곰탕",
+       "match": "정확",
+       "about": "곰탕",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ황성훈"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/82/2706782.jpg",
+       "shows": "뚝배기 가득 담긴 돼지고기 김치찜과 옆의 흰밥 한 공기",
+       "match": "정확",
+       "about": "김치찜",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ알렉스 분도"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/08/1827108.jpg",
+       "shows": "접시 위에 얇게 썬 훈제오리 슬라이스와 양념 무침이 놓인 모습",
+       "match": "정확",
+       "about": "훈제오리",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ프레임스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/05/2824105.jpg",
+       "shows": "꼬막정식 한 상: 놋그릇에 담은 무침과 꼬막무침 등 반찬이 놓인 모습",
+       "match": "정확",
+       "about": "꼬막정식",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ스튜디오 4cats"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "review": {
+  "photo_sheet": "df8c74568ac4"
+ }
+}
