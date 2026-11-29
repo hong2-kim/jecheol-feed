@@ -1,0 +1,393 @@
+{
+ "format": "voice",
+ "kind": "해설",
+ "subject": "쌀 씻기 · 농촌진흥청 '씻기 3번'과 미국 강화미 '씻지 마세요' 표시",
+ "inspired": {
+  "from": "yt_viral 2026-11-29",
+  "id": "0Zj8xjhkawE",
+  "food": "쌀 씻기"
+ },
+ "followup": "11-28 10-voice 는 쌀 소비량 통계, 이 편은 씻는 법·미국 강화미 표시라는 새 물음(viral-test.md 7번)",
+ "viral_test": {
+  "score": {
+   "auto": 32.4,
+   "mass": 19,
+   "curious": 13,
+   "fit": 14,
+   "total": 78.4
+  },
+  "analysis": {
+   "thumb": "글자 없는 실사 한 장: 뿌연 쌀을 밥솥에 붓는 손 클로즈업. 무엇을 잘못하는지 궁금하게 만드는 '과정 중' 장면",
+   "title": "'올바른 쌀 씻는 방법' 방법형 + 이모지·해시태그. 제목 자체는 평범",
+   "hook": "첫마디 '쌀 씻을 때 이렇게 하면 큰일 납니다'(실수 경고) + 첫 화면은 손으로 쌀을 휘젓는 실제 장면, 0.5초 안에 쌀이 움직임",
+   "flow": "경고(0초) → '많은 분들이 하는 실수'(3초) → '화면 두 번 누르면 정답 공개'(10초, 좋아요 유도) → 씻는 시연 → 끝",
+   "why": "추정: 누구나 매일 하는 일에 '내가 틀렸나?'를 거는 경고형 첫마디 + 더블탭 유도가 좋아요 435개를 만듦. 채널 평소 3,373회의 22.1배. 댓글 0이라 토론보다 보고 넘기는 꼴"
+  },
+  "take": [
+   "첫마디를 '내 방식이 틀렸나?' 물음으로",
+   "첫 화면은 쌀이 움직이는 실제 영상",
+   "정답(미국 쌀 이야기)을 끝까지 미루는 열린 고리"
+  ],
+  "leave": [
+   "'큰일 납니다' 과장·건강 장담",
+   "'화면 두 번 누르면 정답' 좋아요 낚시",
+   "원본 화면·대본·자막 문구"
+  ],
+  "ours": "농촌진흥청 '씻기 3번' 공식 기준 + 미국 강화미 봉지의 '씻지 마세요' 표시로 국내외 뒤집기",
+  "report": "원본: 「건강을 지키기 위한 올바른 쌀 씻는 방법」 Hoàn Vũ · 74,594회(평소의 22.1배)\n점수 78/100 (기계 32 + 대중성 19 + 궁금증 13 + 우리 방향 14), 후보 5개 모두 검토\n가져온 꼴: 실수 경고형 첫마디 · 첫 화면 실제 영상 · 끝까지 미루는 열린 고리\n버린 것: '큰일 납니다' 과장 · 더블탭 낚시 · 원본 화면·대본\n우리 각도: 농촌진흥청 '씻기 3번' + 미국 쌀 봉지 '씻지 마세요'(21 CFR 137.350)\n썸네일 문구: 요즘 기사 제목에 많은 '쌀 이렇게 씻지 마세요' 꼴(세계일보·위키트리)\n출처 3곳 · 움직이는 영상 4곳(Pexels) · 사진 7장(위키미디어 CC0·퍼블릭 도메인·Pexels)",
+  "trend": "세계일보(2026-09-04)·위키트리 기사 제목이 '쌀 이렇게 씻지 마세요' 꼴, 농촌진흥청 웹진 9월호도 같은 물음. 유튜브 자동완성은 '쌀 씻는 법'(키워드로 씀). 우리 채널은 30자 안팎 물음형 제목이 잘 됨(중앙값 583회)"
+ },
+ "plan_hook": {
+  "pick": "호기심",
+  "why": "매일 하는 쌀 씻기에 '맑아질 때까지 씻는 게 손해?'를 걸고, 미국 쌀 봉지의 '씻지 마세요'를 끝까지 미뤄 답한다",
+  "others": [
+   "상식 뒤집기",
+   "국내외 비교"
+  ]
+ },
+ "script_check": {
+  "score": 8,
+  "fix": "숫자·기준은 농촌진흥청 웹진(2026년 9월호, 식약처·농사로 참고)과 미국 연방규정 원문만 씀. '윤기가 달라진다' 같은 맛 장담은 출처가 없어 뺌. 미국 표시는 규정상 예외(씻어도 85% 남는 쌀)가 있어 '강화미 봉지에 적혀 있어요'로만 씀"
+ },
+ "title_pick": {
+  "candidates": [
+   "쌀 씻는 법, 맑아질 때까지 씻으면 손해? 미국은 씻지 말래요",
+   "쌀 몇 번 씻어요? 농촌진흥청 답은 딱 3번",
+   "쌀뜨물 맑을 때까지 씻으면 비타민이 빠진대요"
+  ],
+  "pick": "쌀 씻는 법, 맑아질 때까지 씻으면 손해? 미국은 씻지 말래요",
+  "like": "2026-10-21 갈치 색깔 차이(1,383회) · 2026-11-22 군고구마 vs 찐고구마(1,131회): 물음+의외의 답",
+  "sure": "보통"
+ },
+ "title": "쌀, 물이 맑아질 때까지 씻으면 오히려 손해래요",
+ "yt_title": "쌀 씻는 법, 맑아질 때까지 씻으면 손해? 미국은 씻지 말래요",
+ "headline": "쌀 이렇게\n[[씻지 마세요]]",
+ "thumb": {
+  "sub": "맑아질 때까지 = [[손해]]",
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rice%20wash%20%28Philippines%29%2004.jpg?width=1600",
+   "shows": "검은 밥솥 내솥에 담긴 쌀과 뿌옇게 흐린 쌀 씻은 물(쌀뜨물)",
+   "match": "같은 종류",
+   "about": "쌀 씻기 일반",
+   "general": true,
+   "rights": "위키미디어 공용 CC0 · Rice wash (Philippines) 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rice_wash_(Philippines)_04.jpg",
+   "license": "CC0",
+   "terms": {
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checked": "2026-11-29",
+    "scope": "CC0, 상업적 이용·수정 가능",
+    "ok": true
+   },
+   "credit": "사진: Obsidian Soul / 위키미디어 공용(CC0)",
+   "fit": "cover"
+  }
+ },
+ "narrator": "aoede",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "aoede"
+  ],
+  "why": "매일 하는 일의 잘못된 상식을 친구처럼 짚어 주는 생활 정보라 밝은 여성 목소리 Aoede 솔로(확정 목소리 가운데)"
+ },
+ "summary": "농촌진흥청은 쌀뜨물이 맑아질 때까지 씻지 말고 백미는 3번 정도 가볍게 씻으라고 안내해요. 미국 강화미 봉지에는 비타민을 지키려면 씻지 말라는 문구가 적혀 있어요.",
+ "lines": [
+  {
+   "say": "쌀, 물이 [[맑아질 때까지]] 씻고 계세요?",
+   "video": {
+    "url": "https://www.pexels.com/download/video/34721961/",
+    "from": 0,
+    "page": "https://www.pexels.com/video/slow-motion-pouring-of-white-rice-from-jar-34721961/",
+    "credit": "영상: Afaf Bechiche / Pexels",
+    "shows": "유리병에서 흰 쌀이 쏟아지는 슬로모션(세로 영상)",
+    "rights": "Pexels 무료 라이선스(상업적 이용·수정 가능, 표기 의무 없음)",
+    "match": "같은 종류"
+   },
+   "about": "쌀 일반",
+   "general": true,
+   "gap": 0.4
+  },
+  {
+   "say": "그거, 오히려 [[손해]]일 수 있대요.",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rice%20wash%20%28Philippines%29%2003.jpg?width=1600",
+    "shows": "쌀 씻기 중: 밥솥 내솥 속 쌀 위로 뿌옇게 흐린 물",
+    "match": "같은 종류",
+    "about": "쌀 씻기 일반",
+    "general": true,
+    "rights": "위키미디어 공용 CC0 · Rice wash (Philippines) 03.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_wash_(Philippines)_03.jpg",
+    "license": "CC0",
+    "terms": {
+     "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "checked": "2026-11-29",
+     "scope": "CC0, 상업적 이용·수정 가능",
+     "ok": true
+    },
+    "credit": "사진: Obsidian Soul / 위키미디어 공용(CC0)"
+   },
+   "about": "쌀 씻기 일반",
+   "general": true,
+   "chip": "맑아질 때까지 씻기 = 손해?"
+  },
+  {
+   "say": "끝까지 보면, 미국은 왜 쌀을 [[씻지 말라]]는지도 알려 드려요.",
+   "video": {
+    "url": "https://www.pexels.com/download/video/29653510/",
+    "from": 0,
+    "page": "https://www.pexels.com/video/close-up-of-rice-pouring-from-glass-jar-29653510/",
+    "credit": "영상: Bob Houghton / Pexels",
+    "shows": "씻지 않은 생쌀이 유리병에서 쏟아져 쌓이는 클로즈업(가로 영상)",
+    "rights": "Pexels 무료 라이선스(상업적 이용·수정 가능, 표기 의무 없음)",
+    "match": "같은 종류"
+   },
+   "about": "쌀 일반",
+   "general": true,
+   "chip": "끝까지 보면 미국 쌀 이야기"
+  },
+  {
+   "say": "이 뿌연 물, 때가 아니라 [[쌀가루와 전분]]이에요.",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rice%20wash%20%28Philippines%29%2002.jpg?width=1600",
+    "shows": "흰 그릇에 가득 담긴 뿌연 쌀 씻은 물(쌀뜨물)",
+    "match": "같은 종류",
+    "about": "쌀뜨물 일반",
+    "general": true,
+    "rights": "위키미디어 공용 CC0 · Rice wash (Philippines) 02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_wash_(Philippines)_02.jpg",
+    "license": "CC0",
+    "terms": {
+     "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "checked": "2026-11-29",
+     "scope": "CC0, 상업적 이용·수정 가능",
+     "ok": true
+    },
+    "credit": "사진: Obsidian Soul / 위키미디어 공용(CC0)"
+   },
+   "about": "쌀뜨물 일반",
+   "general": true,
+   "chip": "뿌연 물 = 쌀가루·전분"
+  },
+  {
+   "say": "예전엔 도정이 거칠어 쌀겨가 많이 남아서, [[여러 번]] 씻었대요.",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Washing%20rice%20for%20awamori.jpg?width=1600",
+    "shows": "옛 흑백 사진: 양조장에서 사람들이 큰 통에 쌀을 씻는 모습(전쟁 전 오키나와 아와모리 양조장)",
+    "match": "같은 종류",
+    "about": "예전 쌀 씻기 일반",
+    "general": true,
+    "rights": "위키미디어 공용 퍼블릭 도메인 · Washing rice for awamori.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Washing_rice_for_awamori.jpg",
+    "license": "Public domain",
+    "terms": {
+     "url": "https://commons.wikimedia.org/wiki/File:Washing_rice_for_awamori.jpg",
+     "checked": "2026-11-29",
+     "scope": "퍼블릭 도메인(전쟁 전 사진), 상업적 이용·수정 가능",
+     "ok": true
+    },
+    "credit": "사진: 위키미디어 공용(퍼블릭 도메인)"
+   },
+   "about": "예전 쌀 씻기 일반",
+   "general": true,
+   "chip": "예전엔 쌀겨가 많아서"
+  },
+  {
+   "say": "도정이 좋아진 지금 백미는, [[세 번]] 정도 가볍게 씻으면 충분하대요.",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rice%20wash%20%28Philippines%29%2001.jpg?width=1600",
+    "shows": "밥솥 내솥에 물을 부어 씻는 중인 흰 쌀(물이 조금 흐림)",
+    "match": "같은 종류",
+    "about": "쌀 씻기 일반",
+    "general": true,
+    "rights": "위키미디어 공용 CC0 · Rice wash (Philippines) 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_wash_(Philippines)_01.jpg",
+    "license": "CC0",
+    "terms": {
+     "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "checked": "2026-11-29",
+     "scope": "CC0, 상업적 이용·수정 가능",
+     "ok": true
+    },
+    "credit": "사진: Obsidian Soul / 위키미디어 공용(CC0)"
+   },
+   "about": "쌀 씻기 일반",
+   "general": true,
+   "chip": "백미는 3번이면 충분"
+  },
+  {
+   "say": "너무 오래 씻으면, [[비타민 B군]]까지 물로 빠져나가요.",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rice%20wash%20%28Philippines%29%2006.jpg?width=1600",
+    "shows": "나무 탁자 위 흰 그릇에 담긴 뿌연 쌀 씻은 물",
+    "match": "같은 종류",
+    "about": "쌀뜨물 일반",
+    "general": true,
+    "rights": "위키미디어 공용 CC0 · Rice wash (Philippines) 06.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_wash_(Philippines)_06.jpg",
+    "license": "CC0",
+    "terms": {
+     "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "checked": "2026-11-29",
+     "scope": "CC0, 상업적 이용·수정 가능",
+     "ok": true
+    },
+    "credit": "사진: Obsidian Soul / 위키미디어 공용(CC0)"
+   },
+   "about": "쌀뜨물 일반",
+   "general": true,
+   "chip": "비타민 B군 손실"
+  },
+  {
+   "say": "씻는 법은 이래요. 첫 물은 [[바로]] 버리고, 살살 두세 번, 그리고 30분 불리기.",
+   "read": "씻는 법은 이래요. 첫 물은 바로 버리고, 살살 두세 번, 그리고 삼십 분 불리기.",
+   "card": {
+    "type": "steps",
+    "title": "쌀 씻기 [[3단계]]",
+    "steps": [
+     {
+      "text": "첫 물은 [[바로]] 버리기",
+      "beat": 1
+     },
+     {
+      "text": "손으로 [[살살]] 2~3번",
+      "beat": 2
+     },
+     {
+      "text": "[[30분]] 불리기 (묵은쌀 40분)",
+      "beat": 3
+     }
+    ],
+    "src": "농촌진흥청 웹진 2026년 9월호"
+   }
+  },
+  {
+   "say": "그래야 쌀 속까지 물이 배서, [[고르게]] 익어요.",
+   "video": {
+    "url": "https://www.pexels.com/download/video/37856645/",
+    "from": 9,
+    "page": "https://www.pexels.com/video/home-cooking-freshly-steamed-rice-preparation-37856645/",
+    "credit": "영상: Ardina Setiorini / Pexels",
+    "shows": "전기밥솥을 열고 주걱으로 갓 지은 흰 밥을 접시에 푸는 장면",
+    "rights": "Pexels 무료 라이선스(상업적 이용·수정 가능, 표기 의무 없음)",
+    "match": "같은 종류"
+   },
+   "about": "밥 짓기 일반",
+   "general": true
+  },
+  {
+   "say": "미국 쌀 봉지엔 아예 [[씻지 마세요]]가 적혀 있어요. 비타민을 겉에 입힌 쌀이라서요.",
+   "card": {
+    "type": "pick",
+    "title": "쌀 봉지 [[한 줄]]이 달라요",
+    "rows": [
+     {
+      "if": "미국 강화미",
+      "then": "[[씻지 마세요]]",
+      "beat": 1
+     },
+     {
+      "if": "한국 백미",
+      "then": "가볍게 3번"
+     }
+    ],
+    "src": "미국 연방규정 21 CFR 137.350 · 농촌진흥청"
+   }
+  },
+  {
+   "say": "여러분은 쌀, 몇 번 씻으세요?",
+   "video": {
+    "url": "https://www.pexels.com/download/video/8908333/",
+    "from": 0,
+    "page": "https://www.pexels.com/video/a-person-mixing-rice-using-chopsticks-8908333/",
+    "credit": "영상: Ivan S / Pexels",
+    "shows": "장갑 낀 손이 젓가락으로 그릇의 흰 밥을 뒤적이는 클로즈업",
+    "rights": "Pexels 무료 라이선스(상업적 이용·수정 가능, 표기 의무 없음)",
+    "match": "같은 종류"
+   },
+   "about": "쌀밥 일반",
+   "general": true
+  },
+  {
+   "say": "맑아질 때까지인가요? 아니면, 딱 [[세 번]]인가요? [[댓글]]로 알려 주세요.",
+   "photo": {
+    "url": "https://images.pexels.com/photos/31555431/pexels-photo-31555431.jpeg?auto=compress&cs=tinysrgb&w=1880",
+    "page": "https://www.pexels.com/photo/close-up-of-white-rice-in-ceramic-bowl-31555431/",
+    "credit": "사진: Waskyria Miranda / Pexels",
+    "shows": "회색 도자기 그릇에 소복이 담긴 씻기 전 긴 알 생쌀",
+    "match": "같은 종류",
+    "about": "쌀알 일반",
+    "general": true,
+    "rights": "Pexels 무료 라이선스(상업적 이용·수정 가능)"
+   },
+   "about": "쌀알 일반",
+   "general": true
+  }
+ ],
+ "caption": "쌀, 물이 맑아질 때까지 씻고 계세요?\n\n농촌진흥청 웹진(2026년 9월호)에 따르면 쌀뜨물의 뿌연 색은 먼지와 쌀가루, 전분이 섞인 거예요. 도정 기술이 좋아진 요즘 백미는 3번 정도 가볍게 씻으면 충분하고, 너무 오래 씻으면 비타민 B군 같은 수용성 영양 성분이 빠져나갈 수 있대요.\n\n씻는 법은 첫 물은 붓자마자 버리고, 손으로 살살 2~3번, 그리고 30분 불리기(묵은쌀은 30~40분).\n\n미국은 비타민을 덧입힌 강화미 봉지에 '비타민을 지키려면 씻지 마세요'라는 문구를 적어요(미국 연방규정 21 CFR 137.350).\n\n여러분은 쌀, 몇 번 씻으세요?\n\n출처: 농촌진흥청 웹진(2026년 9월), 세계일보(2026년 9월 4일), 미국 연방규정 21 CFR 137.350",
+ "tags": [
+  "쌀씻기",
+  "쌀뜨물",
+  "밥짓기",
+  "생활상식"
+ ],
+ "sources": [
+  "https://www.rda.go.kr/webzine/2026/09/3_4.html",
+  "https://www.segye.com/newsView/20260904508208",
+  "https://www.law.cornell.edu/cfr/text/21/137.350"
+ ],
+ "credits": [
+  "영상: Afaf Bechiche / Pexels",
+  "영상: Bob Houghton / Pexels",
+  "영상: Ardina Setiorini / Pexels",
+  "영상: Ivan S / Pexels",
+  "사진: Waskyria Miranda / Pexels",
+  "사진: Obsidian Soul / 위키미디어 공용(CC0)",
+  "사진: 위키미디어 공용(퍼블릭 도메인)"
+ ],
+ "yt_keyword": "쌀 씻는 법",
+ "yt_related": [
+  "쌀 씻기",
+  "쌀 몇 번 씻어야",
+  "쌀뜨물",
+  "밥 맛있게 짓는 법",
+  "강화미"
+ ],
+ "yt_tags": [
+  "쌀 씻는 법",
+  "쌀 씻기",
+  "쌀 몇 번 씻어야",
+  "쌀뜨물",
+  "밥 짓는 법",
+  "쌀 불리기",
+  "강화미",
+  "농촌진흥청"
+ ],
+ "yt_hashtags": [
+  "쌀씻기",
+  "밥짓기",
+  "생활상식"
+ ],
+ "yt_lead": "쌀뜨물이 맑아질 때까지 씻으면 오히려 손해인 까닭과, 미국 쌀 봉지에 '씻지 마세요'가 적힌 까닭을 농촌진흥청 자료와 미국 규정으로 정리했어요.",
+ "dates": {
+  "checked": "2026-11-29",
+  "sources": [
+   {
+    "url": "https://www.rda.go.kr/webzine/2026/09/3_4.html",
+    "published": "2026-09-01"
+   },
+   {
+    "url": "https://www.segye.com/newsView/20260904508208",
+    "published": "2026-09-04"
+   },
+   {
+    "url": "https://www.law.cornell.edu/cfr/text/21/137.350",
+    "published": "현행 규정"
+   }
+  ]
+ },
+ "review": {
+  "photo_sheet": "6ebbe14a7e3e",
+  "videos_checked": "영상 4개는 내려받아 장면 4장씩 열어 봄(쌀 붓기 2·밥솥에서 밥 푸기·젓가락으로 밥 뒤적이기), 2026-11-29"
+ }
+}
