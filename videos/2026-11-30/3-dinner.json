@@ -1,0 +1,432 @@
+{
+ "format": "voice",
+ "layout": "rec",
+ "kind": "저녁",
+ "intro": 7,
+ "length": [
+  20,
+  30
+ ],
+ "narrator": "achird",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "achird"
+  ],
+  "why": "월요일 퇴근길 친구에게 가볍게 권하는 추천이라 Achird 솔로(어제 Aoede 와 다르게)"
+ },
+ "subject": "월요일 저녁 (짬뽕·모둠초밥·찜닭·소고기구이)",
+ "title": "월요일 저녁 내가 골라 줄게 짬뽕·모둠초밥·찜닭·소고기구이",
+ "summary": "월요일 저녁 메뉴로 짬뽕·모둠초밥·찜닭·소고기구이 넷을 추천해요.",
+ "headline": "월요일 저녁\n[[내가 골라 줄게]]",
+ "small": "월요일 저녁, 오늘의 넷",
+ "thumb": {
+  "head": "월요일 저녁\n[[내가 골라 줄게]]",
+  "sub": "국물·회·구이 [[딱 넷]]만",
+  "photo": {
+   "url": "https://tong.visitkorea.or.kr/cms2/website/80/1841280.jpg",
+   "shows": "홍합과 대파가 올라간 빨간 국물 짬뽕 한 그릇",
+   "match": "정확",
+   "about": "짬뽕",
+   "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ박은경"
+  }
+ },
+ "yt_title": "월요일 저녁 내가 골라 줄게, 짬뽕·모둠초밥·찜닭·소고기구이 중에 뭐 먹을래?",
+ "yt_keyword": "월요일 저녁 메뉴",
+ "yt_related": [
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "월요일 저녁",
+  "짬뽕",
+  "모둠초밥",
+  "찜닭"
+ ],
+ "yt_tags": [
+  "월요일 저녁 메뉴",
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "월요일 저녁",
+  "짬뽕",
+  "모둠초밥",
+  "찜닭",
+  "소고기구이"
+ ],
+ "yt_hashtags": [
+  "월요일저녁메뉴",
+  "오늘뭐먹지",
+  "저녁메뉴추천"
+ ],
+ "yt_lead": "월요일 저녁 메뉴 고민될 때, 짬뽕·모둠초밥·찜닭·소고기구이 넷 중에 골라 줄게요.",
+ "caption": "월요일 저녁, 내가 골라 줄게요. 이 넷 중에서요.\n\n홍합 올린 빨간 국물, 짬뽕\n한 점씩 깔끔하게, 모둠초밥\n달짭짤한 양념의 찜닭\n지글지글 소고기구이\n\n넷 중에 오늘은 뭐가 끌려요? 댓글로 알려 주세요.",
+ "tags": [
+  "월요일저녁메뉴",
+  "저녁메뉴추천",
+  "오늘뭐먹지",
+  "짬뽕"
+ ],
+ "sources": [],
+ "credits": [
+  "ⓒ한국관광공사 포토코리아-박은경, 프레임스튜디오, IR 스튜디오, 이범수"
+ ],
+ "dates": {
+  "checked": "2026-11-30"
+ },
+ "menu_pick": {
+  "menus": [
+   "짬뽕",
+   "모둠초밥",
+   "찜닭",
+   "소고기구이"
+  ],
+  "from": "dinner_pick(후보 18개 확인, 날씨 못 읽음(429)이라 겨울 초입 기준, 시래기밥·크림새우·칼국수·감자탕은 겹침·사진 문제로 바꿈)",
+  "why": {
+   "짬뽕": "추운 날 따끈한 국물, 19일 전 마지막이라 오랜만",
+   "모둠초밥": "31일 만에 나오는 깔끔한 회 갈래",
+   "찜닭": "15일 전 이후 오랜만의 달짭짤한 찜",
+   "소고기구이": "37일 만에 나오는 구이 갈래, 후보 상위"
+  }
+ },
+ "lines": [
+  {
+   "say": "월요일 저녁, 내가 골라 줄게!",
+   "nosub": true,
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/80/1841280.jpg",
+       "shows": "홍합과 대파가 올라간 빨간 국물 짬뽕 한 그릇",
+       "match": "정확",
+       "about": "짬뽕",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ박은경"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/90/1826190.jpg",
+       "shows": "접시에 담긴 모둠초밥: 연어·참치·광어 등 니기리와 이쿠라 군함",
+       "match": "정확",
+       "about": "모둠초밥",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ프레임스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/64/2506064.jpg",
+       "shows": "접시에 담긴 안동찜닭: 닭고기와 당근·감자 등이 간장 양념에 버무려진 모습",
+       "match": "정확",
+       "about": "찜닭",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒIR 스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/53/1118853.jpg",
+       "shows": "불판 위에서 구워지는 두툼한 소고기 한우구이와 곁들임 반찬",
+       "match": "정확",
+       "about": "소고기구이",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ이범수"
+      }
+     }
+    ],
+    "thumb": true
+   }
+  },
+  {
+   "say": "퇴근길에 딱 떠오를 넷이에요.",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/80/1841280.jpg",
+       "shows": "홍합과 대파가 올라간 빨간 국물 짬뽕 한 그릇",
+       "match": "정확",
+       "about": "짬뽕",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ박은경"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/90/1826190.jpg",
+       "shows": "접시에 담긴 모둠초밥: 연어·참치·광어 등 니기리와 이쿠라 군함",
+       "match": "정확",
+       "about": "모둠초밥",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ프레임스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/64/2506064.jpg",
+       "shows": "접시에 담긴 안동찜닭: 닭고기와 당근·감자 등이 간장 양념에 버무려진 모습",
+       "match": "정확",
+       "about": "찜닭",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒIR 스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/53/1118853.jpg",
+       "shows": "불판 위에서 구워지는 두툼한 소고기 한우구이와 곁들임 반찬",
+       "match": "정확",
+       "about": "소고기구이",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ이범수"
+      }
+     }
+    ],
+    "fade": 0.45
+   }
+  },
+  {
+   "say": "홍합 올린 빨간 국물, 짬뽕 어때요?",
+   "subs": [
+    "홍합 올린 빨간 국물,",
+    "짬뽕 어때요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/80/1841280.jpg",
+       "shows": "홍합과 대파가 올라간 빨간 국물 짬뽕 한 그릇",
+       "match": "정확",
+       "about": "짬뽕",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ박은경"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/90/1826190.jpg",
+       "shows": "접시에 담긴 모둠초밥: 연어·참치·광어 등 니기리와 이쿠라 군함",
+       "match": "정확",
+       "about": "모둠초밥",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ프레임스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/64/2506064.jpg",
+       "shows": "접시에 담긴 안동찜닭: 닭고기와 당근·감자 등이 간장 양념에 버무려진 모습",
+       "match": "정확",
+       "about": "찜닭",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒIR 스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/53/1118853.jpg",
+       "shows": "불판 위에서 구워지는 두툼한 소고기 한우구이와 곁들임 반찬",
+       "match": "정확",
+       "about": "소고기구이",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ이범수"
+      }
+     }
+    ],
+    "hl": 0
+   }
+  },
+  {
+   "say": "깔끔하게 가고 싶다면, 한 점씩 모둠초밥!",
+   "subs": [
+    "깔끔하게 가고 싶다면,",
+    "한 점씩 모둠초밥!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/80/1841280.jpg",
+       "shows": "홍합과 대파가 올라간 빨간 국물 짬뽕 한 그릇",
+       "match": "정확",
+       "about": "짬뽕",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ박은경"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/90/1826190.jpg",
+       "shows": "접시에 담긴 모둠초밥: 연어·참치·광어 등 니기리와 이쿠라 군함",
+       "match": "정확",
+       "about": "모둠초밥",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ프레임스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/64/2506064.jpg",
+       "shows": "접시에 담긴 안동찜닭: 닭고기와 당근·감자 등이 간장 양념에 버무려진 모습",
+       "match": "정확",
+       "about": "찜닭",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒIR 스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/53/1118853.jpg",
+       "shows": "불판 위에서 구워지는 두툼한 소고기 한우구이와 곁들임 반찬",
+       "match": "정확",
+       "about": "소고기구이",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ이범수"
+      }
+     }
+    ],
+    "hl": 1
+   }
+  },
+  {
+   "say": "달짭짤한 양념에 푹 익은, 든든한 찜닭!",
+   "subs": [
+    "달짭짤한 양념에 푹 익은,",
+    "든든한 찜닭!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/80/1841280.jpg",
+       "shows": "홍합과 대파가 올라간 빨간 국물 짬뽕 한 그릇",
+       "match": "정확",
+       "about": "짬뽕",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ박은경"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/90/1826190.jpg",
+       "shows": "접시에 담긴 모둠초밥: 연어·참치·광어 등 니기리와 이쿠라 군함",
+       "match": "정확",
+       "about": "모둠초밥",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ프레임스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/64/2506064.jpg",
+       "shows": "접시에 담긴 안동찜닭: 닭고기와 당근·감자 등이 간장 양념에 버무려진 모습",
+       "match": "정확",
+       "about": "찜닭",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒIR 스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/53/1118853.jpg",
+       "shows": "불판 위에서 구워지는 두툼한 소고기 한우구이와 곁들임 반찬",
+       "match": "정확",
+       "about": "소고기구이",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ이범수"
+      }
+     }
+    ],
+    "hl": 2
+   }
+  },
+  {
+   "say": "마지막은 지글지글 소고기구이!",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/80/1841280.jpg",
+       "shows": "홍합과 대파가 올라간 빨간 국물 짬뽕 한 그릇",
+       "match": "정확",
+       "about": "짬뽕",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ박은경"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/90/1826190.jpg",
+       "shows": "접시에 담긴 모둠초밥: 연어·참치·광어 등 니기리와 이쿠라 군함",
+       "match": "정확",
+       "about": "모둠초밥",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ프레임스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/64/2506064.jpg",
+       "shows": "접시에 담긴 안동찜닭: 닭고기와 당근·감자 등이 간장 양념에 버무려진 모습",
+       "match": "정확",
+       "about": "찜닭",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒIR 스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/53/1118853.jpg",
+       "shows": "불판 위에서 구워지는 두툼한 소고기 한우구이와 곁들임 반찬",
+       "match": "정확",
+       "about": "소고기구이",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ이범수"
+      }
+     }
+    ],
+    "hl": 3
+   }
+  },
+  {
+   "say": "넷 중에 오늘 뭐 먹을래요? 댓글로 알려 주세요.",
+   "subs": [
+    "넷 중에 오늘 뭐 먹을래요?",
+    "댓글로 알려 주세요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/80/1841280.jpg",
+       "shows": "홍합과 대파가 올라간 빨간 국물 짬뽕 한 그릇",
+       "match": "정확",
+       "about": "짬뽕",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ박은경"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/90/1826190.jpg",
+       "shows": "접시에 담긴 모둠초밥: 연어·참치·광어 등 니기리와 이쿠라 군함",
+       "match": "정확",
+       "about": "모둠초밥",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ프레임스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/64/2506064.jpg",
+       "shows": "접시에 담긴 안동찜닭: 닭고기와 당근·감자 등이 간장 양념에 버무려진 모습",
+       "match": "정확",
+       "about": "찜닭",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒIR 스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/53/1118853.jpg",
+       "shows": "불판 위에서 구워지는 두툼한 소고기 한우구이와 곁들임 반찬",
+       "match": "정확",
+       "about": "소고기구이",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ이범수"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "review": {
+  "photo_sheet": "7c2fdd26a6bf"
+ }
+}
