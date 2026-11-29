@@ -1,0 +1,45 @@
+{
+ "category": "예고",
+ "region": "한국",
+ "subject": "오뚜기 고칼슘 스트링치즈 2종 출시",
+ "angle": "칼슘 180~200mg, 간식 치즈의 변화",
+ "season": "2026년 11월",
+ "length_sec": 25,
+ "title": "오뚜기 고칼슘 스트링치즈 2종 나왔어요, 플레인과 고구마",
+ "summary": [
+  "오뚜기가 '고칼슘 스트링치즈' 플레인·고구마 2종을 출시했다고 27일 밝혔어요.",
+  "20g 10개입이고, 기존 라망 스트링치즈보다 칼슘이 플레인 70mg, 고구마 90mg 더 들었다고 해요.",
+  "1개당 칼슘은 플레인 180mg·고구마 200mg이에요."
+ ],
+ "facts": [
+  "단백질은 플레인 5g, 고구마 4.3g이에요.",
+  "칼슘 1일 기준치 700mg의 약 4분의 1이라고 회사가 밝혔어요(광고·협찬이 아니에요)."
+ ],
+ "script": {
+  "hook": "치즈 하나에 칼슘 200mg?",
+  "flow": "2종|칼슘 180~200mg|10개입",
+  "closing": "간식도 성분표 한 번"
+ },
+ "visuals": "치즈 일반 사진",
+ "cautions": [
+  "회사 발표 숫자예요. 판매 가격은 기사에 없음"
+ ],
+ "unverified": [
+  "가격·판매처"
+ ],
+ "sources": [
+  {
+   "name": "글로벌뉴스통신GNA(11월 30일)",
+   "url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=507747",
+   "official": false
+  }
+ ],
+ "id": "2026-11-30-kr-ottogi-high-calcium-cheese",
+ "date": "2026-11-30",
+ "checked": "2026-11-30",
+ "country": "한국",
+ "pairing": {
+  "drink": "",
+  "note": ""
+ }
+}
