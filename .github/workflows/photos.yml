@@ -59,7 +59,9 @@ jobs:
         run: |
           git config user.name "jecheol-feed"
           git config user.email "actions@users.noreply.github.com"
-          git add myphotos state logs videos requests blog ideas plans # blog: 블로그 초안 [승인] 버튼이 적은 review (13시 발행이 읽어요) · ideas·plans: 사진 소재·설계도 버튼 (2026-11-23)
+          # blog: 블로그 초안 [승인] 버튼이 적은 review (13시 발행이 읽어요) · ideas·plans: 사진 소재·설계도 버튼 (2026-11-23)
+          # 있는 폴더만 담아요. 없는 폴더(예: 아직 설계도가 없는 plans)를 넘기면 git add 가 멈춰 11-23~11-29 기록·버튼이 모두 끊겼어요.
+          for d in myphotos state logs videos requests blog ideas plans; do if [ -e "$d" ]; then git add "$d"; fi; done
           REBUILD=no
           git diff --cached --name-only | grep -q "^state/videos.json$" && REBUILD=yes
           git diff --cached --quiet || git commit -m "텔레그램 대화방 확인"
