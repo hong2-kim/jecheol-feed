@@ -1,4 +1,5 @@
 # 터진 쇼츠를 분석할 거리로 묶어요(설명·댓글·썸네일·앞부분 장면·받아쓰기). Claude 를 쓰지 않아요. (2026-11-29 사용자 부탁)
+# 유튜브가 깃허브 작업의 영상 받기를 막아서(11-29) 장면·받아쓰기는 이 컴퓨터의 예약 작업이 채워요(scripts/viral_pack.py --video-only).
 # ytstats(09시)가 끝나면 이어서 돌아요. 텔레그램으로는 아무것도 보내지 않아요. 다음 날 06시 매일 실행이
 # state/viral_pack.json 을 보고 시험 쇼츠 하나를 골라 만들어요(rules/daily/viral-test.md).
 name: viralpack
@@ -42,7 +43,7 @@ jobs:
           python scripts/viral_pack.py
         env:
           GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PHOTOS_TOKEN: ${{ secrets.PHOTOS_TOKEN }} # 장면 그림은 비공개 보관함에(남의 영상 화면이라 공개하지 않아요)
       - name: 기록 저장
         run: |
           git config user.name "jecheol-feed"

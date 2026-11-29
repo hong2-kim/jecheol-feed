@@ -6,12 +6,15 @@ Claude 를 쓰지 않아요. ytstats 작업이 yt_viral.py 다음에 돌려요. 
   python scripts/viral_pack.py              state/yt_viral.json 의 가장 최근 날짜 후보를 묶어 state/viral_pack.json 에 적어요
   python scripts/viral_pack.py --dry        적지 않고 화면에만
   python scripts/viral_pack.py --no-video   영상은 받지 않고 숫자·글·썸네일만
+  python scripts/viral_pack.py --video-only 이 컴퓨터에서: 이미 묶인 후보에 영상 부분(장면·받아쓰기)만 채워요. API 키가 필요 없어요
+                                            (윈도우 예약 작업 "먹고갈지도 터진 쇼츠 분석"이 15시·21시에 돌려요, scripts/viral-pack-local.cmd)
 
 후보마다 모으는 것 (공개된 것만, 로그인하지 않아요)
 - 설명·태그·좋아요·댓글 수, 좋아요 많은 댓글 몇 개(사람들이 무엇에 반응했는지)
 - 썸네일 주소: 세로 썸네일(oardefault), 영상 25·50·75% 자리 장면(hq1~3). 매일 실행이 viral_test.py look 으로 받아 봐요.
 - 영상 앞부분: yt-dlp 로 낮은 화질을 받을 수 있으면 0·1·2·3초와 그 뒤 장면 8개를 한 장으로 붙이고(릴리스 viral-pack 에 올림),
-  소리를 받아써서(faster-whisper) 첫마디와 전개를 글로 남겨요. 유튜브가 막으면 'video' 칸에 까닭만 적고 넘어가요.
+  소리를 받아써서(faster-whisper) 첫마디와 전개를 글로 남겨요. 장면 그림은 비공개 보관함 jecheol-photos/viral/날짜/ 에 둬요.
+  깃허브 작업은 유튜브가 막아서(2026-11-29 "Failed to extract any player response") 'video' 칸에 까닭만 적고, 이 컴퓨터가 채워요.
 - 기계 점수(auto): 평소 대비 배수 25 · 조회 규모 10 · 최신성 10 = 45점. 나머지 55점(대중성·궁금증·우리 방향)은 매일 실행이 매겨요.
 남의 영상 파일은 분석에만 쓰고 저장소·영상에 넣지 않아요(받은 파일은 build/ 에 두었다가 지워요).
 """
@@ -32,8 +35,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import yt_viral  # noqa: E402  (같은 키·같은 get)
 
 PACK = ROOT / "state" / "viral_pack.json"
-REPO = os.environ.get("GITHUB_REPOSITORY", "hong2-kim/jecheol-feed")
-TAG = "viral-pack"
 WORK = ROOT / "build" / "viral"
 # 영상까지 받아 볼 후보 수와, 받지 않을 꼴(먹방·동물·연예인 개인 이야기는 음식 사실로 바꾸기 어려워요: rules/daily/shorts.md "가져오지 않는 것")
 VIDEO_MAX = 5
@@ -134,23 +135,22 @@ def grab(vid, sec):
     return out
 
 
-def upload(files):
-    """장면 그림을 릴리스 viral-pack 에 올려요(저장소 기록이 커지지 않게). 깃허브 작업 안에서만 돼요."""
-    if not files or not shutil.which("gh") or not os.environ.get("GH_TOKEN"):
-        return False
-    if subprocess.run(["gh", "release", "view", TAG], capture_output=True).returncode:
-        subprocess.run(["gh", "release", "create", TAG, "--title", "터진 쇼츠 분석 그림", "--prerelease",
-                        "--notes", "scripts/viral_pack.py 가 올려요. 분석에만 써요."], capture_output=True)
-    p = subprocess.run(["gh", "release", "upload", TAG, *files, "--clobber"], capture_output=True, text=True)
+def upload(day, files):
+    """장면 그림을 비공개 보관함 jecheol-photos 의 viral/날짜/ 에 올려요. 남의 영상 화면이라 공개 저장소·릴리스에는 두지 않아요.
+    열쇠는 PHOTOS_TOKEN(깃허브 작업) 또는 이 컴퓨터의 git 자격 증명(scripts/vault_put.py 와 같음)."""
+    if not files:
+        return True
+    p = subprocess.run([sys.executable, str(ROOT / "scripts" / "vault_put.py"), f"viral/{day}", *files, "--replace"],
+                       capture_output=True, text=True, timeout=600)
     if p.returncode:
-        log_error("viral_pack:upload", p.stderr[-300:])
+        log_error("viral_pack:upload", (p.stdout + p.stderr)[-300:])
     return p.returncode == 0
 
 
 def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
-    dry, no_video = "--dry" in sys.argv, "--no-video" in sys.argv
+    dry, no_video, video_only = "--dry" in sys.argv, "--no-video" in sys.argv, "--video-only" in sys.argv
     days = (read_json(ROOT / "state" / "yt_viral.json", {}) or {}).get("days") or {}
     if not days:
         print("state/yt_viral.json 이 비어 있어요.")
@@ -159,7 +159,11 @@ def main():
     rows = (days[day].get("picks") or []) + (days[day].get("leaders") or [])
     pack = read_json(PACK, {}) or {}
     have = pack.get(day) or {}
-    info = details([r["id"] for r in rows]) if rows else {}
+    if video_only:  # 이 컴퓨터: 깃허브 작업이 묶어 둔 것에 영상 부분만 채워요(유튜브가 깃허브 작업의 영상 받기를 막아요, 11-29 확인)
+        rows = [r for r in rows if r["id"] in have]
+        info = {r["id"]: {k: have[r["id"]].get(k) for k in ("desc", "tags", "likes", "comments")} for r in rows}
+    else:
+        info = details([r["id"] for r in rows]) if rows else {}
     items, uploads = {}, []
     order = sorted(rows, key=lambda r: -auto_score(r)["sum"])
     tries = 0
@@ -170,7 +174,7 @@ def main():
         it["auto"] = auto_score(r)
         it["thumbs"] = {"vertical": f"https://i.ytimg.com/vi/{r['id']}/oardefault.jpg",
                         "frames": [f"https://i.ytimg.com/vi/{r['id']}/hq{i}.jpg" for i in (1, 2, 3)]}
-        it["top_comments"] = old.get("top_comments") or top_comments(r["id"])
+        it["top_comments"] = old.get("top_comments") if (old.get("top_comments") or video_only) else top_comments(r["id"])
         skip = re.search(NO_VIDEO, (r["title"] + " " + r["channel"]).lower())
         if old.get("video", {}).get("sheet") or old.get("video", {}).get("said"):
             it["video"] = old["video"]
@@ -189,11 +193,10 @@ def main():
                 pass
             got = grab(r["id"], sec)
             if got.get("sheet_file"):
-                name = f"{day}-{r['id']}.jpg"
-                dst = WORK / name
+                dst = WORK / f"{r['id']}.jpg"
                 shutil.copy(got.pop("sheet_file"), dst)
                 uploads.append(str(dst))
-                got["sheet"] = f"https://github.com/{REPO}/releases/download/{TAG}/{name}"
+                got["sheet"] = f"viral/{day}/{r['id']}.jpg"  # 보관함 안 경로. 매일 실행에서는 ../jecheol-photos/ 아래
             got["sec"] = sec
             it["video"] = got
         items[r["id"]] = it
@@ -202,15 +205,15 @@ def main():
               f" | 영상 {'장면·받아쓰기' if v.get('sheet') or v.get('said') else (v.get('skipped') or v.get('error') or '?')}")
     if dry:
         return
-    if uploads and not upload(uploads):
-        for it in items.values():  # 못 올렸으면 주소를 지워 둬요(없는 주소를 열지 않게)
-            if it["video"].get("sheet"):
-                name = it["video"].pop("sheet").rsplit("/", 1)[1]
-                keep = ROOT / "build" / "viral-sheets"  # 이 컴퓨터에서 돌렸을 때는 여기에 남겨요(저장소에 올라가지 않음)
+    if uploads and not upload(day, uploads):
+        for vid, it in items.items():  # 못 올렸으면 보관함 경로를 지우고 이 컴퓨터에만 남겨요(build/ 는 저장소에 올라가지 않음)
+            if it["video"].get("sheet") and (WORK / f"{vid}.jpg").exists():
+                it["video"].pop("sheet")
+                keep = ROOT / "build" / "viral-sheets"
                 keep.mkdir(parents=True, exist_ok=True)
-                shutil.copy(WORK / name, keep / name)
-                it["video"]["sheet_local"] = f"build/viral-sheets/{name}"
-                it["video"]["sheet_error"] = "릴리스에 못 올렸어요"
+                shutil.copy(WORK / f"{vid}.jpg", keep / f"{day}-{vid}.jpg")
+                it["video"]["sheet_local"] = f"build/viral-sheets/{day}-{vid}.jpg"
+                it["video"]["sheet_error"] = "보관함에 못 올렸어요"
     pack[day] = items
     write_json(PACK, dict(sorted(pack.items())[-10:]))
     shutil.rmtree(WORK, ignore_errors=True)

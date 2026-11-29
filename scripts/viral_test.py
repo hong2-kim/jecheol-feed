@@ -110,11 +110,11 @@ def look(vid, out, day):
                                        "frames": [f"https://i.ytimg.com/vi/{vid}/hq{i}.jpg" for i in (1, 2, 3)]}, "video": {}}
     v = it.get("video") or {}
     sheet = None
-    if v.get("sheet_local") and (ROOT / v["sheet_local"]).exists():
+    vault = ROOT.parent / "jecheol-photos"  # 매일 실행에서 함께 받아지는 비공개 보관함
+    if v.get("sheet") and (vault / v["sheet"]).exists():
+        sheet = Image.open(vault / v["sheet"]).convert("RGB")
+    elif v.get("sheet_local") and (ROOT / v["sheet_local"]).exists():
         sheet = Image.open(ROOT / v["sheet_local"]).convert("RGB")
-    elif v.get("sheet"):
-        b = fetch(v["sheet"])
-        sheet = Image.open(BytesIO(b)).convert("RGB") if b else None
     if sheet is None:  # 앞부분 장면이 없으면 이 컴퓨터(또는 클라우드)에서 한 번 더 받아 봐요
         try:
             import viral_pack
