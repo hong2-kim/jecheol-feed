@@ -92,7 +92,7 @@ def grab(vid, sec):
     if shutil.which("node"):
         cmd[3:3] = ["--js-runtimes", "node"]
     try:
-        p = subprocess.run(cmd, capture_output=True, text=True, timeout=180)
+        p = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=180)
     except Exception as e:
         return {"error": f"yt-dlp: {e}"[:200]}
     if not mp4.exists():
@@ -106,7 +106,7 @@ def grab(vid, sec):
         for t in times:
             jpg = WORK / f"{vid}-{t}.jpg"
             subprocess.run([ff, "-y", "-loglevel", "error", "-ss", str(t), "-i", str(mp4), "-frames:v", "1", "-vf", "scale=240:-2", str(jpg)],
-                           timeout=60)
+                           capture_output=True, timeout=60)  # 끝을 넘은 자리는 그림 없이 넘어가요
             if jpg.exists():
                 tiles.append((t, Image.open(jpg).convert("RGB")))
         if tiles:
@@ -141,7 +141,7 @@ def upload(day, files):
     if not files:
         return True
     p = subprocess.run([sys.executable, str(ROOT / "scripts" / "vault_put.py"), f"viral/{day}", *files, "--replace"],
-                       capture_output=True, text=True, timeout=600)
+                       capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=600)
     if p.returncode:
         log_error("viral_pack:upload", (p.stdout + p.stderr)[-300:])
     return p.returncode == 0
