@@ -58,8 +58,31 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] Gey452yXABk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
-        "sec": 31
+        "said": [
+          {
+            "s": 0.0,
+            "t": "이 영상은"
+          },
+          {
+            "s": 22.4,
+            "t": "paper cup or ceramic cup"
+          },
+          {
+            "s": 24.4,
+            "t": "you will ever be sad"
+          },
+          {
+            "s": 26.4,
+            "t": "you are not sad"
+          },
+          {
+            "s": 28.4,
+            "t": "you are not sad"
+          }
+        ],
+        "opening": "이 영상은",
+        "sheet": "viral/2026-11-29/Gey452yXABk.jpg",
+        "sec": 60
       }
     },
     "0Zj8xjhkawE": {
@@ -95,8 +118,35 @@
       },
       "top_comments": [],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] 0Zj8xjhkawE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
-        "sec": 17
+        "said": [
+          {
+            "s": 0.0,
+            "t": "쌀 씻을 때 이렇게 하면 큰일 납니다."
+          },
+          {
+            "s": 2.8,
+            "t": "많은 분들이 그냥 행복이만 하시는데"
+          },
+          {
+            "s": 5.0,
+            "t": "그 방법이 오히려 쌀의 영향과 맛을 떨어뜨릴 수 있습니다."
+          },
+          {
+            "s": 8.1,
+            "t": "아침마다 밥 지으면서 흔히 하는 실수."
+          },
+          {
+            "s": 10.6,
+            "t": "화면을 두 번 누르면 정답이 공개됩니다."
+          },
+          {
+            "s": 13.3,
+            "t": "이렇게 씻으면"
+          }
+        ],
+        "opening": "쌀 씻을 때 이렇게 하면 큰일 납니다. 많은 분들이 그냥 행복이만 하시는데",
+        "sheet": "viral/2026-11-29/0Zj8xjhkawE.jpg",
+        "sec": 60
       }
     },
     "llag5DLQhEs": {
@@ -135,8 +185,71 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] llag5DLQhEs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
-        "sec": 29
+        "said": [
+          {
+            "s": 0.0,
+            "t": "여러분, 다이어트 할 때 무조건 이거 드세요."
+          },
+          {
+            "s": 2.4,
+            "t": "아니 오랜만에 만난 친구가 살이 쪽 빠졌길래"
+          },
+          {
+            "s": 4.6,
+            "t": "대체 어떻게 뺀 거냐고 물어봤더니"
+          },
+          {
+            "s": 6.4,
+            "t": "전용마다 이것만 먹었다고 하는 거예요."
+          },
+          {
+            "s": 8.4,
+            "t": "이게 김 위에 라이스피퍼까지 하고"
+          },
+          {
+            "s": 10.1,
+            "t": "속재로 듬뿍 넣어 돌돌 말아주기만 하면 끝인데"
+          },
+          {
+            "s": 12.8,
+            "t": "아무리 통통하게 말아도 옆구리 안 터지고"
+          },
+          {
+            "s": 14.9,
+            "t": "쫀득한 식감까지 진짜 대박이더라고요."
+          },
+          {
+            "s": 17.1,
+            "t": "특히 핵심은 이 소스인데"
+          },
+          {
+            "s": 18.5,
+            "t": "칼로리 걱정 없는 가벼운 소스라"
+          },
+          {
+            "s": 20.2,
+            "t": "듬뿍 찍어 한 입 먹어보니까"
+          },
+          {
+            "s": 21.8,
+            "t": "입안 가득 고소한 풍미가 확 퍼지는 게"
+          },
+          {
+            "s": 24.1,
+            "t": "진짜 너무 맛있는 거 있죠."
+          },
+          {
+            "s": 25.4,
+            "t": "단백질도 빵빵하고"
+          },
+          {
+            "s": 26.4,
+            "t": "품한감도 좋아서 다이어트에는 이만한 게 없는데"
+          }
+        ],
+        "opening": "여러분, 다이어트 할 때 무조건 이거 드세요. 아니 오랜만에 만난 친구가 살이 쪽 빠졌길래",
+        "sheet": "viral/2026-11-29/llag5DLQhEs.jpg",
+        "sec": 60
       }
     },
     "YXrM_trsTNU": {
@@ -208,8 +321,79 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] YXrM_trsTNU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
-        "sec": 53
+        "said": [
+          {
+            "s": 0.0,
+            "t": "부대찌게를 처음 먹으러 온 외국인?"
+          },
+          {
+            "s": 1.6,
+            "t": "뜨거운 돌속밥에 놀라더니"
+          },
+          {
+            "s": 2.9,
+            "t": "이번에는 커다란 계란말이 시선이 쏠입니다"
+          },
+          {
+            "s": 4.6,
+            "t": "my first time trying Korean army stew"
+          },
+          {
+            "s": 6.8,
+            "t": "치기 옆에는 뜨끈한 돌속밥까지 나왔습니다"
+          },
+          {
+            "s": 9.4,
+            "t": "기다리기 어려운 건 알겠는데"
+          },
+          {
+            "s": 10.8,
+            "t": "한 입이 너무 급했던 모양이네요"
+          },
+          {
+            "s": 17.2,
+            "t": "햄과 소시지에 라면까지 들어 한 부대찌게"
+          },
+          {
+            "s": 19.1,
+            "t": "건더기를 건져 먹다보니"
+          },
+          {
+            "s": 20.4,
+            "t": "이번에는 국물이 빠르게 줄어듭니다"
+          },
+          {
+            "s": 29.9,
+            "t": "김치도 먹고 있는데"
+          },
+          {
+            "s": 31.1,
+            "t": "계란말이까지 등장합니다"
+          },
+          {
+            "s": 32.4,
+            "t": "옆에 있던 이랬는 거 접시를 들고"
+          },
+          {
+            "s": 33.9,
+            "t": "크기를 확인하는데요"
+          },
+          {
+            "s": 48.2,
+            "t": "뜨거운 밥에 한 번"
+          },
+          {
+            "s": 48.9,
+            "t": "커다란 계란말이의 또 한 번"
+          },
+          {
+            "s": 50.1,
+            "t": "부대찌게 첫 한기부터 구경할 것도 먹을 것도 참 많네요"
+          }
+        ],
+        "opening": "부대찌게를 처음 먹으러 온 외국인? 뜨거운 돌속밥에 놀라더니 이번에는 커다란 계란말이 시선이 쏠입니다",
+        "sheet": "viral/2026-11-29/YXrM_trsTNU.jpg",
+        "sec": 60
       }
     },
     "SsqiogCYNYw": {
@@ -252,8 +436,79 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] SsqiogCYNYw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
-        "sec": 52
+        "said": [
+          {
+            "s": 0.0,
+            "t": "세 개적으로 가장 건강한 식단 중 하나로 선코피는 지중의 식단"
+          },
+          {
+            "s": 4.3,
+            "t": "건강에도 좋지만 다이어트할 때도 정말 도움이 되는 식단인데요"
+          },
+          {
+            "s": 8.1,
+            "t": "가지 샐러드 만들어볼게요"
+          },
+          {
+            "s": 9.9,
+            "t": "가지 한 개 얇게 잘라줄게요"
+          },
+          {
+            "s": 12.1,
+            "t": "에어밭 반개도 가지와 비슷하게 잘라줄게요"
+          },
+          {
+            "s": 15.0,
+            "t": "양파도 4분에 1개 채 썰어주고요"
+          },
+          {
+            "s": 17.3,
+            "t": "방을 토마토는 5개 사용할게요"
+          },
+          {
+            "s": 19.6,
+            "t": "기름을 두르고 가지를 구우면"
+          },
+          {
+            "s": 21.3,
+            "t": "가지가 기름을 다 흡수하기 때문에 먼저 구워주세요"
+          },
+          {
+            "s": 24.5,
+            "t": "가지가 어느 정도 이금은 올리보이를 두르고"
+          },
+          {
+            "s": 27.6,
+            "t": "양파, 에어밭, 토마토를 넣고 같이 구워줄게요"
+          },
+          {
+            "s": 31.2,
+            "t": "구운 여채는 잠시 시켜줄게요"
+          },
+          {
+            "s": 33.5,
+            "t": "그릇에 루꼴라 먼저 깔아주고"
+          },
+          {
+            "s": 35.7,
+            "t": "그 위에 맛있게 구워진 채소들을 올려줄게요"
+          },
+          {
+            "s": 38.9,
+            "t": "좋은 엑스트라버즈 올리보이를 더해주면"
+          },
+          {
+            "s": 41.2,
+            "t": "샐러드 맛이 한층 더 고급스러워져요"
+          },
+          {
+            "s": 43.7,
+            "t": "화이트 발삼이 식초, 그리고 소금, 흑주, 집에 치즈도 있어서 치즈로 마무리해주겠습니다"
+          }
+        ],
+        "opening": "세 개적으로 가장 건강한 식단 중 하나로 선코피는 지중의 식단",
+        "sheet": "viral/2026-11-29/SsqiogCYNYw.jpg",
+        "sec": 60
       }
     }
   }
