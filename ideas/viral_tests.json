@@ -1,0 +1,4 @@
+{
+  "about": "터진 쇼츠 응용 시험편 기록(2026-11-29 시작, rules/daily/viral-test.md). days[날짜] = {from, looked[], pick 또는 skip, carry, learned}. 매일 실행이 적고 scripts/viral_test.py 가 읽어요.",
+  "days": {}
+}

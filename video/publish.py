@@ -50,7 +50,9 @@ LABELS = {
     "1-check": ("제철 체크 · 몇 개 먹어 봤어요?", "달마다"), "1-sheet": ("제철 한 장 정리", "달마다"),
     "10-voice": ("내레이션 쇼츠", "매일"), "11-steps": ("넘겨 보는 해설", "정보성 주제"),
     "15-scrap": ("사진 소재 쇼츠", "설계도 승인 뒤"), "16-scrap": ("사진 소재 쇼츠 2", "설계도 승인 뒤"),  # 2026-11-23 rules/scrap.md
+    "20-viral": ("터진 쇼츠 응용 시험편", "맞는 주제가 있는 날"),  # 2026-11-29 rules/daily/viral-test.md
 }
+TRIAL = ("20-viral",)  # 검수를 통과해도 늘 '승인 전 시안'으로 보내고 분석 요약을 붙여요(사용자가 보고 피드백)
 
 
 def label(r, where):
@@ -199,6 +201,9 @@ def gate_all(day, results):
                 g["findings"] += [("제작", "확인", w) for w in r["warns"]]
                 if g["verdict"] == "통과" and not (g.get("approved") or g.get("forced")):
                     g["verdict"] = "확인 필요"
+            if r["id"][len(day) + 1:] in TRIAL and g["verdict"] == "통과" and not g.get("approved"):
+                g["findings"] += [("시험편", "확인", "터진 쇼츠를 응용한 시험편이에요. 보시고 승인·고쳐서 다시·빼기로 정해 주세요.")]
+                g["verdict"] = "확인 필요"
         except Exception as e:
             log_error(f"gate:{r['id']}", e)
             out[r["id"]] = {"verdict": "확인 필요", "findings": [("검수 오류", "확인", f"검수를 하지 못했어요: {str(e)[:150]}")], "hash": "", "approved": False}
@@ -295,6 +300,13 @@ def hold_notice(token, chat, day, held, review):
         except Exception as e:
             log_error(f"telegram:draft:{r['id']}", e)
         send_photo_report(token, chat, day, r)
+        if r["id"][11:] in TRIAL:  # 시험편: 무엇을 보고 어떻게 바꿨는지 (설계도 viral_test.report)
+            try:
+                rep = (read_json(ROOT / "videos" / day / (r["id"][11:] + ".json"), {}).get("viral_test") or {}).get("report")
+                if rep:
+                    tg("sendMessage", token, data={"chat_id": chat, "text": "🔎 시험편 분석\n" + f"{rep}"[:4000], "disable_web_page_preview": "true"})
+            except Exception as e:
+                log_error(f"telegram:viral_report:{r['id']}", e)
         why = gate.reasons(g, 6) or (["요청하신 대로 고친 시안이에요. 검수는 통과했어요."] if g["verdict"] == FIXED else [])
         ask = [f"🟡 {name} — {g['verdict']}", *("  " + x for x in why), "",
                "괜찮으면 [승인], 고쳐야 하면 [고쳐서 다시], 안 쓰려면 [이번엔 빼기]를 눌러 주세요.", ASK_TAIL]

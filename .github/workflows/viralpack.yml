@@ -1,0 +1,52 @@
+# 터진 쇼츠를 분석할 거리로 묶어요(설명·댓글·썸네일·앞부분 장면·받아쓰기). Claude 를 쓰지 않아요. (2026-11-29 사용자 부탁)
+# ytstats(09시)가 끝나면 이어서 돌아요. 텔레그램으로는 아무것도 보내지 않아요. 다음 날 06시 매일 실행이
+# state/viral_pack.json 을 보고 시험 쇼츠 하나를 골라 만들어요(rules/daily/viral-test.md).
+name: viralpack
+
+on:
+  workflow_run:
+    workflows: [ytstats]
+    types: [completed]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/viralpack.yml
+      - scripts/viral_pack.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 받아쓰기 모델 보관
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-base-v1
+      - name: 도구 설치
+        run: pip install --quiet -U "yt-dlp[default]" imageio-ffmpeg pillow faster-whisper
+      - name: 분석 거리 묶기 # 유튜브가 영상 받기를 막아도 숫자·댓글·썸네일은 남겨요
+        run: |
+          git pull -q --rebase origin main || true
+          python scripts/viral_pack.py
+        env:
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: 기록 저장
+        run: |
+          git config user.name "jecheol-feed"
+          git config user.email "actions@users.noreply.github.com"
+          git add state/viral_pack.json
+          git diff --cached --quiet || git commit -m "터진 쇼츠 분석 거리"
+          python3 scripts/safe_push.py

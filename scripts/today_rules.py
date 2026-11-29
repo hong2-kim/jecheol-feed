@@ -5,7 +5,7 @@
   python3 scripts/today_rules.py 2026-11-01      그날 읽을 파일
   python3 scripts/today_rules.py --show blog     파일 하나를 보여 줘요 (이름이나 경로)
   python3 scripts/today_rules.py --check 2026-10-19   그날 설계도에 보류 중인 칸이 들어갔는지, 내레이션 쇼츠가 빠지지 않았는지,
-                                                      블로그 초안의 사진 검수가 비지 않았는지 봐요
+                                                      블로그 초안의 사진 검수가 비지 않았는지, 시험편(20-viral) 기록이 있는지 봐요
 
 고르는 기준은 PROMPT.md 의 "만드는 영상" 표와 같아요. 요일, config.json 의 blog_days, myphotos/index.json 의 plan·side,
 이번 달 videos/ 에 달마다 만드는 것이 있는지를 봐요. 읽기만 하고 아무것도 쓰지 않아요.
@@ -91,6 +91,9 @@ def pick(day, morning=False):
         now.insert(0, ("rules/scrap.md", "사진 소재: " + ", ".join(
             ([f"새 사진 {fresh}장 읽기·조사"] if fresh else []) + ([f"버튼 누른 설계도 {', '.join(plans[:3])}"] if plans else []))
             + " — 순서 0-1, 오늘 치보다 먼저"))
+    when, vp = viral_picks(day)
+    if vp:  # 터진 쇼츠 응용 시험편 (2026-11-29, rules/daily/viral-test.md)
+        now.append(("rules/daily/viral-test.md", f"터진 쇼츠 응용 시험편 20-viral ({when} 후보 {len(vp)}개, 주제는 10-voice 보다 먼저, 맞는 게 없으면 쉼)"))
     open_fix = [f.name for f in sorted((ROOT / "requests").glob("fix-*.json"))
                 if json.loads(f.read_text(encoding="utf-8")).get("status") == "open"]
     if open_fix:  # 텔레그램 [고쳐서 다시] 요청 (2026-11-06, scripts/tg_actions.py)
@@ -153,6 +156,13 @@ def check(day):
             elif isinstance(sc.get("score"), (int, float)) and sc["score"] < 7:
                 print(f"꼭 고쳐 주세요: {f.name} 대본 자가 검사가 {sc['score']}점이에요. 7점 아래면 고쳐 쓰거나 주제를 바꿔요 (rules/daily/voice.md \"대본\").")
                 low_script = True
+    try:  # 터진 쇼츠 응용 시험편을 만들었거나 안 만든 까닭을 적었는지 (2026-11-29). 막지는 않아요
+        import viral_test
+        msg = viral_test.check(day.isoformat())
+        if msg:
+            print(msg)
+    except Exception as e:
+        print(f"참고: 시험편 기록을 못 봤어요 ({e})")
     # 저녁 추천 메뉴를 후보 사전 점수(dinner_pick.py)로 골랐는지 (2026-11-12). 막지는 않아요
     f = folder / "3-dinner.json"
     if f.exists() and not (json.loads(f.read_text(encoding="utf-8")).get("menu_pick") or {}).get("menus"):
@@ -254,7 +264,8 @@ def viral_hint(day):
     when, picks = viral_picks(day)
     if not picks:
         return
-    print(f"터진 쇼츠 후보 (state/yt_viral.json {when}, 내레이션 쇼츠 주제는 여기서 먼저 고르기 — rules/daily/shorts.md 다섯 단계):")
+    print(f"터진 쇼츠 후보 (state/yt_viral.json {when}. 먼저 시험편 20-viral 이 하나 고르고(python3 scripts/viral_test.py cands), "
+          "내레이션 쇼츠는 남은 것에서 — rules/daily/viral-test.md, rules/daily/shorts.md 다섯 단계):")
     for p in picks[:8]:
         tag = "leaders" if p.get("leader") else f"평소의 {p.get('multiple')}배"
         print(f"  [{tag}] {str(p.get('title', ''))[:50]} — {p.get('query', '')} · id {p.get('id', '')}")
