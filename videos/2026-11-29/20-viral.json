@@ -216,7 +216,7 @@
    "chip": "백미는 3번이면 충분"
   },
   {
-   "say": "너무 오래 씻으면, [[비타민 B군]]까지 물로 빠져나가요.",
+   "say": "너무 오래 씻으면 [[비타민]] 같은 영양이 물로 빠져나가요.",
    "photo": {
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rice%20wash%20%28Philippines%29%2006.jpg?width=1600",
     "shows": "나무 탁자 위 흰 그릇에 담긴 뿌연 쌀 씻은 물",
@@ -236,7 +236,7 @@
    },
    "about": "쌀뜨물 일반",
    "general": true,
-   "chip": "비타민 B군 손실"
+   "chip": "비타민 손실"
   },
   {
    "say": "씻는 법은 이래요. 첫 물은 [[바로]] 버리고, 살살 두세 번, 그리고 30분 불리기.",
