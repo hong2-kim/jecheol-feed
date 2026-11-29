@@ -27,7 +27,7 @@ concurrency:
 jobs:
   produce:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90 # 2026-11-29: 시험편(20-viral)까지 내레이션 쇼츠 두 편이 되는 날 45분을 넘어 취소됐어요
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -57,13 +57,19 @@ jobs:
           fi
           if [ -z "$DAY" ]; then DAY=$(TZ=Asia/Seoul date +%F); fi
           if [ ! -d "videos/$DAY" ]; then DAY=$(ls videos | sort | tail -1); fi
+          ONLY="${{ github.event.inputs.only }}"
+          if [ -z "$ONLY" ] && [ "${{ github.event_name }}" = push ]; then # 그날 이미 만든 영상은 다시 만들지 않고 바뀐 설계도만 (2026-11-29)
+            ONLY=$(git diff --name-only "${{ github.event.before }}" HEAD -- "videos/$DAY" 2>/dev/null | grep '\.json$' | xargs -r -n1 basename | sed 's/\.json$//' | paste -sd, - || true)
+          fi
           echo "day=$DAY" >> "$GITHUB_OUTPUT"
+          echo "only=$ONLY" >> "$GITHUB_OUTPUT"
+          echo "만들 설계도: ${ONLY:-그날 전부}"
           echo "만들 날짜: $DAY"
       - name: 영상 만들기
         env:
           PHOTOS_TOKEN: ${{ secrets.PHOTOS_TOKEN }} # 사용자 사진 비공개 보관함(jecheol-photos)을 읽는 열쇠
           GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }} # 내레이션 쇼츠 목소리
-        run: python video/produce.py "${{ steps.day.outputs.day }}" ${{ github.event.inputs.only }}
+        run: python video/produce.py "${{ steps.day.outputs.day }}" ${{ steps.day.outputs.only }}
       - name: 영상 파일 올리기
         env:
           GH_TOKEN: ${{ github.token }}

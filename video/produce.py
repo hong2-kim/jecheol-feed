@@ -414,7 +414,7 @@ def main():
     with sync_playwright() as p:
         browser = p.chromium.launch()
         for path in specs:
-            if only and path.stem != only:
+            if only and path.stem not in only.split(","):  # 쉼표로 여러 개 (2026-11-29: push 때는 바뀐 설계도만 만들어요)
                 continue
             name = f"{day}-{path.stem}"
             if name in posted:
