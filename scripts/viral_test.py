@@ -8,6 +8,7 @@
                                                       만든 것(60일, history.py)과 만들 예정인 것(후보 창고·소재 설계도·고칠 요청·
                                                       미리 넣은 설계도·지난 시험편)에서 겹치는 것을 찾아요
   python3 scripts/viral_test.py check 날짜            그날 시험편을 만들었거나 안 만든 까닭을 적었는지(today_rules.py --check 가 불러요)
+  python3 scripts/viral_test.py perf                  올린 시험편의 1·3·7일 조회수·반응·채널 중앙값 대비 배수(기록에 result 로 적어요)
 
 기록은 ideas/viral_tests.json 의 days[날짜] 에 매일 실행이 적어요(고른 것·점수·분석·만들었는지·까닭).
 """
@@ -93,6 +94,79 @@ def cands(day):
         print("  그림: " + ("앞부분 장면 묶음 있음" if v.get("sheet") or v.get("sheet_local") else
                           f"썸네일·장면 3장만 ({v.get('error') or v.get('skipped') or v.get('sheet_error') or '영상 못 받음'})")
               + f" → python3 scripts/viral_test.py look {vid}")
+        ok, why = enough(it)
+        print(f"  분석 자료: {'충분' if ok else '부족'} — {why}")
+    print(f"\n후보 {len(items)}개를 모두 점수 매겨 가장 높은 것을 고른다(위 3개만 보지 않는다). 분석 자료가 '부족'인 후보는 look 으로도 "
+          "장면·받아쓰기를 못 얻으면 만들지 않는다(rules/daily/viral-test.md).")
+
+
+def enough(it):
+    """분석 자료가 넉넉한지 (2026-11-29 사용자: 자료가 부족하면 무리하게 만들지 않기).
+    앞부분 장면 묶음이나 받아쓰기 가운데 하나는 있어야 첫 3초·전개를 실제로 보고 분석할 수 있어요.
+    이 컴퓨터가 꺼져 있어 못 채운 날은 썸네일·장면 3장·글뿐이라 '부족'이에요."""
+    v = it.get("video") or {}
+    have = [n for n, k in (("장면 묶음", v.get("sheet") or v.get("sheet_local")), ("받아쓰기", v.get("said"))) if k]
+    if have:
+        return True, "·".join(have) + " 있음"
+    return False, "장면 묶음·받아쓰기가 없어요(이 컴퓨터의 예약 작업이 못 채움). 썸네일·제목·댓글만으로는 첫 3초·전개를 분석할 수 없어요"
+
+
+def perf(day):
+    """올린 시험편의 성과 (2026-11-29 사용자: 올린 시험편의 조회수·반응을 추적해 다음 제작에 반영).
+    ideas/viral_tests.json 의 pick 마다 그 설계도의 yt_title 과 가장 닮은 우리 쇼츠를 state/yt_stats.json 에서 찾아
+    올린 뒤 1·3·7일 조회수, 좋아요·댓글, 같은 기간 우리 채널 쇼츠 중앙값 대비 배수를 days[날짜].result 에 적어요."""
+    import difflib
+    import statistics
+    stats = read_json(ROOT / "state" / "yt_stats.json", {}) or {}
+    days = stats.get("days") or {}
+    if not days:
+        print("state/yt_stats.json 이 비어 있어요.")
+        return
+    data = read_json(LOG, {}) or {}
+    log = data.get("days") or {}
+    snaps = sorted(days)
+    curve = {}  # 영상 → {올린 뒤 며칠: 조회수}
+    for s in snaps:
+        for vid, v in days[s]["videos"].items():
+            age = (date.fromisoformat(s) - date.fromisoformat(v["at"][:10])).days
+            curve.setdefault(vid, {})[age] = v
+    last = days[snaps[-1]]["videos"]
+    out = []
+    for d in sorted(log):
+        pick = log[d].get("pick") or {}
+        f = ROOT / (pick.get("file") or f"videos/{d}/{FILE}.json")
+        if not pick or not f.exists():
+            continue
+        spec = json.loads(f.read_text(encoding="utf-8"))
+        want = re.sub(r"\s", "", str(spec.get("yt_title") or spec.get("title") or ""))
+        best, vid = 0.0, None
+        for k, v in last.items():
+            if abs((date.fromisoformat(v["at"][:10]) - date.fromisoformat(d)).days) > 5:
+                continue
+            r = difflib.SequenceMatcher(None, want, re.sub(r"\s", "", v["t"])).ratio()
+            if r > best:
+                best, vid = r, k
+        if best < 0.45:
+            out.append(f"{d} {pick.get('topic', '')}: 아직 유튜브에 안 올렸거나 제목이 많이 달라 못 찾았어요")
+            continue
+        c = curve[vid]
+        res = {"video": vid, "title": last[vid]["t"], "views": last[vid]["v"], "likes": last[vid]["l"], "comments": last[vid]["c"]}
+        for n in (1, 3, 7):
+            if n in c:
+                peers = [cv[n]["v"] for k, cv in curve.items() if k != vid and n in cv]
+                med = statistics.median(peers) if peers else 0
+                res[f"d{n}"] = c[n]["v"]
+                res[f"x{n}"] = round(c[n]["v"] / med, 2) if med else None
+        log[d]["pick"]["result"] = res
+        xs = " · ".join(f"{n}일 {res[f'd{n}']:,}회({res.get(f'x{n}')}배)" for n in (1, 3, 7) if f"d{n}" in res)
+        out.append(f"{d} {pick.get('topic', '')}: 지금 {res['views']:,}회 · 좋아요 {res['likes']} · 댓글 {res['comments']} | {xs or '아직 하루 안 됨'} "
+                   "(배 = 같은 날수 우리 쇼츠 중앙값 대비)")
+    if out:
+        from common import write_json
+        write_json(LOG, data)
+    print("\n".join(out) or "올린 시험편이 아직 없어요.")
+    print("→ 1배를 넘은 시험편의 주제·썸네일·첫마디·전개를 그날 기록 learned 에 적고, 같은 결과가 두 번 나오면 viral-test.md '배운 것'과 "
+          "PROMPT.md '성장 기록'에 옮긴다. 1배 밑이면 무엇이 달랐는지(첫 3초·제목·사진)를 적는다.")
 
 
 def fetch(url):
@@ -226,6 +300,11 @@ def check(day):
     made = (ROOT / "videos" / day / f"{FILE}.json").exists()
     if made and not rec.get("pick"):
         return f"참고: {FILE}.json 은 있는데 ideas/viral_tests.json 의 {day} 기록(pick·분석·점수)이 없어요. 적어 주세요."
+    if made:
+        vid = ((json.loads((ROOT / "videos" / day / f"{FILE}.json").read_text(encoding="utf-8")).get("inspired")) or {}).get("id")
+        if vid in items and not enough(items[vid])[0] and not rec.get("look_ok"):
+            return (f"꼭 고쳐 주세요: 시험편의 원본({vid})은 분석 자료(장면 묶음·받아쓰기)가 없어요. look 으로 장면을 얻었으면 그날 기록에 "
+                    "\"look_ok\": true 를 적고, 못 얻었으면 이 시험편을 빼고 skip 에 '분석 자료 부족'을 적어 주세요.")
     if not made and not rec.get("skip"):
         return (f"참고: 터진 쇼츠 후보 {len(items)}개가 있었는데 시험편({FILE}.json)도, 안 만든 까닭(ideas/viral_tests.json 의 skip)도 없어요. "
                 "rules/daily/viral-test.md 대로 하나를 고르거나 까닭을 적어 주세요.")
@@ -253,6 +332,8 @@ def main():
     elif a[0] == "check":
         msg = check(a[1] if len(a) > 1 else day)
         print(msg or "시험편 기록: 괜찮아요")
+    elif a[0] == "perf":
+        perf(day)
 
 
 if __name__ == "__main__":
