@@ -36,3 +36,4 @@
 {"time": "2026-11-28T11:31:20+09:00", "where": "fetch:news:흑백요리사 셰프", "message": "HTTP Error 429: Too Many Requests"}
 {"time": "2026-11-28T11:31:21+09:00", "where": "fetch:news:셰프 협업 상품 출시", "message": "HTTP Error 429: Too Many Requests"}
 {"time": "2026-11-29T10:04:39+09:00", "where": "fetch:weather", "message": "<urlopen error _ssl.c:994: The handshake operation timed out>"}
+{"time": "2026-11-30T10:51:33+09:00", "where": "fetch:weather", "message": "<urlopen error _ssl.c:994: The handshake operation timed out>"}
