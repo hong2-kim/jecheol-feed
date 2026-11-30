@@ -1,5 +1,250 @@
 [
   {
+    "id": "2026-12-01-6-story",
+    "date": "2026-12-01",
+    "kind": "이야기",
+    "title": "붕어빵 원조는 붕어가 아니라고?",
+    "summary": "붕어빵은 일본의 도미 모양 빵 타이야키에서 유래했고, 1930년경 한국에 들어와 붕어 모양이 됐다고 해요.",
+    "caption": "붕어빵 원조가 붕어가 아니라는 말, 들어 보셨어요?\n\n붕어빵은 19세기 말에 처음 만들어졌다고 추정되는 일본의 도미 모양 빵, 타이야키에서 유래했다고 해요. 일본에서는 도미가 비싸서 먹기 어려웠고, 그래서 도미 모양 빵을 만들어 먹게 됐다고 전해져요. 이 빵이 1930년대 한국에 들어와 지금의 붕어빵이 됐고, 한국에서는 서민에게 친숙한 민물고기인 붕어 모양이 됐다는 설명이 있어요(추정이에요). 기본 속은 팥앙금이고, 노점마다 반죽과 팥소, 불 세기가 달라 맛도 다르대요.\n\n사진은 일본 타이야키로, 붕어빵과 같은 종류의 빵이에요.\n\n여러분은 팥붕 파세요, 슈붕 파세요?\n\n출처: 세계일보(2020년 12월 5일), 위키백과 붕어빵(12월 1일 확인)",
+    "tags": [
+      "붕어빵",
+      "붕어빵유래",
+      "타이야키",
+      "겨울간식",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://www.segye.com/newsView/20201130526316",
+      "https://ko.wikipedia.org/wiki/붕어빵"
+    ],
+    "credits": [],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-01/2026-12-01-6-story.mp4",
+    "seconds": 12.2,
+    "size_mb": 3.8,
+    "yt_title": "붕어빵 유래, 원조는 붕어가 아니라 도미빵이래요",
+    "sha256": "344d8c63775b2927952a701f4e65befb1c6726c973b80859b62e9beb94333757",
+    "held": "확인 필요"
+  },
+  {
+    "id": "2026-12-01-5-world",
+    "date": "2026-12-01",
+    "kind": "세계",
+    "title": "12월 해외 간다면? 이 마켓에선 이걸 드세요 4",
+    "summary": "12월에 열리는 해외 크리스마스 마켓 네 곳의 날짜, 장소, 먹을 것을 정리했어요. 일본 삿포로, 오스트리아 빈, 독일 뉘른베르크와 뮌헨이에요.",
+    "caption": "12월 해외 간다면? 이 마켓에선 이걸 드세요.\n\n01 일본 삿포로, 독일 크리스마스 마켓\n11월 20일~12월 25일, 오도리 공원 2초메(삿포로 TV타워·삿포로역 앞 지하보도·삿포로 팩토리에도 곳곳 마련). 핫와인과 독일 음식, 크리스마스 장식을 팔고 해마다 디자인이 바뀌는 기념 머그컵도 있어요. 운영 시간과 입장료는 안내 페이지에 없어서 공식 안내를 확인하세요.\n\n02 오스트리아 빈, 빈 크리스트킨들마르크트\n11월 13일~12월 26일, 시청(Rathaus) 광장. 매일 10~22시, 12월 24일은 18시 30분까지예요. 과자·구운 간식·따뜻한 음료를 팔아요. 같은 광장의 아이스 월드는 2027년 1월 6일까지 열려요.\n\n03 독일 뉘른베르크, 크리스트킨들스마르크트\n11월 27일~12월 24일, 하우프트마르크트. 매일 10~21시, 12월 24일은 14시까지예요. 레브쿠헨(진저브레드)·글뤼바인(따뜻한 와인)·구운 뉘른베르크 소시지, 소시지 세 개를 빵에 끼운 '쓰리 인 어 번'이 대표 먹거리예요. 개막식은 11월 27일 17시 30분이에요.\n\n04 독일 뮌헨, 마리엔플라츠 크리스트킨들마르크트\n11월 20일~12월 24일(11월 22일 일요일은 쉬어요). 월~토 10~21시, 일 10~20시, 12월 24일 10~14시. 먹거리·음료·기념품 노점이 138곳이에요.\n\n일정과 가격은 바뀔 수 있어요. 가기 전에 공식 안내를 확인하세요. 지나친 음주는 건강에 해로워요.",
+    "tags": [
+      "크리스마스마켓",
+      "12월해외여행",
+      "유럽여행",
+      "세계축제",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://www.sapporo.travel/event/winter/munich_christmas_market/?lang=en",
+      "https://www.wien.info/en/dine-drink/markets/christmas-markets-342664",
+      "https://tourismus.nuernberg.de/en/experience/christkindlesmarkt/",
+      "https://www.muenchen.de/en/events/munich-christkindlmarkt-info-about-christmas-market"
+    ],
+    "credits": [
+      "Bybbisch94 (CC BY 4.0) · commons.wikimedia.org/?curid=143553800, ?curid=143553814, ?curid=143553765",
+      "Sorah Fukumori (CC BY 3.0) · commons.wikimedia.org/?curid=87807666",
+      "Escla (CC BY 4.0) · commons.wikimedia.org/?curid=155976440",
+      "Schlurcher (CC BY 4.0) · commons.wikimedia.org/?curid=9431598",
+      "Ashwin Chandrasekaran (CC BY 2.0) · commons.wikimedia.org/?curid=30524578"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-01/2026-12-01-5-world.mp4",
+    "seconds": 14.0,
+    "size_mb": 6.3,
+    "yt_title": "크리스마스 마켓 먹거리 4곳, 12월 삿포로 빈 뉘른베르크 뮌헨",
+    "sha256": "bb264054d9782ba214c41a45fde3cb50d6cbaa5323a5bafec4e80b1c404d6bfd"
+  },
+  {
+    "id": "2026-12-01-3-dinner",
+    "date": "2026-12-01",
+    "kind": "저녁",
+    "title": "화요일 저녁 아직 못 골랐어? 굴국밥·깐풍기·양념갈비·닭볶음탕",
+    "summary": "화요일 저녁 메뉴로 굴국밥·깐풍기·양념갈비·닭볶음탕 넷을 추천해요.",
+    "caption": "화요일 저녁, 아직 못 골랐다면 이 넷 중에서요.\n\n굴 가득 뜨끈한 국물, 굴국밥\n바삭한 닭튀김에 매콤달콤 소스, 깐풍기\n지글지글 양념갈비에 밥 한 공기\n얼큰한 국물에 당면까지, 닭볶음탕\n\n넷 중에 오늘은 뭐가 끌려요? 댓글로 알려 주세요.",
+    "tags": [
+      "화요일저녁메뉴",
+      "저녁메뉴추천",
+      "오늘뭐먹지",
+      "굴국밥",
+      "먹고갈지도"
+    ],
+    "sources": [],
+    "credits": [
+      "by lwy (CC BY 2.0) · commons.wikimedia.org/?curid=3413003",
+      "chomjong (CC BY 2.0) · commons.wikimedia.org/?curid=88737179",
+      "ⓒ한국관광공사 포토코리아-프레임스튜디오"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-01/2026-12-01-3-dinner.mp4",
+    "seconds": 24.8,
+    "size_mb": 13.3,
+    "yt_title": "화요일 저녁 메뉴 아직 못 골랐어? 굴국밥·깐풍기·양념갈비·닭볶음탕 중에 골라 줄게",
+    "sha256": "02bb6b4c74ba3b89e85b5be6cb6eb6f098b97bc5d4ceee54621e4688fffda807"
+  },
+  {
+    "id": "2026-12-01-2-news",
+    "date": "2026-12-01",
+    "kind": "소식",
+    "title": "편의점 한우 육회 200g 1,000개 완판, 300g은 19,800원에 사전예약",
+    "summary": "GS25가 11월 초 내놓은 냉장 한우 육회 200g 1,000개가 모두 팔렸다고 30일 밝혔어요. 같은 날부터 300g을 앱에서 19,800원(행사 카드 결제)에 사전예약 받고, 올해 축·수산 매출은 30% 이상 늘었대요.",
+    "caption": "편의점에서 육회 1,000개가 완판됐다고요?\n편의점육회 · GS25 육회 · 12월 1일 먹거리 이슈\n\nGS25는 11월 초 신선강화형 매장에서 냉장 한우 육회 200g을 내놓았고, 준비한 물량 1,000개를 모두 팔았다고 11월 30일 밝혔어요. 편의점 업계 최초라는 것도 GS25의 설명이에요.\n\n수요를 확인한 GS25는 같은 날부터 우리동네GS 앱에서 300g 상품을 사전예약으로 받아요. 행사 카드로 결제하면 19,800원이고, 연내에 한우 육사시미도 선보일 예정이라고 해요.\n\n올해 GS25의 축·수산 품목 수는 전년 동기보다 20% 늘었고 관련 매출은 30% 이상 늘었대요. 가리비·꽃게·장어·새우·과메기 같은 월별 제철 수산물 누적 매출은 4억 원을 넘었고요. 회사는 화성 물류센터 신선허브에서 오전 10시 전에 축산물을 발주하면 다음 날 입고되는 체계를 이유로 들었어요.\n\n모두 GS25가 밝힌 숫자예요. 값은 앱·행사 카드 결제 기준이라 달라질 수 있어요.\n\n편의점에서 육회 사 보실래요? 댓글로 알려 주세요.\n\n출처: 뉴시스(11월 30일), 아시아경제(11월 30일), 데일리한국(11월 30일)",
+    "tags": [
+      "편의점육회",
+      "GS25",
+      "한우육회",
+      "오늘의뉴스",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://www.newsis.com/view/NISX20261130_0003887986",
+      "https://www.asiae.co.kr/article/2026113008033806047",
+      "https://daily.hankooki.com/news/articleView.html?idxno=1430216"
+    ],
+    "credits": [
+      "lazy fri13th (CC BY 2.0) · commons.wikimedia.org/?curid=111092747"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-01/2026-12-01-2-news-1.jpg",
+    "seconds": null,
+    "size_mb": 1.7,
+    "yt_title": "편의점 육회 1,000개 완판, GS25 300g 19,800원 사전예약",
+    "format": "cards",
+    "files": [
+      "2026-12-01-2-news-1.jpg",
+      "2026-12-01-2-news-2.jpg",
+      "2026-12-01-2-news-3.jpg",
+      "2026-12-01-2-news-4.jpg",
+      "2026-12-01-2-news-5.jpg",
+      "2026-12-01-2-news-6.jpg",
+      "2026-12-01-2-news-7.jpg"
+    ],
+    "urls": [
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-01/2026-12-01-2-news-1.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-01/2026-12-01-2-news-2.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-01/2026-12-01-2-news-3.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-01/2026-12-01-2-news-4.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-01/2026-12-01-2-news-5.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-01/2026-12-01-2-news-6.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-01/2026-12-01-2-news-7.jpg"
+    ],
+    "sha256": "62b9ab6762b8888a65f52f2d7f0a3c30c0fd751a4b757ebf56fa2c1d25153b45"
+  },
+  {
+    "id": "2026-12-01-10-voice",
+    "date": "2026-12-01",
+    "kind": "해설",
+    "title": "짜장면은 정말 중국 음식일까? 인천에서 시작해 10년 새 3,000원 올랐어요",
+    "summary": null,
+    "caption": "짜장면, 정말 중국 음식일까요?\n\n정부 정책기자 기사(2012년)에 따르면 짜장면은 개항 무렵 인천에서 중국 상인들이 부두 노동자를 위해 빨리 먹을 수 있는 값싼 음식으로 고안한 것이 시작이라고 해요. 한국에서는 양파와 당근을 춘장에 넣어 입맛에 맞췄고, 해방 뒤 캐러멜로 단맛을 낸 춘장이 쓰이면서 인기가 높아졌다고 해요. 영문 위키백과는 한국 짜장 소스가 중국 것보다 더 어둡고 달다고 설명해요.\n\n서울 짜장면값은 한국소비자원 참가격 기준 2014년 10월 4,500원에서 2025년 1월 7,500원이 됐어요. 최근 값이 아니라 그 시점 기준이에요.\n\n여러분은 간짜장파세요, 일반 짜장파세요?\n\n출처: 정책브리핑(2012년 5월 3일), 아시아경제(2025년 2월 18일), 영문 위키백과 Jajangmyeon",
+    "tags": [
+      "짜장면",
+      "짜장면가격",
+      "인천차이나타운",
+      "오늘뭐먹지",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://www.korea.kr/news/policyNewsView.do?newsId=148732340",
+      "https://view.asiae.co.kr/article/2025021810022354441",
+      "https://en.wikipedia.org/wiki/Jajangmyeon"
+    ],
+    "credits": [
+      "ⓒ한국관광공사 포토코리아-김지호, 신혜성"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-01/2026-12-01-10-voice.mp4",
+    "seconds": 39.5,
+    "size_mb": 5.1,
+    "yt_title": "짜장면 가격 변천사, 원조는 인천? 10년 새 3,000원 올랐어요",
+    "sha256": "4690668f1032ac709a1100df63631abdf0cebe3d38185dc6393bde1964d1bc6a",
+    "held": "확인 필요"
+  },
+  {
+    "id": "2026-12-01-1-sheet",
+    "date": "2026-12-01",
+    "kind": "제철",
+    "title": "12월 제철 먹거리 요약표, 장 볼 때 꺼내 보세요",
+    "summary": "12월 제철 먹거리 4가지의 먹는 법과 가장 맛있는 때, 공식 자료에 나온 영양 성분을 한 장에 모은 영상.",
+    "caption": "12월 제철 4가지 한 장 정리\n굴구이 · 생굴 · 대구탕 · 멍게비빔밥\n\n1. 굴구이: 겨울에 살이 통통해져요.\n2. 생굴: 12월 이달의 수산물이에요. 타우린·니아신·아연·셀레늄이 들어 있어요.\n3. 대구탕: 11월 말부터 제철이에요.\n4. 멍게비빔밥: 통영 겨울 맛여행 별미예요.\n\n장 볼 때 꺼내 보게 저장해 두세요.\n영양 정보: 해양수산부 12월 이달의 수산물 자료",
+    "tags": [
+      "12월제철음식",
+      "제철수산물",
+      "장보기",
+      "굴",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "http://www.kfdn.co.kr/74123",
+      "https://www.newsnbook.com/news/articleView.html?idxno=24277"
+    ],
+    "credits": [
+      "ⓒ한국관광공사 포토코리아-김지호, 이범수, 송재근"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-01/2026-12-01-1-sheet.mp4",
+    "seconds": 10.9,
+    "size_mb": 1.2,
+    "yt_title": "12월 제철 음식 한 장 정리, 언제가 맛있을까",
+    "sha256": "e26b12f3302c92501b7c2bcbeae88da330b920eb7616be2b105df77ea540d648",
+    "held": "확인 필요"
+  },
+  {
+    "id": "2026-12-01-1-monthly",
+    "date": "2026-12-01",
+    "kind": "제철",
+    "title": "12월 제철, 뭐부터 먹을까? 4가지",
+    "summary": "12월에 먹기 좋은 제철 음식 네 가지를 정리했어요. 굴구이, 생굴, 생대구탕, 멍게비빔밥이에요. 굴은 해양수산부가 고른 12월 이달의 수산물이에요.",
+    "caption": "한 해의 마지막 달 제철, 뭐부터 먹을까요? 이달의 제철 4\n\n01 굴 석화구이 (경남 거제)\n거제 거제면·성포리 일대에서 제철 굴 요리를 맛볼 수 있어요. 굴이 가장 통통하게 살이 오르는 시기라고 해요. 굴은 위생 관리를 확인하고 익혀 드시면 더 안심이에요.\n02 생굴 (해양수산부 12월 이달의 수산물)\n해양수산부가 12월 이달의 수산물로 굴과 숭어를 골랐어요. 굴은 겨울철 글리코겐이 늘어 감칠맛이 한층 좋아지고, 전·찜·무침으로도 먹어요. 타우린과 니아신, 아연, 셀레늄이 들어 있대요.\n03 생대구탕 (경남 거제 외포항)\n거제산 대구는 11월 말부터 제철이에요. 맑게 끓인 지리탕은 비린내 없이 시원하다고 해요.\n04 멍게비빔밥 (경남 통영)\n잘게 썬 멍게를 따뜻한 밥에 비벼 먹는 통영 대표 별미예요. 통영 겨울 맛여행 코스에 꼽혀요. 사진은 통영에서 찍은 멍게비빔밥이에요.\n\n여러분은 몇 번부터 드실래요?\n일정과 영업시간은 가기 전에 확인하세요.",
+    "tags": [
+      "12월제철음식",
+      "굴",
+      "대구",
+      "멍게",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "http://www.kfdn.co.kr/74123",
+      "https://www.newsnbook.com/news/articleView.html?idxno=24277"
+    ],
+    "credits": [
+      "ⓒ한국관광공사 포토코리아-김지호, 이범수, 송재근"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-01/2026-12-01-1-monthly.mp4",
+    "seconds": 13.2,
+    "size_mb": 2.8,
+    "yt_title": "12월 제철 음식 4가지, 굴구이 생굴 생대구탕 멍게비빔밥",
+    "sha256": "545aefc0e0849b2f9edd7c92536b81b12999b6f4f4e61a452f64059323eacbca",
+    "held": "확인 필요"
+  },
+  {
+    "id": "2026-12-01-1-check",
+    "date": "2026-12-01",
+    "kind": "제철",
+    "title": "한 해의 마지막 달, 먹어 본 제철은 몇 개?",
+    "summary": "12월에 제철인 먹거리 4가지를 하나씩 짚어 보며 몇 개 먹어 봤는지 세어 보는 영상.",
+    "caption": "12월 제철 4가지, 몇 개 먹어 봤어요?\n굴구이 · 생굴 · 대구탕 · 멍게비빔밥, 12월 제철 음식\n\n1. 굴구이: 겨울에 굴이 통통하게 살이 올라요.\n2. 생굴: 해양수산부가 고른 12월 이달의 수산물이에요.\n3. 대구탕: 거제산 대구는 11월 말부터 제철이에요.\n4. 멍게비빔밥: 통영 겨울 맛여행의 대표 별미예요.\n\n댓글에 숫자만 남겨 주세요. 다 먹어 봤다면 4!",
+    "tags": [
+      "12월제철음식",
+      "제철수산물",
+      "굴",
+      "대구탕",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "http://www.kfdn.co.kr/74123",
+      "https://www.newsnbook.com/news/articleView.html?idxno=24277"
+    ],
+    "credits": [
+      "ⓒ한국관광공사 포토코리아-김지호, 이범수, 송재근"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-01/2026-12-01-1-check.mp4",
+    "seconds": 10.9,
+    "size_mb": 1.2,
+    "yt_title": "12월 제철 음식 4가지, 몇 개 먹어 봤어요? 굴 생굴 대구탕 멍게비빔밥",
+    "sha256": "136d60979dd8563c9a9821ba0e4c2b7ee61bd6fa427c588f4e5723efe3ac7dd5",
+    "held": "확인 필요"
+  },
+  {
     "id": "2026-11-30-4-find",
     "date": "2026-11-30",
     "kind": "발견",
