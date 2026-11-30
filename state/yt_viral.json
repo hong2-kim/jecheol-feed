@@ -1789,6 +1789,92 @@
         "channels": 120,
         "thin": 4
       }
+    },
+    "2026-11-30": {
+      "picks": [
+        {
+          "id": "RDNciTD5w9w",
+          "title": "무나물 볶을때 이 두가지만 넣으면 진짜 맛있어요.#",
+          "channel": "내딸 은희tv",
+          "subs": 101000,
+          "views": 20639,
+          "median": 1212,
+          "n": 31,
+          "multiple": 17.0,
+          "hours": 50,
+          "formulas": [],
+          "query": "제철 음식",
+          "url": "https://youtube.com/shorts/RDNciTD5w9w"
+        },
+        {
+          "id": "xO8HU3qjItc",
+          "title": "남대문 가서 이거 안 사 오면 손해 고소영 찐애정",
+          "channel": "후니지니 숏츠 나들이",
+          "subs": 7570,
+          "views": 21319,
+          "median": 1355,
+          "n": 45,
+          "multiple": 15.7,
+          "hours": 27,
+          "formulas": [],
+          "query": "먹방 쇼츠",
+          "url": "https://youtube.com/shorts/xO8HU3qjItc"
+        },
+        {
+          "id": "w37UTVFQnGs",
+          "title": "항산화 끝판왕 블루베리, 칼륨·단백질·항산화를 한 잔에. 눈 건강 챙기기.",
+          "channel": "리뷰지니",
+          "subs": 7690,
+          "views": 14006,
+          "median": 2015,
+          "n": 47,
+          "multiple": 7.0,
+          "hours": 64,
+          "formulas": [],
+          "query": "제철 음식",
+          "url": "https://youtube.com/shorts/w37UTVFQnGs"
+        },
+        {
+          "id": "mBDqn3optQU",
+          "title": "이게 정말 중국 음식이라고요?! 한국 짜장면과 탕수육에 깜짝 놀란 미국인",
+          "channel": "감동안테나",
+          "subs": 5930,
+          "views": 94699,
+          "median": 42863,
+          "n": 39,
+          "multiple": 2.2,
+          "hours": 47,
+          "formulas": [
+            "물음",
+            "해외·여행"
+          ],
+          "query": "해외 음식",
+          "url": "https://youtube.com/shorts/mBDqn3optQU"
+        },
+        {
+          "id": "42lQnhmpoXo",
+          "title": "똥배 쏙!👀 양념장 필요 없는 다이어트 무밥! 찬밥으로 만드는 초간단 원팬 레시피👏",
+          "channel": "온꾸리마더",
+          "subs": 17100,
+          "views": 10459,
+          "median": 4936,
+          "n": 49,
+          "multiple": 2.1,
+          "hours": 40,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/42lQnhmpoXo"
+        }
+      ],
+      "leaders": [],
+      "stats": {
+        "searched": 214,
+        "shorts": 197,
+        "channels": 120,
+        "thin": 4
+      }
     }
   }
 }
