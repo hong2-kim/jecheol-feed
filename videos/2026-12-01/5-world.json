@@ -1,0 +1,191 @@
+{
+ "kind": "세계",
+ "subject": "2026-12 세계 축제",
+ "title": "12월 해외 간다면? 이 마켓에선 이걸 드세요 4",
+ "yt_title": "크리스마스 마켓 먹거리 4곳, 12월 삿포로 빈 뉘른베르크 뮌헨",
+ "yt_keyword": "크리스마스 마켓 먹거리",
+ "yt_related": [
+  "12월 해외여행",
+  "삿포로 크리스마스 마켓",
+  "빈 크리스마스 마켓",
+  "뉘른베르크 크리스마스 마켓",
+  "뮌헨 크리스마스 마켓"
+ ],
+ "yt_tags": [
+  "크리스마스 마켓",
+  "12월 해외여행",
+  "삿포로 크리스마스 마켓",
+  "빈 크리스마스 마켓",
+  "뉘른베르크 크리스트킨들스마르크트",
+  "뮌헨 크리스마스 마켓",
+  "글뤼바인"
+ ],
+ "yt_hashtags": [
+  "크리스마스마켓",
+  "12월해외여행",
+  "유럽여행"
+ ],
+ "yt_lead": "12월에 열리는 삿포로·빈·뉘른베르크·뮌헨 크리스마스 마켓의 날짜와 먹거리를 정리했어요.",
+ "thumb": {
+  "head": "12월 해외 가면\n[[이 마켓 먹자]]",
+  "sub": "먹거리 [[한눈에 정리]]",
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20231222.Christkindlmarkt%20in%20Wien%2C%20Rathausplatz.-032.jpg?width=1600",
+   "shows": "'Wiener Christkindlmarkt' 간판이 달린 크리스마스 마켓 노점 앞에 사람들이 줄 선 모습(2023년 12월 빈 시청 광장 촬영)",
+   "match": "정확",
+   "rights": "위키미디어 공용 CC BY 4.0 · Bybbisch94",
+   "fit": "cover"
+  }
+ },
+ "summary": "12월에 열리는 해외 크리스마스 마켓 네 곳의 날짜, 장소, 먹을 것을 정리했어요. 일본 삿포로, 오스트리아 빈, 독일 뉘른베르크와 뮌헨이에요.",
+ "scenes": [
+  {
+   "type": "cover",
+   "dur": 2.0,
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20231222.Christkindlmarkt%20in%20Wien%2C%20Rathausplatz.-032.jpg?width=1600",
+    "shows": "'Wiener Christkindlmarkt' 간판이 달린 크리스마스 마켓 노점 앞에 사람들이 줄 선 모습(2023년 12월 빈 시청 광장 촬영)",
+    "match": "정확",
+    "rights": "위키미디어 공용 CC BY 4.0 · Bybbisch94"
+   },
+   "kicker": "12월 · 세계 크리스마스 마켓 4",
+   "title": "이번 겨울 해외 간다면?\n[[먹고갈지도]]에서\n먹을 곳 볼까?",
+   "size": 104
+  },
+  {
+   "type": "duo",
+   "dur": 2.4,
+   "photo_top": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sapporo%20White%20Illumination%202016%20%28184517283%29.jpeg?width=1600",
+    "shows": "삿포로 화이트 일루미네이션의 공 모양 조명(2016년 촬영, 마켓 현장 사진 아님)",
+    "match": "분위기",
+    "rights": "위키미디어 공용 CC BY 3.0 · Sorah Fukumori",
+    "general": true,
+    "festival": 2016
+   },
+   "photo_bottom": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gl%C3%BChwein-Zubereitung.JPG?width=1600",
+    "shows": "독일 크리스마스 마켓에서 파는 핫와인과 같은 종류인 오렌지 조각·계피·팔각이 떠 있는 Glühwein(일반 사진)",
+    "match": "같은 종류",
+    "rights": "위키미디어 공용 CC0",
+    "general": true
+   },
+   "no": "01 · 일본 삿포로",
+   "title": "독일 크리스마스 마켓",
+   "sub": "11.20~12.25 · 오도리 공원, [[핫와인]]·독일 음식"
+  },
+  {
+   "type": "duo",
+   "dur": 2.4,
+   "photo_top": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20231222.Christkindlmarkt%20in%20Wien%2C%20Rathausplatz.-039.jpg?width=1600",
+    "shows": "푸른 조명이 켜진 나무들과 불빛 켜진 노점이 보이는 빈 시청 공원 쪽 크리스마스 마켓(2023년 12월 촬영)",
+    "match": "정확",
+    "rights": "위키미디어 공용 CC BY 4.0 · Bybbisch94"
+   },
+   "photo_bottom": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20231222.Christkindlmarkt%20in%20Wien%2C%20Rathausplatz.-015.jpg?width=1600",
+    "shows": "해 질 녘 불빛이 켜진 나무와 놀이기구가 보이는 빈 시청 광장 크리스마스 마켓(2023년 12월 촬영)",
+    "match": "정확",
+    "rights": "위키미디어 공용 CC BY 4.0 · Bybbisch94"
+   },
+   "no": "02 · 오스트리아 빈",
+   "title": "빈 크리스트킨들마르크트",
+   "sub": "11.13~12.26 · 시청 광장, 매일 [[10~22시]]"
+  },
+  {
+   "type": "duo",
+   "dur": 2.4,
+   "photo_top": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nuernberg%20Christkindlesmarkt%202024%20-%20Stand%20Santiago%20de%20Cuba.jpg?width=1600",
+    "shows": "2024년 뉘른베르크 크리스트킨들스마르크트의 노점(Stand Santiago de Cuba)",
+    "match": "정확",
+    "rights": "위키미디어 공용 CC BY 4.0 · Escla",
+    "festival": 2024
+   },
+   "photo_bottom": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/N%C3%BCrnberger%20Rostbratw%C3%BCrste.JPG?width=1600",
+    "shows": "뉘른베르크 크리스트킨들스마르크트의 대표 먹거리와 같은 종류인 철판에 굽는 뉘른베르거 소시지(일반 사진)",
+    "match": "같은 종류",
+    "rights": "위키미디어 공용 CC BY 4.0 · Schlurcher",
+    "general": true
+   },
+   "no": "03 · 독일 뉘른베르크",
+   "title": "크리스트킨들스마르크트",
+   "sub": "11.27~12.24 · 레브쿠헨·구운 [[소시지]]"
+  },
+  {
+   "type": "duo",
+   "dur": 2.4,
+   "photo_top": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marienplatz%20Christkindlmarkt%2C%202013.jpg?width=1600",
+    "shows": "뮌헨 마리엔플라츠 신시청사 옆 크리스마스 마켓을 위에서 본 모습(2013년 촬영)",
+    "match": "정확",
+    "rights": "위키미디어 공용 CC BY 2.0 · Ashwin Chandrasekaran",
+    "festival": 2013
+   },
+   "photo_bottom": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%BCnchner%20Christkindlmarkt%203.JPG?width=1600",
+    "shows": "밤에 불을 밝힌 큰 크리스마스트리와 노점이 보이는 뮌헨 마리엔플라츠 크리스트킨들마르크트",
+    "match": "정확",
+    "rights": "위키미디어 공용 퍼블릭 도메인"
+   },
+   "no": "04 · 독일 뮌헨",
+   "title": "뮌헨 크리스트킨들마르크트",
+   "sub": "11.20~12.24 · 마리엔플라츠, 노점 [[138곳]]"
+  }
+ ],
+ "caption": "12월 해외 간다면? 이 마켓에선 이걸 드세요.\n\n01 일본 삿포로, 독일 크리스마스 마켓\n11월 20일~12월 25일, 오도리 공원 2초메(삿포로 TV타워·삿포로역 앞 지하보도·삿포로 팩토리에도 곳곳 마련). 핫와인과 독일 음식, 크리스마스 장식을 팔고 해마다 디자인이 바뀌는 기념 머그컵도 있어요. 운영 시간과 입장료는 안내 페이지에 없어서 공식 안내를 확인하세요.\n\n02 오스트리아 빈, 빈 크리스트킨들마르크트\n11월 13일~12월 26일, 시청(Rathaus) 광장. 매일 10~22시, 12월 24일은 18시 30분까지예요. 과자·구운 간식·따뜻한 음료를 팔아요. 같은 광장의 아이스 월드는 2027년 1월 6일까지 열려요.\n\n03 독일 뉘른베르크, 크리스트킨들스마르크트\n11월 27일~12월 24일, 하우프트마르크트. 매일 10~21시, 12월 24일은 14시까지예요. 레브쿠헨(진저브레드)·글뤼바인(따뜻한 와인)·구운 뉘른베르크 소시지, 소시지 세 개를 빵에 끼운 '쓰리 인 어 번'이 대표 먹거리예요. 개막식은 11월 27일 17시 30분이에요.\n\n04 독일 뮌헨, 마리엔플라츠 크리스트킨들마르크트\n11월 20일~12월 24일(11월 22일 일요일은 쉬어요). 월~토 10~21시, 일 10~20시, 12월 24일 10~14시. 먹거리·음료·기념품 노점이 138곳이에요.\n\n일정과 가격은 바뀔 수 있어요. 가기 전에 공식 안내를 확인하세요. 지나친 음주는 건강에 해로워요.",
+ "tags": [
+  "크리스마스마켓",
+  "12월해외여행",
+  "유럽여행",
+  "세계축제"
+ ],
+ "sources": [
+  "https://www.sapporo.travel/event/winter/munich_christmas_market/?lang=en",
+  "https://www.wien.info/en/dine-drink/markets/christmas-markets-342664",
+  "https://tourismus.nuernberg.de/en/experience/christkindlesmarkt/",
+  "https://www.muenchen.de/en/events/munich-christkindlmarkt-info-about-christmas-market"
+ ],
+ "credits": [
+  "Bybbisch94 (CC BY 4.0) · commons.wikimedia.org/?curid=143553800, ?curid=143553814, ?curid=143553765",
+  "Sorah Fukumori (CC BY 3.0) · commons.wikimedia.org/?curid=87807666",
+  "Escla (CC BY 4.0) · commons.wikimedia.org/?curid=155976440",
+  "Schlurcher (CC BY 4.0) · commons.wikimedia.org/?curid=9431598",
+  "Ashwin Chandrasekaran (CC BY 2.0) · commons.wikimedia.org/?curid=30524578"
+ ],
+ "photo_missing": [
+  {
+   "scene": "01 삿포로 독일 크리스마스 마켓 현장",
+   "tried": [
+    "위키미디어 공용(Sapporo Christmas market, Munich Christmas Market Sapporo, Odori Park)",
+    "오픈버스"
+   ]
+  }
+ ],
+ "dates": {
+  "checked": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://www.sapporo.travel/event/winter/munich_christmas_market/?lang=en",
+    "published": "2026-12-01"
+   },
+   {
+    "url": "https://www.wien.info/en/dine-drink/markets/christmas-markets-342664",
+    "published": "2026-12-01"
+   },
+   {
+    "url": "https://tourismus.nuernberg.de/en/experience/christkindlesmarkt/",
+    "published": "2026-12-01"
+   },
+   {
+    "url": "https://www.muenchen.de/en/events/munich-christkindlmarkt-info-about-christmas-market",
+    "published": "2026-12-01"
+   }
+  ]
+ },
+ "review": {
+  "photo_sheet": "461396fef37a"
+ }
+}

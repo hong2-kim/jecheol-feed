@@ -1,0 +1,460 @@
+{
+ "format": "voice",
+ "layout": "rec",
+ "kind": "저녁",
+ "intro": 7,
+ "length": [
+  20,
+  30
+ ],
+ "narrator": "puck",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "puck"
+  ],
+  "why": "12월 첫 화요일, 추운 저녁에 경쾌하게 골라 주는 추천이라 Puck 솔로(어제 Achird 와 다르게)"
+ },
+ "subject": "화요일 저녁 (굴국밥·깐풍기·양념갈비·닭볶음탕)",
+ "title": "화요일 저녁 아직 못 골랐어? 굴국밥·깐풍기·양념갈비·닭볶음탕",
+ "summary": "화요일 저녁 메뉴로 굴국밥·깐풍기·양념갈비·닭볶음탕 넷을 추천해요.",
+ "headline": "화요일 저녁\n[[아직 못 골랐어?]]",
+ "small": "화요일 저녁, 오늘의 넷",
+ "thumb": {
+  "head": "화요일 저녁\n[[아직 못 골랐어?]]",
+  "sub": "굴국밥부터 [[갈비]]까지",
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korean%20soup-Gulgukbap-01.jpg?width=1600",
+   "shows": "굴과 미역, 부추가 든 뜨끈한 굴국밥 한 뚝배기와 밑반찬",
+   "match": "정확",
+   "about": "굴국밥",
+   "rights": "위키미디어 공용 Korean soup-Gulgukbap-01.jpg · CC BY 2.0 · by lwy",
+   "credit": "by lwy (CC BY 2.0) · commons.wikimedia.org/?curid=3413003"
+  }
+ },
+ "yt_title": "화요일 저녁 메뉴 아직 못 골랐어? 굴국밥·깐풍기·양념갈비·닭볶음탕 중에 골라 줄게",
+ "yt_keyword": "화요일 저녁 메뉴",
+ "yt_related": [
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "12월 저녁 메뉴",
+  "굴국밥",
+  "닭볶음탕",
+  "양념갈비"
+ ],
+ "yt_tags": [
+  "화요일 저녁 메뉴",
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "12월 저녁 메뉴",
+  "굴국밥",
+  "깐풍기",
+  "양념갈비",
+  "닭볶음탕"
+ ],
+ "yt_hashtags": [
+  "화요일저녁메뉴",
+  "오늘뭐먹지",
+  "저녁메뉴추천"
+ ],
+ "yt_lead": "화요일 저녁 메뉴 고민될 때, 굴국밥·깐풍기·양념갈비·닭볶음탕 넷 중에 골라 줄게요.",
+ "caption": "화요일 저녁, 아직 못 골랐다면 이 넷 중에서요.\n\n굴 가득 뜨끈한 국물, 굴국밥\n바삭한 닭튀김에 매콤달콤 소스, 깐풍기\n지글지글 양념갈비에 밥 한 공기\n얼큰한 국물에 당면까지, 닭볶음탕\n\n넷 중에 오늘은 뭐가 끌려요? 댓글로 알려 주세요.",
+ "tags": [
+  "화요일저녁메뉴",
+  "저녁메뉴추천",
+  "오늘뭐먹지",
+  "굴국밥"
+ ],
+ "sources": [],
+ "credits": [
+  "by lwy (CC BY 2.0) · commons.wikimedia.org/?curid=3413003",
+  "chomjong (CC BY 2.0) · commons.wikimedia.org/?curid=88737179",
+  "ⓒ한국관광공사 포토코리아-프레임스튜디오"
+ ],
+ "dates": {
+  "checked": "2026-12-01"
+ },
+ "menu_pick": {
+  "menus": [
+   "굴국밥",
+   "깐풍기",
+   "양념갈비",
+   "닭볶음탕"
+  ],
+  "from": "dinner_pick(후보 18개 확인, 날씨 cold 로 줌. 어제 나온 모둠초밥은 바꿈)",
+  "why": {
+   "굴국밥": "12월 제철 굴이 들어가는 추운 날 국물, 아직 안 나온 메뉴",
+   "깐풍기": "아직 안 나온 바삭한 중식 갈래",
+   "양념갈비": "오랜만에 나오는 구이 갈래",
+   "닭볶음탕": "추운 날 국물, 27일 전 이후 오랜만이고 예전 반응이 좋았던 메뉴"
+  }
+ },
+ "lines": [
+  {
+   "say": "화요일 저녁, 아직 못 골랐어?",
+   "nosub": true,
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korean%20soup-Gulgukbap-01.jpg?width=1600",
+       "shows": "굴과 미역, 부추가 든 뜨끈한 굴국밥 한 뚝배기와 밑반찬",
+       "match": "정확",
+       "about": "굴국밥",
+       "rights": "위키미디어 공용 Korean soup-Gulgukbap-01.jpg · CC BY 2.0 · by lwy",
+       "credit": "by lwy (CC BY 2.0) · commons.wikimedia.org/?curid=3413003",
+       "pos": "100% 50%"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kkanpunggi%201.jpg?width=1600",
+       "shows": "고추와 마늘 양념을 얹은 바삭한 닭튀김 깐풍기 한 접시",
+       "match": "정확",
+       "about": "깐풍기",
+       "rights": "위키미디어 공용 Kkanpunggi 1.jpg · CC BY 2.0 · chomjong",
+       "credit": "chomjong (CC BY 2.0) · commons.wikimedia.org/?curid=88737179"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/70/1827170.jpg",
+       "shows": "검은 불판에 담긴 양념갈비와 소갈비구이, 새싹 채소",
+       "match": "정확",
+       "about": "양념갈비",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ프레임스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daktoritang.jpg?width=1600",
+       "shows": "빨간 양념에 당면과 대파, 당근이 든 닭볶음탕 한 냄비",
+       "match": "정확",
+       "about": "닭볶음탕",
+       "rights": "위키미디어 공용 Daktoritang.jpg · CC0"
+      }
+     }
+    ],
+    "thumb": true
+   }
+  },
+  {
+   "say": "내가 골라 줄게요, 오늘은 이 넷!",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korean%20soup-Gulgukbap-01.jpg?width=1600",
+       "shows": "굴과 미역, 부추가 든 뜨끈한 굴국밥 한 뚝배기와 밑반찬",
+       "match": "정확",
+       "about": "굴국밥",
+       "rights": "위키미디어 공용 Korean soup-Gulgukbap-01.jpg · CC BY 2.0 · by lwy",
+       "credit": "by lwy (CC BY 2.0) · commons.wikimedia.org/?curid=3413003",
+       "pos": "100% 50%"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kkanpunggi%201.jpg?width=1600",
+       "shows": "고추와 마늘 양념을 얹은 바삭한 닭튀김 깐풍기 한 접시",
+       "match": "정확",
+       "about": "깐풍기",
+       "rights": "위키미디어 공용 Kkanpunggi 1.jpg · CC BY 2.0 · chomjong",
+       "credit": "chomjong (CC BY 2.0) · commons.wikimedia.org/?curid=88737179"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/70/1827170.jpg",
+       "shows": "검은 불판에 담긴 양념갈비와 소갈비구이, 새싹 채소",
+       "match": "정확",
+       "about": "양념갈비",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ프레임스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daktoritang.jpg?width=1600",
+       "shows": "빨간 양념에 당면과 대파, 당근이 든 닭볶음탕 한 냄비",
+       "match": "정확",
+       "about": "닭볶음탕",
+       "rights": "위키미디어 공용 Daktoritang.jpg · CC0"
+      }
+     }
+    ],
+    "fade": 0.45
+   }
+  },
+  {
+   "say": "굴 가득 뜨끈한 국물, 굴국밥 어때요?",
+   "subs": [
+    "굴 가득 뜨끈한 국물,",
+    "굴국밥 어때요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korean%20soup-Gulgukbap-01.jpg?width=1600",
+       "shows": "굴과 미역, 부추가 든 뜨끈한 굴국밥 한 뚝배기와 밑반찬",
+       "match": "정확",
+       "about": "굴국밥",
+       "rights": "위키미디어 공용 Korean soup-Gulgukbap-01.jpg · CC BY 2.0 · by lwy",
+       "credit": "by lwy (CC BY 2.0) · commons.wikimedia.org/?curid=3413003",
+       "pos": "100% 50%"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kkanpunggi%201.jpg?width=1600",
+       "shows": "고추와 마늘 양념을 얹은 바삭한 닭튀김 깐풍기 한 접시",
+       "match": "정확",
+       "about": "깐풍기",
+       "rights": "위키미디어 공용 Kkanpunggi 1.jpg · CC BY 2.0 · chomjong",
+       "credit": "chomjong (CC BY 2.0) · commons.wikimedia.org/?curid=88737179"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/70/1827170.jpg",
+       "shows": "검은 불판에 담긴 양념갈비와 소갈비구이, 새싹 채소",
+       "match": "정확",
+       "about": "양념갈비",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ프레임스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daktoritang.jpg?width=1600",
+       "shows": "빨간 양념에 당면과 대파, 당근이 든 닭볶음탕 한 냄비",
+       "match": "정확",
+       "about": "닭볶음탕",
+       "rights": "위키미디어 공용 Daktoritang.jpg · CC0"
+      }
+     }
+    ],
+    "hl": 0
+   }
+  },
+  {
+   "say": "바삭한 닭튀김에 매콤달콤 소스, 깐풍기!",
+   "subs": [
+    "바삭한 닭튀김에 매콤달콤 소스,",
+    "깐풍기!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korean%20soup-Gulgukbap-01.jpg?width=1600",
+       "shows": "굴과 미역, 부추가 든 뜨끈한 굴국밥 한 뚝배기와 밑반찬",
+       "match": "정확",
+       "about": "굴국밥",
+       "rights": "위키미디어 공용 Korean soup-Gulgukbap-01.jpg · CC BY 2.0 · by lwy",
+       "credit": "by lwy (CC BY 2.0) · commons.wikimedia.org/?curid=3413003",
+       "pos": "100% 50%"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kkanpunggi%201.jpg?width=1600",
+       "shows": "고추와 마늘 양념을 얹은 바삭한 닭튀김 깐풍기 한 접시",
+       "match": "정확",
+       "about": "깐풍기",
+       "rights": "위키미디어 공용 Kkanpunggi 1.jpg · CC BY 2.0 · chomjong",
+       "credit": "chomjong (CC BY 2.0) · commons.wikimedia.org/?curid=88737179"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/70/1827170.jpg",
+       "shows": "검은 불판에 담긴 양념갈비와 소갈비구이, 새싹 채소",
+       "match": "정확",
+       "about": "양념갈비",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ프레임스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daktoritang.jpg?width=1600",
+       "shows": "빨간 양념에 당면과 대파, 당근이 든 닭볶음탕 한 냄비",
+       "match": "정확",
+       "about": "닭볶음탕",
+       "rights": "위키미디어 공용 Daktoritang.jpg · CC0"
+      }
+     }
+    ],
+    "hl": 1
+   }
+  },
+  {
+   "say": "지글지글 양념갈비에 따끈한 밥이면 든든하죠.",
+   "subs": [
+    "지글지글 양념갈비에",
+    "따끈한 밥이면 든든하죠."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korean%20soup-Gulgukbap-01.jpg?width=1600",
+       "shows": "굴과 미역, 부추가 든 뜨끈한 굴국밥 한 뚝배기와 밑반찬",
+       "match": "정확",
+       "about": "굴국밥",
+       "rights": "위키미디어 공용 Korean soup-Gulgukbap-01.jpg · CC BY 2.0 · by lwy",
+       "credit": "by lwy (CC BY 2.0) · commons.wikimedia.org/?curid=3413003",
+       "pos": "100% 50%"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kkanpunggi%201.jpg?width=1600",
+       "shows": "고추와 마늘 양념을 얹은 바삭한 닭튀김 깐풍기 한 접시",
+       "match": "정확",
+       "about": "깐풍기",
+       "rights": "위키미디어 공용 Kkanpunggi 1.jpg · CC BY 2.0 · chomjong",
+       "credit": "chomjong (CC BY 2.0) · commons.wikimedia.org/?curid=88737179"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/70/1827170.jpg",
+       "shows": "검은 불판에 담긴 양념갈비와 소갈비구이, 새싹 채소",
+       "match": "정확",
+       "about": "양념갈비",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ프레임스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daktoritang.jpg?width=1600",
+       "shows": "빨간 양념에 당면과 대파, 당근이 든 닭볶음탕 한 냄비",
+       "match": "정확",
+       "about": "닭볶음탕",
+       "rights": "위키미디어 공용 Daktoritang.jpg · CC0"
+      }
+     }
+    ],
+    "hl": 2
+   }
+  },
+  {
+   "say": "얼큰한 국물에 당면까지, 닭볶음탕으로 몸 녹여 볼까요?",
+   "subs": [
+    "얼큰한 국물에 당면까지,",
+    "닭볶음탕으로 몸 녹여 볼까요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korean%20soup-Gulgukbap-01.jpg?width=1600",
+       "shows": "굴과 미역, 부추가 든 뜨끈한 굴국밥 한 뚝배기와 밑반찬",
+       "match": "정확",
+       "about": "굴국밥",
+       "rights": "위키미디어 공용 Korean soup-Gulgukbap-01.jpg · CC BY 2.0 · by lwy",
+       "credit": "by lwy (CC BY 2.0) · commons.wikimedia.org/?curid=3413003",
+       "pos": "100% 50%"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kkanpunggi%201.jpg?width=1600",
+       "shows": "고추와 마늘 양념을 얹은 바삭한 닭튀김 깐풍기 한 접시",
+       "match": "정확",
+       "about": "깐풍기",
+       "rights": "위키미디어 공용 Kkanpunggi 1.jpg · CC BY 2.0 · chomjong",
+       "credit": "chomjong (CC BY 2.0) · commons.wikimedia.org/?curid=88737179"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/70/1827170.jpg",
+       "shows": "검은 불판에 담긴 양념갈비와 소갈비구이, 새싹 채소",
+       "match": "정확",
+       "about": "양념갈비",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ프레임스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daktoritang.jpg?width=1600",
+       "shows": "빨간 양념에 당면과 대파, 당근이 든 닭볶음탕 한 냄비",
+       "match": "정확",
+       "about": "닭볶음탕",
+       "rights": "위키미디어 공용 Daktoritang.jpg · CC0"
+      }
+     }
+    ],
+    "hl": 3
+   }
+  },
+  {
+   "say": "오늘 저녁은 어느 쪽이 끌려요? 댓글로 알려 주세요.",
+   "subs": [
+    "오늘 저녁은 어느 쪽이 끌려요?",
+    "댓글로 알려 주세요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korean%20soup-Gulgukbap-01.jpg?width=1600",
+       "shows": "굴과 미역, 부추가 든 뜨끈한 굴국밥 한 뚝배기와 밑반찬",
+       "match": "정확",
+       "about": "굴국밥",
+       "rights": "위키미디어 공용 Korean soup-Gulgukbap-01.jpg · CC BY 2.0 · by lwy",
+       "credit": "by lwy (CC BY 2.0) · commons.wikimedia.org/?curid=3413003",
+       "pos": "100% 50%"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kkanpunggi%201.jpg?width=1600",
+       "shows": "고추와 마늘 양념을 얹은 바삭한 닭튀김 깐풍기 한 접시",
+       "match": "정확",
+       "about": "깐풍기",
+       "rights": "위키미디어 공용 Kkanpunggi 1.jpg · CC BY 2.0 · chomjong",
+       "credit": "chomjong (CC BY 2.0) · commons.wikimedia.org/?curid=88737179"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/70/1827170.jpg",
+       "shows": "검은 불판에 담긴 양념갈비와 소갈비구이, 새싹 채소",
+       "match": "정확",
+       "about": "양념갈비",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ프레임스튜디오"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daktoritang.jpg?width=1600",
+       "shows": "빨간 양념에 당면과 대파, 당근이 든 닭볶음탕 한 냄비",
+       "match": "정확",
+       "about": "닭볶음탕",
+       "rights": "위키미디어 공용 Daktoritang.jpg · CC0"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "review": {
+  "photo_sheet": "f885c45d072e"
+ }
+}

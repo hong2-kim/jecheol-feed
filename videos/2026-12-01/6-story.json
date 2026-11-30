@@ -1,0 +1,141 @@
+{
+ "kind": "이야기",
+ "subject": "붕어빵 · 원조는 도미빵",
+ "title": "붕어빵 원조는 붕어가 아니라고?",
+ "yt_title": "붕어빵 유래, 원조는 붕어가 아니라 도미빵이래요",
+ "summary": "붕어빵은 일본의 도미 모양 빵 타이야키에서 유래했고, 1930년경 한국에 들어와 붕어 모양이 됐다고 해요.",
+ "scenes": [
+  {
+   "type": "cover",
+   "dur": 2.0,
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taiyaki%20005.jpg?width=1600",
+    "shows": "팥소가 든 일본 타이야키(도미 모양 붕어빵 종류) 한 마리, 비늘 무늬가 보임",
+    "match": "같은 종류",
+    "about": "붕어빵·타이야키 일반",
+    "general": true,
+    "rights": "위키미디어 공용 Taiyaki 005.jpg · CC0"
+   },
+   "kicker": "맛의 이야기 · 붕어빵",
+   "title": "붕어빵 원조는\n[[붕어가 아니라고?]]",
+   "size": 96
+  },
+  {
+   "type": "card",
+   "dur": 2.6,
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taiyaki%20001.jpg?width=1600",
+    "shows": "접시에 놓인 구운 타이야키, 일본 도미빵(붕어빵의 뿌리)의 모습",
+    "match": "같은 종류",
+    "about": "붕어빵·타이야키 일반",
+    "general": true,
+    "rights": "위키미디어 공용 Taiyaki 001.jpg · CC0"
+   },
+   "chip": "유래",
+   "headline": "일본 [[도미빵]]에서\n시작했대요",
+   "line": "타이야키가 붕어빵의 뿌리예요"
+  },
+  {
+   "type": "card",
+   "dur": 2.6,
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taiyaki%20003.jpg?width=1600",
+    "shows": "구운 타이야키(붕어빵 종류) 두 마리",
+    "match": "같은 종류",
+    "about": "붕어빵·타이야키 일반",
+    "general": true,
+    "rights": "위키미디어 공용 Taiyaki 003.jpg · CC0"
+   },
+   "chip": "이유",
+   "headline": "비싼 도미 대신\n[[빵으로 구웠어요]]",
+   "line": "도미는 먹기 어려운 생선이었대요"
+  },
+  {
+   "type": "card",
+   "dur": 2.6,
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taiyaki%20-%20cut%20section.jpg?width=1600",
+    "shows": "반으로 갈라 팥앙금 속이 보이는 타이야키(붕어빵 종류)",
+    "match": "같은 종류",
+    "about": "붕어빵·타이야키 일반",
+    "general": true,
+    "rights": "위키미디어 공용 Taiyaki - cut section.jpg · CC0"
+   },
+   "chip": "한국",
+   "headline": "1930년대 들어와\n[[붕어]]가 됐어요",
+   "line": "친숙한 붕어라서란 설명이 있어요"
+  }
+ ],
+ "caption": "붕어빵 원조가 붕어가 아니라는 말, 들어 보셨어요?\n\n붕어빵은 19세기 말에 처음 만들어졌다고 추정되는 일본의 도미 모양 빵, 타이야키에서 유래했다고 해요. 일본에서는 도미가 비싸서 먹기 어려웠고, 그래서 도미 모양 빵을 만들어 먹게 됐다고 전해져요. 이 빵이 1930년대 한국에 들어와 지금의 붕어빵이 됐고, 한국에서는 서민에게 친숙한 민물고기인 붕어 모양이 됐다는 설명이 있어요(추정이에요). 기본 속은 팥앙금이고, 노점마다 반죽과 팥소, 불 세기가 달라 맛도 다르대요.\n\n사진은 일본 타이야키로, 붕어빵과 같은 종류의 빵이에요.\n\n여러분은 팥붕 파세요, 슈붕 파세요?\n\n출처: 세계일보(2020년 12월 5일), 위키백과 붕어빵(12월 1일 확인)",
+ "tags": [
+  "붕어빵",
+  "붕어빵유래",
+  "타이야키",
+  "겨울간식"
+ ],
+ "sources": [
+  "https://www.segye.com/newsView/20201130526316",
+  "https://ko.wikipedia.org/wiki/붕어빵"
+ ],
+ "credits": [],
+ "yt_keyword": "붕어빵 유래",
+ "yt_related": [
+  "붕어빵 원조",
+  "타이야키",
+  "도미빵",
+  "붕어빵 팥",
+  "겨울 간식"
+ ],
+ "yt_tags": [
+  "붕어빵 유래",
+  "붕어빵 원조",
+  "타이야키",
+  "도미빵",
+  "붕어빵 팥",
+  "겨울 간식"
+ ],
+ "yt_hashtags": [
+  "붕어빵",
+  "붕어빵유래",
+  "겨울간식"
+ ],
+ "yt_lead": "붕어빵의 원조가 붕어가 아니라 일본 도미빵이라는 이야기를 정리했어요.",
+ "dates": {
+  "checked": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://www.segye.com/newsView/20201130526316",
+    "published": "2020-12-05"
+   },
+   {
+    "url": "https://ko.wikipedia.org/wiki/붕어빵",
+    "published": "2026-12-01"
+   }
+  ]
+ },
+ "thumb": {
+  "head": "붕어빵 원조는\n[[붕어?]]",
+  "sub": "사실은 [[도미빵]]에서",
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taiyaki%20005.jpg?width=1600",
+   "shows": "팥소가 든 일본 타이야키(도미 모양 붕어빵 종류) 한 마리, 비늘 무늬가 보임",
+   "match": "같은 종류",
+   "about": "붕어빵·타이야키 일반",
+   "general": true,
+   "rights": "위키미디어 공용 Taiyaki 005.jpg · CC0",
+   "fit": "cover"
+  }
+ },
+ "title_pick": {
+  "candidates": [
+   "붕어빵 유래, 원조는 붕어가 아니라 도미빵이래요",
+   "붕어빵엔 왜 붕어일까? 원조는 도미빵"
+  ],
+  "pick": "붕어빵 유래, 원조는 붕어가 아니라 도미빵이래요",
+  "like": "성적표 미확인, 검색어 앞세운 제목 규칙으로 고름",
+  "sure": "낮음"
+ },
+ "review": {
+  "photo_sheet": "905108df5951"
+ }
+}
