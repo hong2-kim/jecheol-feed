@@ -1,0 +1,415 @@
+{
+ "format": "voice",
+ "layout": "rec",
+ "kind": "저녁",
+ "intro": 7,
+ "length": [
+  20,
+  30
+ ],
+ "narrator": "achird",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "achird"
+  ],
+  "why": "12월 첫 수요일 퇴근길, 친구에게 메뉴를 권하듯 친근한 Achird 솔로(어제 Puck 와 다르게)"
+ },
+ "subject": "수요일 저녁 (돈코츠라멘·간장게장·떡볶이·피시앤칩스)",
+ "title": "수요일 저녁 내가 골라 줄게! 돈코츠라멘·간장게장·떡볶이·피시앤칩스",
+ "summary": "수요일 저녁 메뉴로 돈코츠라멘·간장게장·떡볶이·피시앤칩스 넷을 추천해요.",
+ "headline": "수요일 저녁\n[[내가 골라 줄게]]",
+ "small": "수요일 저녁, 오늘의 넷",
+ "thumb": {
+  "head": "수요일 저녁\n[[내가 골라 줄게]]",
+  "sub": "국물파·밥도둑파 [[다 있음]]",
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tonkotsu%20ramen%20in%20Tokyo.jpg?width=1600",
+   "shows": "하얀 국물에 김과 차슈, 송송 썬 파가 올라간 돈코츠라멘 한 그릇",
+   "match": "정확",
+   "about": "돈코츠라멘"
+  }
+ },
+ "yt_title": "수요일 저녁 메뉴 내가 골라 줄게, 돈코츠라멘·간장게장·떡볶이·피시앤칩스",
+ "yt_keyword": "수요일 저녁 메뉴",
+ "yt_related": [
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "12월 저녁 메뉴",
+  "돈코츠라멘",
+  "간장게장",
+  "떡볶이"
+ ],
+ "yt_tags": [
+  "수요일 저녁 메뉴",
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "12월 저녁 메뉴",
+  "돈코츠라멘",
+  "간장게장",
+  "떡볶이",
+  "피시앤칩스"
+ ],
+ "yt_hashtags": [
+  "수요일저녁메뉴",
+  "오늘뭐먹지",
+  "저녁메뉴추천"
+ ],
+ "yt_lead": "수요일 저녁 메뉴 고민될 때, 돈코츠라멘·간장게장·떡볶이·피시앤칩스 넷 중에 골라 줄게요.",
+ "caption": "수요일 저녁, 아직 못 골랐다면 이 넷 중에서요.\n\n진한 국물에 파 송송, 돈코츠라멘\n짭짤한 양념에 밑반찬까지, 간장게장 한 상\n윤기 나는 양념에 쫀득한 떡볶이\n바삭한 튀김과 감자튀김, 피시앤칩스\n\n넷 중에 오늘은 뭐가 끌려요? 댓글로 알려 주세요.",
+ "tags": [
+  "수요일저녁메뉴",
+  "저녁메뉴추천",
+  "오늘뭐먹지",
+  "돈코츠라멘"
+ ],
+ "sources": [],
+ "credits": [
+  "by jetalone (flickr) (CC BY 2.0) · commons.wikimedia.org/?curid=3405817",
+  "ⓒ한국관광공사 포토코리아-천준교"
+ ],
+ "menu_pick": {
+  "menus": [
+   "돈코츠라멘",
+   "간장게장",
+   "떡볶이",
+   "피시앤칩스"
+  ],
+  "from": "dinner_pick(후보 18개 확인, 날씨 mild. 시래기밥·소고기죽 등은 사진을 못 찾아 다른 후보로 바꿈)",
+  "why": {
+   "돈코츠라멘": "추운 초겨울 진한 국물, 오랜만에 나오는 일식 면",
+   "간장게장": "밥 한 공기가 되는 한식 한 상, 아직 안 나온 메뉴",
+   "떡볶이": "누구나 아는 익숙한 인기 메뉴, 18일 만",
+   "피시앤칩스": "아직 안 나온 튀김 갈래, 새로운 메뉴 한 칸"
+  }
+ },
+ "lines": [
+  {
+   "say": "수요일 저녁, 내가 골라 줄게!",
+   "nosub": true,
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tonkotsu%20ramen%20in%20Tokyo.jpg?width=1600",
+       "shows": "하얀 국물에 김과 차슈, 송송 썬 파가 올라간 돈코츠라멘 한 그릇",
+       "match": "정확",
+       "about": "돈코츠라멘"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/39/3052839.jpg",
+       "shows": "양념게장과 간장게장 접시, 주변에 밑반찬이 놓인 게장 한 상(위에서 찍음)",
+       "match": "정확",
+       "about": "간장게장"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korean.snacks-Tteokbokki-08.jpg?width=1600",
+       "shows": "흰 접시에 담긴 윤기 나는 주황빛 양념의 떡볶이와 깨",
+       "match": "정확",
+       "about": "떡볶이",
+       "credit": "by jetalone (flickr) (CC BY 2.0) · commons.wikimedia.org/?curid=3405817"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fish%20and%20Chips%20Bath%2C%20UK.jpg?width=1600",
+       "shows": "종이 위에 튀긴 생선과 감자튀김을 담은 피시앤칩스 한 상",
+       "match": "정확",
+       "about": "피시앤칩스"
+      }
+     }
+    ],
+    "thumb": true
+   }
+  },
+  {
+   "say": "오늘 후보는 이 넷이에요.",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tonkotsu%20ramen%20in%20Tokyo.jpg?width=1600",
+       "shows": "하얀 국물에 김과 차슈, 송송 썬 파가 올라간 돈코츠라멘 한 그릇",
+       "match": "정확",
+       "about": "돈코츠라멘"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/39/3052839.jpg",
+       "shows": "양념게장과 간장게장 접시, 주변에 밑반찬이 놓인 게장 한 상(위에서 찍음)",
+       "match": "정확",
+       "about": "간장게장"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korean.snacks-Tteokbokki-08.jpg?width=1600",
+       "shows": "흰 접시에 담긴 윤기 나는 주황빛 양념의 떡볶이와 깨",
+       "match": "정확",
+       "about": "떡볶이",
+       "credit": "by jetalone (flickr) (CC BY 2.0) · commons.wikimedia.org/?curid=3405817"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fish%20and%20Chips%20Bath%2C%20UK.jpg?width=1600",
+       "shows": "종이 위에 튀긴 생선과 감자튀김을 담은 피시앤칩스 한 상",
+       "match": "정확",
+       "about": "피시앤칩스"
+      }
+     }
+    ],
+    "fade": 0.45
+   }
+  },
+  {
+   "say": "진한 국물에 파 송송, 돈코츠라멘 한 그릇!",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tonkotsu%20ramen%20in%20Tokyo.jpg?width=1600",
+       "shows": "하얀 국물에 김과 차슈, 송송 썬 파가 올라간 돈코츠라멘 한 그릇",
+       "match": "정확",
+       "about": "돈코츠라멘"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/39/3052839.jpg",
+       "shows": "양념게장과 간장게장 접시, 주변에 밑반찬이 놓인 게장 한 상(위에서 찍음)",
+       "match": "정확",
+       "about": "간장게장"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korean.snacks-Tteokbokki-08.jpg?width=1600",
+       "shows": "흰 접시에 담긴 윤기 나는 주황빛 양념의 떡볶이와 깨",
+       "match": "정확",
+       "about": "떡볶이",
+       "credit": "by jetalone (flickr) (CC BY 2.0) · commons.wikimedia.org/?curid=3405817"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fish%20and%20Chips%20Bath%2C%20UK.jpg?width=1600",
+       "shows": "종이 위에 튀긴 생선과 감자튀김을 담은 피시앤칩스 한 상",
+       "match": "정확",
+       "about": "피시앤칩스"
+      }
+     }
+    ],
+    "hl": 0
+   },
+   "subs": [
+    "진한 국물에 파 송송,",
+    "돈코츠라멘 한 그릇!"
+   ]
+  },
+  {
+   "say": "짭짤한 양념에 밑반찬까지, 간장게장 한 상 어때요?",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tonkotsu%20ramen%20in%20Tokyo.jpg?width=1600",
+       "shows": "하얀 국물에 김과 차슈, 송송 썬 파가 올라간 돈코츠라멘 한 그릇",
+       "match": "정확",
+       "about": "돈코츠라멘"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/39/3052839.jpg",
+       "shows": "양념게장과 간장게장 접시, 주변에 밑반찬이 놓인 게장 한 상(위에서 찍음)",
+       "match": "정확",
+       "about": "간장게장"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korean.snacks-Tteokbokki-08.jpg?width=1600",
+       "shows": "흰 접시에 담긴 윤기 나는 주황빛 양념의 떡볶이와 깨",
+       "match": "정확",
+       "about": "떡볶이",
+       "credit": "by jetalone (flickr) (CC BY 2.0) · commons.wikimedia.org/?curid=3405817"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fish%20and%20Chips%20Bath%2C%20UK.jpg?width=1600",
+       "shows": "종이 위에 튀긴 생선과 감자튀김을 담은 피시앤칩스 한 상",
+       "match": "정확",
+       "about": "피시앤칩스"
+      }
+     }
+    ],
+    "hl": 1
+   },
+   "subs": [
+    "짭짤한 양념에 밑반찬까지,",
+    "간장게장 한 상 어때요?"
+   ]
+  },
+  {
+   "say": "윤기 나는 양념에 쫀득, 떡볶이로 기분 전환?",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tonkotsu%20ramen%20in%20Tokyo.jpg?width=1600",
+       "shows": "하얀 국물에 김과 차슈, 송송 썬 파가 올라간 돈코츠라멘 한 그릇",
+       "match": "정확",
+       "about": "돈코츠라멘"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/39/3052839.jpg",
+       "shows": "양념게장과 간장게장 접시, 주변에 밑반찬이 놓인 게장 한 상(위에서 찍음)",
+       "match": "정확",
+       "about": "간장게장"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korean.snacks-Tteokbokki-08.jpg?width=1600",
+       "shows": "흰 접시에 담긴 윤기 나는 주황빛 양념의 떡볶이와 깨",
+       "match": "정확",
+       "about": "떡볶이",
+       "credit": "by jetalone (flickr) (CC BY 2.0) · commons.wikimedia.org/?curid=3405817"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fish%20and%20Chips%20Bath%2C%20UK.jpg?width=1600",
+       "shows": "종이 위에 튀긴 생선과 감자튀김을 담은 피시앤칩스 한 상",
+       "match": "정확",
+       "about": "피시앤칩스"
+      }
+     }
+    ],
+    "hl": 2
+   },
+   "subs": [
+    "윤기 나는 양념에 쫀득,",
+    "떡볶이로 기분 전환?"
+   ]
+  },
+  {
+   "say": "바삭한 튀김에 감자튀김까지, 피시앤칩스로 색다르게!",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tonkotsu%20ramen%20in%20Tokyo.jpg?width=1600",
+       "shows": "하얀 국물에 김과 차슈, 송송 썬 파가 올라간 돈코츠라멘 한 그릇",
+       "match": "정확",
+       "about": "돈코츠라멘"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/39/3052839.jpg",
+       "shows": "양념게장과 간장게장 접시, 주변에 밑반찬이 놓인 게장 한 상(위에서 찍음)",
+       "match": "정확",
+       "about": "간장게장"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korean.snacks-Tteokbokki-08.jpg?width=1600",
+       "shows": "흰 접시에 담긴 윤기 나는 주황빛 양념의 떡볶이와 깨",
+       "match": "정확",
+       "about": "떡볶이",
+       "credit": "by jetalone (flickr) (CC BY 2.0) · commons.wikimedia.org/?curid=3405817"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fish%20and%20Chips%20Bath%2C%20UK.jpg?width=1600",
+       "shows": "종이 위에 튀긴 생선과 감자튀김을 담은 피시앤칩스 한 상",
+       "match": "정확",
+       "about": "피시앤칩스"
+      }
+     }
+    ],
+    "hl": 3
+   },
+   "subs": [
+    "바삭한 튀김에 감자튀김까지,",
+    "피시앤칩스로 색다르게!"
+   ]
+  },
+  {
+   "say": "여러분은 오늘 어느 쪽이에요? 댓글로 알려 주세요.",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tonkotsu%20ramen%20in%20Tokyo.jpg?width=1600",
+       "shows": "하얀 국물에 김과 차슈, 송송 썬 파가 올라간 돈코츠라멘 한 그릇",
+       "match": "정확",
+       "about": "돈코츠라멘"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/39/3052839.jpg",
+       "shows": "양념게장과 간장게장 접시, 주변에 밑반찬이 놓인 게장 한 상(위에서 찍음)",
+       "match": "정확",
+       "about": "간장게장"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korean.snacks-Tteokbokki-08.jpg?width=1600",
+       "shows": "흰 접시에 담긴 윤기 나는 주황빛 양념의 떡볶이와 깨",
+       "match": "정확",
+       "about": "떡볶이",
+       "credit": "by jetalone (flickr) (CC BY 2.0) · commons.wikimedia.org/?curid=3405817"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fish%20and%20Chips%20Bath%2C%20UK.jpg?width=1600",
+       "shows": "종이 위에 튀긴 생선과 감자튀김을 담은 피시앤칩스 한 상",
+       "match": "정확",
+       "about": "피시앤칩스"
+      }
+     }
+    ]
+   },
+   "subs": [
+    "여러분은 오늘 어느 쪽이에요?",
+    "댓글로 알려 주세요."
+   ]
+  }
+ ],
+ "dates": {
+  "checked": "2026-12-02"
+ },
+ "review": {
+  "photo_sheet": "cad8a7ec6500"
+ }
+}

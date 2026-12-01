@@ -1,0 +1,171 @@
+{
+ "kind": "발견",
+ "subject": "굴 · 겨울 굴값과 일본 흉작",
+ "plan_hook": {
+  "pick": "가격",
+  "why": "굴이 12월 이달의 수산물이고 대구 소매가 반등·통영 위판가 상승·일본 흉작처럼 확인된 숫자가 있어 '왜 굴값이 뛰나'가 가장 궁금한 한 가지. 최근 14일 우리 영상에 굴 없음",
+  "others": [
+   "먹거리",
+   "호기심"
+  ]
+ },
+ "title": "굴값이 일주일 새 10.2% 올랐대요, 대구 1kg 23,333원, 일본 굴 흉작 때문일까",
+ "summary": "aT 자료로 11월 27일 대구 굴 소매가는 1kg에 23,333원으로 일주일 전보다 10.2% 올랐어요. 통영 위판가도 올랐고, 일본 히로시마 굴 생산이 평년의 약 60%에 그쳐 한국산 매입이 늘었다고 해요.",
+ "thumb": {
+  "head": "굴 값 일주일 새\n[[10.2% 올랐대]]",
+  "sub": "대구 1kg [[23,333원]]",
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oysters%20served%20on%20ice%2C%20with%20lemon%20and%20parsley.jpg?width=1600",
+   "shows": "얼음 위에 레몬과 파슬리를 곁들인 생굴 몇 개(굴 일반 사진)",
+   "match": "같은 종류",
+   "about": "굴 일반",
+   "general": true,
+   "rights": "위키미디어 공용 · 퍼블릭 도메인",
+   "fit": "cover"
+  }
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oysters%20served%20on%20ice%2C%20with%20lemon%20and%20parsley.jpg?width=1600",
+    "shows": "얼음 위에 레몬과 파슬리를 곁들인 생굴 몇 개(굴 일반 사진)",
+    "match": "같은 종류",
+    "about": "굴 일반",
+    "general": true,
+    "rights": "위키미디어 공용 · 퍼블릭 도메인"
+   },
+   "dur": 2.6,
+   "kicker": "오늘의 한 가지 · 굴",
+   "title": "굴 값 일주일 새\n[[10.2% 올랐대]]",
+   "size": 104
+  },
+  {
+   "type": "card",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oysters%20served%20on%20ice.jpg?width=1600",
+    "shows": "접시의 얼음 위에 레몬과 함께 담긴 생굴 여러 개(굴 일반 사진)",
+    "match": "같은 종류",
+    "about": "굴 일반",
+    "general": true,
+    "rights": "위키미디어 공용 · CC BY 4.0 · sanjay_ach"
+   },
+   "dur": 2.9,
+   "chip": "11월 27일 대구",
+   "headline": "굴 1kg\n[[23,333원]]",
+   "line": "일주일 전보다 [[10.2% ↑]], 10월 말보다는 20% 낮아요"
+  },
+  {
+   "type": "card",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ordering%20Oysters%20%28Unsplash%29.jpg?width=1600",
+    "shows": "푸른 접시에 얼음과 레몬, 소스와 함께 담긴 생굴 한 접시(굴 일반 사진)",
+    "match": "같은 종류",
+    "about": "굴 일반",
+    "general": true,
+    "rights": "위키미디어 공용 · CC0"
+   },
+   "dur": 2.9,
+   "chip": "산지 위판가",
+   "headline": "참굴 위판가\n[[14,679원]]",
+   "line": "11월 18일 11,537원에서 25일 14,679원으로 올랐어요"
+  },
+  {
+   "type": "card",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oysters%20dish.jpg?width=1600",
+    "shows": "긴 접시에 잎과 라임을 곁들여 담은 굴 여러 개(굴 일반 사진)",
+    "match": "같은 종류",
+    "about": "굴 일반",
+    "general": true,
+    "rights": "위키미디어 공용 · CC0"
+   },
+   "dur": 2.9,
+   "chip": "왜 올랐나",
+   "headline": "일본 굴이\n[[흉작이래요]]",
+   "line": "히로시마 생산이 평년의 약 60%에 그쳤어요"
+  },
+  {
+   "type": "card",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oysters%20and%20sausages%20%28Arcachon%29.jpg?width=1600",
+    "shows": "접시에 둥글게 담은 생굴 열 개 남짓과 레몬(옆 접시에 소시지, 굴 일반 사진)",
+    "match": "같은 종류",
+    "about": "굴 일반",
+    "general": true,
+    "rights": "위키미디어 공용 · 퍼블릭 도메인"
+   },
+   "dur": 2.8,
+   "chip": "12월 제철",
+   "headline": "굴은 겨울에\n[[맛이 올라요]]",
+   "line": "글리코겐이 늘어 '바다의 우유'라고 불러요"
+  }
+ ],
+ "caption": "겨울 굴값이 일주일 새 10.2%나 올랐대요, 왜일까요?\n\n한국농수산식품유통공사(aT)에 따르면 11월 27일 대구 굴 소매가는 1kg에 23,333원으로 일주일 전보다 10.2% 올랐어요. 다만 10월 말 3만 원 가까이였던 때와 비교하면 20% 정도 낮은 수준이에요. 통영수협의 참굴 평균 위판가도 11월 18일 1kg 11,537원에서 25일 14,679원으로 올랐어요.\n\n일본의 주요 굴 산지인 히로시마현은 지난 어기 대량 폐사로 생산량이 평년의 약 60%에 그쳤고, 올해도 채취가 예년보다 한 달가량 늦게 시작됐다고 해요. 일본 유통업계가 한국산 굴 매입을 늘리고 있다고 대구일보가 전했어요.\n\n굴은 12월 이달의 수산물이에요. 해양수산부는 겨울철 글리코겐 등의 함량이 늘어 맛이 좋아지고 영양가가 높아 '바다의 우유'로 불린다고 소개했어요. 굴국밥, 전, 찜, 무침으로도 즐겨요. 값은 조사한 날 기준이라 지금과 다를 수 있어요.\n\n여러분은 굴, 생으로 드세요 익혀서 드세요?\n\n더 자세한 이야기는 프로필 링크의 블로그에 있어요.\n\n출처: 대구일보(11월 29일), 연합뉴스(11월 30일)",
+ "tags": [
+  "굴",
+  "굴값",
+  "겨울제철음식",
+  "12월제철"
+ ],
+ "sources": [
+  "https://www.idaegu.com/news/articleView.html?idxno=667335",
+  "https://www.yna.co.kr/view/AKR20261130039000051"
+ ],
+ "credits": [
+  "sanjay_ach (CC BY 4.0) · commons.wikimedia.org/?curid=64861631"
+ ],
+ "yt_title": "굴 가격 일주일 새 10.2% 올랐대요, 대구 1kg 23,333원, 일본 굴 흉작 때문일까",
+ "yt_keyword": "굴 가격",
+ "yt_related": [
+  "겨울 굴값",
+  "굴 제철",
+  "통영 굴",
+  "일본 굴 흉작",
+  "12월 이달의 수산물"
+ ],
+ "yt_tags": [
+  "굴 가격",
+  "겨울 굴값",
+  "굴 제철",
+  "통영 굴",
+  "일본 굴 흉작",
+  "12월 이달의 수산물"
+ ],
+ "yt_hashtags": [
+  "굴가격",
+  "굴제철",
+  "12월제철"
+ ],
+ "yt_lead": "굴 가격, 11월 27일 대구 소매가가 1kg 23,333원으로 일주일 새 10.2% 올랐어요.",
+ "dates": {
+  "checked": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://www.idaegu.com/news/articleView.html?idxno=667335",
+    "published": "2026-11-29"
+   },
+   {
+    "url": "https://www.yna.co.kr/view/AKR20261130039000051",
+    "published": "2026-11-30"
+   }
+  ],
+  "stat_period": "aT 대구 굴 소매가 2026-11-27, 통영수협 위판가 11월 18일·25일"
+ },
+ "title_pick": {
+  "candidates": [
+   "굴값 일주일 새 10.2% 올랐대요, 대구 1kg 23,333원, 일본 굴 흉작 때문일까",
+   "겨울 굴 왜 비싸졌을까, 일본 흉작과 통영 위판가",
+   "굴 한 봉지 얼마, 12월 제철 굴 가격 정리"
+  ],
+  "pick": "굴 가격 일주일 새 10.2% 올랐대요, 대구 1kg 23,333원, 일본 굴 흉작 때문일까",
+  "like": "감귤 가격 영상(11-29 발견형, 숫자 제목)",
+  "sure": "낮음"
+ },
+ "unverified": [
+  "aT·수협 원자료는 직접 열지 못했고 대구일보 기사가 인용한 값이에요"
+ ],
+ "review": {
+  "photo_sheet": "29873e3168ba"
+ }
+}
