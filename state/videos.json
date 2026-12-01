@@ -1,5 +1,104 @@
 [
   {
+    "id": "2026-12-02-4-find",
+    "date": "2026-12-02",
+    "kind": "발견",
+    "title": "굴값이 일주일 새 10.2% 올랐대요, 대구 1kg 23,333원, 일본 굴 흉작 때문일까",
+    "summary": "aT 자료로 11월 27일 대구 굴 소매가는 1kg에 23,333원으로 일주일 전보다 10.2% 올랐어요. 통영 위판가도 올랐고, 일본 히로시마 굴 생산이 평년의 약 60%에 그쳐 한국산 매입이 늘었다고 해요.",
+    "caption": "겨울 굴값이 일주일 새 10.2%나 올랐대요, 왜일까요?\n\n한국농수산식품유통공사(aT)에 따르면 11월 27일 대구 굴 소매가는 1kg에 23,333원으로 일주일 전보다 10.2% 올랐어요. 다만 10월 말 3만 원 가까이였던 때와 비교하면 20% 정도 낮은 수준이에요. 통영수협의 참굴 평균 위판가도 11월 18일 1kg 11,537원에서 25일 14,679원으로 올랐어요.\n\n일본의 주요 굴 산지인 히로시마현은 지난 어기 대량 폐사로 생산량이 평년의 약 60%에 그쳤고, 올해도 채취가 예년보다 한 달가량 늦게 시작됐다고 해요. 일본 유통업계가 한국산 굴 매입을 늘리고 있다고 대구일보가 전했어요.\n\n굴은 12월 이달의 수산물이에요. 해양수산부는 겨울철 글리코겐 등의 함량이 늘어 맛이 좋아지고 영양가가 높아 '바다의 우유'로 불린다고 소개했어요. 굴국밥, 전, 찜, 무침으로도 즐겨요. 값은 조사한 날 기준이라 지금과 다를 수 있어요.\n\n여러분은 굴, 생으로 드세요 익혀서 드세요?\n\n더 자세한 이야기는 프로필 링크의 블로그에 있어요.\n\n출처: 대구일보(11월 29일), 연합뉴스(11월 30일)",
+    "tags": [
+      "굴",
+      "굴값",
+      "겨울제철음식",
+      "12월제철",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://www.idaegu.com/news/articleView.html?idxno=667335",
+      "https://www.yna.co.kr/view/AKR20261130039000051"
+    ],
+    "credits": [
+      "sanjay_ach (CC BY 4.0) · commons.wikimedia.org/?curid=64861631"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-02/2026-12-02-4-find.mp4",
+    "seconds": 16.5,
+    "size_mb": 3.7,
+    "yt_title": "굴 가격 일주일 새 10.2% 올랐대요, 대구 1kg 23,333원, 일본 굴 흉작 때문일까",
+    "sha256": "73f97bceffb753c63a9651be8e7ef6a4583b509817064a85eeb1db92d86747d0"
+  },
+  {
+    "id": "2026-12-02-3-dinner",
+    "date": "2026-12-02",
+    "kind": "저녁",
+    "title": "수요일 저녁 내가 골라 줄게! 돈코츠라멘·간장게장·떡볶이·피시앤칩스",
+    "summary": "수요일 저녁 메뉴로 돈코츠라멘·간장게장·떡볶이·피시앤칩스 넷을 추천해요.",
+    "caption": "수요일 저녁, 아직 못 골랐다면 이 넷 중에서요.\n\n진한 국물에 파 송송, 돈코츠라멘\n짭짤한 양념에 밑반찬까지, 간장게장 한 상\n윤기 나는 양념에 쫀득한 떡볶이\n바삭한 튀김과 감자튀김, 피시앤칩스\n\n넷 중에 오늘은 뭐가 끌려요? 댓글로 알려 주세요.",
+    "tags": [
+      "수요일저녁메뉴",
+      "저녁메뉴추천",
+      "오늘뭐먹지",
+      "돈코츠라멘",
+      "먹고갈지도"
+    ],
+    "sources": [],
+    "credits": [
+      "by jetalone (flickr) (CC BY 2.0) · commons.wikimedia.org/?curid=3405817",
+      "ⓒ한국관광공사 포토코리아-천준교"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-02/2026-12-02-3-dinner.mp4",
+    "seconds": 24.0,
+    "size_mb": 9.5,
+    "yt_title": "수요일 저녁 메뉴 내가 골라 줄게, 돈코츠라멘·간장게장·떡볶이·피시앤칩스",
+    "sha256": "ef26180f1ec77cc10d92932c39eaf3b5198d0985d9f064ae0da70966e7a66eaf",
+    "held": "확인 필요"
+  },
+  {
+    "id": "2026-12-02-2-news",
+    "date": "2026-12-02",
+    "kind": "소식",
+    "title": "12월 31일부터 간장·설탕·식용유에 GMO 표시, 뭐가 달라질까",
+    "summary": "12월 31일부터 간장류·당류·식용유지류는 GMO 원료를 썼다면 최종 제품에 GMO 성분이 남지 않아도 표시해야 해요. 식품업계 11개 단체는 11월 30일 식약처에 시행 유예를 건의했어요.",
+    "caption": "간장, 설탕, 식용유 라벨에 GMO 표시가 붙는다고요?\n간장GMO표시 · GMO완전표시제 · 12월 2일 먹거리 이슈\n\nGMO 완전표시제는 정제·발효 과정에서 유전자변형 DNA나 단백질이 없어져도, GMO 원료를 썼다면 제품에 표시하게 하는 제도예요. 지금까지는 최종 제품에서 성분이 검출될 때만 표시했어요.\n\n식약처는 7월 표시기준을 고치면서 간장류만 올해 12월 31일부터 적용하고 당류와 식용유지류는 2027년 12월 31일부터 하기로 했다가, 8월 행정예고로 세 품목을 모두 올해 12월 31일부터 적용하는 것으로 일정을 조정했어요. 당류·식용유지류는 준비 기간이 1년 4개월에서 4개월로 줄었다고 해요.\n\n한국식품산업협회, 소상공인연합회 등 식품산업 11개 단체는 11월 30일 식약처에 시행 유예나 충분한 계도기간을 건의했어요. 원료 이력 증빙, 설비 전환 비용, 기존 포장재 소진 기한, 온라인 상품정보 수정 등이 이유예요. 업계는 새 표시가 원료나 품질이 바뀐 것을 뜻하지 않는다며 정부 안내가 필요하다고 했어요. 유예 여부는 아직 확정되지 않았어요.\n\n장 볼 때 간장·설탕·식용유 라벨, 확인해 보실래요?\n\n출처: 이투데이(12월 1일), 마이데일리(12월 1일)",
+    "tags": [
+      "간장GMO표시",
+      "GMO완전표시제",
+      "식용유",
+      "오늘의뉴스",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://www.etoday.co.kr/news/view/2655381",
+      "https://www.mydaily.co.kr/page/view/2026120115114835087"
+    ],
+    "credits": [
+      "Tim Reckmann (CC BY 2.0) · commons.wikimedia.org/?curid=83154576"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-02/2026-12-02-2-news-1.jpg",
+    "seconds": null,
+    "size_mb": 1.6,
+    "yt_title": "GMO 완전표시제 12월 31일, 간장·설탕·식용유 라벨 뭐가 달라질까",
+    "format": "cards",
+    "files": [
+      "2026-12-02-2-news-1.jpg",
+      "2026-12-02-2-news-2.jpg",
+      "2026-12-02-2-news-3.jpg",
+      "2026-12-02-2-news-4.jpg",
+      "2026-12-02-2-news-5.jpg",
+      "2026-12-02-2-news-6.jpg",
+      "2026-12-02-2-news-7.jpg"
+    ],
+    "urls": [
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-02/2026-12-02-2-news-1.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-02/2026-12-02-2-news-2.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-02/2026-12-02-2-news-3.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-02/2026-12-02-2-news-4.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-02/2026-12-02-2-news-5.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-02/2026-12-02-2-news-6.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-02/2026-12-02-2-news-7.jpg"
+    ],
+    "sha256": "7cac19c6aa3edeee5bcb1964784a8a66f2cb876ba7677a069f7e591d7671a930"
+  },
+  {
     "id": "2026-12-01-6-story",
     "date": "2026-12-01",
     "kind": "이야기",
