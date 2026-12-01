@@ -1,11 +1,15 @@
 {
  "kind": "제철",
  "credits": [
-  "ⓒ한국관광공사 포토코리아-김지호, 이범수, 송재근"
+  "ⓒ한국관광공사 포토코리아-김지호, 이범수",
+  "방어회: 위키미디어 공용 CC0 (Bangeo-hoe.jpg)",
+  "과메기: Hyeon-Jeong Suk, 위키미디어 공용 CC BY 2.0"
  ],
  "sources": [
   "http://www.kfdn.co.kr/74123",
-  "https://www.newsnbook.com/news/articleView.html?idxno=24277"
+  "https://www.newsnbook.com/news/articleView.html?idxno=24277",
+  "https://www.incheon.go.kr/fish/FI020401/2229118",
+  "https://www.incheon.go.kr/fish/FI020401/2223371"
  ],
  "dates": {
   "checked": "2026-12-01",
@@ -17,27 +21,35 @@
    {
     "url": "https://www.newsnbook.com/news/articleView.html?idxno=24277",
     "published": "2026-11-24"
+   },
+   {
+    "url": "https://www.incheon.go.kr/fish/FI020401/2229118",
+    "published": "2025-01-03"
+   },
+   {
+    "url": "https://www.incheon.go.kr/fish/FI020401/2223371",
+    "published": "2024-12-09"
    }
   ]
  },
  "subject": "2026-12 제철 체크",
  "title": "한 해의 마지막 달, 먹어 본 제철은 몇 개?",
- "yt_title": "12월 제철 음식 4가지, 몇 개 먹어 봤어요? 굴 생굴 대구탕 멍게비빔밥",
+ "yt_title": "12월 제철 음식 4가지, 몇 개 먹어 봤어요? 굴구이 방어회 대구탕 과메기",
  "yt_keyword": "12월 제철 음식",
  "yt_related": [
   "12월 제철 수산물",
   "굴구이",
-  "생굴",
+  "방어회",
   "대구탕",
-  "멍게비빔밥"
+  "과메기"
  ],
  "yt_tags": [
   "12월 제철 음식",
   "12월 제철 수산물",
   "굴구이",
-  "생굴",
+  "방어회",
   "대구탕",
-  "멍게비빔밥"
+  "과메기"
  ],
  "yt_hashtags": [
   "12월제철음식",
@@ -50,10 +62,10 @@
   "head": "12월 제철 4\n[[몇 개 먹었어?]]",
   "sub": "댓글에 [[숫자만]] 남겨 줘",
   "photo": {
-   "url": "https://tong.visitkorea.or.kr/cms2/website/87/2849187.jpg",
-   "shows": "멍게·김가루·날치알을 올린 스테인리스 그릇의 멍게비빔밥과 밑반찬(경남 통영 멍게비빔밥)",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/35/1193735.jpg",
+   "shows": "석쇠 위 숯불에서 구워지는 굴구이(충남 보령 굴구이)",
    "match": "같은 종류",
-   "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ송재근",
+   "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ김지호",
    "fit": "cover"
   }
  },
@@ -72,17 +84,17 @@
       "match": "같은 종류",
       "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ김지호"
      },
-     "line": "겨울에 [[살이 통통]]해져요"
+     "line": "12월 [[해수부 선정]]"
     },
     {
-     "name": "생굴",
+     "name": "방어회",
      "photo": {
-      "url": "https://tong.visitkorea.or.kr/cms2/website/57/1452757.jpg",
-      "shows": "접시에 담긴 껍데기째 열린 생굴(노량진수산시장 생굴)",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bangeo-hoe.jpg?width=1600",
+      "shows": "잘게 썬 무 위에 얇게 펼쳐 담은 붉은 살·흰 살 방어회 한 접시와 밑반찬(촬영지 미상)",
       "match": "같은 종류",
-      "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ이범수"
+      "rights": "위키미디어 공용 CC0 · Bangeo-hoe.jpg (Pixabay cleansea161)"
      },
-     "line": "12월 [[해수부 선정]]"
+     "line": "추울수록 [[살이 올라요]]"
     },
     {
      "name": "대구탕",
@@ -95,32 +107,37 @@
      "line": "[[11월 말부터]] 제철이에요"
     },
     {
-     "name": "멍게",
+     "name": "과메기",
      "photo": {
-      "url": "https://tong.visitkorea.or.kr/cms2/website/87/2849187.jpg",
-      "shows": "멍게·김가루·날치알을 올린 스테인리스 그릇의 멍게비빔밥과 밑반찬(경남 통영 멍게비빔밥)",
-      "match": "같은 종류",
-      "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ송재근"
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gwamegi.jpg?width=1600",
+      "shows": "접시에 담긴 과메기와 쪽파·마늘·고추",
+      "match": "정확",
+      "rights": "위키미디어 공용 CC BY 2.0 · Hyeon-Jeong Suk"
      },
-     "line": "통영 겨울 [[맛여행 별미]]"
+     "line": "겨울철 [[대표 간식]]"
     }
    ],
    "end": "댓글에 숫자만 남겨 주세요",
    "end_sub": "저장해 두고 하나씩 깨 보기"
   }
  ],
- "caption": "12월 제철 4가지, 몇 개 먹어 봤어요?\n굴구이 · 생굴 · 대구탕 · 멍게비빔밥, 12월 제철 음식\n\n1. 굴구이: 겨울에 굴이 통통하게 살이 올라요.\n2. 생굴: 해양수산부가 고른 12월 이달의 수산물이에요.\n3. 대구탕: 거제산 대구는 11월 말부터 제철이에요.\n4. 멍게비빔밥: 통영 겨울 맛여행의 대표 별미예요.\n\n댓글에 숫자만 남겨 주세요. 다 먹어 봤다면 4!",
+ "caption": "12월 제철 4가지, 몇 개 먹어 봤어요?\n굴구이 · 방어회 · 대구탕 · 과메기, 12월 제철 음식\n\n1. 굴구이: 해양수산부가 고른 12월 이달의 수산물이에요.\n2. 방어회: 추울수록 살이 올라 겨울에 가장 맛있어요.\n3. 대구탕: 거제산 대구는 11월 말부터 제철이에요.\n4. 과메기: 찬 바닷바람에 말린 겨울철 대표 간식이에요.\n\n댓글에 숫자만 남겨 주세요. 다 먹어 봤다면 4!",
  "tags": [
   "12월제철음식",
   "제철수산물",
   "굴",
-  "대구탕"
+  "방어",
+  "과메기"
  ],
  "review": {
-  "photo_sheet": "5f4ea803a725"
+  "photo_sheet": "c35534cd2455",
+  "approved": "2026-12-01 13:31",
+  "note": "사용자가 대화에서 '둘 다 고쳐 줘' (2026-12-01, 멍게 빼고 재전송)",
+  "hash": "22aa986b9b2f"
  },
  "followup": {
   "of": "2026-11-01/1-check",
-  "new": "해수부가 12월 이달의 수산물로 굴·숭어를 새로 골랐고(11월 30일 발표), 거제 생대구탕이 11월 말부터 제철이라는 새 사실이 있어요"
- }
+  "new": "해수부가 12월 이달의 수산물로 굴을 골랐고(11월 30일 발표), 거제 생대구탕이 11월 말부터 제철이라는 새 사실이 있어요"
+ },
+ "fix_note": "2026-12-01 사용자: 봄 제철(해수부 3~5월 선정)인 멍게를 겨울 제철로 넣은 것을 고침. 겹친 굴 두 장을 하나로, 방어회·과메기를 넣어 한 장 정리와 같은 네 가지로 맞춤"
 }
