@@ -1875,6 +1875,99 @@
         "channels": 120,
         "thin": 4
       }
+    },
+    "2026-12-01": {
+      "picks": [
+        {
+          "id": "1MHgbvIOOFo",
+          "title": "딱 4가지! 강민경 다이어트 명란김밥! 🥑 너무맛있잖아😊",
+          "channel": "온꾸리마더",
+          "subs": 17200,
+          "views": 86914,
+          "median": 4946,
+          "n": 48,
+          "multiple": 17.6,
+          "hours": 24,
+          "formulas": [
+            "숫자·순위"
+          ],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/1MHgbvIOOFo"
+        },
+        {
+          "id": "aWW8QOlwXsg",
+          "title": "코스트코 추천템! 현실소분하기! 소분꿀팁",
+          "channel": "심플리레시피 simplyrecipe",
+          "subs": 47200,
+          "views": 150367,
+          "median": 10707,
+          "n": 49,
+          "multiple": 14.0,
+          "hours": 38,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/aWW8QOlwXsg"
+        },
+        {
+          "id": "Svh-jEvLkMo",
+          "title": "입에서 녹는 수육 만드는 비결 food lifestyle",
+          "channel": "Dinhtranvlog",
+          "subs": 5150,
+          "views": 11433,
+          "median": 1451,
+          "n": 31,
+          "multiple": 7.9,
+          "hours": 29,
+          "formulas": [],
+          "query": "제철 음식",
+          "url": "https://youtube.com/shorts/Svh-jEvLkMo"
+        }
+      ],
+      "leaders": [
+        {
+          "id": "GMQeedxWVbM",
+          "title": "[348회 예고] 이찬원 · 황윤성 배추 400포기 김장 도전! & 야노시호의 미래 사위 후보 등장!?🥰 [신상출시 편스토랑/Fun_Staurant] | KBS 방송",
+          "channel": "KBS Entertain",
+          "subs": 5710000,
+          "views": 11431,
+          "median": 8585,
+          "n": 6,
+          "multiple": 1.3,
+          "hours": 3,
+          "formulas": [
+            "물음",
+            "신상·한정",
+            "직접 해 봄"
+          ],
+          "query": "편의점 신상",
+          "url": "https://youtube.com/shorts/GMQeedxWVbM"
+        },
+        {
+          "id": "Hfjuq7VICsk",
+          "title": "해외여행 식사 예절, 나라별로 실례인 행동 10가지",
+          "channel": "인생다큐 오늘",
+          "subs": 31200,
+          "views": 28321,
+          "median": 23524,
+          "n": 14,
+          "multiple": 1.2,
+          "hours": 55,
+          "formulas": [
+            "숫자·순위",
+            "해외·여행"
+          ],
+          "query": "해외 음식",
+          "url": "https://youtube.com/shorts/Hfjuq7VICsk"
+        }
+      ],
+      "stats": {
+        "searched": 216,
+        "shorts": 203,
+        "channels": 120,
+        "thin": 6
+      }
     }
   }
 }
