@@ -861,8 +861,8 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] 1MHgbvIOOFo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
-        "sec": 40
+        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
+        "sec": 60
       }
     },
     "aWW8QOlwXsg": {
@@ -923,8 +923,8 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] aWW8QOlwXsg: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
-        "sec": 67
+        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
+        "sec": 60
       }
     },
     "Svh-jEvLkMo": {
@@ -1031,8 +1031,8 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] GMQeedxWVbM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
-        "sec": 49
+        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
+        "sec": 60
       }
     },
     "Hfjuq7VICsk": {
@@ -1090,8 +1090,8 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] Hfjuq7VICsk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
-        "sec": 6
+        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
+        "sec": 60
       }
     }
   }
