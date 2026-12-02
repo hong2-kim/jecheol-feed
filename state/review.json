@@ -1386,5 +1386,23 @@
     "hash": "bb07b2090ece",
     "approved": false,
     "reasons": []
+  },
+  "2026-12-03-2-news": {
+    "verdict": "통과",
+    "hash": "dd886b02d245",
+    "approved": false,
+    "reasons": []
+  },
+  "2026-12-03-3-dinner": {
+    "verdict": "통과",
+    "hash": "84b0149ffb74",
+    "approved": false,
+    "reasons": []
+  },
+  "2026-12-03-7-local": {
+    "verdict": "통과",
+    "hash": "1b7ce4dcb526",
+    "approved": false,
+    "reasons": []
   }
 }
