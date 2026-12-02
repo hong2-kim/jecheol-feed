@@ -1968,6 +1968,82 @@
         "channels": 120,
         "thin": 6
       }
+    },
+    "2026-12-03": {
+      "picks": [
+        {
+          "id": "GnwZLZBnhrc",
+          "title": "이거 모르면 손해! 육즙 폭발 초간단 수제버거 꿀팁 🍔",
+          "channel": "글림 Gleam",
+          "subs": 50900,
+          "views": 16019,
+          "median": 1521,
+          "n": 25,
+          "multiple": 10.5,
+          "hours": 58,
+          "formulas": [
+            "경고·실수",
+            "방법·꿀팁"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/GnwZLZBnhrc"
+        },
+        {
+          "id": "nQ_1WD1veao",
+          "title": "양배추 이 비율 모르면 손해입니다",
+          "channel": "응오트랑",
+          "subs": 28100,
+          "views": 29126,
+          "median": 3584,
+          "n": 28,
+          "multiple": 8.1,
+          "hours": 58,
+          "formulas": [
+            "경고·실수"
+          ],
+          "query": "제철 음식",
+          "url": "https://youtube.com/shorts/nQ_1WD1veao"
+        },
+        {
+          "id": "eionTQZ-0Ls",
+          "title": "뭘 그렇게 쩝쩝대냐ㅋ",
+          "channel": "광광우럭따",
+          "subs": 23900,
+          "views": 119212,
+          "median": 30246,
+          "n": 45,
+          "multiple": 3.9,
+          "hours": 9,
+          "formulas": [],
+          "query": "먹방 쇼츠",
+          "url": "https://youtube.com/shorts/eionTQZ-0Ls"
+        }
+      ],
+      "leaders": [
+        {
+          "id": "NAGuOYNtQYg",
+          "title": "고능한 다이어트템 3가지!(뻔하지 않음 주의)🔥",
+          "channel": "워나 WANNA",
+          "subs": 68900,
+          "views": 102227,
+          "median": 52811,
+          "n": 47,
+          "multiple": 1.9,
+          "hours": 34,
+          "formulas": [
+            "숫자·순위",
+            "경고·실수"
+          ],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/NAGuOYNtQYg"
+        }
+      ],
+      "stats": {
+        "searched": 218,
+        "shorts": 200,
+        "channels": 120,
+        "thin": 4
+      }
     }
   }
 }
