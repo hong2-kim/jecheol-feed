@@ -1,0 +1,238 @@
+{
+ "kind": "소식",
+ "format": "cards",
+ "mode": "story",
+ "pill": "이슈",
+ "subject": "2026-12-03 이슈 · 11월 소비자물가 채소 vs 커피",
+ "title": "11월 채소값은 13.4% 내렸는데 커피값은 25.1% 올랐어요",
+ "summary": "국가데이터처에 따르면 11월 채소류는 1년 전보다 13.4% 내렸고 커피는 25.1%, 빵은 6.1% 올랐어요. 가공식품은 3.2% 올라 1년 만에 가장 큰 폭이에요.",
+ "kicker": "12월 3일 목요일",
+ "meta": {
+  "angle": "역전·비교",
+  "fallback": "",
+  "click": "김장철 배추값이 싸졌다는 소식 뒤에도 카페·빵집 값은 오르는 걸 체감하는 20~40대가 왜 그런지 궁금해서 누르고 친구에게 보냄",
+  "exclude": "값 소식이라 우리 채널 조회가 낮은 갈래이고 통계라 딱딱해 보일 수 있어서 채소 vs 커피로 대비를 세움",
+  "others": [
+   {
+    "name": "세븐일레븐 대용량 도시락 6,900원",
+    "click": "편의점 도시락 먹는 직장인",
+    "exclude": "회사 제품 사진 이용 조건 미확인, 소식 글로 돌림"
+   },
+   {
+    "name": "롯데마트 통큰데이 나흘 행사",
+    "click": "연말 장보기 할인 찾는 사람",
+    "exclude": "할인 나열형이라 조회가 낮은 꼴, 소식 글로 돌림"
+   }
+  ]
+ },
+ "thumb": {
+  "head": "채소 13.4%↓\n[[커피 25.1%↑]]",
+  "sub": "[[11월 물가]] 이게 맞아?",
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Latte%20art%20-%20London%20Grind%2C%20London%2C%20UK.jpg?width=1600",
+   "shows": "빨간 컵 받침 위 라테 아트 커피 한 잔 (커피 일반 사진, 특정 제품 아님)",
+   "match": "같은 종류",
+   "about": "커피 일반",
+   "general": true,
+   "rights": "위키미디어 공용 Latte art - London Grind · CC BY 2.0 · Bex Walton",
+   "fit": "cover"
+  }
+ },
+ "cover": {
+  "label": "오늘의 먹거리 이슈",
+  "title": "채소값 13.4% ↓\n그런데 [[커피는\n25.1% ↑?]]",
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Latte%20art%20-%20London%20Grind%2C%20London%2C%20UK.jpg?width=1600",
+   "shows": "빨간 컵 받침 위 라테 아트 커피 한 잔 (커피 일반 사진, 특정 제품 아님)",
+   "match": "같은 종류",
+   "about": "커피 일반",
+   "general": true,
+   "rights": "위키미디어 공용 Latte art - London Grind · CC BY 2.0 · Bex Walton",
+   "pos": "50% 50%"
+  }
+ },
+ "cards": [
+  {
+   "type": "compare",
+   "tag": "가격",
+   "headline": "같은 11월인데\n[[방향이 반대예요]]",
+   "sides": [
+    {
+     "label": "배추",
+     "value": "27.4% ↓",
+     "note": "채소류는 13.4% ↓",
+     "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Napa%20cabbages.png?width=1600",
+      "shows": "겹쳐 쌓여 있는 배추 여러 포기 (배추 일반 사진)",
+      "match": "같은 종류",
+      "about": "배추 일반",
+      "general": true,
+      "rights": "위키미디어 공용 Napa cabbages · CC0"
+     }
+    },
+    {
+     "label": "커피",
+     "value": "25.1% ↑",
+     "note": "가공식품은 3.2% ↑",
+     "photo": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Latte%20art%20-%20London%20Grind%2C%20London%2C%20UK.jpg?width=1600",
+      "shows": "빨간 컵 받침 위 라테 아트 커피 한 잔 (커피 일반 사진, 특정 제품 아님)",
+      "match": "같은 종류",
+      "about": "커피 일반",
+      "general": true,
+      "rights": "위키미디어 공용 Latte art - London Grind · CC BY 2.0 · Bex Walton"
+     }
+    }
+   ],
+   "arrow": false,
+   "hi": 1,
+   "basis": "1년 전 대비 · 소비자물가지수",
+   "why": [
+    "신선식품 지수는 7.4% ↓, 5년 만에 최대 하락"
+   ],
+   "src": "국가데이터처 소비자물가동향 · 11월",
+   "q": "얼마나 달라?"
+  },
+  {
+   "type": "chart",
+   "tag": "가격",
+   "headline": "오른 먹거리\n[[커피가 1등]]",
+   "chart": {
+    "unit": "%",
+    "note": "1년 전보다 오른 폭 · 11월 소비자물가",
+    "bars": [
+     {
+      "label": "커피",
+      "value": 25.1
+     },
+     {
+      "label": "갈치",
+      "value": 9.8
+     },
+     {
+      "label": "국산 쇠고기",
+      "value": 9.3
+     },
+     {
+      "label": "생선회",
+      "value": 6.9
+     },
+     {
+      "label": "빵",
+      "value": 6.1
+     }
+    ],
+    "hi": 0
+   },
+   "why": [
+    "축산물 4.1%, 수산물 4.0% 올랐어요"
+   ],
+   "src": "국가데이터처 소비자물가동향 · 11월",
+   "q": "또 뭐가 올랐어?"
+  },
+  {
+   "tag": "까닭",
+   "headline": "빵값도\n[[6.1% 올랐어요]]",
+   "big": "6.1% ↑",
+   "why": [
+    "가공식품은 3.2% ↑, 1년 만에 최대",
+    "원가 부담이 시차를 두고 반영돼요"
+   ],
+   "src": "국가데이터처 · 뉴스투데이 12월 2일",
+   "q": "왜 안 내려?",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Loaves%20of%20Bread%20%28Unsplash%29.jpg?width=1600",
+    "shows": "나무 선반에 놓인 구운 빵 덩어리들 (빵 등 가공식품 일반 사진)",
+    "match": "같은 종류",
+    "about": "빵 일반",
+    "general": true,
+    "rights": "위키미디어 공용 Loaves of Bread (Unsplash) · CC0"
+   },
+   "basis": "1년 전 대비 · 소비자물가지수"
+  },
+  {
+   "type": "summary",
+   "tag": "정리",
+   "headline": "채소는 내리고\n[[가공식품은 올랐어요]]",
+   "points": [
+    "채소류 13.4% ↓, 배추 27.4% ↓",
+    "커피 25.1% ↑, 빵 6.1% ↑",
+    "11월 소비자물가는 2.7% 올랐어요"
+   ],
+   "ask": "요즘 어디서 제일 부담돼요?"
+  }
+ ],
+ "caption": "채소값은 13.4% 내렸다는데, 커피는 왜 25.1%나 올랐을까요?\n11월 물가 · 커피값 · 배춧값, 12월 3일 먹거리 이슈\n\n국가데이터처가 12월 2일 낸 11월 소비자물가동향을 보면 채소류는 1년 전보다 13.4% 내렸어요. 김장철 배추는 27.4%, 토마토는 28.0%, 상추는 27.7% 내렸고, 신선식품 지수는 7.4% 내려 5년 1개월 만에 가장 크게 떨어졌어요. 반대로 커피는 25.1%, 빵은 6.1% 올랐고 가공식품은 3.2% 올라 1년 만에 가장 큰 폭이에요.\n\n식품업계는 원부자재와 물류비 부담이 쌓이면서 가격을 조정하고 있다고 설명해요. 원료 구매부터 생산·유통까지 시간이 걸려서 비용이 시차를 두고 제품 가격에 반영되기도 한다고 해요. 11월 전체 소비자물가는 1년 전보다 2.7% 올랐어요.\n\n값은 조사한 날 기준이라 지금과 다를 수 있어요.\n\n요즘 어디서 제일 부담돼요? 댓글로 알려 주세요.\n\n출처: 국가데이터처 소비자물가동향(12월 2일), YTN(12월 2일), 뉴스투데이(12월 2일), 뉴스피릿(12월 2일)",
+ "tags": [
+  "11월물가",
+  "커피값",
+  "배춧값",
+  "장바구니물가"
+ ],
+ "sources": [
+  "https://www.ytn.co.kr/_ln/0102_202612021450207390",
+  "https://www.news2day.co.kr/article/20261202500359",
+  "https://www.newsspirit.kr/news/articleView.html?idxno=33333"
+ ],
+ "credits": [
+  "Bex Walton (CC BY 2.0) · commons.wikimedia.org/?curid=116293034"
+ ],
+ "yt_title": "11월 물가, 채소값 13.4% 내렸는데 커피는 왜 25.1% 올랐을까",
+ "yt_keyword": "11월 물가",
+ "yt_related": [
+  "커피값 인상",
+  "배추 가격",
+  "가공식품 물가",
+  "장바구니 물가",
+  "소비자물가 2.7%"
+ ],
+ "yt_tags": [
+  "11월 물가",
+  "물가 상승",
+  "커피값 인상",
+  "배추 가격",
+  "가공식품 물가",
+  "소비자물가동향"
+ ],
+ "yt_hashtags": [
+  "11월물가",
+  "커피값",
+  "장바구니물가"
+ ],
+ "yt_lead": "11월 소비자물가에서 채소는 13.4% 내렸는데 커피는 25.1% 올랐어요. 무슨 일인지 정리했어요.",
+ "dates": {
+  "checked": "2026-12-03",
+  "sources": [
+   {
+    "url": "https://www.ytn.co.kr/_ln/0102_202612021450207390",
+    "published": "2026-12-02"
+   },
+   {
+    "url": "https://www.news2day.co.kr/article/20261202500359",
+    "published": "2026-12-02"
+   },
+   {
+    "url": "https://www.newsspirit.kr/news/articleView.html?idxno=33333",
+    "published": "2026-12-02"
+   }
+  ],
+  "stat_period": "2026년 11월, 1년 전 같은 달 대비"
+ },
+ "title_pick": {
+  "candidates": [
+   "11월 물가, 채소값 13.4% 내렸는데 커피는 왜 25.1% 올랐을까",
+   "배추 27.4% 내렸는데 커피 25.1% 올랐다고? 11월 물가",
+   "11월 장바구니 물가, 오른 것 vs 내린 것"
+  ],
+  "pick": "11월 물가, 채소값 13.4% 내렸는데 커피는 왜 25.1% 올랐을까",
+  "like": "계란 산지값 12% 내렸는데 소비자값 6%만(비교형 이야기 카드)",
+  "sure": "낮음"
+ },
+ "followup": {
+  "of": "2026-11-30/2-news",
+  "new": "11월 소비자물가(12월 2일 발표): 채소류 13.4% ↓, 커피 25.1% ↑, 가공식품 3.2% ↑ 새 숫자"
+ },
+ "review": {
+  "photo_sheet": "17c6dc27d722"
+ }
+}
