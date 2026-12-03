@@ -39,3 +39,4 @@
 {"time": "2026-11-30T10:51:33+09:00", "where": "fetch:weather", "message": "<urlopen error _ssl.c:994: The handshake operation timed out>"}
 {"time": "2026-12-01T18:17:07+09:00", "where": "fetch:news:먹거리 축제", "message": "HTTP Error 429: Too Many Requests"}
 {"time": "2026-12-03T02:58:54+09:00", "where": "notify", "message": "2026-12-03 글이 없어요"}
+{"time": "2026-12-04T05:27:36+09:00", "where": "fetch:foodbank", "message": "<urlopen error _ssl.c:994: The handshake operation timed out>"}
