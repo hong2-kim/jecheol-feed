@@ -2044,6 +2044,113 @@
         "channels": 120,
         "thin": 4
       }
+    },
+    "2026-12-04": {
+      "picks": [
+        {
+          "id": "z6T57v7_OGM",
+          "title": "새우젓에이것",
+          "channel": "요새피나🪴",
+          "subs": 86000,
+          "views": 60896,
+          "median": 6480,
+          "n": 41,
+          "multiple": 9.4,
+          "hours": 72,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "제철 음식",
+          "url": "https://youtube.com/shorts/z6T57v7_OGM"
+        },
+        {
+          "id": "EOOozNxBf7o",
+          "title": "대파 무조건 이렇게 보관하세요 🍀요리꿀팁/건강정보/음식/집밥/건강한 밥상",
+          "channel": "식물조아~ ☘️",
+          "subs": 118000,
+          "views": 36608,
+          "median": 4967,
+          "n": 20,
+          "multiple": 7.4,
+          "hours": 62,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/EOOozNxBf7o"
+        },
+        {
+          "id": "jv3VxxipeVc",
+          "title": "뱃살 관리 이걸로 끝!마요네즈 없는 다이어트 고구마 계란 샐러드 🍠",
+          "channel": "하누리홈쿡",
+          "subs": 48400,
+          "views": 37969,
+          "median": 7246,
+          "n": 42,
+          "multiple": 5.2,
+          "hours": 35,
+          "formulas": [],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/jv3VxxipeVc"
+        },
+        {
+          "id": "zMmQjvZwqlQ",
+          "title": "마름으로 가고 싶다면❓이것만 지키면 됨‼️",
+          "channel": "진쓰핏 Jean's fit",
+          "subs": 30000,
+          "views": 43276,
+          "median": 17811,
+          "n": 38,
+          "multiple": 2.4,
+          "hours": 33,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/zMmQjvZwqlQ"
+        },
+        {
+          "id": "Rf5lKa1LTYI",
+          "title": "요즘 난리난 호떡 만드는 법!",
+          "channel": "빵터진 엄마",
+          "subs": 10300,
+          "views": 13462,
+          "median": 6717,
+          "n": 48,
+          "multiple": 2.0,
+          "hours": 14,
+          "formulas": [
+            "방법·꿀팁",
+            "감탄·강조"
+          ],
+          "query": "요즘 유행 음식",
+          "url": "https://youtube.com/shorts/Rf5lKa1LTYI"
+        }
+      ],
+      "leaders": [
+        {
+          "id": "jo6pXXweJMs",
+          "title": "편의점 핑크먹방 이거 어때?? ASMR Pinkfood Eating Sounds",
+          "channel": "Jings ASMR 징스",
+          "subs": 113000,
+          "views": 47716,
+          "median": 38341,
+          "n": 45,
+          "multiple": 1.2,
+          "hours": 60,
+          "formulas": [
+            "물음"
+          ],
+          "query": "편의점 신상",
+          "url": "https://youtube.com/shorts/jo6pXXweJMs"
+        }
+      ],
+      "stats": {
+        "searched": 219,
+        "shorts": 202,
+        "channels": 120,
+        "thin": 1
+      }
     }
   }
 }
