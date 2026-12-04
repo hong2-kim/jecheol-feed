@@ -1,0 +1,446 @@
+{
+ "format": "voice",
+ "layout": "rec",
+ "kind": "저녁",
+ "intro": 7,
+ "length": [
+  20,
+  30
+ ],
+ "narrator": "puck",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "puck"
+  ],
+  "why": "주말 토요일 밤, 경쾌하게 넷을 권하려고 Puck 솔로(이번 주 Achird·Aoede 와 다르게)"
+ },
+ "subject": "토요일 저녁 (수제버거·사케동·족발·철판볶음밥)",
+ "title": "토요일 저녁 내가 골라 줄게 수제버거·사케동·족발·철판볶음밥",
+ "summary": "토요일 저녁 메뉴로 수제버거·사케동·족발·철판볶음밥 넷을 추천해요.",
+ "headline": "토요일 저녁\n[[내가 골라 줄게]]",
+ "small": "토요일 저녁, 오늘의 넷",
+ "thumb": {
+  "head": "토요일 저녁\n[[내가 골라 줄게]]",
+  "sub": "주말 밤 [[딱 넷]]만 추천",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1775889184856-7b2d5caf9a47?w=1600",
+   "page": "https://unsplash.com/photos/cwqI5PcUsqQ",
+   "shows": "밥 위에 연어회·양파·와사비를 올린 연어 덮밥(사케동) 한 그릇",
+   "match": "정확",
+   "about": "사케동",
+   "credit": "사진: Jay / Unsplash"
+  }
+ },
+ "yt_title": "토요일 저녁 메뉴 뭐 먹지? 수제버거·사케동·족발·철판볶음밥 중에 골라 줄게",
+ "yt_keyword": "토요일 저녁 메뉴",
+ "yt_related": [
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "주말 저녁 메뉴",
+  "수제버거",
+  "사케동",
+  "족발"
+ ],
+ "yt_tags": [
+  "토요일 저녁 메뉴",
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "주말 저녁 메뉴",
+  "수제버거",
+  "사케동",
+  "족발",
+  "철판볶음밥"
+ ],
+ "yt_hashtags": [
+  "토요일저녁메뉴",
+  "오늘뭐먹지",
+  "저녁메뉴추천"
+ ],
+ "yt_lead": "토요일 저녁 메뉴 고민될 때, 수제버거·사케동·족발·철판볶음밥 넷 중에 골라 줄게요.",
+ "caption": "토요일 저녁, 아직 못 골랐다면 이 넷 중에서요.\n\n치즈 줄줄 두툼한 수제버거\n연어 듬뿍 산뜻한 사케동\n쫀득한 족발에 매콤한 막국수\n계란 이불 덮은 철판 볶음밥\n\n넷 중에 오늘은 뭐가 끌려요? 댓글로 알려 주세요.",
+ "tags": [
+  "토요일저녁메뉴",
+  "저녁메뉴추천",
+  "오늘뭐먹지",
+  "족발"
+ ],
+ "sources": [],
+ "credits": [
+  "사진: Giorgi Iremadze / Unsplash",
+  "사진: Jay / Unsplash"
+ ],
+ "menu_pick": {
+  "menus": [
+   "수제버거",
+   "사케동",
+   "족발",
+   "철판볶음밥"
+  ],
+  "from": "dinner_pick(후보 18개 확인, 날씨 cold. 낙지볶음·소고기죽은 맞는 사진이 없어, 순대국밥은 최근 국밥 계열이 있어 바꿈)",
+  "why": {
+   "수제버거": "주말 저녁 익숙한 인기 메뉴, 버거 계열은 3주 넘게 쉼",
+   "사케동": "산뜻한 일식 덮밥, 아직 안 나온 메뉴",
+   "족발": "쌀쌀한 토요일 밤 모임 메뉴, 최근 영상에 없음",
+   "철판볶음밥": "한 판으로 든든한 밥 메뉴, 최근 영상에 없음"
+  }
+ },
+ "lines": [
+  {
+   "say": "토요일 저녁, 내가 골라 줄게!",
+   "nosub": true,
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1610970878459-a0e464d7592b?w=1600",
+       "page": "https://unsplash.com/photos/5ZR4DxAG3RQ",
+       "shows": "참깨 번에 두툼한 패티·치즈·토마토·양상추가 든 수제버거 한 개",
+       "match": "같은 종류",
+       "about": "수제버거",
+       "general": true,
+       "credit": "사진: Giorgi Iremadze / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1775889184856-7b2d5caf9a47?w=1600",
+       "page": "https://unsplash.com/photos/cwqI5PcUsqQ",
+       "shows": "밥 위에 연어회·양파·와사비를 올린 연어 덮밥(사케동) 한 그릇",
+       "match": "정확",
+       "about": "사케동",
+       "credit": "사진: Jay / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17877067204096761.jpg",
+       "shows": "접시에 담긴 썬 족발과 쟁반막국수",
+       "match": "정확",
+       "about": "족발"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17852142433164173.jpg",
+       "shows": "계란 지단을 두른 철판 볶음밥 한 판",
+       "match": "정확",
+       "about": "철판볶음밥"
+      }
+     }
+    ],
+    "thumb": true
+   }
+  },
+  {
+   "say": "맑지만 쌀쌀한 밤, 오늘은 이 넷이에요.",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1610970878459-a0e464d7592b?w=1600",
+       "page": "https://unsplash.com/photos/5ZR4DxAG3RQ",
+       "shows": "참깨 번에 두툼한 패티·치즈·토마토·양상추가 든 수제버거 한 개",
+       "match": "같은 종류",
+       "about": "수제버거",
+       "general": true,
+       "credit": "사진: Giorgi Iremadze / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1775889184856-7b2d5caf9a47?w=1600",
+       "page": "https://unsplash.com/photos/cwqI5PcUsqQ",
+       "shows": "밥 위에 연어회·양파·와사비를 올린 연어 덮밥(사케동) 한 그릇",
+       "match": "정확",
+       "about": "사케동",
+       "credit": "사진: Jay / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17877067204096761.jpg",
+       "shows": "접시에 담긴 썬 족발과 쟁반막국수",
+       "match": "정확",
+       "about": "족발"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17852142433164173.jpg",
+       "shows": "계란 지단을 두른 철판 볶음밥 한 판",
+       "match": "정확",
+       "about": "철판볶음밥"
+      }
+     }
+    ],
+    "fade": 0.45
+   }
+  },
+  {
+   "say": "치즈 줄줄 두툼한 패티, 수제버거로 시작해요!",
+   "subs": [
+    "치즈 줄줄 두툼한 패티,",
+    "수제버거로 시작해요!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1610970878459-a0e464d7592b?w=1600",
+       "page": "https://unsplash.com/photos/5ZR4DxAG3RQ",
+       "shows": "참깨 번에 두툼한 패티·치즈·토마토·양상추가 든 수제버거 한 개",
+       "match": "같은 종류",
+       "about": "수제버거",
+       "general": true,
+       "credit": "사진: Giorgi Iremadze / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1775889184856-7b2d5caf9a47?w=1600",
+       "page": "https://unsplash.com/photos/cwqI5PcUsqQ",
+       "shows": "밥 위에 연어회·양파·와사비를 올린 연어 덮밥(사케동) 한 그릇",
+       "match": "정확",
+       "about": "사케동",
+       "credit": "사진: Jay / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17877067204096761.jpg",
+       "shows": "접시에 담긴 썬 족발과 쟁반막국수",
+       "match": "정확",
+       "about": "족발"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17852142433164173.jpg",
+       "shows": "계란 지단을 두른 철판 볶음밥 한 판",
+       "match": "정확",
+       "about": "철판볶음밥"
+      }
+     }
+    ],
+    "hl": 0
+   }
+  },
+  {
+   "say": "연어가 듬뿍, 산뜻한 사케동은 어때요?",
+   "subs": [
+    "연어가 듬뿍,",
+    "산뜻한 사케동은 어때요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1610970878459-a0e464d7592b?w=1600",
+       "page": "https://unsplash.com/photos/5ZR4DxAG3RQ",
+       "shows": "참깨 번에 두툼한 패티·치즈·토마토·양상추가 든 수제버거 한 개",
+       "match": "같은 종류",
+       "about": "수제버거",
+       "general": true,
+       "credit": "사진: Giorgi Iremadze / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1775889184856-7b2d5caf9a47?w=1600",
+       "page": "https://unsplash.com/photos/cwqI5PcUsqQ",
+       "shows": "밥 위에 연어회·양파·와사비를 올린 연어 덮밥(사케동) 한 그릇",
+       "match": "정확",
+       "about": "사케동",
+       "credit": "사진: Jay / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17877067204096761.jpg",
+       "shows": "접시에 담긴 썬 족발과 쟁반막국수",
+       "match": "정확",
+       "about": "족발"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17852142433164173.jpg",
+       "shows": "계란 지단을 두른 철판 볶음밥 한 판",
+       "match": "정확",
+       "about": "철판볶음밥"
+      }
+     }
+    ],
+    "hl": 1
+   }
+  },
+  {
+   "say": "쫀득한 족발에 매콤한 막국수, 토요일 밤엔 이 조합이죠!",
+   "subs": [
+    "쫀득한 족발에 매콤한 막국수,",
+    "토요일 밤엔 이 조합이죠!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1610970878459-a0e464d7592b?w=1600",
+       "page": "https://unsplash.com/photos/5ZR4DxAG3RQ",
+       "shows": "참깨 번에 두툼한 패티·치즈·토마토·양상추가 든 수제버거 한 개",
+       "match": "같은 종류",
+       "about": "수제버거",
+       "general": true,
+       "credit": "사진: Giorgi Iremadze / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1775889184856-7b2d5caf9a47?w=1600",
+       "page": "https://unsplash.com/photos/cwqI5PcUsqQ",
+       "shows": "밥 위에 연어회·양파·와사비를 올린 연어 덮밥(사케동) 한 그릇",
+       "match": "정확",
+       "about": "사케동",
+       "credit": "사진: Jay / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17877067204096761.jpg",
+       "shows": "접시에 담긴 썬 족발과 쟁반막국수",
+       "match": "정확",
+       "about": "족발"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17852142433164173.jpg",
+       "shows": "계란 지단을 두른 철판 볶음밥 한 판",
+       "match": "정확",
+       "about": "철판볶음밥"
+      }
+     }
+    ],
+    "hl": 2
+   },
+   "read": "쫀득한 족발에 매콤한 막국수, 토요일 밤에는 이 조합이죠!"
+  },
+  {
+   "say": "계란 이불 덮은, 철판 볶음밥으로 든든하게 가볼까요?",
+   "subs": [
+    "계란 이불 덮은,",
+    "철판 볶음밥으로 든든하게 가볼까요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1610970878459-a0e464d7592b?w=1600",
+       "page": "https://unsplash.com/photos/5ZR4DxAG3RQ",
+       "shows": "참깨 번에 두툼한 패티·치즈·토마토·양상추가 든 수제버거 한 개",
+       "match": "같은 종류",
+       "about": "수제버거",
+       "general": true,
+       "credit": "사진: Giorgi Iremadze / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1775889184856-7b2d5caf9a47?w=1600",
+       "page": "https://unsplash.com/photos/cwqI5PcUsqQ",
+       "shows": "밥 위에 연어회·양파·와사비를 올린 연어 덮밥(사케동) 한 그릇",
+       "match": "정확",
+       "about": "사케동",
+       "credit": "사진: Jay / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17877067204096761.jpg",
+       "shows": "접시에 담긴 썬 족발과 쟁반막국수",
+       "match": "정확",
+       "about": "족발"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17852142433164173.jpg",
+       "shows": "계란 지단을 두른 철판 볶음밥 한 판",
+       "match": "정확",
+       "about": "철판볶음밥"
+      }
+     }
+    ],
+    "hl": 3
+   }
+  },
+  {
+   "say": "넷 중에 오늘 뭐 먹을래? 댓글로 알려 줘.",
+   "subs": [
+    "넷 중에 오늘 뭐 먹을래?",
+    "댓글로 알려 줘."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1610970878459-a0e464d7592b?w=1600",
+       "page": "https://unsplash.com/photos/5ZR4DxAG3RQ",
+       "shows": "참깨 번에 두툼한 패티·치즈·토마토·양상추가 든 수제버거 한 개",
+       "match": "같은 종류",
+       "about": "수제버거",
+       "general": true,
+       "credit": "사진: Giorgi Iremadze / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1775889184856-7b2d5caf9a47?w=1600",
+       "page": "https://unsplash.com/photos/cwqI5PcUsqQ",
+       "shows": "밥 위에 연어회·양파·와사비를 올린 연어 덮밥(사케동) 한 그릇",
+       "match": "정확",
+       "about": "사케동",
+       "credit": "사진: Jay / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17877067204096761.jpg",
+       "shows": "접시에 담긴 썬 족발과 쟁반막국수",
+       "match": "정확",
+       "about": "족발"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17852142433164173.jpg",
+       "shows": "계란 지단을 두른 철판 볶음밥 한 판",
+       "match": "정확",
+       "about": "철판볶음밥"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "dates": {
+  "checked": "2026-12-05"
+ },
+ "review": {
+  "photo_sheet": "ce5daf38a1b7"
+ }
+}
