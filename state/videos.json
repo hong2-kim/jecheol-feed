@@ -1,5 +1,49 @@
 [
   {
+    "id": "2026-12-05-2-news",
+    "date": "2026-12-05",
+    "kind": "소식",
+    "title": "4인 가족 김장비용이 1년 새 25% 내려 190,800원이에요",
+    "summary": "서울시농수산식품공사가 11월 30일 가락몰에서 조사한 4인 가족(신선배추 20포기) 김장비용은 190,800원으로 지난해 5차 조사 253,900원보다 25% 내렸어요. 배추·무는 내렸지만 새우젓·깐마늘은 올랐어요.",
+    "caption": "김장비용 1년 새 25% 내렸다는데, 뭐가 싸지고 뭐가 올랐을까요?\n김장비용 · 김장재료 · 가락몰, 12월 5일 먹거리 이슈\n\n서울시농수산식품공사가 11월 30일 가락몰에서 4인 가족(신선배추 20포기) 기준 김장재료 구매비용을 조사했더니 190,800원이었어요. 지난해 5차 조사(12월 1일) 253,900원보다 25% 내렸어요. 배추는 해남 출하가 본격화돼 공급이 원활한 데다 소비도 둔해 지난해보다 낮은 값에 거래되고 있다고 해요.\n\n12월 1일 가락시장 상품 평균 도매가는 배추 10kg당 5,203원, 무 20kg당 9,229원으로 11월 평균보다 각각 16.0%, 10.3% 내렸어요. 반면 새우젓과 깐마늘은 1년 새 올랐고, 쪽파는 11월 평균보다 68.2% 올랐어요. 고춧가루와 흙생강은 비슷했어요.\n\n값은 조사한 날 기준이라 지금과 다를 수 있어요.\n\n올해 김장, 담그셨어요? 사 드셨어요? 댓글로 알려 주세요.\n\n출처: 서울시농수산식품공사(11월 30일), 농수축산신문(12월 4일), 월간친환경(2025년 12월 8일)",
+    "tags": [
+      "김장비용",
+      "김장재료",
+      "가락몰",
+      "장바구니물가",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://www.aflnews.co.kr/news/articleView.html?idxno=333155",
+      "https://www.digitalorganic.net/news/articleView.html?idxno=44268"
+    ],
+    "credits": [
+      "ⓒ한국관광공사 포토코리아-알렉스 분도"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-05/2026-12-05-2-news-1.jpg",
+    "seconds": null,
+    "size_mb": 1.6,
+    "yt_title": "김장비용 1년 새 25% 내렸다, 4인 가족 190,800원 가락몰 조사",
+    "format": "cards",
+    "files": [
+      "2026-12-05-2-news-1.jpg",
+      "2026-12-05-2-news-2.jpg",
+      "2026-12-05-2-news-3.jpg",
+      "2026-12-05-2-news-4.jpg",
+      "2026-12-05-2-news-5.jpg",
+      "2026-12-05-2-news-6.jpg"
+    ],
+    "urls": [
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-05/2026-12-05-2-news-1.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-05/2026-12-05-2-news-2.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-05/2026-12-05-2-news-3.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-05/2026-12-05-2-news-4.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-05/2026-12-05-2-news-5.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-05/2026-12-05-2-news-6.jpg"
+    ],
+    "sha256": "606072dae70da3cb856b43ea4bbf677fe66fab18416cc4a057f1d047e944058d"
+  },
+  {
     "id": "2026-12-03-7-local",
     "date": "2026-12-03",
     "kind": "지역",

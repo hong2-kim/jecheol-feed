@@ -1404,5 +1404,11 @@
     "hash": "1b7ce4dcb526",
     "approved": false,
     "reasons": []
+  },
+  "2026-12-05-2-news": {
+    "verdict": "통과",
+    "hash": "f9f911ef1c00",
+    "approved": false,
+    "reasons": []
   }
 }
