@@ -1,0 +1,148 @@
+{
+ "kind": "해외",
+ "subject": "2026-12 해외 트렌드",
+ "title": "일본 아침 세트 690만, 중국 신선 간식 180억 위안, 미국 베트남 음식 줄 3시간",
+ "yt_title": "해외 먹거리 트렌드 12월, 일본 아침 세트 690만 중국 신선 간식 베트남 음식 줄",
+ "yt_keyword": "해외 먹거리 트렌드",
+ "yt_related": [
+  "일본 편의점 주먹밥",
+  "패밀리마트 아침 세트",
+  "중국 신선 간식",
+  "베트남 반미",
+  "베트남 쌀국수 줄"
+ ],
+ "yt_tags": [
+  "해외 먹거리 트렌드",
+  "일본 주먹밥",
+  "패밀리마트",
+  "중국 신선 간식",
+  "베트남 반미",
+  "베트남 커피"
+ ],
+ "yt_hashtags": [
+  "주먹밥",
+  "중국간식",
+  "베트남음식"
+ ],
+ "yt_lead": "해외 먹거리 트렌드, 일본 패밀리마트 아침 세트와 중국 신선 간식, 미국에서 줄 서는 베트남 음식 소식이에요.",
+ "thumb": {
+  "head": "요즘 뜬대\n[[아침 세트]]",
+  "sub": "일본은 [[6주 690만]] 세트",
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E8%A1%8C%E6%A5%BD%E3%81%AE%E3%81%8A%E4%BE%9B%E3%81%AB%21%21%20%283779490693%29.jpg?width=1600",
+   "shows": "일본 편의점 냉장 선반의 삼각 주먹밥(焼鮭·ツナマヨ). 아침 세트 대상과 같은 종류, 패밀리마트 매장 사진은 아님",
+   "match": "같은 종류",
+   "general": true,
+   "about": "일본 편의점 주먹밥 일반",
+   "rights": "위키미디어 공용 CC BY 2.0 · Pawel Loj",
+   "fit": "cover"
+  }
+ },
+ "summary": "일본 패밀리마트의 아침 주먹밥·빵 세트는 약 6주 만에 690만 세트가 팔렸다고 해요. 중국 신선 간식 시장은 2025년 180억 위안으로 커졌고, 미국에서는 베트남 음식 가게 앞에 긴 줄이 서요.",
+ "scenes": [
+  {
+   "type": "cover",
+   "dur": 2.0,
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spam%20rice%20ball%20from%20convenience%20store%20in%20Ishigaki.jpg?width=1600",
+    "shows": "일본 이시가키섬 편의점에서 산 스팸 달걀 주먹밥을 포장째 연 모습",
+    "match": "같은 종류",
+    "general": true,
+    "about": "일본 편의점 주먹밥 일반",
+    "rights": "위키미디어 공용 CC0",
+    "fit": "cover"
+   },
+   "kicker": "해외 먹거리 트렌드 · 12월",
+   "title": "요즘 해외선\n[[뭐가 뜰까]]\n3가지 볼까?",
+   "size": 104
+  },
+  {
+   "type": "card",
+   "dur": 2.6,
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E8%A1%8C%E6%A5%BD%E3%81%AE%E3%81%8A%E4%BE%9B%E3%81%AB%21%21%20%283779490693%29.jpg?width=1600",
+    "shows": "일본 편의점 냉장 선반의 삼각 주먹밥(焼鮭·ツナマヨ). 아침 세트 대상과 같은 종류, 패밀리마트 매장 사진은 아님",
+    "match": "같은 종류",
+    "general": true,
+    "about": "일본 편의점 주먹밥 일반",
+    "rights": "위키미디어 공용 CC BY 2.0 · Pawel Loj",
+    "fit": "cover"
+   },
+   "chip": "01 · 일본 편의점",
+   "headline": "아침 세트\n[[6주 690만]]",
+   "line": "주먹밥+음료 250엔, 패밀리마트 발표",
+   "about": "일본 편의점 주먹밥 일반"
+  },
+  {
+   "type": "card",
+   "dur": 2.6,
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SZ%20%E6%B7%B1%E5%9C%B3%20Shenzhen%20%E5%8D%97%E5%B1%B1%E5%8D%80%20Nanshan%20%E6%B7%B1%E5%9C%B3%E7%81%A3%20Shenzhen%20Bay%20MixC%20mall%20shop%20%E8%96%9C%E8%A8%98%E7%82%92%E8%B2%A8%20Xue%20Kee%20Snack%20Food%20Store%20May%202026%20N13P%2005.jpg?width=1600",
+    "shows": "신선 간식 가게 같은 종류인 중국 선전 쇼핑몰의 노란 건과일 매대(2026년 5월), 금립문 매장은 아님",
+    "match": "같은 종류",
+    "general": true,
+    "about": "중국 신선 간식 일반",
+    "rights": "위키미디어 공용 CC0",
+    "fit": "cover"
+   },
+   "chip": "02 · 중국 간식 가게",
+   "headline": "신선 간식\n[[180억 위안]]",
+   "line": "2020년 50억 위안 밑에서 커졌어요",
+   "about": "중국 신선 간식 일반"
+  },
+  {
+   "type": "card",
+   "dur": 2.6,
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Two%20mini%20banh%20mi%20Vietnamese%20sandwiches.jpg?width=1600",
+    "shows": "고수·오이를 넣은 작은 베트남 반미 샌드위치 두 개, 미국 식당 사진은 아님",
+    "match": "같은 종류",
+    "general": true,
+    "about": "베트남 반미 일반",
+    "rights": "위키미디어 공용 CC BY 2.0 · HungryHuy",
+    "fit": "cover"
+   },
+   "chip": "03 · 미국 속 베트남",
+   "headline": "베트남 음식\n[[줄 3시간]]",
+   "line": "뉴욕·샌프란시스코 가게 앞 줄이에요",
+   "about": "베트남 반미 일반"
+  }
+ ],
+ "caption": "요즘 해외에서 뜬다는 먹거리 3가지, 몇 개나 알고 계셨어요?\n\n01 일본 · 편의점 아침 세트\n일본 패밀리마트가 9월 15일 시작한 '아침 패밀리마트 콤비 할인'은 아침 5~11시에 주먹밥이나 빵 하나와 음료 하나를 250엔(세금 포함)에 파는 세트예요. 회사는 시작 약 6주 만에 누적 690만 세트가 나갔다고 11월 16일 밝혔어요. 회사가 밝힌 숫자라 다른 자료로는 확인하지 못했어요.\n\n02 중국 · 신선 간식\n중국 인민일보는 11월 25일, 갓 만들어 유통기한이 짧은 '신선 간식' 시장이 2020년 50억 위안 아래에서 2025년 180억 위안으로 커졌다고 전했어요. 금립문(金粒门) 같은 브랜드는 직영점이 60곳을 넘었고, 새 매장 앞에 긴 줄이 선다고 해요.\n\n03 베트남 · 미국에서 줄 서는 음식\n베트남 매체 VietNamNet은 10월 30일, 미국 뉴욕·샌프란시스코의 베트남 음식 가게 앞에 긴 줄이 선다고 전했어요. 가게 주인은 3시간까지 기다린 손님이 있다고 했고, 철판 아침 요리는 약 28달러, 커피는 약 7.5달러예요. 판매 숫자는 나와 있지 않아요.\n\n일본 아침 세트, 한국 편의점에도 있었으면 하는 분 있나요? 댓글로 알려 주세요.\n\n출처: 패밀리마트(11월 16일), 인민일보(11월 25일), VietNamNet(10월 30일)",
+ "tags": [
+  "주먹밥",
+  "중국간식",
+  "베트남음식",
+  "해외여행"
+ ],
+ "sources": [
+  "https://www.family.co.jp/company/news_releases/2026/20261116_02.html",
+  "https://m.gmw.cn/2026-11/26/content_1304589394.htm",
+  "https://vietnamnet.vn/en/vietnamese-street-food-draws-hours-long-queues-in-new-york-and-san-francisco-2566389.html"
+ ],
+ "credits": [
+  "Pawel Loj (CC BY 2.0) · commons.wikimedia.org/?curid=40057910",
+  "HungryHuy (CC BY 2.0) · commons.wikimedia.org/?curid=87521913"
+ ],
+ "dates": {
+  "checked": "2026-12-05",
+  "sources": [
+   {
+    "url": "https://www.family.co.jp/company/news_releases/2026/20261116_02.html",
+    "published": "2026-11-16"
+   },
+   {
+    "url": "https://m.gmw.cn/2026-11/26/content_1304589394.htm",
+    "published": "2026-11-25"
+   },
+   {
+    "url": "https://vietnamnet.vn/en/vietnamese-street-food-draws-hours-long-queues-in-new-york-and-san-francisco-2566389.html",
+    "published": "2026-10-30"
+   }
+  ],
+  "stat_period": "일본 2026년 9월 15일~약 6주 · 중국 2025년 · 미국 2026년 10월"
+ },
+ "review": {
+  "photo_sheet": "a8f2baf68d37"
+ }
+}
