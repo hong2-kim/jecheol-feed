@@ -1,0 +1,266 @@
+{
+ "format": "voice",
+ "kind": "해설",
+ "subject": "호떡 · 값과 유래",
+ "inspired": {
+  "from": "yt_viral 2026-12-04",
+  "id": "Rf5lKa1LTYI",
+  "food": "호떡"
+ },
+ "plan_hook": {
+  "pick": "가격",
+  "why": "겨울 대표 길거리 간식 호떡 값이 올랐다는 공감 소재에 유래 반전을 이음",
+  "others": [
+   "호기심",
+   "먹거리"
+  ]
+ },
+ "script_check": {
+  "score": 8,
+  "fix": "1번을 일부 가게 사례임이 드러나게 '된 곳도'로 고치고, 11월 초 보도 기준임을 3번에 밝힘, 팥값은 호떡과 무관해 뺌"
+ },
+ "title": "호떡 값이 천 원에서 2천 원? 원래 우리 음식도 아니래요",
+ "yt_title": "호떡 가격 천 원에서 2천 원, 호떡 유래는 청나라 상인?",
+ "headline": "호떡 1천→2천\n[[진짜 이유는?]]",
+ "thumb": {
+  "head": "호떡 1천→2천\n[[진짜 이유는?]]",
+  "sub": "밀값 [[41% ↑]]",
+  "photo": {
+   "url": "https://tong.visitkorea.or.kr/cms2/website/26/2707226.jpg",
+   "shows": "접시 위에 쌓인 호떡과 컵에 세운 호떡 한 장",
+   "match": "같은 종류",
+   "about": "호떡",
+   "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ알렉스 분도",
+   "general": true,
+   "fit": "cover"
+  }
+ },
+ "narrator": "achird",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "achird"
+  ],
+  "why": "겨울 간식 값과 유래를 친구에게 알려 주는 일반 음식 이야기라 친근한 Achird 솔로"
+ },
+ "lines": [
+  {
+   "say": "호떡 한 개가 천 원에서 [[2천 원]]이 된 곳도 있대요, 왜일까요?",
+   "video": {
+    "url": "https://www.pexels.com/download/video/40820060/",
+    "from": 0,
+    "page": "https://www.pexels.com/video/traditional-korean-pancake-street-food-preparation-40820060/",
+    "credit": "영상: Dominiquemel16 Ramos / Pexels",
+    "shows": "철판 위에서 호떡을 굽고 누르는 모습을 찍은 영상(앞 3초, 얼굴 안 나옴)",
+    "rights": "Pexels 무료 라이선스(상업적 이용·수정 가능, 표기 의무 없음)",
+    "match": "같은 종류"
+   },
+   "about": "호떡",
+   "general": true,
+   "gap": 0.6
+  },
+  {
+   "say": "끝까지 보면, 호떡이 [[우리나라에 온 해]]까지 알려 드려요.",
+   "chip": "끝까지 보면 호떡이 온 해",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/26/2707226.jpg",
+    "shows": "접시 위에 쌓인 호떡과 컵에 세운 호떡 한 장",
+    "match": "같은 종류",
+    "about": "호떡",
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ알렉스 분도",
+    "general": true
+   }
+  },
+  {
+   "say": "11월 초 보도에서, 노점 호떡은 두 개에 [[3천 원]] 선이래요.",
+   "chip": "노점 2개 3,000원",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/24/2707224.jpg",
+    "shows": "철판 위에서 김이 나며 누르개에 눌리는 호떡",
+    "match": "같은 종류",
+    "about": "호떡",
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ알렉스 분도",
+    "general": true
+   },
+   "read": "11월 초 보도에서, 노점 호떡은 두 개에 삼천 원 선이래요."
+  },
+  {
+   "say": "서울 광화문의 한 호떡집은, 개당 [[천 원]]이던 값을 [[2천 원]]으로 올렸어요.",
+   "chip": "1,000원 → 2,000원",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/25/2707225.jpg",
+    "shows": "누르개로 누르는 철판 위 호떡 겹쳐 쌓은 모습(속에서 설탕 시럽이 보임)",
+    "match": "같은 종류",
+    "about": "호떡",
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ알렉스 분도",
+    "general": true
+   },
+   "read": "서울 광화문의 한 호떡집은, 개당 천 원이던 값을, 이천 원으로 올렸어요."
+  },
+  {
+   "say": "반죽 재료인 국제 밀값은, 9월에 1년 전보다 [[41%]] 올랐어요.",
+   "chip": "국제 밀값 41% ↑",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/23/2707223.jpg",
+    "shows": "손으로 누르개를 잡고 철판에서 호떡을 누르는 모습(손만 나옴)",
+    "match": "같은 종류",
+    "about": "호떡",
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ알렉스 분도",
+    "general": true
+   },
+   "read": "반죽 재료인 국제 밀값은, 구월에 일 년 전보다 사십일 퍼센트 올랐어요."
+  },
+  {
+   "say": "설탕 원료는 [[14.2%]], 취사용 가스는 [[15.2%]]요.",
+   "chip": "원당 14.2% · 가스 15.2%",
+   "card": {
+    "type": "bars",
+    "title": "호떡 [[원가 재료]] 오름폭",
+    "sub": "1년 전보다 · 밀·원당 9월, 가스 10월",
+    "rows": [
+     {
+      "name": "국제 밀값",
+      "value": 41.0,
+      "label": "41.0%↑",
+      "hl": true
+     },
+     {
+      "name": "취사용 가스",
+      "value": 15.2,
+      "label": "15.2%↑"
+     },
+     {
+      "name": "설탕 원당",
+      "value": 14.2,
+      "label": "14.2%↑"
+     }
+    ],
+    "scale": 0.55,
+    "src": "aT·국가데이터처 자료(서울경제·경기일보 2026년 11월 6~9일 보도)"
+   },
+   "read": "설탕 원료는 십사 점 이 퍼센트, 취사용 가스는 십오 점 이 퍼센트요."
+  },
+  {
+   "say": "그런데 호떡, 원래 우리 음식은 아니래요.",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/20/2652020.jpg",
+    "shows": "종이컵에 담긴 속이 비치는 호떡 두 개를 든 손",
+    "match": "같은 종류",
+    "about": "호떡",
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ두잇컴퍼니 박여울",
+    "general": true
+   },
+   "gap": 0.5
+  },
+  {
+   "say": "1882년 임오군란 무렵, [[청나라 상인]]이 들여왔다고 알려져 있어요.",
+   "chip": "1882년 청나라 상인",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/76/3047776.jpg",
+    "shows": "인천 차이나타운 입구의 붉은 패루",
+    "match": "분위기",
+    "about": "화교 상인의 이야기 배경",
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ신혜성"
+   },
+   "read": "천팔백팔십이 년 임오군란 무렵, 청나라 상인이 들여왔다고 알려져 있어요."
+  },
+  {
+   "say": "씨앗호떡은 1980년대, 부산 남포동 거리에서 시작됐다고 해요.",
+   "chip": "씨앗호떡 1980년대 부산",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/12/2927912.jpg",
+    "shows": "종이컵에 담긴 씨앗호떡을 든 손(부산)",
+    "match": "같은 종류",
+    "about": "씨앗호떡",
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ부산관광공사",
+    "general": true
+   },
+   "read": "씨앗호떡은 천구백팔십 년대, 부산 남포동 거리에서 시작됐다고 해요."
+  },
+  {
+   "say": "한 개 2천 원이면 사 드실래요? 아니면 집에서 구우실래요?",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/04/2927804.jpg",
+    "shows": "해바라기씨 등 씨앗이 붙은 호떡이 줄지어 놓인 모습(부산 남포동)",
+    "match": "같은 종류",
+    "about": "씨앗호떡",
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ부산관광공사",
+    "general": true
+   }
+  }
+ ],
+ "caption": "호떡 한 개가 천 원에서 2천 원이 된 곳도 있대요.\n\n서울경제와 경기일보 보도(2026년 11월 6일·9일)에 따르면 노점 호떡·계란빵·옥수수는 두 개에 3천 원 선이고, 서울 광화문의 한 호떡집은 개당 1천 원이던 값을 2천 원으로 올렸어요. 국제 밀값은 9월에 1년 전보다 41.0%, 설탕 원료인 원당은 14.2% 올랐고, 취사용 LPG는 10월에 1년 전보다 15.2% 올랐어요. 모두 그 시점 기준이라 지금 값과 다를 수 있어요.\n\n호떡의 뿌리는 중앙아시아·아랍 쪽에서 왔다는 설이 있고, 우리나라에는 1882년 임오군란 무렵 청나라 상인이 들여왔다고 알려져 있어요. 확실한 전래 시기는 추정이에요. 속에 씨앗을 넣은 부산 남포동 씨앗호떡은 1980년대 거리에서 시작됐다고 해요.\n\n여러분은 호떡 한 개에 얼마까지 사 드실 수 있어요?\n\n출처: 서울경제(2026년 11월 6일), 경기일보(2026년 11월 9일), 대법원 공보 음식 인문학, 경향신문(2023년 1월 9일), 한국민족문화대백과사전",
+ "tags": [
+  "호떡",
+  "호떡가격",
+  "겨울간식",
+  "길거리음식"
+ ],
+ "sources": [
+  "https://www.sedaily.com/article/20111064",
+  "https://www.kyeonggi.com/article/20261109580131",
+  "https://www.scourt.go.kr/portal/gongbo/PeoplePopupView.work?gubun=44&sDate=202012&seqNum=2635",
+  "https://www.khan.co.kr/article/202301090300025",
+  "https://encykorea.aks.ac.kr/Article/E0079938"
+ ],
+ "credits": [
+  "ⓒ한국관광공사 포토코리아-알렉스 분도, 두잇컴퍼니 박여울, 부산관광공사, 김지호, 신혜성",
+  "영상: Dominiquemel16 Ramos / Pexels"
+ ],
+ "yt_keyword": "호떡 가격",
+ "yt_related": [
+  "호떡 유래",
+  "겨울 간식 가격",
+  "붕어빵 가격",
+  "씨앗호떡",
+  "임오군란"
+ ],
+ "yt_tags": [
+  "호떡 가격",
+  "호떡 유래",
+  "겨울 간식 가격",
+  "씨앗호떡",
+  "길거리 음식"
+ ],
+ "yt_hashtags": [
+  "호떡",
+  "호떡가격",
+  "호떡유래"
+ ],
+ "yt_lead": "호떡 가격이 천 원에서 2천 원이 된 까닭과 호떡 유래를 정리했어요.",
+ "dates": {
+  "checked": "2026-12-05",
+  "sources": [
+   {
+    "url": "https://www.sedaily.com/article/20111064",
+    "published": "2026-11-06"
+   },
+   {
+    "url": "https://www.kyeonggi.com/article/20261109580131",
+    "published": "2026-11-09"
+   },
+   {
+    "url": "https://www.khan.co.kr/article/202301090300025",
+    "published": "2023-01-09"
+   },
+   {
+    "url": "https://www.scourt.go.kr/portal/gongbo/PeoplePopupView.work?gubun=44&sDate=202012&seqNum=2635",
+    "published": "2020-12-01"
+   }
+  ],
+  "stat_period": "밀·원당 2026년 9월, 취사용 LPG 2026년 10월(전년 동기 대비)"
+ },
+ "title_pick": {
+  "candidates": [
+   "호떡 가격 천 원에서 2천 원, 호떡 유래는 청나라 상인?",
+   "호떡 한 개 2천 원 시대, 밀·설탕·가스값이 올랐어요",
+   "호떡은 원래 우리 음식일까? 값이 두 배 된 까닭"
+  ],
+  "pick": "호떡 가격 천 원에서 2천 원, 호떡 유래는 청나라 상인?",
+  "like": "성적표: 편의점 김밥·빼빼로 굿즈처럼 값·숫자 꼴이 잘 된 편, 호떡과 닮은 지난 영상 없음",
+  "sure": "낮음"
+ },
+ "review": {
+  "photo_sheet": "42e9e1861024"
+ }
+}
