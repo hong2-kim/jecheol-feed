@@ -1422,5 +1422,11 @@
     ],
     "noticed": "확인 필요:fa6a81287bd9",
     "ask_msg": 1747
+  },
+  "2026-12-05-4-find": {
+    "verdict": "통과",
+    "hash": "fa1794e147ae",
+    "approved": false,
+    "reasons": []
   }
 }
