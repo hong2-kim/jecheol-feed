@@ -1317,76 +1317,85 @@
     }
   },
   "2026-12-04": {
-    "z6T57v7_OGM": {
-      "title": "새우젓에이것",
-      "channel": "요새피나🪴",
-      "subs": 86000,
-      "views": 60896,
-      "median": 6480,
-      "multiple": 9.4,
-      "hours": 72,
+    "Rf5lKa1LTYI": {
+      "title": "요즘 난리난 호떡 만드는 법!",
+      "channel": "빵터진 엄마",
+      "subs": 10300,
+      "views": 34679,
+      "median": 6760,
+      "multiple": 5.1,
+      "hours": 27,
       "formulas": [
-        "방법·꿀팁"
+        "방법·꿀팁",
+        "감탄·강조"
       ],
-      "query": "제철 음식",
-      "url": "https://youtube.com/shorts/z6T57v7_OGM",
-      "desc": "",
-      "tags": [],
-      "likes": 604,
+      "query": "요즘 유행 음식",
+      "url": "https://youtube.com/shorts/Rf5lKa1LTYI",
+      "desc": "구독봐좋아요는 영상을 빵터지게 만듭니다 #빠른레시피 #간식추천 #맛있는#쿠팡템",
+      "tags": [
+        "호떡",
+        "간식",
+        "간식 만들기",
+        "호떡 만드는 법",
+        "간단한 간식",
+        "파라타 생지",
+        "파라타 인도빵",
+        "파라타 호떡",
+        "패이스트리 호떡",
+        "유행 간식",
+        "유행 디저트",
+        "dessert",
+        "hodduk",
+        "파라타 먹는법",
+        "파라타 레시피"
+      ],
+      "likes": 194,
       "comments": 3,
       "auto": {
-        "rise": 20.2,
-        "size": 3.9,
-        "fresh": 0.0,
-        "sum": 24.1
+        "rise": 14.7,
+        "size": 2.7,
+        "fresh": 6.2,
+        "sum": 23.6
       },
       "thumbs": {
-        "vertical": "https://i.ytimg.com/vi/z6T57v7_OGM/oardefault.jpg",
+        "vertical": "https://i.ytimg.com/vi/Rf5lKa1LTYI/oardefault.jpg",
         "frames": [
-          "https://i.ytimg.com/vi/z6T57v7_OGM/hq1.jpg",
-          "https://i.ytimg.com/vi/z6T57v7_OGM/hq2.jpg",
-          "https://i.ytimg.com/vi/z6T57v7_OGM/hq3.jpg"
+          "https://i.ytimg.com/vi/Rf5lKa1LTYI/hq1.jpg",
+          "https://i.ytimg.com/vi/Rf5lKa1LTYI/hq2.jpg",
+          "https://i.ytimg.com/vi/Rf5lKa1LTYI/hq3.jpg"
         ]
       },
       "top_comments": [
         {
-          "t": "❤❤❤",
-          "like": 0
-        },
-        {
-          "t": "김장김치는손맛이죠",
-          "like": 0
-        },
-        {
-          "t": "젓갈 몇가지 들어가면 더 맛나죠",
+          "t": "태그된제품 구매시 빵터진 엄마에게 소소한 수수료가 지급됩니다",
           "like": 0
         }
       ],
       "video": {
-        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
-        "sec": 60
+        "error": "yt-dlp: ERROR: [youtube] Rf5lKa1LTYI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
+        "sec": 17
       }
     },
     "jv3VxxipeVc": {
       "title": "뱃살 관리 이걸로 끝!마요네즈 없는 다이어트 고구마 계란 샐러드 🍠",
       "channel": "하누리홈쿡",
       "subs": 48400,
-      "views": 37969,
-      "median": 7246,
-      "multiple": 5.2,
-      "hours": 35,
+      "views": 41121,
+      "median": 6206,
+      "multiple": 6.6,
+      "hours": 48,
       "formulas": [],
       "query": "다이어트 음식",
       "url": "https://youtube.com/shorts/jv3VxxipeVc",
       "desc": "",
       "tags": [],
-      "likes": 374,
+      "likes": 387,
       "comments": 5,
       "auto": {
-        "rise": 14.9,
-        "size": 2.9,
-        "fresh": 5.1,
-        "sum": 22.9
+        "rise": 17.0,
+        "size": 3.1,
+        "fresh": 3.3,
+        "sum": 23.4
       },
       "thumbs": {
         "vertical": "https://i.ytimg.com/vi/jv3VxxipeVc/oardefault.jpg",
@@ -1411,57 +1420,120 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
-        "sec": 60
+        "error": "yt-dlp: ERROR: [youtube] jv3VxxipeVc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-",
+        "sec": 45
       }
     },
-    "EOOozNxBf7o": {
-      "title": "대파 무조건 이렇게 보관하세요 🍀요리꿀팁/건강정보/음식/집밥/건강한 밥상",
+    "Rpaqf9x4mx8": {
+      "title": "무나물 볶을 때 제발 기름에 바로 볶지마세요 🍀 요리꿀팁/건강정보/음식/집밥/건강한 밥상",
       "channel": "식물조아~ ☘️",
-      "subs": 118000,
-      "views": 36608,
-      "median": 4967,
-      "multiple": 7.4,
-      "hours": 62,
+      "subs": 119000,
+      "views": 24211,
+      "median": 5069,
+      "multiple": 4.8,
+      "hours": 53,
       "formulas": [
+        "경고·실수",
         "방법·꿀팁"
       ],
       "query": "음식 꿀팁",
-      "url": "https://youtube.com/shorts/EOOozNxBf7o",
+      "url": "https://youtube.com/shorts/Rpaqf9x4mx8",
       "desc": "",
       "tags": [],
       "likes": null,
       "comments": null,
       "auto": {
-        "rise": 18.0,
-        "size": 2.8,
-        "fresh": 1.4,
-        "sum": 22.3
+        "rise": 14.1,
+        "size": 1.9,
+        "fresh": 2.6,
+        "sum": 18.7
       },
       "thumbs": {
-        "vertical": "https://i.ytimg.com/vi/EOOozNxBf7o/oardefault.jpg",
+        "vertical": "https://i.ytimg.com/vi/Rpaqf9x4mx8/oardefault.jpg",
         "frames": [
-          "https://i.ytimg.com/vi/EOOozNxBf7o/hq1.jpg",
-          "https://i.ytimg.com/vi/EOOozNxBf7o/hq2.jpg",
-          "https://i.ytimg.com/vi/EOOozNxBf7o/hq3.jpg"
+          "https://i.ytimg.com/vi/Rpaqf9x4mx8/hq1.jpg",
+          "https://i.ytimg.com/vi/Rpaqf9x4mx8/hq2.jpg",
+          "https://i.ytimg.com/vi/Rpaqf9x4mx8/hq3.jpg"
         ]
       },
       "top_comments": {
         "off": "HTTP Error 403: Forbidden"
       },
       "video": {
-        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
-        "sec": 60
+        "error": "yt-dlp: ERROR: [youtube] Rpaqf9x4mx8: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
+        "sec": 37
+      }
+    },
+    "iBfHIqMRnAY": {
+      "title": "비싼 딸기 절대 사먹지 마세요!",
+      "channel": "HOME._.STANDARD",
+      "subs": 16200,
+      "views": 23032,
+      "median": 5628,
+      "multiple": 4.1,
+      "hours": 60,
+      "formulas": [
+        "경고·실수"
+      ],
+      "query": "음식 꿀팁",
+      "url": "https://youtube.com/shorts/iBfHIqMRnAY",
+      "desc": "👇 자세한 재배 방법과 관리 비법은 하단에 있어요! 🍓 비싼 딸기, 이제 집에서도 키워보세요! 겨울만 되면 훌쩍 올라가는 딸기 가격! 아이들이 워낙 좋아하다 보니 한 팩 사 와도 순식간에 사라지잖아요. 😭 그런데 우리가 먹는 딸기 한 알로도 새로운 딸기를 키울 수 있다는 사실, 알고 계셨나요? 😳 따로 씨앗을 구매할 필요 없이 씨앗이 붙어 있는 겉면만 얇게 잘라 흙 위에 톡톡 올려주면 돼요! 다만 과육에 남아 있는 수분과 당분 때문에 곰팡이가 생길 수 있어서 처음부터 재배 환경을 잘 관리하는 게 중요해요. 🌱 촉촉하게 수분을 유지하고 햇볕이 잘 드는 곳에서 정성껏 키우면 작은 새싹들이 쑥쑥 올라오는 모습을 볼 수 있답니다. 💚 하얀 꽃이 피고 탐스러운 열매가 맺히면서 새빨갛게 익어가는 딸기! 🍓 달콤한 향과 함께 직접 수확하는 재미까지 느낄 수 있으니 정말 매력적이죠. 아이랑 함께 물도 주고 하루하루 자라는 모습을 관찰하다 보면 집에서도 농장 체험을 즐길 수 있어요. 👩‍🌾 올겨울에는 우리 집 베란다를 작은 딸기 농장으로 꾸며보는 건 어떠세요? //집에서 딸기 키우는 비법 알려드릴게요! 🍓// 📦 준비물 완숙 딸기, 화분, 배양토, 분무기, 비법 용액, 비법",
+      "tags": [],
+      "likes": 214,
+      "comments": 76,
+      "auto": {
+        "rise": 12.7,
+        "size": 1.8,
+        "fresh": 1.7,
+        "sum": 16.2
+      },
+      "thumbs": {
+        "vertical": "https://i.ytimg.com/vi/iBfHIqMRnAY/oardefault.jpg",
+        "frames": [
+          "https://i.ytimg.com/vi/iBfHIqMRnAY/hq1.jpg",
+          "https://i.ytimg.com/vi/iBfHIqMRnAY/hq2.jpg",
+          "https://i.ytimg.com/vi/iBfHIqMRnAY/hq3.jpg"
+        ]
+      },
+      "top_comments": [
+        {
+          "t": "주인장 안온다",
+          "like": 1
+        },
+        {
+          "t": "딸기 🍓",
+          "like": 1
+        },
+        {
+          "t": "딸기",
+          "like": 1
+        },
+        {
+          "t": "딸기 겉면만 얇게 잘라 올리면 된다니 신기해요🍓 아이랑 같이 키워보고 싶네요!",
+          "like": 0
+        },
+        {
+          "t": "딸기 🍓!!",
+          "like": 0
+        },
+        {
+          "t": "딸기!!!",
+          "like": 0
+        }
+      ],
+      "video": {
+        "error": "yt-dlp: ERROR: [youtube] iBfHIqMRnAY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
+        "sec": 21
       }
     },
     "zMmQjvZwqlQ": {
       "title": "마름으로 가고 싶다면❓이것만 지키면 됨‼️",
       "channel": "진쓰핏 Jean's fit",
       "subs": 30000,
-      "views": 43276,
+      "views": 48085,
       "median": 17811,
-      "multiple": 2.4,
-      "hours": 33,
+      "multiple": 2.7,
+      "hours": 47,
       "formulas": [
         "방법·꿀팁"
       ],
@@ -1470,12 +1542,12 @@
       "desc": "❤️‍🔥빠르게 마름으로 가는 10가지 규칙❤️‍🔥 *단기간에만 사용하세여‼️ *제 경험 기준이니 본인 컨디션에 맞게 조절 해 주세여‼️ 1️⃣천국의계단 40분 이상 조진다 ✅20분 이상부터 체지방을 사용함 2️⃣운동 후 바로 식사한다 ✅근손실 방지, 입맛 떨어져서 적게 먹게됨 3️⃣떡, 빵, 면, 탕 먹지 않는다 ✅떡볶이, 샌드베이글, 파스타, 마라탕 4️⃣저당이여도 달달하면 먹지 않는다 ✅단게 들어오면 입맛 살아남 5️⃣소금은 좀 먹어준다 ✅유산소로 땀 많이 흘리니까 먹어야함 (저염X) 6️⃣탄수화물은 단호박으로 고정한다 ✅순탄수량, 칼로리 매우 적음 7️⃣16:8 간헐적 단식을 한다 ✅혈당이 낮아지는 시간 확보하기 8️⃣식사는 두번, 간식은 한번 먹는다 ✅3~4시간 간격으로 먹기 9️⃣먹방은 보지 않는다 ✅음식이 생각날 껀덕지를 주지마 🔟일찍 자고 늦게 일어난다 ✅잠을 많이 자야 식욕 없어짐 #다이어트 #식단 #운동루틴",
       "tags": [],
       "likes": null,
-      "comments": 27,
+      "comments": 32,
       "auto": {
-        "rise": 7.9,
-        "size": 3.2,
-        "fresh": 5.4,
-        "sum": 16.5
+        "rise": 9.0,
+        "size": 3.4,
+        "fresh": 3.5,
+        "sum": 15.8
       },
       "thumbs": {
         "vertical": "https://i.ytimg.com/vi/zMmQjvZwqlQ/oardefault.jpg",
@@ -1512,144 +1584,8 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
-        "sec": 60
-      }
-    },
-    "Rf5lKa1LTYI": {
-      "title": "요즘 난리난 호떡 만드는 법!",
-      "channel": "빵터진 엄마",
-      "subs": 10300,
-      "views": 13462,
-      "median": 6717,
-      "multiple": 2.0,
-      "hours": 14,
-      "formulas": [
-        "방법·꿀팁",
-        "감탄·강조"
-      ],
-      "query": "요즘 유행 음식",
-      "url": "https://youtube.com/shorts/Rf5lKa1LTYI",
-      "desc": "구독봐좋아요는 영상을 빵터지게 만듭니다 #빠른레시피 #간식추천 #맛있는#쿠팡템",
-      "tags": [
-        "호떡",
-        "간식",
-        "간식 만들기",
-        "호떡 만드는 법",
-        "간단한 간식",
-        "파라타 생지",
-        "파라타 인도빵",
-        "파라타 호떡",
-        "패이스트리 호떡",
-        "유행 간식",
-        "유행 디저트",
-        "dessert",
-        "hodduk",
-        "파라타 먹는법",
-        "파라타 레시피"
-      ],
-      "likes": 112,
-      "comments": 1,
-      "auto": {
-        "rise": 6.2,
-        "size": 0.6,
-        "fresh": 8.1,
-        "sum": 15.0
-      },
-      "thumbs": {
-        "vertical": "https://i.ytimg.com/vi/Rf5lKa1LTYI/oardefault.jpg",
-        "frames": [
-          "https://i.ytimg.com/vi/Rf5lKa1LTYI/hq1.jpg",
-          "https://i.ytimg.com/vi/Rf5lKa1LTYI/hq2.jpg",
-          "https://i.ytimg.com/vi/Rf5lKa1LTYI/hq3.jpg"
-        ]
-      },
-      "top_comments": [
-        {
-          "t": "태그된제품 구매시 빵터진 엄마에게 소소한 수수료가 지급됩니다",
-          "like": 0
-        }
-      ],
-      "video": {
-        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
-        "sec": 60
-      }
-    },
-    "jo6pXXweJMs": {
-      "title": "편의점 핑크먹방 이거 어때?? ASMR Pinkfood Eating Sounds",
-      "channel": "Jings ASMR 징스",
-      "subs": 113000,
-      "views": 47716,
-      "median": 38341,
-      "multiple": 1.2,
-      "hours": 60,
-      "formulas": [
-        "물음"
-      ],
-      "query": "편의점 신상",
-      "url": "https://youtube.com/shorts/jo6pXXweJMs",
-      "desc": "#편의점신상 #입술먹방 #asmr먹방 #입술계 #asmreatingsounds #pinkfood #썰풀기 #고민상담",
-      "tags": [
-        "편의점신상",
-        "편의점먹방",
-        "볶음너구리",
-        "원이도시락",
-        "젤리블리설향딸기",
-        "칸쵸우유",
-        "asmr먹방",
-        "먹방asmr",
-        "asmreatingshow",
-        "asmreatingsounds",
-        "asmrmukbang",
-        "입술먹방",
-        "입술계",
-        "입먹방",
-        "asmrlip"
-      ],
-      "likes": 832,
-      "comments": 83,
-      "auto": {
-        "rise": 1.6,
-        "size": 3.4,
-        "fresh": 1.7,
-        "sum": 6.7
-      },
-      "thumbs": {
-        "vertical": "https://i.ytimg.com/vi/jo6pXXweJMs/oardefault.jpg",
-        "frames": [
-          "https://i.ytimg.com/vi/jo6pXXweJMs/hq1.jpg",
-          "https://i.ytimg.com/vi/jo6pXXweJMs/hq2.jpg",
-          "https://i.ytimg.com/vi/jo6pXXweJMs/hq3.jpg"
-        ]
-      },
-      "top_comments": [
-        {
-          "t": "사연신청(6트) 저는 학원에서 피아노 대회를 나갔는데 엄마,동생은 못 와요.. 동생이 장애인이라 수술이 많은데 저는\"뭐 다 건강해지니까 좋지\"라고 하곤 했는데 이번은 그래야 하지만 못 하겠어요.. 동생이 장애인이라 싫은건 아니지만.. 엄마,동생,아빠를",
-          "like": 10
-        },
-        {
-          "t": "가까운 사이일수록 서로에 대한 예의를 지켜주는 배려가 더 필요하지만 오히려 친하다는, 가깝다는 이유로 상대를 너무 편하게 막 대하는 경우가 많은 것 같아..ㅜ 한두해 친구도 아니고 무려 10년지기나 되는 친구끼리 누가 잘했네 잘못했네를 따지는게 무슨 ",
-          "like": 8
-        },
-        {
-          "t": "오늘 소리 대이박❤ 징스님 영상에칭찬달기 1일차",
-          "like": 6
-        },
-        {
-          "t": "우왕 언니 나 너무 늦게왔다ㅜㅜ 나 요즘 공부땜에 넘 늦게 왔엉 ㅜㅜㅜㅜ 미안해ㅠㅠ",
-          "like": 4
-        },
-        {
-          "t": "사연신청 하겠습니다...!! 저는 중학생이 거의 코앞인 초5 인데요...!! 제가 다니는 학원은 2개 정도에다가, 잠 또한 늦게자고, 늦게 일어나는게 일쑤예요! 그래서 맨날 학교 가서 자거나 학원가서 졸다 자곤 하는데요😅 시험도 맨날 시험을 치면 재시",
-          "like": 2
-        },
-        {
-          "t": "흐앙,,ㅜ 저도 많이 겪어 봤어요.. 지금은 사이가 별로 좋지는 않아요! 사연자분한테 잘해주고, 또 믿을만한 친구와 지내세요!",
-          "like": 2
-        }
-      ],
-      "video": {
-        "skipped": "먹방·동물·브이로그 꼴이라 받지 않았어요"
+        "error": "yt-dlp: ERROR: [youtube] zMmQjvZwqlQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
+        "sec": 28
       }
     }
   }
