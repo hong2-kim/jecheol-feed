@@ -1,5 +1,44 @@
 [
   {
+    "id": "2026-12-06-2-news",
+    "date": "2026-12-06",
+    "kind": "소식",
+    "title": "노로바이러스 환자 한 주 새 37.5% 늘었는데, 굴보다 사람 사이 전파가 더 많았어요",
+    "summary": "질병관리청은 11월 22~28일 노로바이러스 환자가 176명으로 직전 주 128명보다 37.5% 늘었다고 밝혔어요. 2023~2025년 집단발생 분석에서는 경로가 확인된 264건 중 68.6%가 사람 사이 전파였어요.",
+    "caption": "노로바이러스, 굴만 조심하면 될까요?\n노로바이러스 · 질병관리청 · 12월 6일 먹거리 이슈\n\n질병관리청이 병원급 의료기관 210곳 표본감시를 보니 11월 22~28일 노로바이러스 환자는 176명이었어요. 직전 주 128명보다 37.5%, 지난해 같은 기간 127명보다 38.6% 늘었어요. 0~6세 영유아가 11월 4주 전체 환자의 40.9%로 5주 연속 늘고 있어요.\n\n2023~2025년 집단발생 중 병원체가 노로바이러스이고 경로가 확인된 264건을 보면 68.6%가 사람 사이 전파였고, 영유아 시설에서는 88.5%였어요. 오염된 어패류를 먹고 걸릴 수도 있어서 굴 같은 어패류는 중심온도 85℃에서 1분 이상 익혀 먹고, 손은 비누로 30초 이상 씻는 게 질병청 안내예요.\n\n식사 전 손 씻기, 몇 초 하세요? 댓글로 알려 주세요.\n\n출처: 질병관리청(12월 4일 발표), 푸드투데이(12월 4일)",
+    "tags": [
+      "노로바이러스",
+      "손씻기",
+      "굴",
+      "식중독예방",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://www.foodtoday.or.kr/news/article.html?no=210356"
+    ],
+    "credits": [],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-06/2026-12-06-2-news-1.jpg",
+    "seconds": null,
+    "size_mb": 1.3,
+    "yt_title": "노로바이러스 환자 37.5% 늘었다, 굴만 문제가 아니었어요",
+    "format": "cards",
+    "files": [
+      "2026-12-06-2-news-1.jpg",
+      "2026-12-06-2-news-2.jpg",
+      "2026-12-06-2-news-3.jpg",
+      "2026-12-06-2-news-4.jpg",
+      "2026-12-06-2-news-5.jpg"
+    ],
+    "urls": [
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-06/2026-12-06-2-news-1.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-06/2026-12-06-2-news-2.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-06/2026-12-06-2-news-3.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-06/2026-12-06-2-news-4.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-06/2026-12-06-2-news-5.jpg"
+    ],
+    "sha256": "9ec24ab7b0282654adc1565b76e1bf4de98ee2e6caa4161f2476f06114e7d710"
+  },
+  {
     "id": "2026-12-05-4-find",
     "date": "2026-12-05",
     "kind": "발견",
