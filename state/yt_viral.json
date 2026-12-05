@@ -2135,6 +2135,108 @@
         "channels": 120,
         "thin": 3
       }
+    },
+    "2026-12-05": {
+      "picks": [
+        {
+          "id": "57eU-gXP-KA",
+          "title": "😋이런 김치는 어때요? 🍎사과 깍두기🥢",
+          "channel": "한국농수산식품유통공사",
+          "subs": 27000,
+          "views": 20605,
+          "median": 1028,
+          "n": 25,
+          "multiple": 20.0,
+          "hours": 52,
+          "formulas": [
+            "물음"
+          ],
+          "query": "제철 음식",
+          "url": "https://youtube.com/shorts/57eU-gXP-KA"
+        },
+        {
+          "id": "jGDtAfzi820",
+          "title": "다이어트 간식이나 안주로 딱 좋은 한고은표 핑거푸드",
+          "channel": "셀럽잇템",
+          "subs": 25000,
+          "views": 15855,
+          "median": 2621,
+          "n": 47,
+          "multiple": 6.0,
+          "hours": 20,
+          "formulas": [],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/jGDtAfzi820"
+        },
+        {
+          "id": "IkQ2nr3JSdg",
+          "title": "시오콘부 계란덮밥",
+          "channel": "재일이",
+          "subs": 19800,
+          "views": 13012,
+          "median": 4543,
+          "n": 48,
+          "multiple": 2.9,
+          "hours": 42,
+          "formulas": [],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/IkQ2nr3JSdg"
+        },
+        {
+          "id": "jc9TEpV3zq8",
+          "title": "콜라에 레몬 넣었더니 찌든 때가 이렇게 변했습니다 생활꿀팁 청소비법 직장생활 꿀팁 지식 추천",
+          "channel": "가족의 순간",
+          "subs": 69100,
+          "views": 19732,
+          "median": 6929,
+          "n": 44,
+          "multiple": 2.8,
+          "hours": 18,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/jc9TEpV3zq8"
+        }
+      ],
+      "leaders": [
+        {
+          "id": "JQ2p-Ap8tT8",
+          "title": "편의점 신상 다마고치 팝콘 포장지로 핀뱃지 만들기 🍿💖 | Tamagotchi DIY",
+          "channel": "BreezyCrafts(산들공방)",
+          "subs": 24300,
+          "views": 26374,
+          "median": 14406,
+          "n": 47,
+          "multiple": 1.8,
+          "hours": 43,
+          "formulas": [
+            "신상·한정"
+          ],
+          "query": "편의점 신상",
+          "url": "https://youtube.com/shorts/JQ2p-Ap8tT8"
+        },
+        {
+          "id": "_R7OUW2r1YA",
+          "title": "심한 입덧으로 쫄쫄 굶던 덴마크 임산부 구원해준 한국 '이 음식'",
+          "channel": "감동안테나",
+          "subs": 6160,
+          "views": 49016,
+          "median": 36143,
+          "n": 38,
+          "multiple": 1.4,
+          "hours": 31,
+          "formulas": [],
+          "query": "해외 음식",
+          "url": "https://youtube.com/shorts/_R7OUW2r1YA"
+        }
+      ],
+      "stats": {
+        "searched": 212,
+        "shorts": 194,
+        "channels": 120,
+        "thin": 1
+      }
     }
   }
 }
