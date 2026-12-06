@@ -1434,5 +1434,11 @@
     "hash": "71af28dfba3c",
     "approved": false,
     "reasons": []
+  },
+  "2026-12-07-3-dinner": {
+    "verdict": "통과",
+    "hash": "0e85343bc458",
+    "approved": false,
+    "reasons": []
   }
 }
