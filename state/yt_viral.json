@@ -2237,6 +2237,92 @@
         "channels": 120,
         "thin": 1
       }
+    },
+    "2026-12-06": {
+      "picks": [
+        {
+          "id": "miZMqtb2dX4",
+          "title": "싱거운 김장김치 10초만에 맛 살리는 꿀팁🍀요리꿀팁/건강정보/음식/집밥/건강한 밥상",
+          "channel": "식물조아~ ☘️",
+          "subs": 119000,
+          "views": 186520,
+          "median": 5747,
+          "n": 21,
+          "multiple": 32.5,
+          "hours": 24,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/miZMqtb2dX4"
+        },
+        {
+          "id": "txLbMwsauM0",
+          "title": "5년 동안 체중 유지하게 해준 이혜정 다이어트 비결",
+          "channel": "셀럽잇템",
+          "subs": 25300,
+          "views": 45865,
+          "median": 2747,
+          "n": 47,
+          "multiple": 16.7,
+          "hours": 20,
+          "formulas": [],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/txLbMwsauM0"
+        },
+        {
+          "id": "OTs8rOWIaeA",
+          "title": "솔비·이규한 첫 콩국수 먹방, 면치기 지적에 규한이 꺼낸 한마디 😂",
+          "channel": "수다극장",
+          "subs": 73900,
+          "views": 15196,
+          "median": 1059,
+          "n": 14,
+          "multiple": 14.3,
+          "hours": 31,
+          "formulas": [],
+          "query": "먹방 쇼츠",
+          "url": "https://youtube.com/shorts/OTs8rOWIaeA"
+        },
+        {
+          "id": "jRr2NaGl2-M",
+          "title": "콜라에 달걀 넣었더니 충격적인 결과 생활꿀팁 청소비법 직장생활 꿀팁 지식 추천",
+          "channel": "가족의 순간",
+          "subs": 70000,
+          "views": 55309,
+          "median": 7436,
+          "n": 44,
+          "multiple": 7.4,
+          "hours": 54,
+          "formulas": [
+            "방법·꿀팁",
+            "감탄·강조"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/jRr2NaGl2-M"
+        },
+        {
+          "id": "Zo6P1WufqHE",
+          "title": "다이어트 중 엄마의 제로슈가 크랜베리",
+          "channel": "Show_Good",
+          "subs": 71900,
+          "views": 52241,
+          "median": 21349,
+          "n": 47,
+          "multiple": 2.4,
+          "hours": 49,
+          "formulas": [],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/Zo6P1WufqHE"
+        }
+      ],
+      "leaders": [],
+      "stats": {
+        "searched": 209,
+        "shorts": 190,
+        "channels": 120,
+        "thin": 3
+      }
     }
   }
 }
