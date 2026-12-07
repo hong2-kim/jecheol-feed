@@ -2323,6 +2323,130 @@
         "channels": 120,
         "thin": 3
       }
+    },
+    "2026-12-07": {
+      "picks": [
+        {
+          "id": "Sux1iBJXRvE",
+          "title": "고추장 담글 때 메주가루 대신 이거 넣으세요 | 방앗간 사장님 꿀팁",
+          "channel": "집순이살림템",
+          "subs": 29300,
+          "views": 123354,
+          "median": 1553,
+          "n": 11,
+          "multiple": 79.4,
+          "hours": 23,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/Sux1iBJXRvE"
+        },
+        {
+          "id": "dtVGhOdpVYU",
+          "title": "쌀 씻을때 이렇게 하지마세요 '꿀팁'",
+          "channel": "기쁨&강-썬클모녀",
+          "subs": 88000,
+          "views": 24175,
+          "median": 2246,
+          "n": 39,
+          "multiple": 10.8,
+          "hours": 48,
+          "formulas": [
+            "경고·실수",
+            "방법·꿀팁"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/dtVGhOdpVYU"
+        },
+        {
+          "id": "crj35QDop5o",
+          "title": "2026년 유행음식 급식 그리기🎨26년 유행음식 하면 뭐가 떠오르시나요?✨",
+          "channel": "⍤소소한드로잉𖤐ඞ",
+          "subs": 137000,
+          "views": 592527,
+          "median": 59917,
+          "n": 47,
+          "multiple": 9.9,
+          "hours": 66,
+          "formulas": [
+            "물음"
+          ],
+          "query": "요즘 유행 음식",
+          "url": "https://youtube.com/shorts/crj35QDop5o"
+        },
+        {
+          "id": "jZBjPmuA2lw",
+          "title": "-20kg 뺐다며? 단백질 간식 이것?",
+          "channel": "다이어트 레시피 택배",
+          "subs": 17100,
+          "views": 48521,
+          "median": 5671,
+          "n": 48,
+          "multiple": 8.6,
+          "hours": 42,
+          "formulas": [
+            "물음",
+            "방법·꿀팁"
+          ],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/jZBjPmuA2lw"
+        },
+        {
+          "id": "oRr3zM4woyo",
+          "title": "해외에서 화제가된 한국인의 먹는모습을 보고 놀란 외국인 반응",
+          "channel": "한국의얼",
+          "subs": 55000,
+          "views": 186071,
+          "median": 35299,
+          "n": 40,
+          "multiple": 5.3,
+          "hours": 64,
+          "formulas": [
+            "해외·여행"
+          ],
+          "query": "해외 음식",
+          "url": "https://youtube.com/shorts/oRr3zM4woyo"
+        },
+        {
+          "id": "FfrcL6XRMgA",
+          "title": "전자레인지 3분! 재료 3가지로 만드는 다이어트 치즈케이크 🍰",
+          "channel": "온꾸리마더",
+          "subs": 17500,
+          "views": 15948,
+          "median": 5016,
+          "n": 49,
+          "multiple": 3.2,
+          "hours": 26,
+          "formulas": [
+            "숫자·순위"
+          ],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/FfrcL6XRMgA"
+        }
+      ],
+      "leaders": [
+        {
+          "id": "VX6O16DSaLA",
+          "title": "싸이코패스가 치킨 먹을 때💀",
+          "channel": "진영민yeongmin",
+          "subs": 4890000,
+          "views": 179842,
+          "median": 150439,
+          "n": 47,
+          "multiple": 1.2,
+          "hours": 66,
+          "formulas": [],
+          "query": "먹방 쇼츠",
+          "url": "https://youtube.com/shorts/VX6O16DSaLA"
+        }
+      ],
+      "stats": {
+        "searched": 214,
+        "shorts": 196,
+        "channels": 120,
+        "thin": 5
+      }
     }
   }
 }
