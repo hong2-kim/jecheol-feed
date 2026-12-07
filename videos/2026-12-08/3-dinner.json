@@ -1,0 +1,429 @@
+{
+ "format": "voice",
+ "layout": "rec",
+ "kind": "저녁",
+ "intro": 7,
+ "length": [
+  20,
+  30
+ ],
+ "narrator": "puck",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "puck"
+  ],
+  "why": "화요일 저녁 친구에게 권하는 경쾌한 추천이라 Puck 솔로(어제 Achird 와 다르게)"
+ },
+ "subject": "화요일 저녁 (고등어구이·만두전골·수육·로제파스타)",
+ "title": "화요일 저녁 내가 골라 줄게! 고등어구이·만두전골·수육·로제파스타",
+ "summary": "화요일 저녁 메뉴로 고등어구이·만두전골·수육·로제파스타 넷을 추천해요.",
+ "headline": "화요일 저녁\n[[내가 골라 줄게]]",
+ "small": "화요일 저녁, 오늘의 넷",
+ "thumb": {
+  "head": "화요일 저녁\n[[내가 골라 줄게]]",
+  "sub": "추운 날 [[딱 넷]]만 추천",
+  "photo": {
+   "url": "https://tong.visitkorea.or.kr/cms2/website/27/3035327.jpg",
+   "shows": "파와 애호박을 얹고 보글보글 끓는 만두전골 냄비",
+   "match": "정확",
+   "about": "만두전골",
+   "credit": "ⓒ한국관광공사 포토코리아-천준교"
+  }
+ },
+ "yt_title": "화요일 저녁 메뉴 내가 골라 줄게! 고등어구이·만두전골·수육·로제파스타",
+ "yt_keyword": "화요일 저녁 메뉴",
+ "yt_related": [
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "겨울 저녁 메뉴",
+  "고등어구이",
+  "만두전골",
+  "로제파스타"
+ ],
+ "yt_tags": [
+  "화요일 저녁 메뉴",
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "겨울 저녁 메뉴",
+  "고등어구이",
+  "만두전골",
+  "수육",
+  "로제파스타"
+ ],
+ "yt_hashtags": [
+  "화요일저녁메뉴",
+  "오늘뭐먹지",
+  "저녁메뉴추천"
+ ],
+ "yt_lead": "화요일 저녁 메뉴 고민될 때, 고등어구이·만두전골·수육·로제파스타 넷 중에 골라 줄게요.",
+ "caption": "화요일 저녁, 내가 골라 줄게요.\n\n노릇하게 구운 고등어구이\n보글보글 끓는 만두전골\n야들야들 수육 한 접시\n부드러운 소스의 로제파스타\n\n넷 중에 오늘은 뭐가 끌려요? 댓글로 알려 주세요.",
+ "tags": [
+  "화요일저녁메뉴",
+  "저녁메뉴추천",
+  "오늘뭐먹지",
+  "고등어구이"
+ ],
+ "sources": [],
+ "credits": [
+  "ⓒ한국관광공사 포토코리아-이범수, 천준교, 황성훈"
+ ],
+ "menu_pick": {
+  "menus": [
+   "고등어구이",
+   "만두전골",
+   "수육",
+   "로제파스타"
+  ],
+  "from": "dinner_pick(후보 18개 확인, 날씨 cold(예보 수집 429라 계절 기준). 닭죽은 쓸 수 있는 사진이 없어 수육으로 바꿈)",
+  "why": {
+   "고등어구이": "겨울 제철 생선, 35일 만에 다시",
+   "만두전골": "추운 날 국물, 48일 만",
+   "수육": "든든한 고기 메뉴, 아직 안 나옴",
+   "로제파스타": "익숙한 면 메뉴, 한 칸쯤 서양식"
+  }
+ },
+ "dates": {
+  "checked": "2026-12-08"
+ },
+ "lines": [
+  {
+   "say": "화요일 저녁, 내가 골라 줄게!",
+   "nosub": true,
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/24/2704124.jpg",
+       "shows": "노릇하게 구운 고등어구이 두 마리가 올라간 접시와 반찬 한 상",
+       "match": "정확",
+       "about": "고등어구이",
+       "credit": "ⓒ한국관광공사 포토코리아-이범수"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/27/3035327.jpg",
+       "shows": "파와 애호박을 얹고 보글보글 끓는 만두전골 냄비",
+       "match": "정확",
+       "about": "만두전골",
+       "credit": "ⓒ한국관광공사 포토코리아-천준교"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/06/3567106.jpg",
+       "shows": "얇게 썬 돼지고기 수육 접시와 무생채·오이채",
+       "match": "정확",
+       "about": "수육",
+       "credit": "ⓒ한국관광공사 포토코리아-황성훈"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17904882671277246.jpg",
+       "shows": "토마토 크림색 로제 소스를 두른 로제파스타 한 접시",
+       "match": "정확",
+       "about": "로제파스타"
+      }
+     }
+    ],
+    "thumb": true
+   }
+  },
+  {
+   "say": "오늘의 후보는 이 넷이에요.",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/24/2704124.jpg",
+       "shows": "노릇하게 구운 고등어구이 두 마리가 올라간 접시와 반찬 한 상",
+       "match": "정확",
+       "about": "고등어구이",
+       "credit": "ⓒ한국관광공사 포토코리아-이범수"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/27/3035327.jpg",
+       "shows": "파와 애호박을 얹고 보글보글 끓는 만두전골 냄비",
+       "match": "정확",
+       "about": "만두전골",
+       "credit": "ⓒ한국관광공사 포토코리아-천준교"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/06/3567106.jpg",
+       "shows": "얇게 썬 돼지고기 수육 접시와 무생채·오이채",
+       "match": "정확",
+       "about": "수육",
+       "credit": "ⓒ한국관광공사 포토코리아-황성훈"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17904882671277246.jpg",
+       "shows": "토마토 크림색 로제 소스를 두른 로제파스타 한 접시",
+       "match": "정확",
+       "about": "로제파스타"
+      }
+     }
+    ],
+    "fade": 0.45
+   }
+  },
+  {
+   "say": "노릇하게 구운 고등어구이, 밥 한 공기 뚝딱이죠!",
+   "subs": [
+    "노릇하게 구운 고등어구이,",
+    "밥 한 공기 뚝딱이죠!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/24/2704124.jpg",
+       "shows": "노릇하게 구운 고등어구이 두 마리가 올라간 접시와 반찬 한 상",
+       "match": "정확",
+       "about": "고등어구이",
+       "credit": "ⓒ한국관광공사 포토코리아-이범수"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/27/3035327.jpg",
+       "shows": "파와 애호박을 얹고 보글보글 끓는 만두전골 냄비",
+       "match": "정확",
+       "about": "만두전골",
+       "credit": "ⓒ한국관광공사 포토코리아-천준교"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/06/3567106.jpg",
+       "shows": "얇게 썬 돼지고기 수육 접시와 무생채·오이채",
+       "match": "정확",
+       "about": "수육",
+       "credit": "ⓒ한국관광공사 포토코리아-황성훈"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17904882671277246.jpg",
+       "shows": "토마토 크림색 로제 소스를 두른 로제파스타 한 접시",
+       "match": "정확",
+       "about": "로제파스타"
+      }
+     }
+    ],
+    "hl": 0
+   }
+  },
+  {
+   "say": "보글보글 끓는 만두전골로, 속부터 따뜻하게!",
+   "subs": [
+    "보글보글 끓는 만두전골로,",
+    "속부터 따뜻하게!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/24/2704124.jpg",
+       "shows": "노릇하게 구운 고등어구이 두 마리가 올라간 접시와 반찬 한 상",
+       "match": "정확",
+       "about": "고등어구이",
+       "credit": "ⓒ한국관광공사 포토코리아-이범수"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/27/3035327.jpg",
+       "shows": "파와 애호박을 얹고 보글보글 끓는 만두전골 냄비",
+       "match": "정확",
+       "about": "만두전골",
+       "credit": "ⓒ한국관광공사 포토코리아-천준교"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/06/3567106.jpg",
+       "shows": "얇게 썬 돼지고기 수육 접시와 무생채·오이채",
+       "match": "정확",
+       "about": "수육",
+       "credit": "ⓒ한국관광공사 포토코리아-황성훈"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17904882671277246.jpg",
+       "shows": "토마토 크림색 로제 소스를 두른 로제파스타 한 접시",
+       "match": "정확",
+       "about": "로제파스타"
+      }
+     }
+    ],
+    "hl": 1
+   }
+  },
+  {
+   "say": "야들야들 수육에 무생채 올려, 한 점 어때요?",
+   "subs": [
+    "야들야들 수육에 무생채 올려,",
+    "한 점 어때요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/24/2704124.jpg",
+       "shows": "노릇하게 구운 고등어구이 두 마리가 올라간 접시와 반찬 한 상",
+       "match": "정확",
+       "about": "고등어구이",
+       "credit": "ⓒ한국관광공사 포토코리아-이범수"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/27/3035327.jpg",
+       "shows": "파와 애호박을 얹고 보글보글 끓는 만두전골 냄비",
+       "match": "정확",
+       "about": "만두전골",
+       "credit": "ⓒ한국관광공사 포토코리아-천준교"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/06/3567106.jpg",
+       "shows": "얇게 썬 돼지고기 수육 접시와 무생채·오이채",
+       "match": "정확",
+       "about": "수육",
+       "credit": "ⓒ한국관광공사 포토코리아-황성훈"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17904882671277246.jpg",
+       "shows": "토마토 크림색 로제 소스를 두른 로제파스타 한 접시",
+       "match": "정확",
+       "about": "로제파스타"
+      }
+     }
+    ],
+    "hl": 2
+   }
+  },
+  {
+   "say": "부드러운 소스, 로제파스타로 분위기 내볼까요?",
+   "subs": [
+    "부드러운 소스,",
+    "로제파스타로 분위기 내볼까요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/24/2704124.jpg",
+       "shows": "노릇하게 구운 고등어구이 두 마리가 올라간 접시와 반찬 한 상",
+       "match": "정확",
+       "about": "고등어구이",
+       "credit": "ⓒ한국관광공사 포토코리아-이범수"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/27/3035327.jpg",
+       "shows": "파와 애호박을 얹고 보글보글 끓는 만두전골 냄비",
+       "match": "정확",
+       "about": "만두전골",
+       "credit": "ⓒ한국관광공사 포토코리아-천준교"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/06/3567106.jpg",
+       "shows": "얇게 썬 돼지고기 수육 접시와 무생채·오이채",
+       "match": "정확",
+       "about": "수육",
+       "credit": "ⓒ한국관광공사 포토코리아-황성훈"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17904882671277246.jpg",
+       "shows": "토마토 크림색 로제 소스를 두른 로제파스타 한 접시",
+       "match": "정확",
+       "about": "로제파스타"
+      }
+     }
+    ],
+    "hl": 3
+   }
+  },
+  {
+   "say": "여러분은 오늘 어느 쪽이에요? 댓글로 알려 주세요.",
+   "subs": [
+    "여러분은 오늘 어느 쪽이에요?",
+    "댓글로 알려 주세요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/24/2704124.jpg",
+       "shows": "노릇하게 구운 고등어구이 두 마리가 올라간 접시와 반찬 한 상",
+       "match": "정확",
+       "about": "고등어구이",
+       "credit": "ⓒ한국관광공사 포토코리아-이범수"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/27/3035327.jpg",
+       "shows": "파와 애호박을 얹고 보글보글 끓는 만두전골 냄비",
+       "match": "정확",
+       "about": "만두전골",
+       "credit": "ⓒ한국관광공사 포토코리아-천준교"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/06/3567106.jpg",
+       "shows": "얇게 썬 돼지고기 수육 접시와 무생채·오이채",
+       "match": "정확",
+       "about": "수육",
+       "credit": "ⓒ한국관광공사 포토코리아-황성훈"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17904882671277246.jpg",
+       "shows": "토마토 크림색 로제 소스를 두른 로제파스타 한 접시",
+       "match": "정확",
+       "about": "로제파스타"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "review": {
+  "photo_sheet": "5d967b2e6937"
+ }
+}
