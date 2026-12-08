@@ -2447,6 +2447,93 @@
         "channels": 120,
         "thin": 5
       }
+    },
+    "2026-12-08": {
+      "picks": [
+        {
+          "id": "tRA4i51roJU",
+          "title": "2달 만에 4kg 뺀 이미도의 다이어트 디저트",
+          "channel": "셀럽잇템",
+          "subs": 25800,
+          "views": 63483,
+          "median": 2846,
+          "n": 47,
+          "multiple": 22.3,
+          "hours": 24,
+          "formulas": [],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/tRA4i51roJU"
+        },
+        {
+          "id": "4KBzr-UoBw8",
+          "title": "세계인이 극찬한 천연 보약 음식 명언 10가지",
+          "channel": "꿀팁쏙쏙",
+          "subs": 9110,
+          "views": 195301,
+          "median": 15513,
+          "n": 41,
+          "multiple": 12.6,
+          "hours": 22,
+          "formulas": [
+            "숫자·순위"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/4KBzr-UoBw8"
+        },
+        {
+          "id": "UzCDxRCfNuU",
+          "title": "백김치육수낼때",
+          "channel": "요새피나🪴",
+          "subs": 86300,
+          "views": 29792,
+          "median": 4851,
+          "n": 40,
+          "multiple": 6.1,
+          "hours": 48,
+          "formulas": [],
+          "query": "제철 음식",
+          "url": "https://youtube.com/shorts/UzCDxRCfNuU"
+        },
+        {
+          "id": "BQkn_RS3iH8",
+          "title": "굿모닝 토마토 굿바이 살들아",
+          "channel": "맛돌이 건강식 다이어트",
+          "subs": 30100,
+          "views": 119473,
+          "median": 41394,
+          "n": 48,
+          "multiple": 2.9,
+          "hours": 70,
+          "formulas": [],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/BQkn_RS3iH8"
+        },
+        {
+          "id": "s0HnQJM-rZg",
+          "title": "외국인들 100이면 100 싫어하는 사람 없다는 의외의 한국음식 1위는?",
+          "channel": "감동안테나",
+          "subs": 6340,
+          "views": 71693,
+          "median": 36402,
+          "n": 38,
+          "multiple": 2.0,
+          "hours": 31,
+          "formulas": [
+            "숫자·순위",
+            "물음",
+            "해외·여행"
+          ],
+          "query": "해외 음식",
+          "url": "https://youtube.com/shorts/s0HnQJM-rZg"
+        }
+      ],
+      "leaders": [],
+      "stats": {
+        "searched": 217,
+        "shorts": 199,
+        "channels": 120,
+        "thin": 4
+      }
     }
   }
 }
