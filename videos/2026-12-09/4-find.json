@@ -1,0 +1,171 @@
+{
+ "kind": "발견",
+ "subject": "대구 · 거제 대구 어획 급감",
+ "plan_hook": {
+  "pick": "호기심",
+  "why": "12월 제철 대구가 올겨울 귀한 까닭을 12월 7일 부산일보 위판량·수온 숫자로 푸는 시의성 있는 이야기. 최근 14일 우리 영상에 대구 없음. 굴·꼬막·방어와 겹치지 않음",
+  "others": [
+   "먹거리",
+   "가격"
+  ]
+ },
+ "title": "대구 어디 갔어? 겨울 위판량 10분의 1 아래로, 수온 10.3도의 비밀",
+ "summary": "거제 외포항은 전국 대구 출하량의 약 30%를 차지하는 집산지인데, 겨울 위판량이 2021~22년 16만 7,922마리에서 지난 겨울 1만 368마리로 줄었어요. 대구는 수온이 10.3도 아래일 때 산란하러 진해만으로 돌아오는데 요즘도 바다가 따뜻해요. 대구는 12월 해수부 이달의 수산물이에요.",
+ "thumb": {
+  "head": "겨울 진객 대구\n[[어디 갔어?]]",
+  "sub": "위판량 [[10분의 1 아래]]",
+  "photo": {
+   "url": "https://tong.visitkorea.or.kr/cms2/website/43/1825343.jpg",
+   "shows": "상 위 스테인리스 그릇에 담긴 맑은 대구탕과 반찬(부산 한 식당)",
+   "match": "같은 종류",
+   "about": "대구 일반",
+   "general": true,
+   "rights": "한국관광공사 포토코리아 공공누리 1유형 · 이범수",
+   "fit": "cover"
+  }
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/43/1825343.jpg",
+    "shows": "상 위 스테인리스 그릇에 담긴 맑은 대구탕과 반찬(부산 한 식당)",
+    "match": "같은 종류",
+    "about": "대구 일반",
+    "general": true,
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · 이범수"
+   },
+   "dur": 2.6,
+   "kicker": "오늘의 한 가지 · 대구",
+   "title": "겨울 진객 대구\n[[어디 갔어?]]",
+   "size": 100
+  },
+  {
+   "type": "card",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gadus%20macrocephalus%20USA.jpg?width=1600",
+    "shows": "배 바닥에 놓인 통대구 한 마리(태평양대구, 미국에서 찍음)",
+    "match": "같은 종류",
+    "about": "대구 일반",
+    "general": true,
+    "rights": "위키미디어 공용 CC BY 4.0 · frankcarrots",
+    "credit": "frankcarrots (CC BY 4.0) · commons.wikimedia.org/?curid=106505345"
+   },
+   "dur": 2.9,
+   "chip": "지난 겨울",
+   "headline": "위판량\n[[1만 368마리]]",
+   "line": "2021~22년 겨울엔 16만 7,922마리였어요"
+  },
+  {
+   "type": "card",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/34/3572734.jpg",
+    "shows": "거제시 장목면 바닷가, 푸른 바다와 섬 풍경(매미성 쪽)",
+    "match": "분위기",
+    "about": "거제 바다 풍경",
+    "general": false,
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · 장재윤"
+   },
+   "dur": 2.9,
+   "chip": "왜",
+   "headline": "산란 마지노선\n[[10.3도]]",
+   "line": "진해만은 한밤에도 14도 후반이래요"
+  },
+  {
+   "type": "card",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dried%20cod%201.jpg?width=1600",
+    "shows": "거꾸로 매달려 말리는 대구 머리",
+    "match": "같은 종류",
+    "about": "대구 일반",
+    "general": true,
+    "rights": "위키미디어 공용 CC BY 2.0 · chomjong",
+    "credit": "chomjong (CC BY 2.0) · commons.wikimedia.org/?curid=88789476"
+   },
+   "dur": 2.8,
+   "chip": "이번 겨울",
+   "headline": "대구축제도\n[[연초로 미룰 판]]",
+   "line": "외포항수산물축제로 바꾸는 안을 검토 중이에요"
+  },
+  {
+   "type": "card",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/42/1825342.jpg",
+    "shows": "파·대구살이 든 맑은 대구탕 그릇 가까이(부산 한 식당)",
+    "match": "같은 종류",
+    "about": "대구 일반",
+    "general": true,
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · 이범수"
+   },
+   "dur": 2.8,
+   "chip": "알아 두면",
+   "headline": "1월 16일부터\n[[한 달간 금지]]",
+   "line": "산란기 보호로 대구 포획이 막혀요"
+  }
+ ],
+ "caption": "거제 대구, 올겨울엔 어디 갔을까요?\n\n부산일보 보도(12월 7일)에 따르면 거제 외포항 대구 위판량이 2021년 11월~2022년 3월 16만 7,922마리에서 2024년 11월~2025년 3월 1만 368마리로 줄었어요. 대구는 바다 수온이 10.3도 아래로 내려가야 알을 낳으러 진해만으로 돌아온다고 하는데, 요즘 진해만은 한밤에도 14도 후반이래요.\n\n20년 가까이 이어 온 대구수산물축제도 이름을 '외포항수산물축제'로 바꾸고 내년 1월로 옮기는 방안을 검토 중이라고 해요. 대구는 매년 1월 16일부터 2월 15일까지 포획이 금지돼요.\n\n대구탕 좋아하는 분, 올겨울엔 대구 구경하셨어요? 아니면 아직이에요?\n\n더 자세한 이야기는 프로필 링크의 블로그에 있어요.\n\n출처: 부산일보(12월 7일)",
+ "tags": [
+  "거제대구",
+  "대구탕",
+  "12월제철음식",
+  "대구"
+ ],
+ "sources": [
+  "https://mobile.busan.com/view/busan/view.php?code=2026120210375405216"
+ ],
+ "credits": [
+  "ⓒ한국관광공사 포토코리아-이범수, 장재윤",
+  "frankcarrots (CC BY 4.0) · commons.wikimedia.org/?curid=106505345",
+  "chomjong (CC BY 2.0) · commons.wikimedia.org/?curid=88789476"
+ ],
+ "yt_title": "거제 대구 어디 갔어? 겨울 위판량 10분의 1 아래, 수온 10.3도 때문?",
+ "yt_keyword": "거제 대구",
+ "yt_related": [
+  "대구 제철",
+  "대구탕",
+  "거제 대구축제",
+  "대구 금어기",
+  "12월 이달의 수산물"
+ ],
+ "yt_tags": [
+  "거제 대구",
+  "대구 제철",
+  "대구탕",
+  "거제 대구축제",
+  "대구 금어기"
+ ],
+ "yt_hashtags": [
+  "거제대구",
+  "대구탕",
+  "12월제철"
+ ],
+ "yt_lead": "거제 대구가 올겨울에도 귀해요. 위판량이 지난 겨울 1만 368마리로 줄었다는 보도, 이유는 바다 수온이에요.",
+ "dates": {
+  "checked": "2026-12-09",
+  "sources": [
+   {
+    "url": "https://mobile.busan.com/view/busan/view.php?code=2026120210375405216",
+    "published": "2026-12-07",
+    "modified": "2026-12-07"
+   }
+  ],
+  "stat_period": "2021년 11월~2022년 3월과 2024년 11월~2025년 3월"
+ },
+ "title_pick": {
+  "candidates": [
+   "거제 대구 어디 갔어? 겨울 위판량 10분의 1 아래, 수온 10.3도 때문?",
+   "대구탕 올겨울 귀한 까닭, 거제 위판량 1만 마리",
+   "대구 제철인데 왜 없어? 거제 대구 실종 이유"
+  ],
+  "pick": "거제 대구 어디 갔어? 겨울 위판량 10분의 1 아래, 수온 10.3도 때문?",
+  "like": "갈치 색 차이 물음형 (3.6배)",
+  "sure": "낮음"
+ },
+ "followup": {
+  "of": "2026-12-01/1-monthly",
+  "new": "12월 7일 보도: 거제 대구 위판량 16만 7,922마리→1만 368마리, 산란 수온 10.3도, 축제 연초 이전 검토"
+ },
+ "review": {
+  "photo_sheet": "ccb3fec0cf92"
+ }
+}

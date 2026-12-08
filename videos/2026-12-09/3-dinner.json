@@ -1,0 +1,438 @@
+{
+ "format": "voice",
+ "layout": "rec",
+ "kind": "저녁",
+ "intro": 7,
+ "length": [
+  20,
+  30
+ ],
+ "narrator": "achird",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "achird"
+  ],
+  "why": "수요일 저녁 친구에게 권하는 친근한 추천이라 Achird 솔로(어제 Puck 과 다르게)"
+ },
+ "subject": "수요일 저녁 (김치전·칼국수·미네스트로네·철판볶음밥)",
+ "title": "수요일 저녁 아직 못 골랐어? 김치전·칼국수·미네스트로네·철판볶음밥",
+ "summary": "수요일 저녁 메뉴로 김치전·칼국수·미네스트로네·철판볶음밥 넷을 추천해요.",
+ "headline": "수요일 저녁\n[[아직 못 골랐어?]]",
+ "small": "수요일 저녁, 오늘의 넷",
+ "thumb": {
+  "head": "수요일 저녁\n[[아직 못 골랐어?]]",
+  "sub": "전·면·수프·밥 [[딱 넷]]",
+  "photo": {
+   "url": "https://tong.visitkorea.or.kr/cms2/website/56/1940356.jpg",
+   "shows": "파와 김가루를 올린 제주 보말칼국수 한 그릇(칼국수)",
+   "match": "같은 종류",
+   "about": "칼국수",
+   "general": true,
+   "credit": "ⓒ한국관광공사 포토코리아-이범수"
+  }
+ },
+ "yt_title": "수요일 저녁 메뉴 아직 못 골랐어? 김치전·칼국수·미네스트로네·철판볶음밥 중에 골라 줄게",
+ "yt_keyword": "수요일 저녁 메뉴",
+ "yt_related": [
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "겨울 저녁 메뉴",
+  "김치전",
+  "칼국수",
+  "미네스트로네"
+ ],
+ "yt_tags": [
+  "수요일 저녁 메뉴",
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "겨울 저녁 메뉴",
+  "김치전",
+  "칼국수",
+  "미네스트로네",
+  "철판볶음밥"
+ ],
+ "yt_hashtags": [
+  "수요일저녁메뉴",
+  "오늘뭐먹지",
+  "저녁메뉴추천"
+ ],
+ "yt_lead": "수요일 저녁 메뉴 고민될 때, 김치전·칼국수·미네스트로네·철판볶음밥 넷 중에 골라 줄게요.",
+ "caption": "수요일 저녁, 아직 못 골랐어요?\n\n겉바속촉 김치전\n뜨끈한 칼국수\n토마토 국물 가득 미네스트로네\n지글지글 철판볶음밥\n\n넷 중에 오늘은 뭐가 끌려요? 댓글로 알려 주세요.",
+ "tags": [
+  "수요일저녁메뉴",
+  "저녁메뉴추천",
+  "오늘뭐먹지",
+  "김치전"
+ ],
+ "sources": [],
+ "credits": [
+  "ⓒ한국관광공사 포토코리아-이범수",
+  "사진: Nathan Dumlao / Unsplash"
+ ],
+ "menu_pick": {
+  "menus": [
+   "김치전",
+   "칼국수",
+   "미네스트로네",
+   "철판볶음밥"
+  ],
+  "from": "dinner_pick(후보 18개 확인, 날씨 cold(예보 수집 429라 계절 기준). 동태찌개·닭곰탕·대게찜은 쓸 수 있는 사진이 없어 바꿈)",
+  "why": {
+   "김치전": "쌀쌀한 날 전 한 판, 38일 만",
+   "칼국수": "추운 날 뜨끈한 국물 면, 32일 만",
+   "미네스트로네": "추운 날 따뜻한 수프, 아직 안 나옴(새로운 한 칸)",
+   "철판볶음밥": "든든한 밥 메뉴, 아직 안 나옴"
+  }
+ },
+ "dates": {
+  "checked": "2026-12-09"
+ },
+ "lines": [
+  {
+   "say": "수요일 저녁, 아직 못 골랐어?",
+   "nosub": true,
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17865984742147288.jpg",
+       "shows": "노릇하게 부친 김치전 한 장이 접시에 놓인 모습",
+       "match": "정확",
+       "about": "김치전"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/56/1940356.jpg",
+       "shows": "파와 김가루를 올린 제주 보말칼국수 한 그릇(칼국수)",
+       "match": "같은 종류",
+       "about": "칼국수",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-이범수"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1611068120813-eca5a8cbf793?w=1600&q=80",
+       "shows": "토마토 국물에 채소와 콩이 든 미네스트로네 스타일 수프 한 그릇",
+       "match": "같은 종류",
+       "about": "미네스트로네",
+       "general": true,
+       "credit": "사진: Nathan Dumlao / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17852142433164173.jpg",
+       "shows": "달걀을 깐 철판 위에 볶아 낸 철판볶음밥",
+       "match": "정확",
+       "about": "철판볶음밥"
+      }
+     }
+    ],
+    "thumb": true
+   }
+  },
+  {
+   "say": "골라 보세요, 넷 중 하나!",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17865984742147288.jpg",
+       "shows": "노릇하게 부친 김치전 한 장이 접시에 놓인 모습",
+       "match": "정확",
+       "about": "김치전"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/56/1940356.jpg",
+       "shows": "파와 김가루를 올린 제주 보말칼국수 한 그릇(칼국수)",
+       "match": "같은 종류",
+       "about": "칼국수",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-이범수"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1611068120813-eca5a8cbf793?w=1600&q=80",
+       "shows": "토마토 국물에 채소와 콩이 든 미네스트로네 스타일 수프 한 그릇",
+       "match": "같은 종류",
+       "about": "미네스트로네",
+       "general": true,
+       "credit": "사진: Nathan Dumlao / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17852142433164173.jpg",
+       "shows": "달걀을 깐 철판 위에 볶아 낸 철판볶음밥",
+       "match": "정확",
+       "about": "철판볶음밥"
+      }
+     }
+    ],
+    "fade": 0.45
+   }
+  },
+  {
+   "say": "겉은 바삭, 속은 촉촉한 김치전 한 장이면 끝!",
+   "subs": [
+    "겉은 바삭, 속은 촉촉한",
+    "김치전 한 장이면 끝!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17865984742147288.jpg",
+       "shows": "노릇하게 부친 김치전 한 장이 접시에 놓인 모습",
+       "match": "정확",
+       "about": "김치전"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/56/1940356.jpg",
+       "shows": "파와 김가루를 올린 제주 보말칼국수 한 그릇(칼국수)",
+       "match": "같은 종류",
+       "about": "칼국수",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-이범수"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1611068120813-eca5a8cbf793?w=1600&q=80",
+       "shows": "토마토 국물에 채소와 콩이 든 미네스트로네 스타일 수프 한 그릇",
+       "match": "같은 종류",
+       "about": "미네스트로네",
+       "general": true,
+       "credit": "사진: Nathan Dumlao / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17852142433164173.jpg",
+       "shows": "달걀을 깐 철판 위에 볶아 낸 철판볶음밥",
+       "match": "정확",
+       "about": "철판볶음밥"
+      }
+     }
+    ],
+    "hl": 0
+   }
+  },
+  {
+   "say": "뜨끈한 칼국수 한 그릇, 국물까지 싹 비우죠!",
+   "subs": [
+    "뜨끈한 칼국수 한 그릇,",
+    "국물까지 싹 비우죠!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17865984742147288.jpg",
+       "shows": "노릇하게 부친 김치전 한 장이 접시에 놓인 모습",
+       "match": "정확",
+       "about": "김치전"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/56/1940356.jpg",
+       "shows": "파와 김가루를 올린 제주 보말칼국수 한 그릇(칼국수)",
+       "match": "같은 종류",
+       "about": "칼국수",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-이범수"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1611068120813-eca5a8cbf793?w=1600&q=80",
+       "shows": "토마토 국물에 채소와 콩이 든 미네스트로네 스타일 수프 한 그릇",
+       "match": "같은 종류",
+       "about": "미네스트로네",
+       "general": true,
+       "credit": "사진: Nathan Dumlao / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17852142433164173.jpg",
+       "shows": "달걀을 깐 철판 위에 볶아 낸 철판볶음밥",
+       "match": "정확",
+       "about": "철판볶음밥"
+      }
+     }
+    ],
+    "hl": 1
+   }
+  },
+  {
+   "say": "토마토 국물에 채소 가득, 미네스트로네는 어때요?",
+   "subs": [
+    "토마토 국물에 채소 가득,",
+    "미네스트로네는 어때요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17865984742147288.jpg",
+       "shows": "노릇하게 부친 김치전 한 장이 접시에 놓인 모습",
+       "match": "정확",
+       "about": "김치전"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/56/1940356.jpg",
+       "shows": "파와 김가루를 올린 제주 보말칼국수 한 그릇(칼국수)",
+       "match": "같은 종류",
+       "about": "칼국수",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-이범수"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1611068120813-eca5a8cbf793?w=1600&q=80",
+       "shows": "토마토 국물에 채소와 콩이 든 미네스트로네 스타일 수프 한 그릇",
+       "match": "같은 종류",
+       "about": "미네스트로네",
+       "general": true,
+       "credit": "사진: Nathan Dumlao / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17852142433164173.jpg",
+       "shows": "달걀을 깐 철판 위에 볶아 낸 철판볶음밥",
+       "match": "정확",
+       "about": "철판볶음밥"
+      }
+     }
+    ],
+    "hl": 2
+   }
+  },
+  {
+   "say": "지글지글 철판볶음밥으로 든든하게 마무리!",
+   "subs": [
+    "지글지글 철판볶음밥으로",
+    "든든하게 마무리!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17865984742147288.jpg",
+       "shows": "노릇하게 부친 김치전 한 장이 접시에 놓인 모습",
+       "match": "정확",
+       "about": "김치전"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/56/1940356.jpg",
+       "shows": "파와 김가루를 올린 제주 보말칼국수 한 그릇(칼국수)",
+       "match": "같은 종류",
+       "about": "칼국수",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-이범수"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1611068120813-eca5a8cbf793?w=1600&q=80",
+       "shows": "토마토 국물에 채소와 콩이 든 미네스트로네 스타일 수프 한 그릇",
+       "match": "같은 종류",
+       "about": "미네스트로네",
+       "general": true,
+       "credit": "사진: Nathan Dumlao / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17852142433164173.jpg",
+       "shows": "달걀을 깐 철판 위에 볶아 낸 철판볶음밥",
+       "match": "정확",
+       "about": "철판볶음밥"
+      }
+     }
+    ],
+    "hl": 3
+   }
+  },
+  {
+   "say": "넷 중에 오늘은 뭐가 끌려요? 댓글로 알려 주세요.",
+   "subs": [
+    "넷 중에 오늘은 뭐가 끌려요?",
+    "댓글로 알려 주세요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17865984742147288.jpg",
+       "shows": "노릇하게 부친 김치전 한 장이 접시에 놓인 모습",
+       "match": "정확",
+       "about": "김치전"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/56/1940356.jpg",
+       "shows": "파와 김가루를 올린 제주 보말칼국수 한 그릇(칼국수)",
+       "match": "같은 종류",
+       "about": "칼국수",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-이범수"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1611068120813-eca5a8cbf793?w=1600&q=80",
+       "shows": "토마토 국물에 채소와 콩이 든 미네스트로네 스타일 수프 한 그릇",
+       "match": "같은 종류",
+       "about": "미네스트로네",
+       "general": true,
+       "credit": "사진: Nathan Dumlao / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17852142433164173.jpg",
+       "shows": "달걀을 깐 철판 위에 볶아 낸 철판볶음밥",
+       "match": "정확",
+       "about": "철판볶음밥"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "review": {
+  "photo_sheet": "c51105bac9d6"
+ }
+}
