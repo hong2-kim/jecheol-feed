@@ -42,3 +42,4 @@
 {"time": "2026-12-04T05:27:36+09:00", "where": "fetch:foodbank", "message": "<urlopen error _ssl.c:994: The handshake operation timed out>"}
 {"time": "2026-12-05T01:19:31+09:00", "where": "fetch_photos", "message": "URLError"}
 {"time": "2026-12-07T10:46:07+09:00", "where": "fetch:news:제철 농산물", "message": "HTTP Error 429: Too Many Requests"}
+{"time": "2026-12-08T15:40:14+09:00", "where": "fetch:caa-jp", "message": "not well-formed (invalid token): line 19, column 47"}
