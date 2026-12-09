@@ -2534,6 +2534,97 @@
         "channels": 120,
         "thin": 4
       }
+    },
+    "2026-12-09": {
+      "picks": [
+        {
+          "id": "uMZn_trwZoU",
+          "title": "두부 용기 재활용 꿀팁, 그냥 버리면 진짜 아깝습니다. 20년 살림 고수가 숨겨둔 활용법 지금 확인하세요!",
+          "channel": "해피 라이프",
+          "subs": 138000,
+          "views": 73043,
+          "median": 3041,
+          "n": 42,
+          "multiple": 24.0,
+          "hours": 35,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/uMZn_trwZoU"
+        },
+        {
+          "id": "99wkapwQnZs",
+          "title": "냉장고 꽉 채우면 전기세 줄줄 샙니다! 평생 써먹는 냉장고 정리 꿀팁 12가지",
+          "channel": "살림왕 석서방",
+          "subs": 80700,
+          "views": 127142,
+          "median": 10174,
+          "n": 42,
+          "multiple": 12.5,
+          "hours": 51,
+          "formulas": [
+            "숫자·순위",
+            "방법·꿀팁"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/99wkapwQnZs"
+        },
+        {
+          "id": "gOMWvaJTrvM",
+          "title": "NS윤지 16kg 감량 비결!매일 챙겨 먹은 다이어트 식단 3가지",
+          "channel": "체리픽",
+          "subs": 7570,
+          "views": 83134,
+          "median": 8660,
+          "n": 48,
+          "multiple": 9.6,
+          "hours": 24,
+          "formulas": [
+            "숫자·순위"
+          ],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/gOMWvaJTrvM"
+        },
+        {
+          "id": "CQFkaN1sqNc",
+          "title": "살 빼야 되면 저녁은 이 야채찜",
+          "channel": "단기어트",
+          "subs": 8320,
+          "views": 36601,
+          "median": 4525,
+          "n": 41,
+          "multiple": 8.1,
+          "hours": 68,
+          "formulas": [],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/CQFkaN1sqNc"
+        }
+      ],
+      "leaders": [
+        {
+          "id": "4tNh0hpBs0Q",
+          "title": "새벽에 몰래 김치전 구워먹다 딱 걸린 외국인ㅋㅋ",
+          "channel": "감동안테나",
+          "subs": 6390,
+          "views": 52297,
+          "median": 38506,
+          "n": 38,
+          "multiple": 1.4,
+          "hours": 71,
+          "formulas": [
+            "해외·여행"
+          ],
+          "query": "해외 음식",
+          "url": "https://youtube.com/shorts/4tNh0hpBs0Q"
+        }
+      ],
+      "stats": {
+        "searched": 221,
+        "shorts": 204,
+        "channels": 120,
+        "thin": 3
+      }
     }
   }
 }
