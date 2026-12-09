@@ -1,0 +1,202 @@
+{
+ "plan_hook": {
+  "pick": "가격",
+  "why": "322엔(약 2,600원)에 반찬 하나라는 값과 625만 개 숫자가 가장 먼저 궁금증을 만듦",
+  "others": [
+   "호기심",
+   "유머"
+  ]
+ },
+ "title_pick": {
+  "candidates": [
+   "일본 편의점 도시락 다케벤토, 반찬 하나뿐인데 625만 개 팔렸대요",
+   "반찬 달랑 하나, 2,600원 일본 도시락이 불티난 까닭",
+   "일본 도시락 2,600원, 반찬 하나인데 왜 이렇게 팔릴까?"
+  ],
+  "pick": "일본 편의점 도시락 다케벤토, 반찬 하나뿐인데 625만 개 팔렸대요",
+  "like": "편의점 김밥 난리 난 이유(1,759회, 채널 최상위권)",
+  "sure": "낮음"
+ },
+ "script_check": {
+  "score": 8,
+  "fix": "숫자 4개 전부 기사 확인, 끝까지 보면 예고를 인기 까닭(9~10번)으로 이어 줌"
+ },
+ "inspired": {
+  "from": "2026-12-09",
+  "id": "",
+  "food": "일본 편의점 도시락(터진 쇼츠 후보 대신 뉴스 이슈에서 고름)"
+ },
+ "format": "voice",
+ "kind": "해설",
+ "subject": "일본 다케벤토 도시락",
+ "title": "반찬이 딱 하나뿐인 일본 편의점 도시락, 왜 625만 개나 팔렸을까?",
+ "yt_title": "일본 편의점 도시락 다케벤토, 반찬 하나뿐인데 625만 개 팔렸대요",
+ "headline": "일본 편의점\n[[반찬 하나 도시락]]",
+ "thumb": {
+  "sub": "322엔 [[약 2,600원]]"
+ },
+ "narrator": "charon",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "charon"
+  ],
+  "why": "값과 판매 숫자를 짚는 가격·통계 이야기라 차분하고 정확한 Charon 솔로"
+ },
+ "lines": [
+  {
+   "say": "반찬이 딱 하나뿐인 도시락, 일본에서 [[625만 개]] 넘게 팔렸대요.",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled%20mackerel%20on%20rice%20bento%20of%207-Eleven%20in%20Japan.jpg?width=1600",
+    "shows": "밥 위에 구운 고등어 살을 올린 일본 세븐일레븐 도시락(일본 편의점 도시락 일반 사진, 로손 다케벤토 아님)",
+    "match": "같은 종류",
+    "rights": "위키미디어 공용 CC0",
+    "about": "일본 편의점 도시락 일반",
+    "general": true
+   }
+  },
+  {
+   "say": "끝까지 보면, 왜 먹히는지까지 알려 드려요.",
+   "chip": "끝까지 보면 인기 까닭"
+  },
+  {
+   "say": "로손스토어100의 다케벤토는, 세금 포함 [[322엔]]이에요.",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lawson%20Store%20100%20Ichigao-kita%20te%20Ichigao-ch%C5%8D%20in%20Aoba-ku%2C%20-8%20juni%202013%2013%EF%BC%9A01.jpg?width=1600",
+    "shows": "로손스토어100 매장 외관(2013년 6월 촬영, 일본 요코하마 아오바구)",
+    "match": "분위기",
+    "rights": "위키미디어 공용 CC BY 2.0",
+    "about": "로손스토어100 매장",
+    "credit": "Toshihiro Gamo (CC BY 2.0) · commons.wikimedia.org/?curid=41055378"
+   },
+   "chip": "322엔 ≈ 2,600원"
+  },
+  {
+   "say": "보통 도시락엔 반찬이 여러 가지죠. 다케벤토는, 딱 한 가지만 담아요.",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled%20mackerel%20landed%20in%20Sanriku%20lunch%20box%20of%20NewDays.jpg?width=1600",
+    "shows": "구운 고등어·달걀말이·미트볼·조림이 든 일본 편의점 도시락(반찬이 여러 가지인 도시락 일반 사진) (다케벤토 아님)",
+    "match": "같은 종류",
+    "rights": "위키미디어 공용 CC0",
+    "about": "반찬 여러 가지 도시락 일반",
+    "general": true
+   }
+  },
+  {
+   "say": "2021년 6월, 흰쌀밥에 소시지만 담아, 처음 나왔어요.",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Minced%20chicken%20and%20egg%20bento%20of%20Lawson.jpg?width=1600",
+    "shows": "밥 위에 닭고기 소보로와 달걀 스크램블을 올린 일본 로손 도시락(소보로 도시락 일반 사진, 다케벤토 제품 아님)",
+    "match": "같은 종류",
+    "rights": "위키미디어 공용 CC0",
+    "about": "일본 편의점 소보로 도시락 일반",
+    "general": true
+   },
+   "chip": "2021년 6월 시작"
+  },
+  {
+   "say": "이름은 손님들이 부르던 별명을, 회사가 그대로 채택한 거예요."
+  },
+  {
+   "say": "이후 메뉴가 늘어, 누적 [[625만 개]]가 팔렸다고 밝혔어요.",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Naporitan%20of%20Lawson.jpg?width=1600",
+    "shows": "소시지·양파가 든 나폴리탄 스파게티 도시락(일본 로손 나폴리탄 일반 사진, 다케벤토 제품 아님)",
+    "match": "같은 종류",
+    "rights": "위키미디어 공용 CC0",
+    "about": "나폴리탄 도시락 일반",
+    "general": true
+   },
+   "chip": "누적 625만 개",
+   "gap": 0.6
+  },
+  {
+   "say": "배경은 고물가예요. 값을 낮춘 도시락에 지갑이 열렸대요.",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chicken%20and%20vegetables%20with%20soboro%20rice%20lunch%20box%20of%20NewDays.jpg?width=1600",
+    "shows": "닭고기 소보로 밥과 반찬이 칸칸이 담긴 일본 편의점 도시락(일반 사진)",
+    "match": "같은 종류",
+    "rights": "위키미디어 공용 CC0",
+    "about": "일본 편의점 도시락 일반",
+    "general": true
+   }
+  },
+  {
+   "say": "파는 쪽도 이득이에요. 조리·포장비와 폐기 부담이 줄거든요.",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hijiki%20rice%20with%20grilled%20mackerel%20lunch%20box%20of%20Origin%20Bento.jpg?width=1600",
+    "shows": "구운 고등어와 히지키밥이 든 일본 도시락(일반 사진)",
+    "match": "같은 종류",
+    "rights": "위키미디어 공용 CC0",
+    "about": "일본 도시락 일반",
+    "general": true
+   }
+  },
+  {
+   "say": "이 정도면 충분하다 vs 일본이 가난해졌다. 여러분은 어느 쪽이에요?"
+  }
+ ],
+ "caption": "반찬이 딱 하나뿐인 도시락이 일본에서 625만 개 넘게 팔렸대요.\n\n일본 로손스토어100의 '다케벤토'는 세금 포함 322엔(약 2,600원)에 밥과 반찬 한 가지를 담은 도시락이에요. 2021년 6월 소시지 도시락으로 시작해 미트볼, 햄에그, 나폴리탄 등으로 늘었고, 로손그룹은 출시 뒤 약 4년간 누적 625만 개가 팔렸다고 밝혔어요.\n\n고물가가 이어지자 반찬을 줄이고 값을 낮춘 도시락이 인기를 끈다는 게 일본 경제 매체의 분석이에요. 올해 일본 신어·유행어 대상 후보 30개에도 올랐어요. 반응은 '이 정도면 충분하다'와 '일본이 가난해졌다'로 갈려요.\n\n사진은 일본 편의점 도시락 일반 사진이에요(다케벤토 제품 사진 아님).\n\n여러분은 반찬 하나뿐인 도시락, 사 드실 것 같아요? 댓글로 알려 주세요.\n\n출처: 뉴시스(12월 8일), 위키트리(12월 9일)",
+ "tags": [
+  "다케벤토",
+  "편의점도시락",
+  "일본편의점",
+  "도시락"
+ ],
+ "yt_keyword": "일본 편의점 도시락",
+ "yt_related": [
+  "다케벤토",
+  "로손스토어100",
+  "322엔 도시락",
+  "일본 고물가",
+  "편의점 도시락"
+ ],
+ "yt_tags": [
+  "일본 편의점 도시락",
+  "다케벤토",
+  "로손스토어100",
+  "322엔 도시락",
+  "일본 고물가",
+  "일본 편의점",
+  "도시락"
+ ],
+ "yt_hashtags": [
+  "다케벤토",
+  "일본편의점",
+  "편의점도시락"
+ ],
+ "yt_lead": "일본 로손스토어100의 반찬 하나 도시락 다케벤토가 누적 625만 개 팔린 까닭을 짚어요.",
+ "sources": [
+  "https://www.newsis.com/view/NISX20261207_0003898261",
+  "https://www.wikitree.co.kr/articles/1181821"
+ ],
+ "credits": [
+  "Toshihiro Gamo (CC BY 2.0) · commons.wikimedia.org/?curid=41055378"
+ ],
+ "dates": {
+  "checked": "2026-12-10",
+  "sources": [
+   {
+    "url": "https://www.newsis.com/view/NISX20261207_0003898261",
+    "published": "2026-12-08"
+   },
+   {
+    "url": "https://www.wikitree.co.kr/articles/1181821",
+    "published": "2026-12-09"
+   }
+  ],
+  "released": {
+   "name": "다케벤토",
+   "date": "2021-06-01",
+   "state": "판매 중"
+  },
+  "stat_period": "2021년 6월 출시 뒤 약 4년간 누적"
+ },
+ "review": {
+  "photo_sheet": "18bb2d22e106"
+ },
+ "followup": {
+  "of": "2026-11-02/9-abroad",
+  "new": "일본 로손스토어100 다케벤토(322엔, 누적 625만 개)는 이전에 다루지 않은 새 소식"
+ }
+}
