@@ -1,0 +1,188 @@
+{
+ "kind": "발견",
+ "subject": "곶감 · 논산양촌곶감축제 하얀 가루",
+ "plan_hook": {
+  "pick": "호기심",
+  "why": "곶감에 호두·크림치즈를 말아 먹는 '곶감말이'로 열고 오늘(12월 11일) 개막한 양촌곶감축제 일정으로 답한다. 곶감 하얀 가루(11-17 이야기)와 다른 각도 — 축제 체험·볼거리. 최근 14일 곶감 영상 없음",
+  "others": [
+   "먹거리",
+   "혜택"
+  ]
+ },
+ "title": "곶감에 크림치즈 말아 먹는다고? 양촌곶감축제 오늘부터 3일",
+ "summary": "논산 양촌곶감축제가 12월 11~13일 양촌체육공원에서 열려요. 곶감 판매장에서 농가별 곶감을 비교해 사고, 호두와 크림치즈를 곶감에 말아 먹는 곶감말이(체험비 1,000원)를 만들 수 있어요. 입장은 무료예요.",
+ "thumb": {
+  "head": "곶감에 크림치즈\n[[말아 먹는다고?]]",
+  "sub": "양촌곶감축제 [[오늘]]부터",
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gotgam%20%28dried%20persimmon%29.jpg?width=1600",
+   "shows": "흰 접시 위 표면에 하얀 가루가 앉은 곶감 두 개(곶감 일반 사진)",
+   "match": "같은 종류",
+   "about": "곶감 일반",
+   "general": true,
+   "rights": "위키미디어 공용 CC BY 2.0 · Hyeon-Jeong Suk",
+   "credit": "Hyeon-Jeong Suk (CC BY 2.0) · commons.wikimedia.org/?curid=54787629",
+   "fit": "cover"
+  }
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gotgam%20%28dried%20persimmon%29.jpg?width=1600",
+    "shows": "흰 접시 위 표면에 하얀 가루가 앉은 곶감 두 개(곶감 일반 사진)",
+    "match": "같은 종류",
+    "about": "곶감 일반",
+    "general": true,
+    "rights": "위키미디어 공용 CC BY 2.0 · Hyeon-Jeong Suk",
+    "credit": "Hyeon-Jeong Suk (CC BY 2.0) · commons.wikimedia.org/?curid=54787629"
+   },
+   "dur": 2.6,
+   "kicker": "오늘의 한 가지 · 곶감",
+   "title": "곶감에 크림치즈\n[[말아 먹는다고?]]",
+   "size": 100
+  },
+  {
+   "type": "card",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dried%20persimmon%20cakes%20%2820241111%29.jpg?width=1600",
+    "shows": "상자에 줄지어 담긴 곶감(곶감 일반 사진, 양촌 축제 현장 아님)",
+    "match": "같은 종류",
+    "about": "곶감 일반",
+    "general": true,
+    "rights": "위키미디어 공용 CC0"
+   },
+   "dur": 2.9,
+   "chip": "고르기",
+   "headline": "곶감 줄 세워\n[[견줘 보고 사요]]",
+   "line": "농가마다 내놓은 곶감을 비교해 고를 수 있어요"
+  },
+  {
+   "type": "card",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dried%20persimmon%20cakes.jpg?width=1600",
+    "shows": "하얀 가루가 앉은 곶감이 가득 쌓인 모습(곶감 일반 사진, 양촌 축제 현장 아님)",
+    "match": "같은 종류",
+    "about": "곶감 일반",
+    "general": true,
+    "rights": "위키미디어 공용 CC0",
+    "label": "곶감 사진"
+   },
+   "dur": 2.9,
+   "chip": "만들기",
+   "headline": "호두 + 크림치즈\n[[곶감말이]]",
+   "line": "체험비 1,000원, 직접 돌돌 말아요"
+  },
+  {
+   "type": "card",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/73/2787873.jpg",
+    "shows": "초가지붕 덕장에 곶감이 빼곡히 걸린 모습(경북 상주곶감공원, 곶감 덕장 풍경이며 논산 양촌 아님)",
+    "match": "분위기",
+    "about": "곶감 덕장 풍경",
+    "general": true,
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · 이범수",
+    "label": "곶감 덕장 사진"
+   },
+   "dur": 2.8,
+   "chip": "볼거리",
+   "headline": "덕장 포토존\n[[주홍빛 감등]]",
+   "line": "해 질 무렵 판매장 사이 감등에 불이 들어와요"
+  },
+  {
+   "type": "card",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/70/2787870.jpg",
+    "shows": "곶감공원 풍경, 감나무와 주황빛 큰 감 조형물(경북 상주곶감공원, 논산 양촌 아님)",
+    "match": "분위기",
+    "about": "곶감 산지 풍경",
+    "general": true,
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · 이범수"
+   },
+   "dur": 2.8,
+   "chip": "이번 주말",
+   "headline": "12월 11~13일\n[[입장 무료]]",
+   "line": "양촌체육공원, 매일 10시~18시예요"
+  }
+ ],
+ "caption": "곶감에 크림치즈를 말아 먹는다고요?\n\n논산 양촌곶감축제가 오늘(12월 11일)부터 13일까지 양촌체육공원에서 열려요. 곶감 판매장에서는 농가마다 내놓은 곶감을 견줘 보며 고를 수 있고, 체험 부스에서는 곶감에 호두와 크림치즈를 넣어 돌돌 마는 곶감말이를 만들 수 있대요(체험비 1,000원). 먹거리 쪽에는 향토음식점과 푸드트럭, 구운 메추리구이도 나온다고 해요.\n\n입장은 무료, 운영은 매일 10시~18시예요. 곶감 덕장 포토존과 주홍빛 감등도 볼 만하대요. 곶감은 건조 중에 당분이 굳어 하얀 가루가 생길 수 있어요.\n\n곶감 그냥 드세요, 아니면 크림치즈 말아 드세요?\n\n더 자세한 이야기는 프로필 링크의 블로그에 있어요.\n\n출처: 충청신문(12월 10일), 굿모닝충청(12월 3일), 신아일보(12월 2일)",
+ "tags": [
+  "논산양촌곶감축제",
+  "곶감말이",
+  "양촌곶감",
+  "12월축제"
+ ],
+ "sources": [
+  "https://www.dailycc.net/news/articleViewAmp.html?idxno=880658",
+  "https://www.goodmorningcc.com/news/articleView.html?idxno=457037",
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090444"
+ ],
+ "credits": [
+  "Hyeon-Jeong Suk (CC BY 2.0) · commons.wikimedia.org/?curid=54787629",
+  "ⓒ한국관광공사 포토코리아-이범수"
+ ],
+ "yt_title": "곶감말이 뭐야? 곶감에 호두·크림치즈, 양촌곶감축제 12월 11~13일",
+ "yt_keyword": "양촌곶감축제",
+ "yt_related": [
+  "논산 곶감축제",
+  "곶감말이",
+  "12월 축제",
+  "논산 가볼만한곳",
+  "메추리구이"
+ ],
+ "yt_tags": [
+  "양촌곶감축제",
+  "논산 양촌곶감축제",
+  "곶감말이",
+  "12월 축제",
+  "논산 가볼만한곳"
+ ],
+ "yt_hashtags": [
+  "양촌곶감축제",
+  "곶감말이",
+  "12월축제"
+ ],
+ "yt_lead": "곶감에 호두와 크림치즈를 말아 먹는 곶감말이, 오늘부터 열리는 논산 양촌곶감축제에서 만들 수 있어요.",
+ "dates": {
+  "checked": "2026-12-11",
+  "sources": [
+   {
+    "url": "https://www.dailycc.net/news/articleViewAmp.html?idxno=880658",
+    "published": "2026-12-10",
+    "modified": "2026-12-10"
+   },
+   {
+    "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=457037",
+    "published": "2026-12-03",
+    "modified": "2026-12-03"
+   },
+   {
+    "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090444",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+   }
+  ],
+  "event": {
+   "name": "제24회 논산양촌곶감축제",
+   "start": "2026-12-11",
+   "end": "2026-12-13"
+  }
+ },
+ "title_pick": {
+  "candidates": [
+   "곶감에 크림치즈 말아 먹는다고? 양촌곶감축제 오늘부터 3일",
+   "곶감말이 뭐야? 양촌곶감축제 12월 11~13일 총정리",
+   "이번 주말 논산 곶감축제, 곶감에 호두·크림치즈 말아 먹기"
+  ],
+  "pick": "곶감에 크림치즈 말아 먹는다고? 양촌곶감축제 오늘부터 3일",
+  "like": "홍시 단감 차이 물음형 (3.2배)",
+  "sure": "낮음"
+ },
+ "followup": {
+  "of": "2026-11-26/items/kr-nonsan-yangchon-gotgam-fest",
+  "new": "12월 10일 보도로 개막 프로그램 확정: 곶감말이 체험(체험비 1,000원), 곶감 덕장 포토존, 입장 무료, 운영 10~18시"
+ },
+ "review": {
+  "photo_sheet": "dcaa0f8a1993"
+ }
+}

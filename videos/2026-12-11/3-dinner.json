@@ -1,0 +1,471 @@
+{
+ "format": "voice",
+ "layout": "rec",
+ "kind": "저녁",
+ "intro": 7,
+ "length": [
+  20,
+  30
+ ],
+ "narrator": "achird",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "achird"
+  ],
+  "why": "금요일 저녁 친구에게 권하듯 친근하게 말하는 추천이라 Achird 솔로(어제 Puck 과 다르게)"
+ },
+ "subject": "금요일 저녁 (막창·알탕·일본식카레·대게찜)",
+ "title": "금요일 저녁 아직 못 골랐어요? 막창·알탕·일본식카레·대게찜",
+ "summary": "금요일 저녁 메뉴로 막창·알탕·일본식카레·대게찜 넷을 추천해요.",
+ "headline": "금요일 저녁\n[[아직 못 골랐어?]]",
+ "small": "금요일 저녁, 오늘의 넷",
+ "thumb": {
+  "head": "금요일 저녁\n[[아직 못 골랐어?]]",
+  "sub": "고기파·국물파 [[다 있음]]",
+  "photo": {
+   "url": "https://tong.visitkorea.or.kr/cms2/website/29/2824629.jpg",
+   "shows": "붉은 대게찜 한 마리와 반찬이 놓인 대게찜 한 상",
+   "match": "같은 종류",
+   "about": "대게찜",
+   "general": true,
+   "credit": "ⓒ한국관광공사 포토코리아-스튜디오 4cats",
+   "rights": "한국관광공사 포토코리아 공공누리 1유형"
+  }
+ },
+ "yt_title": "금요일 저녁 아직 못 골랐어? 막창·알탕·일본식카레·대게찜 중에 골라 줄게",
+ "yt_keyword": "금요일 저녁 메뉴",
+ "yt_related": [
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "겨울 저녁 메뉴",
+  "막창",
+  "알탕",
+  "대게찜"
+ ],
+ "yt_tags": [
+  "금요일 저녁 메뉴",
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "겨울 저녁 메뉴",
+  "막창",
+  "알탕",
+  "일본식카레",
+  "대게찜"
+ ],
+ "yt_hashtags": [
+  "금요일저녁메뉴",
+  "오늘뭐먹지",
+  "저녁메뉴추천"
+ ],
+ "yt_lead": "금요일 저녁 메뉴 고민될 때, 막창·알탕·일본식카레·대게찜 넷 중에 골라 줄게요.",
+ "caption": "금요일 저녁, 아직 못 골랐어요?\n\n지글지글 불판에 올린 막창\n얼큰한 국물에 알이 가득한 알탕\n걸쭉한 일본식 카레에 밥 한 그릇\n김 폴폴 나는 대게찜 한 상\n\n오늘 저녁은 넷 중 뭐예요? 댓글로 알려 주세요.",
+ "tags": [
+  "금요일저녁메뉴",
+  "저녁메뉴추천",
+  "오늘뭐먹지",
+  "막창"
+ ],
+ "sources": [],
+ "credits": [
+  "ⓒ한국관광공사 포토코리아-스튜디오 4cats",
+  "압박의 달인 (CC BY 2.0) · www.flickr.com/photos/103629201@N02/40719375020"
+ ],
+ "menu_pick": {
+  "menus": [
+   "막창",
+   "알탕",
+   "일본식카레",
+   "대게찜"
+  ],
+  "from": "dinner_pick(후보 18개 확인, 날씨 cold). 칠리새우·닭죽은 쓸 수 있는 한국식 사진이 없어 바꿈",
+  "why": {
+   "막창": "금요일 저녁 고기 한 판, 32일 만",
+   "알탕": "추운 날 얼큰한 국물, 오랜만에",
+   "일본식카레": "익숙한 한 그릇 밥 메뉴, 31일 만",
+   "대게찜": "겨울 제철 푸짐한 한 상, 34일 만"
+  }
+ },
+ "dates": {
+  "checked": "2026-12-11"
+ },
+ "lines": [
+  {
+   "say": "금요일 저녁, 아직 못 골랐어요?",
+   "nosub": true,
+   "show": {
+    "thumb": true
+   }
+  },
+  {
+   "say": "내가 골라 줄게요. 오늘은 이 넷!",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17868397048133856.jpg",
+       "shows": "석쇠 위에 올린 양념 막창 한 판과 소스 종지들",
+       "match": "정확",
+       "about": "막창",
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://live.staticflickr.com/1754/40719375020_5bc60d4dd3_b.jpg",
+       "shows": "냄비에 끓는 알탕: 하얀 곤이(알)와 무, 대파, 고춧가루 국물",
+       "match": "같은 종류",
+       "about": "알탕",
+       "general": true,
+       "credit": "압박의 달인 (CC BY 2.0) · www.flickr.com/photos/103629201@N02/40719375020",
+       "rights": "오픈버스 플리커 CC BY 2.0",
+       "terms": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "checked": "2026-12-11",
+        "scope": "CC BY 2.0, 상업적 이용·수정 가능 (openverse 도구가 원본 페이지에서 라이선스 재확인)",
+        "ok": true
+       },
+       "page": "https://www.flickr.com/photos/103629201@N02/40719375020"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beef%20curry%20rice%20003.jpg?width=1600",
+       "shows": "흰밥 옆에 소고기·감자·당근이 든 일본식 카레를 얹은 카레라이스 한 접시",
+       "match": "같은 종류",
+       "about": "일본식카레",
+       "general": true,
+       "rights": "위키미디어 공용 CC0"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/29/2824629.jpg",
+       "shows": "붉은 대게찜 한 마리와 반찬이 놓인 대게찜 한 상",
+       "match": "같은 종류",
+       "about": "대게찜",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-스튜디오 4cats",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     }
+    ],
+    "fade": 0.45
+   }
+  },
+  {
+   "say": "지글지글 막창 한 판, 금요일 저녁에 딱이죠!",
+   "subs": [
+    "지글지글 막창 한 판,",
+    "금요일 저녁에 딱이죠!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17868397048133856.jpg",
+       "shows": "석쇠 위에 올린 양념 막창 한 판과 소스 종지들",
+       "match": "정확",
+       "about": "막창",
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://live.staticflickr.com/1754/40719375020_5bc60d4dd3_b.jpg",
+       "shows": "냄비에 끓는 알탕: 하얀 곤이(알)와 무, 대파, 고춧가루 국물",
+       "match": "같은 종류",
+       "about": "알탕",
+       "general": true,
+       "credit": "압박의 달인 (CC BY 2.0) · www.flickr.com/photos/103629201@N02/40719375020",
+       "rights": "오픈버스 플리커 CC BY 2.0",
+       "terms": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "checked": "2026-12-11",
+        "scope": "CC BY 2.0, 상업적 이용·수정 가능 (openverse 도구가 원본 페이지에서 라이선스 재확인)",
+        "ok": true
+       },
+       "page": "https://www.flickr.com/photos/103629201@N02/40719375020"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beef%20curry%20rice%20003.jpg?width=1600",
+       "shows": "흰밥 옆에 소고기·감자·당근이 든 일본식 카레를 얹은 카레라이스 한 접시",
+       "match": "같은 종류",
+       "about": "일본식카레",
+       "general": true,
+       "rights": "위키미디어 공용 CC0"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/29/2824629.jpg",
+       "shows": "붉은 대게찜 한 마리와 반찬이 놓인 대게찜 한 상",
+       "match": "같은 종류",
+       "about": "대게찜",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-스튜디오 4cats",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     }
+    ],
+    "hl": 0
+   }
+  },
+  {
+   "say": "얼큰한 국물에 알이 가득, 알탕은 어때요?",
+   "subs": [
+    "얼큰한 국물에 알이 가득,",
+    "알탕은 어때요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17868397048133856.jpg",
+       "shows": "석쇠 위에 올린 양념 막창 한 판과 소스 종지들",
+       "match": "정확",
+       "about": "막창",
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://live.staticflickr.com/1754/40719375020_5bc60d4dd3_b.jpg",
+       "shows": "냄비에 끓는 알탕: 하얀 곤이(알)와 무, 대파, 고춧가루 국물",
+       "match": "같은 종류",
+       "about": "알탕",
+       "general": true,
+       "credit": "압박의 달인 (CC BY 2.0) · www.flickr.com/photos/103629201@N02/40719375020",
+       "rights": "오픈버스 플리커 CC BY 2.0",
+       "terms": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "checked": "2026-12-11",
+        "scope": "CC BY 2.0, 상업적 이용·수정 가능 (openverse 도구가 원본 페이지에서 라이선스 재확인)",
+        "ok": true
+       },
+       "page": "https://www.flickr.com/photos/103629201@N02/40719375020"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beef%20curry%20rice%20003.jpg?width=1600",
+       "shows": "흰밥 옆에 소고기·감자·당근이 든 일본식 카레를 얹은 카레라이스 한 접시",
+       "match": "같은 종류",
+       "about": "일본식카레",
+       "general": true,
+       "rights": "위키미디어 공용 CC0"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/29/2824629.jpg",
+       "shows": "붉은 대게찜 한 마리와 반찬이 놓인 대게찜 한 상",
+       "match": "같은 종류",
+       "about": "대게찜",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-스튜디오 4cats",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     }
+    ],
+    "hl": 1
+   }
+  },
+  {
+   "say": "걸쭉한 일본식 카레, 밥 한 그릇이면 든든해요.",
+   "subs": [
+    "걸쭉한 일본식 카레,",
+    "밥 한 그릇이면 든든해요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17868397048133856.jpg",
+       "shows": "석쇠 위에 올린 양념 막창 한 판과 소스 종지들",
+       "match": "정확",
+       "about": "막창",
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://live.staticflickr.com/1754/40719375020_5bc60d4dd3_b.jpg",
+       "shows": "냄비에 끓는 알탕: 하얀 곤이(알)와 무, 대파, 고춧가루 국물",
+       "match": "같은 종류",
+       "about": "알탕",
+       "general": true,
+       "credit": "압박의 달인 (CC BY 2.0) · www.flickr.com/photos/103629201@N02/40719375020",
+       "rights": "오픈버스 플리커 CC BY 2.0",
+       "terms": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "checked": "2026-12-11",
+        "scope": "CC BY 2.0, 상업적 이용·수정 가능 (openverse 도구가 원본 페이지에서 라이선스 재확인)",
+        "ok": true
+       },
+       "page": "https://www.flickr.com/photos/103629201@N02/40719375020"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beef%20curry%20rice%20003.jpg?width=1600",
+       "shows": "흰밥 옆에 소고기·감자·당근이 든 일본식 카레를 얹은 카레라이스 한 접시",
+       "match": "같은 종류",
+       "about": "일본식카레",
+       "general": true,
+       "rights": "위키미디어 공용 CC0"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/29/2824629.jpg",
+       "shows": "붉은 대게찜 한 마리와 반찬이 놓인 대게찜 한 상",
+       "match": "같은 종류",
+       "about": "대게찜",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-스튜디오 4cats",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     }
+    ],
+    "hl": 2
+   }
+  },
+  {
+   "say": "김 폴폴 나는 대게찜, 한 상 푸짐하게 차려 볼까요?",
+   "subs": [
+    "김 폴폴 나는 대게찜,",
+    "한 상 푸짐하게 차려 볼까요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17868397048133856.jpg",
+       "shows": "석쇠 위에 올린 양념 막창 한 판과 소스 종지들",
+       "match": "정확",
+       "about": "막창",
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://live.staticflickr.com/1754/40719375020_5bc60d4dd3_b.jpg",
+       "shows": "냄비에 끓는 알탕: 하얀 곤이(알)와 무, 대파, 고춧가루 국물",
+       "match": "같은 종류",
+       "about": "알탕",
+       "general": true,
+       "credit": "압박의 달인 (CC BY 2.0) · www.flickr.com/photos/103629201@N02/40719375020",
+       "rights": "오픈버스 플리커 CC BY 2.0",
+       "terms": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "checked": "2026-12-11",
+        "scope": "CC BY 2.0, 상업적 이용·수정 가능 (openverse 도구가 원본 페이지에서 라이선스 재확인)",
+        "ok": true
+       },
+       "page": "https://www.flickr.com/photos/103629201@N02/40719375020"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beef%20curry%20rice%20003.jpg?width=1600",
+       "shows": "흰밥 옆에 소고기·감자·당근이 든 일본식 카레를 얹은 카레라이스 한 접시",
+       "match": "같은 종류",
+       "about": "일본식카레",
+       "general": true,
+       "rights": "위키미디어 공용 CC0"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/29/2824629.jpg",
+       "shows": "붉은 대게찜 한 마리와 반찬이 놓인 대게찜 한 상",
+       "match": "같은 종류",
+       "about": "대게찜",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-스튜디오 4cats",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     }
+    ],
+    "hl": 3
+   }
+  },
+  {
+   "say": "넷 중에 오늘 뭐 먹을래요? 댓글로 알려 주세요.",
+   "subs": [
+    "넷 중에 오늘 뭐 먹을래요?",
+    "댓글로 알려 주세요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17868397048133856.jpg",
+       "shows": "석쇠 위에 올린 양념 막창 한 판과 소스 종지들",
+       "match": "정확",
+       "about": "막창",
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://live.staticflickr.com/1754/40719375020_5bc60d4dd3_b.jpg",
+       "shows": "냄비에 끓는 알탕: 하얀 곤이(알)와 무, 대파, 고춧가루 국물",
+       "match": "같은 종류",
+       "about": "알탕",
+       "general": true,
+       "credit": "압박의 달인 (CC BY 2.0) · www.flickr.com/photos/103629201@N02/40719375020",
+       "rights": "오픈버스 플리커 CC BY 2.0",
+       "terms": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "checked": "2026-12-11",
+        "scope": "CC BY 2.0, 상업적 이용·수정 가능 (openverse 도구가 원본 페이지에서 라이선스 재확인)",
+        "ok": true
+       },
+       "page": "https://www.flickr.com/photos/103629201@N02/40719375020"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beef%20curry%20rice%20003.jpg?width=1600",
+       "shows": "흰밥 옆에 소고기·감자·당근이 든 일본식 카레를 얹은 카레라이스 한 접시",
+       "match": "같은 종류",
+       "about": "일본식카레",
+       "general": true,
+       "rights": "위키미디어 공용 CC0"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/29/2824629.jpg",
+       "shows": "붉은 대게찜 한 마리와 반찬이 놓인 대게찜 한 상",
+       "match": "같은 종류",
+       "about": "대게찜",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-스튜디오 4cats",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "review": {
+  "photo_sheet": "c95146b2c22b"
+ }
+}

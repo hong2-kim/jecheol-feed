@@ -1,0 +1,239 @@
+{
+ "plan_hook": {
+  "pick": "가격",
+  "why": "일본 1.6배 vs 한국 절반이라는 대비가 첫 물음이 됨",
+  "others": [
+   "호기심",
+   "유머"
+  ]
+ },
+ "title_pick": {
+  "candidates": [
+   "일본 배추값 평년의 1.6배, 한국 배추는 작년의 절반 수준이래요",
+   "일본은 배추 1.6배 뛰었는데 한국은 왜 싸졌을까?",
+   "겨울 전골 물가, 일본은 비명 한국은 반값?"
+  ],
+  "pick": "일본 배추값 평년의 1.6배, 한국 배추는 작년의 절반 수준이래요",
+  "like": "한국 김 가장 많이 사 가는 나라, 일본일까? (1,095회)·일본 도시락 625만 개 (국내외 비교 꼴)",
+  "sure": "낮음"
+ },
+ "script_check": {
+  "score": 8,
+  "fix": "숫자 전부 기사 3곳 확인, 일본 소매가와 한국 도매가가 다른 기준임을 caption 에 밝힘, 2번 예고를 10번 대안으로 이어 줌"
+ },
+ "inspired": {
+  "from": "2026-12-10",
+  "id": "",
+  "food": "배추·양배추 값(터진 쇼츠 후보 '양배추 있으면 이렇게' 에서 음식만, 우리 각도는 한일 겨울 채소값 비교)"
+ },
+ "format": "voice",
+ "kind": "해설",
+ "subject": "한일 배추값 비교 · 창코나베",
+ "title": "일본은 배추값 평년의 1.6배인데, 한국 배추는 왜 작년의 절반일까?",
+ "yt_title": "일본 배추값 평년의 1.6배, 한국 배추는 작년의 절반 수준이래요",
+ "headline": "일본 배추값\n[[1.6배↑ 한국?]]",
+ "thumb": {
+  "sub": "한국은 작년의 [[절반]]"
+ },
+ "narrator": "charon",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "charon"
+  ],
+  "why": "한일 채소값을 숫자로 견주는 가격·통계 이야기라 차분하고 정확한 Charon 솔로"
+ },
+ "lines": [
+  {
+   "say": "일본은 배추값이 평년의 [[1.6배]]인데, 한국은 작년의 절반 수준이래요.",
+   "read": "일본은 배추값이 평년의 일 점 육 배인데, 한국은 작년의 절반 수준이래요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1779738192854-92a3daec9b45?w=1600&q=85&fm=jpg",
+    "shows": "나란히 놓인 배추 여러 포기(배추 일반 사진)",
+    "match": "같은 종류",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "배추 일반",
+    "general": true,
+    "page": "https://unsplash.com/photos/BCXgdJJ5nPY",
+    "credit": "사진: Jason Leung / Unsplash"
+   }
+  },
+  {
+   "say": "끝까지 보면, 일본 소비자들이 고른 대안까지 알려 드려요.",
+   "chip": "끝까지 보면 일본의 대안",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1793164449853-c011a75d3641?w=1600&q=85&fm=jpg",
+    "shows": "화로 위에서 끓는 채소·고기 나베 냄비(일본식 나베 일반 사진)",
+    "match": "같은 종류",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "일본식 나베 일반",
+    "general": true,
+    "page": "https://unsplash.com/photos/C48qf_0wHK0",
+    "credit": "사진: Tadahiro Higuchi / Unsplash"
+   }
+  },
+  {
+   "say": "일본 겨울 전골 창코나베 가게들이, 채소값 때문에 부담이 크대요.",
+   "video": {
+    "url": "https://www.pexels.com/download/video/3581864/",
+    "from": 0,
+    "shows": "냄비에서 보글보글 끓는 전골(전골 일반 장면, 창코나베 아님)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "전골 일반",
+    "rights": "Pexels 무료 라이선스"
+   }
+  },
+  {
+   "say": "일본 배추 소매가는 평년의 [[1.6배]], 양배추는 약 [[2배]]예요.",
+   "read": "일본 배추 소매가는 평년의 일 점 육 배, 양배추는 약 두 배예요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1792939423835-b5426cd4fb2a?w=1600&q=85&fm=jpg",
+    "shows": "밭에서 자라는 짙은 초록 배추 한 포기(배추 일반 사진)",
+    "match": "같은 종류",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "배추 일반",
+    "general": true,
+    "page": "https://unsplash.com/photos/nCAsAt_rdvE",
+    "credit": "사진: Jimmy Liu / Unsplash"
+   },
+   "chip": "배추 1.6배·양배추 2배"
+  },
+  {
+   "say": "그럼 한국은요? 11월 상순 배추 한 포기 도매가가, [[1,900원]]이에요. 지난해보다 [[42%]] 낮아요.",
+   "read": "그럼 한국은요? 11월 상순 배추 한 포기 도매가가, 천구백 원이에요. 지난해보다 사십이 퍼센트 낮아요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1784648340910-044f2312e030?w=1600&q=85&fm=jpg",
+    "shows": "햇볕 아래 밭에 가득 자란 배추(배추 일반 사진)",
+    "match": "같은 종류",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "배추밭 일반",
+    "general": true,
+    "page": "https://unsplash.com/photos/nbV7Nj4xI3A",
+    "credit": "사진: Jina Oh / Unsplash"
+   },
+   "chip": "도매 1,900원 · 지난해보다 42%↓"
+  },
+  {
+   "say": "12월 첫 주 가락시장도, 배추 10킬로 한 망이, 평균 [[5,665원]]이에요.",
+   "read": "12월 첫 주 가락시장도, 배추 10킬로 한 망이, 평균 오천육백육십오 원이에요.",
+   "card": {
+    "type": "bars",
+    "title": "배추 [[10kg 한 망]] 경락가",
+    "sub": "서울 가락시장 평균 · 단위: 원",
+    "rows": [
+     {
+      "name": "지난해",
+      "value": 11494,
+      "label": "11,494"
+     },
+     {
+      "name": "올해",
+      "value": 5665,
+      "label": "5,665 · [[절반]]",
+      "hl": true
+     }
+    ],
+    "scale": 0.55,
+    "src": "농수축산신문 · 11월 30일~12월 7일 기준"
+   }
+  },
+  {
+   "say": "가을배추 생산량이, 지난해보다 [[20%]]쯤 늘었기 때문이래요."
+  },
+  {
+   "say": "한 일본 가게 말로는 닭고기도 20%쯤 올라, 소비자들이 돼지고기를 찾는대요.",
+   "video": {
+    "url": "https://www.pexels.com/download/video/36475627/",
+    "from": 0,
+    "shows": "끓고 있는 한국식 전골냄비(고기·버섯·호박, 전골 일반 장면)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "전골 일반",
+    "rights": "Pexels 무료 라이선스"
+   },
+   "chip": "닭고기 약 20%↑"
+  },
+  {
+   "say": "여러분은 겨울 전골, 어느 쪽이세요? 채소파요, 고기파요?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1793164449795-61c33d359d87?w=1600&q=85&fm=jpg",
+    "shows": "두부·돼지고기·버섯·채소를 넣은 일본식 나베 전골(창코나베 아님, 일반 사진)",
+    "match": "같은 종류",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "일본식 나베 일반",
+    "general": true,
+    "page": "https://unsplash.com/photos/ra0WmT5QlKQ",
+    "credit": "사진: Tadahiro Higuchi / Unsplash"
+   }
+  }
+ ],
+ "caption": "일본은 배추값이 평년의 1.6배인데, 한국은 작년의 절반 수준이래요.\n\n일본 언론(FNN프라임온라인)에 따르면 일본의 배추 소매가는 평년의 1.6배, 양배추는 약 2배 수준이에요. 겨울 전골 창코나베 가게들은 채소값에 닭고기값 부담까지 겹쳤고, 한 가게는 닭고기가 전년보다 약 20% 올랐다고 했어요. 상대적으로 싼 돼지고기를 고르는 소비자도 늘고 있대요.\n\n한국은 반대예요. KBS 보도로 11월 상순 배추 도매가는 한 포기 1,900원으로 지난해보다 42%, 평년보다 32% 낮았고, 가을배추 생산량이 지난해보다 20%가량 늘었어요. 서울 가락시장 배추 10kg 한 망의 11월 30일~12월 7일 평균 경락가는 5,665원으로 지난해 같은 기간 11,494원의 절반 수준이었어요.\n\n일본 값은 소매가, 한국 값은 도매 경락가라 기준이 달라요. 마트 판매가와는 다를 수 있어요.\n\n사진은 일반 사진이에요(창코나베·해당 시장 사진 아님).\n\n여러분은 겨울 전골에 배추 듬뿍? 고기 듬뿍? 댓글로 알려 주세요.\n\n출처: 재팬코리아데일리(11월 3일), KBS 뉴스(11월 21일), 농수축산신문(12월 7일)",
+ "tags": [
+  "배추값",
+  "일본물가",
+  "겨울전골",
+  "창코나베"
+ ],
+ "yt_keyword": "배추값",
+ "yt_related": [
+  "일본 배추값",
+  "창코나베",
+  "양배추 가격",
+  "겨울 전골",
+  "가락시장 배추"
+ ],
+ "yt_tags": [
+  "배추값",
+  "일본 배추값",
+  "창코나베",
+  "양배추 가격",
+  "겨울 전골",
+  "가락시장 배추",
+  "일본 물가",
+  "배추 시세"
+ ],
+ "yt_hashtags": [
+  "배추값",
+  "일본물가",
+  "겨울전골"
+ ],
+ "yt_lead": "일본은 배추값이 평년의 1.6배인데 한국 배추값은 작년의 절반 수준인 까닭을 짚어요.",
+ "sources": [
+  "https://www.jk-daily.co.kr/news/articleView.html?idxno=42021",
+  "https://news.kbs.co.kr/news/view.do?ncd=8718768",
+  "https://www.aflnews.co.kr/news/articleView.html?idxno=333289"
+ ],
+ "credits": [
+  "사진: Jason Leung / Unsplash",
+  "사진: Jimmy Liu / Unsplash",
+  "사진: Jina Oh / Unsplash",
+  "사진: Tadahiro Higuchi / Unsplash",
+  "영상: Pexels (pexels.com/video/3581864, pexels.com/video/36475627)"
+ ],
+ "dates": {
+  "checked": "2026-12-11",
+  "sources": [
+   {
+    "url": "https://www.jk-daily.co.kr/news/articleView.html?idxno=42021",
+    "published": "2026-11-03"
+   },
+   {
+    "url": "https://news.kbs.co.kr/news/view.do?ncd=8718768",
+    "published": "2026-11-21"
+   },
+   {
+    "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=333289",
+    "published": "2026-12-07"
+   }
+  ],
+  "stat_period": "일본 2026년 10월 기준, 한국 11월 상순·11월 30일~12월 7일"
+ },
+ "followup": {
+  "of": "2026-11-19/10-voice",
+  "new": "일본 배추 소매가 평년의 1.6배·양배추 약 2배, 한국 12월 첫 주 가락시장 10kg 경락가 5,665원(지난해 11,494원)"
+ },
+ "review": {
+  "photo_sheet": "e9f4581911fc"
+ }
+}

@@ -1,0 +1,225 @@
+{
+ "kind": "소식",
+ "format": "cards",
+ "mode": "story",
+ "pill": "이슈",
+ "subject": "2026-12-11 이슈 · 기상이변 밥상물가(시금치·양파·대파·오징어)",
+ "title": "시금치값 한 달 새 29.4% 올랐어요, 비와 고수온이 밥상을 흔들어요",
+ "summary": "12월 9일 aT 농산물유통정보 기준 시금치 100g 소매가는 1,104원으로 한 달 새 29.4% 올랐고, 신선 오징어(대)는 8,320원으로 1년 전보다 18.9% 올랐어요. 남부 호우와 연근해 수온 상승이 까닭으로 꼽혀요.",
+ "kicker": "12월 11일 금요일",
+ "meta": {
+  "angle": "시차·왜",
+  "fallback": "",
+  "click": "시장 볼 때마다 시금치·오징어값이 눈에 띄던 20~30대가 왜 올랐는지 궁금해서 누르고 같이 장 보는 사람에게 보냄",
+  "exclude": "값 소식이라 조회가 낮았던 갈래이고 기상이변 기사 한 곳(이투데이)이 깊게 다룬 이야기라 근거가 약함",
+  "others": [
+   {
+    "name": "GS25 셰프 협업 2000만 개와 세븐일레븐 성시경 라면 2탄",
+    "click": "편의점 신상에 관심 있는 사람이 판매 숫자가 궁금해서 누름",
+    "exclude": "회사 제품 사진 이용 권한 미확인, 12-10 카드가 같은 사유로 뺌"
+   },
+   {
+    "name": "괴산빨간맛페스티벌 2027",
+    "click": "매운 음식 좋아하는 사람이 내년 일정을 저장",
+    "exclude": "5개월 뒤 행사라 지금 쓸모가 적음(소식 글로 보냄)"
+   }
+  ]
+ },
+ "thumb": {
+  "head": "시금치 한 달\n[[29.4% ↑]]",
+  "sub": "오징어도 [[18.9%]] 올랐어요",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1574316071802-0d684efa7bf5?w=2000&q=85&fm=jpg",
+   "shows": "초록 시금치 잎 더미 (시금치 일반 사진)",
+   "match": "같은 종류",
+   "general": true,
+   "about": "시금치 일반",
+   "rights": "Unsplash 무료 라이선스",
+   "credit": "사진: Shutter Sphere Collective / Unsplash",
+   "page": "https://unsplash.com/photos/fresh-green-spinach-leaves-6AAptb2kBak",
+   "pos": "50% 50%",
+   "fit": "cover"
+  }
+ },
+ "cover": {
+  "label": "오늘의 먹거리 이슈",
+  "title": "시금치 한 달 새\n[[29.4% 올랐다고?]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1574316071802-0d684efa7bf5?w=2000&q=85&fm=jpg",
+   "shows": "초록 시금치 잎 더미 (시금치 일반 사진)",
+   "match": "같은 종류",
+   "general": true,
+   "about": "시금치 일반",
+   "rights": "Unsplash 무료 라이선스",
+   "credit": "사진: Shutter Sphere Collective / Unsplash",
+   "page": "https://unsplash.com/photos/fresh-green-spinach-leaves-6AAptb2kBak",
+   "pos": "50% 50%"
+  }
+ },
+ "cards": [
+  {
+   "tag": "가격",
+   "headline": "시금치 100g\n[[1,104원]]",
+   "big": "29.4% ↑",
+   "basis": "한 달 전 대비 · 소매가(100g)",
+   "why": [
+    "평년보다는 40.6% 높은 값이에요"
+   ],
+   "src": "aT 농산물유통정보 · 12월 9일",
+   "q": "시금치는 얼마나 올랐어?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1574316071802-0d684efa7bf5?w=2000&q=85&fm=jpg",
+    "shows": "초록 시금치 잎 더미 (시금치 일반 사진)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "시금치 일반",
+    "rights": "Unsplash 무료 라이선스",
+    "credit": "사진: Shutter Sphere Collective / Unsplash",
+    "page": "https://unsplash.com/photos/fresh-green-spinach-leaves-6AAptb2kBak",
+    "pos": "50% 30%"
+   }
+  },
+  {
+   "tag": "까닭",
+   "headline": "남부 산지에\n[[폭우가 이어졌어요]]",
+   "big": "10~11월 폭우",
+   "why": [
+    "경남 남해·고성, 전남 신안·여수에",
+    "침수와 일조량 부족, 수확 지연이 겹쳤어요"
+   ],
+   "src": "이투데이 · 12월 11일",
+   "q": "왜 올랐어?"
+  },
+  {
+   "type": "chart",
+   "tag": "가격",
+   "headline": "한 달 새\n[[얼마나 올랐을까?]]",
+   "chart": {
+    "unit": "%",
+    "note": "한 달 전 대비 소매가 상승률",
+    "bars": [
+     {
+      "label": "시금치",
+      "value": 29.4
+     },
+     {
+      "label": "양파",
+      "value": 22.1
+     },
+     {
+      "label": "대파",
+      "value": 13.5
+     },
+     {
+      "label": "참조기",
+      "value": 13.3
+     }
+    ],
+    "hi": 0
+   },
+   "why": [
+    "양파 1kg 2,469원, 대파 1kg 2,858원이에요"
+   ],
+   "src": "aT 농산물유통정보 · 12월 9일",
+   "q": "다른 것도 올랐어?"
+  },
+  {
+   "tag": "가격",
+   "headline": "신선 오징어 1마리\n[[8,320원]]",
+   "big": "18.9% ↑",
+   "basis": "1년 전 대비 · 소매가(대)",
+   "why": [
+    "연근해 수온이 올라 어획량이 줄고 있어요"
+   ],
+   "src": "aT 농산물유통정보 · 12월 9일",
+   "q": "바다는 괜찮아?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1762508338570-bfbbac03bec4?w=2000&q=85&fm=jpg",
+    "shows": "얼음 위에 쌓인 신선한 오징어 여러 마리 (오징어 일반 사진)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "오징어 일반",
+    "rights": "Unsplash 무료 라이선스",
+    "credit": "사진: hlgiovanni / Unsplash",
+    "page": "https://unsplash.com/photos/a-close-up-view-of-many-fresh-squid-piled-together-55Q0EOXTl4Q",
+    "pos": "50% 50%"
+   }
+  },
+  {
+   "type": "summary",
+   "tag": "정리",
+   "headline": "비와 고수온이\n[[밥상값을 밀어 올려요]]",
+   "points": [
+    "시금치 29.4%·양파 22.1% 한 달 새 올랐어요",
+    "오징어(대)는 1년 전보다 18.9% 올랐어요",
+    "대형마트는 대체 산지를 찾는 중이에요"
+   ],
+   "ask": "요즘 시금치 얼마에 사세요?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1757813027601-49030d3162ae?w=2000&q=85&fm=jpg",
+    "shows": "노랗고 하얀 양파 더미 (양파 일반 사진)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "양파 일반",
+    "rights": "Unsplash 무료 라이선스",
+    "credit": "사진: Jim Petkiewicz / Unsplash",
+    "page": "https://unsplash.com/photos/a-pile-of-fresh-yellow-and-white-onions-r1ju831CZ8M",
+    "pos": "50% 50%"
+   }
+  }
+ ],
+ "caption": "시금치값 한 달 새 29.4% 올랐다는데, 이유가 뭐야?\n시금치값 · 오징어값 · 장바구니물가, 12월 11일 먹거리 이슈\n\n12월 9일 aT 농산물유통정보 기준 시금치 100g 소매가는 1,104원으로 한 달 새 29.4% 올랐고, 평년보다는 40.6% 높아요. 양파 1kg은 2,469원으로 22.1%, 대파 1kg은 2,858원으로 13.5% 올랐어요(대파는 1년 전보다는 14.2% 낮아요).\n\n이투데이는 경남·전남 남부 산지에 10~11월 폭우가 이어져 침수와 수확 지연이 생겼다고 전했어요. 바다도 비슷해서, 연근해 수온이 오르며 신선 오징어(대) 한 마리가 8,320원으로 1년 전보다 18.9% 올랐어요. 이마트는 충남 부여·전남 진도·완도에서 엽채류를 추가 확보하고 있대요.\n\n값은 조사한 날 기준이라 지금과 다를 수 있어요. 사진은 일반 식재료 사진이에요.\n\n요즘 시금치 얼마에 사세요? 댓글로 알려 주세요.\n\n출처: aT 농산물유통정보(12월 9일), 이투데이(12월 11일)",
+ "tags": [
+  "시금치값",
+  "오징어값",
+  "장바구니물가",
+  "오늘의뉴스"
+ ],
+ "sources": [
+  "https://www.etoday.co.kr/news/view/2659395"
+ ],
+ "credits": [
+  "사진: Shutter Sphere Collective / Unsplash",
+  "사진: hlgiovanni / Unsplash",
+  "사진: Jim Petkiewicz / Unsplash"
+ ],
+ "yt_title": "시금치 가격 한 달 새 29.4% 올랐어요, 오징어값도 18.9% 올랐대요",
+ "yt_keyword": "시금치 가격",
+ "yt_related": [
+  "시금치값",
+  "양파 가격",
+  "오징어 가격",
+  "장바구니 물가"
+ ],
+ "yt_tags": [
+  "시금치 가격",
+  "시금치값",
+  "오징어 가격",
+  "양파 가격",
+  "장바구니 물가",
+  "먹거리 이슈"
+ ],
+ "yt_hashtags": [
+  "시금치값",
+  "오징어값",
+  "장바구니물가"
+ ],
+ "yt_lead": "12월 9일 기준 시금치 소매가는 한 달 새 29.4%, 신선 오징어는 1년 전보다 18.9% 올랐어요.",
+ "dates": {
+  "checked": "2026-12-11",
+  "sources": [
+   {
+    "url": "https://www.etoday.co.kr/news/view/2659395",
+    "published": "2026-12-11"
+   }
+  ],
+  "stat_period": "2026년 12월 9일 소매가 기준"
+ },
+ "followup": {
+  "of": "2026-11-30/2-news",
+  "new": "12월 9일 aT 기준 시금치 29.4%·양파 22.1%·대파 13.5%·오징어 18.9% 등 새 값과 남부 호우·고수온 까닭이 나왔어요"
+ },
+ "review": {
+  "photo_sheet": "849298cf148b"
+ }
+}

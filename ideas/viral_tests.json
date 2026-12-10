@@ -69,7 +69,20 @@
    "pick": {
     "id": "0Zj8xjhkawE",
     "topic": "쌀 씻기: 농촌진흥청 '씻기 3번'과 미국 강화미 '씻지 마세요'",
-    "file": "videos/2026-11-29/20-viral.json"
+    "file": "videos/2026-11-29/20-viral.json",
+    "result": {
+     "video": "_z3CGgUrCZU",
+     "title": "쌀 씻는 법, 맑아질 때까지 씻으면 손해? 미국은 씻지 말래요",
+     "views": 210,
+     "likes": 1,
+     "comments": 0,
+     "d1": 201,
+     "x1": 0.68,
+     "d3": 206,
+     "x3": 0.64,
+     "d7": 209,
+     "x7": 0.59
+    }
    },
    "learned": "무료 영상 사이트(Pexels·Pixabay)에 '쌀 씻는 장면' 영상은 없음 → 씻는 장면은 위키미디어 CC0 사진(Rice wash (Philippines) 01~06), 붓기·밥 푸기는 Pexels 영상으로 나눔. Pexels 파일 주소 pexels.com/download/video/번호/ 는 이 컴퓨터에서 바로 받아짐"
   },
@@ -431,6 +444,72 @@
     }
    ],
    "skip": "60점 넘는 후보 없음(후보 5개 모두 확인, 분석 자료도 부족)"
+  },
+  "2026-12-11": {
+   "from": "2026-12-10",
+   "looked": [
+    {
+     "id": "4UF3zA5p9zA",
+     "title": "귤친자 일본인의 귤 먹는 꿀팁",
+     "score": {
+      "auto": 36.8,
+      "mass": 16,
+      "curious": 8,
+      "fit": 6,
+      "total": 67
+     },
+     "why": "꿀팁 영상이고 귤은 12-10 카드에서 다룸, look 도 yt-dlp 모듈 없어 장면·받아쓰기를 못 얻음"
+    },
+    {
+     "id": "CPs0NehbeNU",
+     "title": "대파 무조건 이렇게 보관하세요",
+     "score": {
+      "auto": 33.7,
+      "mass": 10,
+      "curious": 6,
+      "fit": 4,
+      "total": 54
+     },
+     "why": "살림 보관 꿀팁이고 분석 자료 부족, 60점 미만"
+    },
+    {
+     "id": "WkQLpBXGkCA",
+     "title": "아웃백 먹방 VIP 손님",
+     "score": {
+      "auto": 25.2,
+      "mass": 4,
+      "curious": 6,
+      "fit": 0,
+      "total": 35
+     },
+     "why": "아기 먹방이라 가져오지 않는 것"
+    },
+    {
+     "id": "zQrujsAhx64",
+     "title": "메가커피 어묵탕",
+     "score": {
+      "auto": 19.0,
+      "mass": 10,
+      "curious": 8,
+      "fit": 10,
+      "total": 47
+     },
+     "why": "60점 미만, 분석 자료 부족"
+    },
+    {
+     "id": "IwGjBuitJWg",
+     "title": "양배추 이렇게 드셔보세요",
+     "score": {
+      "auto": 11.5,
+      "mass": 6,
+      "curious": 4,
+      "fit": 4,
+      "total": 26
+     },
+     "why": "레시피형, 60점 미만"
+    }
+   ],
+   "skip": "분석 자료 부족(장면 묶음·받아쓰기 없음, look 도 yt-dlp 모듈이 없어 실패) — 60점 넘는 귤 후보도 12-10 카드와 겹쳐 쉼"
   }
  }
 }
