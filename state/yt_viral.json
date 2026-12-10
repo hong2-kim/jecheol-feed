@@ -2625,6 +2625,97 @@
         "channels": 120,
         "thin": 3
       }
+    },
+    "2026-12-10": {
+      "picks": [
+        {
+          "id": "CPs0NehbeNU",
+          "title": "대파 무조건 이렇게 보관하세요※요리꿀팁/건강정보/음식/집...",
+          "channel": "건강과 삶",
+          "subs": 40500,
+          "views": 38288,
+          "median": 2051,
+          "n": 19,
+          "multiple": 18.7,
+          "hours": 30,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/CPs0NehbeNU"
+        },
+        {
+          "id": "4UF3zA5p9zA",
+          "title": "귤친자 일본인의 귤 먹는 꿀팁",
+          "channel": "별별숏",
+          "subs": 19800,
+          "views": 557724,
+          "median": 30437,
+          "n": 44,
+          "multiple": 18.3,
+          "hours": 50,
+          "formulas": [
+            "방법·꿀팁",
+            "해외·여행"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/4UF3zA5p9zA"
+        },
+        {
+          "id": "zQrujsAhx64",
+          "title": "요즘 유행하는 메가커피 어묵탕 🍢 진짜 맛있을까?!",
+          "channel": "최토끼ttokkii",
+          "subs": 137000,
+          "views": 29216,
+          "median": 6358,
+          "n": 48,
+          "multiple": 4.6,
+          "hours": 51,
+          "formulas": [
+            "물음"
+          ],
+          "query": "요즘 유행 음식",
+          "url": "https://youtube.com/shorts/zQrujsAhx64"
+        },
+        {
+          "id": "WkQLpBXGkCA",
+          "title": "아웃백 먹방 VIP 손님",
+          "channel": "마음등불",
+          "subs": 7000,
+          "views": 77358,
+          "median": 20503,
+          "n": 44,
+          "multiple": 3.8,
+          "hours": 9,
+          "formulas": [],
+          "query": "먹방 쇼츠",
+          "url": "https://youtube.com/shorts/WkQLpBXGkCA"
+        }
+      ],
+      "leaders": [
+        {
+          "id": "IwGjBuitJWg",
+          "title": "양배추 있으면 이렇게 드셔보세요",
+          "channel": "찬밥",
+          "subs": 33400,
+          "views": 15059,
+          "median": 9147,
+          "n": 49,
+          "multiple": 1.6,
+          "hours": 26,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/IwGjBuitJWg"
+        }
+      ],
+      "stats": {
+        "searched": 215,
+        "shorts": 197,
+        "channels": 120,
+        "thin": 3
+      }
     }
   }
 }
