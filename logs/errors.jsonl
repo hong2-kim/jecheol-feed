@@ -46,3 +46,4 @@
 {"time": "2026-12-09T13:34:49+09:00", "where": "fetch:caa-jp", "message": "not well-formed (invalid token): line 28, column 47"}
 {"time": "2026-12-10T17:44:19+09:00", "where": "fetch:caa-jp", "message": "not well-formed (invalid token): line 91, column 47"}
 {"time": "2026-12-10T17:44:46+09:00", "where": "fetch:news:디저트 유행 오픈런", "message": "HTTP Error 429: Too Many Requests"}
+{"time": "2026-12-11T18:59:43+09:00", "where": "fetch:caa-jp", "message": "not well-formed (invalid token): line 118, column 47"}
