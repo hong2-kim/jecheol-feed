@@ -1,0 +1,288 @@
+{
+ "plan_hook": {
+  "pick": "가격",
+  "why": "2년 전 한 통 9천 원이라는 기억을 물음으로 걸고 지금 값과 올겨울 산지 전망으로 답함",
+  "others": [
+   "호기심",
+   "제철"
+  ]
+ },
+ "title_pick": {
+  "candidates": [
+   "양배추 한 통 9천 원 하던 2년 전, 지금은 얼마일까?",
+   "양배추 가격 3,697원, 올겨울 제주산은 줄어든대요",
+   "양배추 이 가격, 지금 사 둬도 될까?"
+  ],
+  "pick": "양배추 가격 3,697원, 2년 전 일부 시장 9천 원이었대요",
+  "like": "군고구마 vs 찐고구마 (1,136회)·한일 배추값 비교 (물음+숫자 꼴)",
+  "sure": "낮음"
+ },
+ "script_check": {
+  "score": 8,
+  "fix": "2번 예고를 9번 마지막 출하 전망으로 이어 줌, 소매가 기준(aT·KAMIS)이 다름을 caption 에 밝힘, 전망·효능 장담은 뺌"
+ },
+ "inspired": {
+  "from": "2026-12-11",
+  "id": "glh0KT3y0bs",
+  "food": "양배추(터진 쇼츠 '양배추 이비율 모르면 손해입니다'에서 음식만, 우리 각도는 가격 기억과 올겨울 제주 출하 전망)"
+ },
+ "format": "voice",
+ "kind": "해설",
+ "subject": "양배추 · 9천 원 기억과 올겨울 출하",
+ "title": "양배추 한 통 9천 원 하던 2년 전, 지금은 얼마일까?",
+ "yt_title": "양배추 가격 3,697원, 2년 전 일부 시장 9천 원이었대요",
+ "headline": "9천 원 하던\n[[양배추 지금?]]",
+ "thumb": {
+  "sub": "올겨울 제주 [[5.3%↓]]"
+ },
+ "narrator": "charon",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "charon"
+  ],
+  "why": "값과 생산량 숫자를 차분하게 짚는 가격·통계 이야기라 Charon 솔로"
+ },
+ "lines": [
+  {
+   "say": "2년 전 봄엔, 일부 시장에서 양배추 한 통이 [[9천 원]]에 팔렸어요.",
+   "read": "이 년 전 봄엔, 일부 시장에서 양배추 한 통이 구천 원에 팔렸어요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1780359398730-046b3f654ef2?w=1600&q=85&fm=jpg",
+    "shows": "밭에서 자라는 노란 속이 보이는 양배추 한 통(양배추 일반 사진)",
+    "match": "같은 종류",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "양배추 일반",
+    "general": true,
+    "page": "https://unsplash.com/photos/kWmirZJUsBc",
+    "credit": "사진: jason hu / Unsplash"
+   },
+   "chip": "일부 시장 한 통 9천 원"
+  },
+  {
+   "say": "끝까지 보면, 양배추 산지 소식까지 알려 드려요.",
+   "chip": "끝까지 보면 산지 소식",
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1768113802440-cb8b176a591c?w=1600&q=85&fm=jpg",
+     "shows": "밭에 줄지어 자란 양배추(양배추밭 일반 사진, 제주 아님)",
+     "match": "같은 종류",
+     "rights": "Unsplash 무료 라이선스",
+     "about": "양배추밭 일반",
+     "general": true,
+     "page": "https://unsplash.com/photos/_XrwG2L8jjI",
+     "credit": "사진: Peggie Mishra / Unsplash"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1772102501296-f50ad1be8d30?w=1600&q=85&fm=jpg",
+     "shows": "흙 위에서 자라는 큼직한 초록 양배추(양배추 일반 사진)",
+     "match": "같은 종류",
+     "rights": "Unsplash 무료 라이선스",
+     "about": "양배추 일반",
+     "general": true,
+     "page": "https://unsplash.com/photos/AS3M6jI1fP0",
+     "credit": "사진: Everest Louis / Unsplash"
+    }
+   ]
+  },
+  {
+   "say": "2024년 4월 22일 소매 평균은, [[5,674원]]. 한 해 전보다 [[44.7%]] 높았어요.",
+   "read": "이천이십사 년 사 월 이십이 일 소매 평균은, 오천육백칠십사 원. 한 해 전보다 사십사 점 칠 퍼센트 높았어요.",
+   "card": {
+    "type": "bars",
+    "title": "양배추 [[한 통]] 소매가",
+    "sub": "전국 소매 평균 · 단위: 원",
+    "rows": [
+     {
+      "name": "2023년 평균",
+      "value": 3922,
+      "label": "3,922"
+     },
+     {
+      "name": "2024년 4월 22일",
+      "value": 5674,
+      "label": "5,674 · [[44.7%↑]]",
+      "hl": true
+     }
+    ],
+    "scale": 0.55,
+    "src": "aT 농수산유통정보 · 서울신문 2024년 4월 23일"
+   }
+  },
+  {
+   "say": "겨울 비가 평년의 [[2.7배]]라, 겨울 양배추가 [[11.2%]] 줄었어요.",
+   "read": "겨울 비가 평년의 이 점 칠 배라, 겨울 양배추가 십일 점 이 퍼센트 줄었어요.",
+   "video": {
+    "url": "https://www.pexels.com/download/video/35536429/",
+    "from": 0,
+    "shows": "물방울이 맺힌 초록 양배추 클로즈업(양배추 일반 영상)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "양배추 일반",
+    "rights": "Pexels 무료 라이선스"
+   },
+   "chip": "겨울 강수량 평년의 2.7배"
+  },
+  {
+   "say": "그럼 지금은요? 12월 11일 전국 평균 소매가는, 한 포기 [[3,697원]]이에요.",
+   "read": "그럼 지금은요? 십이 월 십일 일 전국 평균 소매가는, 한 포기 삼천육백구십칠 원이에요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1697346327617-c333613a349a?w=1600&q=85&fm=jpg",
+    "shows": "텃밭에서 자라는 양배추 한 통(양배추 일반 사진)",
+    "match": "같은 종류",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "양배추 일반",
+    "general": true,
+    "page": "https://unsplash.com/photos/SztWGpNJQEk",
+    "credit": "사진: Anna Evans / Unsplash"
+   },
+   "chip": "12/11 한 포기 3,697원"
+  },
+  {
+   "say": "다만 전국의 약 [[3분의 1]]을 맡는 제주는, 2026년산이 [[5.3%]] 줄 전망이에요.",
+   "read": "다만 전국의 약 삼 분의 일을 맡는 제주는, 이천이십육 년산이 오 점 삼 퍼센트 줄 전망이에요.",
+   "chip": "제주 면적 14.6%↓·생산 5.3%↓",
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1761236725227-c51e8e93a6c0?w=1600&q=85&fm=jpg",
+     "shows": "흙 위의 양배추 한 통(양배추 일반 사진)",
+     "match": "같은 종류",
+     "rights": "Unsplash 무료 라이선스",
+     "about": "양배추 일반",
+     "general": true,
+     "page": "https://unsplash.com/photos/C9aczTEl7R8",
+     "credit": "사진: Roger Starnes Sr / Unsplash"
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1668120082831-e83f387e3461?w=1600&q=85&fm=jpg",
+     "shows": "수북이 쌓인 양배추(양배추 일반 사진)",
+     "match": "같은 종류",
+     "rights": "Unsplash 무료 라이선스",
+     "about": "양배추 일반",
+     "general": true,
+     "page": "https://unsplash.com/photos/m9EEx1eiRsc",
+     "credit": "사진: Eric Prouzet / Unsplash"
+    }
+   ]
+  },
+  {
+   "say": "12월엔 물량이 줄고, 2월 이후 몰릴 전망이에요.",
+   "read": "십이 월엔 물량이 줄고, 이 월 이후 몰릴 전망이에요.",
+   "video": {
+    "url": "https://www.pexels.com/download/video/27704279/",
+    "from": 0,
+    "shows": "마트 채소 진열대에 놓인 양배추와 잎채소(채소 매대 일반 영상, 제주산 아님)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "양배추 매대 일반",
+    "rights": "Pexels 무료 라이선스"
+   },
+   "chip": "2월 이후 물량 집중"
+  },
+  {
+   "say": "그래서 12월엔, [[1,720t]]을 먼저 내보내요.",
+   "read": "그래서 십이 월엔, 천칠백이십 톤을 먼저 내보내요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1652860213441-6622f9fec77f?w=1600&q=85&fm=jpg",
+    "shows": "바구니에 담긴 양배추 더미(양배추 일반 사진)",
+    "match": "같은 종류",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "양배추 일반",
+    "general": true,
+    "page": "https://unsplash.com/photos/gofXEm3c_Ho",
+    "credit": "사진: shilpa poonattil / Unsplash"
+   },
+   "chip": "마트 할인·식자재 납품 1,720t"
+  },
+  {
+   "say": "여러분은 양배추, 지금 사 두는 편이에요? 아니면 기다리는 편이에요?",
+   "read": "여러분은 양배추, 지금 사 두는 편이에요? 아니면 기다리는 편이에요?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1611105637889-3afd7295bdbf?w=1600&q=85&fm=jpg",
+    "shows": "물방울이 맺힌 초록 양배추 한 통(양배추 일반 사진)",
+    "match": "같은 종류",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "양배추 일반",
+    "general": true,
+    "page": "https://unsplash.com/photos/7iRMOXXxH7c",
+    "credit": "사진: ibuki Tsubo / Unsplash"
+   }
+  }
+ ],
+ "caption": "2년 전 봄엔 일부 시장에서 양배추 한 통이 9천 원에 팔렸어요. 지금은 얼마일까요?\n\n2024년 4월 22일 aT 조사로 소매 평균은 5,674원, 전년 평균 3,922원보다 44.7% 높았어요. 그해 겨울 비가 평년의 2.7배 내려 겨울 양배추 생산이 11.2% 줄었다는 보도가 있었어요(서울신문).\n\n12월 11일 KAMIS 전국 평균 소매가는 한 포기 3,697원이에요. 2024년 값은 aT, 지금 값은 KAMIS 조사라 기준이 다를 수 있고, 가게마다도 달라요.\n\n올해산 제주 양배추는 드론 1차 관측으로 재배면적 1,741ha(14.6%↓), 생산 예상량 9만 4,122t(5.3%↓)이에요. 12월 물량은 줄고 내년 2월 이후 제주·전남 물량이 몰릴 걸로 보여, 제주에서는 12월에 1,720t 통합마케팅(식자재 납품 1,000t, 마트 할인 720t)을 해요(한라일보 12월 1일). 제주 비중 32.9%는 2018년 기준이에요.\n\n사진은 일반 사진이에요(제주산 아님).\n\n여러분은 양배추, 지금 사 두는 편이에요? 기다리는 편이에요? 댓글로 알려 주세요.\n\n출처: 서울신문(2024년 4월 23일), KAMIS(12월 11일), 한라일보(12월 1일), 제주투자진흥(2018년 기준)",
+ "tags": [
+  "양배추",
+  "양배추가격",
+  "장바구니물가",
+  "제주양배추"
+ ],
+ "yt_keyword": "양배추 가격",
+ "yt_related": [
+  "양배추값",
+  "제주 양배추",
+  "겨울 양배추",
+  "장바구니 물가"
+ ],
+ "yt_tags": [
+  "양배추 가격",
+  "양배추값",
+  "제주 양배추",
+  "겨울 양배추",
+  "장바구니 물가",
+  "양배추 시세",
+  "양배추 출하"
+ ],
+ "yt_hashtags": [
+  "양배추가격",
+  "제주양배추",
+  "장바구니물가"
+ ],
+ "yt_lead": "2년 전 한 통 9천 원에 팔린 시장도 있던 양배추, 지금 값과 올겨울 제주 출하 전망을 짚어요.",
+ "sources": [
+  "https://m.seoul.co.kr/news/2024/04/23/20240423001005",
+  "https://m.ihalla.com/article.php?aid=1796106017793440010",
+  "https://www.kamis.or.kr/customer/info/retail/period.do",
+  "https://www.investkorea.org/jj-kr/cntnts/i-1167/web.do"
+ ],
+ "credits": [
+  "사진: jason hu / Unsplash",
+  "사진: Peggie Mishra / Unsplash",
+  "사진: Everest Louis / Unsplash",
+  "사진: Anna Evans / Unsplash",
+  "사진: Roger Starnes Sr / Unsplash",
+  "사진: shilpa poonattil / Unsplash",
+  "사진: Eric Prouzet / Unsplash",
+  "사진: ibuki Tsubo / Unsplash",
+  "영상: Pexels (pexels.com/video/35536429, pexels.com/video/27704279)"
+ ],
+ "dates": {
+  "checked": "2026-12-12",
+  "sources": [
+   {
+    "url": "https://m.seoul.co.kr/news/2024/04/23/20240423001005",
+    "published": "2024-04-23"
+   },
+   {
+    "url": "https://m.ihalla.com/article.php?aid=1796106017793440010",
+    "published": "2026-12-01",
+    "modified": "2026-12-02"
+   },
+   {
+    "url": "https://www.investkorea.org/jj-kr/cntnts/i-1167/web.do",
+    "published": "2018-12-31"
+   },
+   {
+    "url": "https://www.kamis.or.kr/customer/info/retail/period.do",
+    "published": "2026-12-11"
+   }
+  ],
+  "stat_period": "2024년 4월 22일 소매가(aT), 2026년 12월 11일 소매가(KAMIS), 2026년산 제주 양배추 드론 1차 관측"
+ },
+ "followup": {
+  "of": "2026-12-11/10-voice",
+  "new": "양배추 2024년 4월 5,674원 vs 12월 11일 3,697원, 제주 2026년산 재배면적 14.6%·생산 5.3% 감소 전망"
+ },
+ "review": {
+  "photo_sheet": "931612f7322d"
+ }
+}

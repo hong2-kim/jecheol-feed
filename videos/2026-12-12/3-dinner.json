@@ -1,0 +1,435 @@
+{
+ "format": "voice",
+ "layout": "rec",
+ "kind": "저녁",
+ "intro": 7,
+ "length": [
+  20,
+  30
+ ],
+ "narrator": "puck",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "puck"
+  ],
+  "why": "토요일 저녁 신나게 권하는 경쾌한 추천이라 Puck 솔로(어제 Achird 와 다르게)"
+ },
+ "subject": "토요일 저녁 (치킨·만두전골·조개구이·백반)",
+ "title": "토요일 저녁 내가 골라 줄게요, 치킨·만두전골·조개구이·백반",
+ "summary": "토요일 저녁 메뉴로 치킨·만두전골·조개구이·백반 넷을 추천해요.",
+ "headline": "토요일 저녁\n[[내가 골라 줄게]]",
+ "small": "토요일 저녁, 오늘의 넷",
+ "thumb": {
+  "head": "토요일 저녁\n[[내가 골라 줄게]]",
+  "sub": "주말엔 [[바삭·뜨끈]] 다 있음",
+  "photo": {
+   "url": "https://tong.visitkorea.or.kr/cms2/website/34/3052834.jpg",
+   "shows": "불판 위에서 굽는 가리비·조개 조개구이 한 판",
+   "match": "같은 종류",
+   "about": "조개구이",
+   "general": true,
+   "credit": "ⓒ한국관광공사 포토코리아-천준교",
+   "rights": "한국관광공사 포토코리아 공공누리 1유형"
+  }
+ },
+ "yt_title": "토요일 저녁 메뉴 내가 골라 줄게! 치킨·만두전골·조개구이·백반",
+ "yt_keyword": "토요일 저녁 메뉴",
+ "yt_related": [
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "주말 저녁 메뉴",
+  "치킨",
+  "만두전골",
+  "조개구이"
+ ],
+ "yt_tags": [
+  "토요일 저녁 메뉴",
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "주말 저녁 메뉴",
+  "치킨",
+  "만두전골",
+  "조개구이",
+  "백반"
+ ],
+ "yt_hashtags": [
+  "토요일저녁메뉴",
+  "오늘뭐먹지",
+  "저녁메뉴추천"
+ ],
+ "yt_lead": "토요일 저녁 메뉴 고민될 때, 치킨·만두전골·조개구이·백반 넷 중에 골라 줄게요.",
+ "caption": "토요일 저녁, 아직 못 골랐다면?\n\n바삭바삭 소리부터 맛있는 치킨\n뜨끈하게 끓여 먹는 만두전골\n불 위에서 입 벌리는 조개구이\n반찬 가득 차려 먹는 백반 한 상\n\n오늘 저녁은 넷 중 뭐예요? 댓글로 알려 주세요.",
+ "tags": [
+  "토요일저녁메뉴",
+  "저녁메뉴추천",
+  "오늘뭐먹지",
+  "치킨"
+ ],
+ "sources": [],
+ "credits": [
+  "ⓒ한국관광공사 포토코리아-우창민, 천준교"
+ ],
+ "menu_pick": {
+  "menus": [
+   "치킨",
+   "만두전골",
+   "조개구이",
+   "백반"
+  ],
+  "from": "dinner_pick(후보 18개 확인, 날씨 cold). 시래기밥은 쓸 수 있는 사진이 없어 바꿈",
+  "why": {
+   "치킨": "주말 저녁 바삭한 한 상, 14일 전 허니치킨과 다른 후라이드·양념",
+   "만두전골": "추운 날 뜨끈한 국물, 52일 만",
+   "조개구이": "겨울 불판 해산물, 49일 만",
+   "백반": "든든한 한 끼 밥 메뉴, 32일 만"
+  }
+ },
+ "dates": {
+  "checked": "2026-12-12"
+ },
+ "lines": [
+  {
+   "say": "토요일 저녁, 내가 골라 줄게!",
+   "nosub": true,
+   "show": {
+    "thumb": true
+   }
+  },
+  {
+   "say": "오늘의 넷, 한번 볼까요?",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17892028735009635.jpg",
+       "shows": "상자에 담긴 후라이드 치킨과 양념 치킨",
+       "match": "같은 종류",
+       "about": "치킨",
+       "general": true,
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/19/3035319.JPG",
+       "shows": "만두·고기·채소가 담긴 만두전골 냄비와 반찬",
+       "match": "같은 종류",
+       "about": "만두전골",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-우창민",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/34/3052834.jpg",
+       "shows": "불판 위에서 굽는 가리비·조개 조개구이 한 판",
+       "match": "같은 종류",
+       "about": "조개구이",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-천준교",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17856203245014731.jpg",
+       "shows": "생선구이·찌개·비빔밥·나물 반찬이 차려진 백반 한 상",
+       "match": "같은 종류",
+       "about": "백반",
+       "general": true,
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     }
+    ],
+    "fade": 0.45
+   }
+  },
+  {
+   "say": "바삭바삭 소리부터 맛있는 치킨, 주말엔 빠질 수 없죠!",
+   "subs": [
+    "바삭바삭 소리부터 맛있는 치킨,",
+    "주말엔 빠질 수 없죠!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17892028735009635.jpg",
+       "shows": "상자에 담긴 후라이드 치킨과 양념 치킨",
+       "match": "같은 종류",
+       "about": "치킨",
+       "general": true,
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/19/3035319.JPG",
+       "shows": "만두·고기·채소가 담긴 만두전골 냄비와 반찬",
+       "match": "같은 종류",
+       "about": "만두전골",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-우창민",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/34/3052834.jpg",
+       "shows": "불판 위에서 굽는 가리비·조개 조개구이 한 판",
+       "match": "같은 종류",
+       "about": "조개구이",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-천준교",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17856203245014731.jpg",
+       "shows": "생선구이·찌개·비빔밥·나물 반찬이 차려진 백반 한 상",
+       "match": "같은 종류",
+       "about": "백반",
+       "general": true,
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     }
+    ],
+    "hl": 0
+   },
+   "read": "바삭바삭 소리부터 맛있는 치킨, 주말에는 빠질 수 없죠!"
+  },
+  {
+   "say": "뜨끈하게 끓여 먹는 만두전골은 어때요?",
+   "subs": [
+    "뜨끈하게 끓여 먹는",
+    "만두전골은 어때요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17892028735009635.jpg",
+       "shows": "상자에 담긴 후라이드 치킨과 양념 치킨",
+       "match": "같은 종류",
+       "about": "치킨",
+       "general": true,
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/19/3035319.JPG",
+       "shows": "만두·고기·채소가 담긴 만두전골 냄비와 반찬",
+       "match": "같은 종류",
+       "about": "만두전골",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-우창민",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/34/3052834.jpg",
+       "shows": "불판 위에서 굽는 가리비·조개 조개구이 한 판",
+       "match": "같은 종류",
+       "about": "조개구이",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-천준교",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17856203245014731.jpg",
+       "shows": "생선구이·찌개·비빔밥·나물 반찬이 차려진 백반 한 상",
+       "match": "같은 종류",
+       "about": "백반",
+       "general": true,
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     }
+    ],
+    "hl": 1
+   }
+  },
+  {
+   "say": "불 위에서 입 벌리는 조개구이, 한 판 구워 볼까요?",
+   "subs": [
+    "불 위에서 입 벌리는 조개구이,",
+    "한 판 구워 볼까요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17892028735009635.jpg",
+       "shows": "상자에 담긴 후라이드 치킨과 양념 치킨",
+       "match": "같은 종류",
+       "about": "치킨",
+       "general": true,
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/19/3035319.JPG",
+       "shows": "만두·고기·채소가 담긴 만두전골 냄비와 반찬",
+       "match": "같은 종류",
+       "about": "만두전골",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-우창민",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/34/3052834.jpg",
+       "shows": "불판 위에서 굽는 가리비·조개 조개구이 한 판",
+       "match": "같은 종류",
+       "about": "조개구이",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-천준교",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17856203245014731.jpg",
+       "shows": "생선구이·찌개·비빔밥·나물 반찬이 차려진 백반 한 상",
+       "match": "같은 종류",
+       "about": "백반",
+       "general": true,
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     }
+    ],
+    "hl": 2
+   }
+  },
+  {
+   "say": "반찬 가득한 한 상이 생각날 때! 든든한 백반이에요.",
+   "subs": [
+    "반찬 가득한 한 상이 생각날 때!",
+    "든든한 백반이에요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17892028735009635.jpg",
+       "shows": "상자에 담긴 후라이드 치킨과 양념 치킨",
+       "match": "같은 종류",
+       "about": "치킨",
+       "general": true,
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/19/3035319.JPG",
+       "shows": "만두·고기·채소가 담긴 만두전골 냄비와 반찬",
+       "match": "같은 종류",
+       "about": "만두전골",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-우창민",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/34/3052834.jpg",
+       "shows": "불판 위에서 굽는 가리비·조개 조개구이 한 판",
+       "match": "같은 종류",
+       "about": "조개구이",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-천준교",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17856203245014731.jpg",
+       "shows": "생선구이·찌개·비빔밥·나물 반찬이 차려진 백반 한 상",
+       "match": "같은 종류",
+       "about": "백반",
+       "general": true,
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     }
+    ],
+    "hl": 3
+   }
+  },
+  {
+   "say": "여러분은 오늘 어느 쪽이에요? 댓글로 알려 주세요.",
+   "subs": [
+    "여러분은 오늘 어느 쪽이에요?",
+    "댓글로 알려 주세요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17892028735009635.jpg",
+       "shows": "상자에 담긴 후라이드 치킨과 양념 치킨",
+       "match": "같은 종류",
+       "about": "치킨",
+       "general": true,
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/19/3035319.JPG",
+       "shows": "만두·고기·채소가 담긴 만두전골 냄비와 반찬",
+       "match": "같은 종류",
+       "about": "만두전골",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-우창민",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/34/3052834.jpg",
+       "shows": "불판 위에서 굽는 가리비·조개 조개구이 한 판",
+       "match": "같은 종류",
+       "about": "조개구이",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-천준교",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17856203245014731.jpg",
+       "shows": "생선구이·찌개·비빔밥·나물 반찬이 차려진 백반 한 상",
+       "match": "같은 종류",
+       "about": "백반",
+       "general": true,
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "review": {
+  "photo_sheet": "815a233296ec"
+ }
+}

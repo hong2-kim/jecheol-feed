@@ -1,0 +1,226 @@
+{
+ "kind": "소식",
+ "format": "cards",
+ "mode": "story",
+ "pill": "알고 먹기",
+ "subject": "2026-12-12 제주 월동채소 · 이마트 제주물산전",
+ "title": "제주 무값 1,980원에서 1,280원, 이마트가 행사를 일주일 앞당긴 까닭",
+ "summary": "이마트가 12월 16일까지 여는 제주물산전에서 제주무가 1,980원에서 1,280원으로 내렸어요. 따뜻한 날씨로 제주 월동채소 출하가 빨라져 행사를 예년보다 일주일 앞당겼어요.",
+ "kicker": "12월 12일 토요일",
+ "meta": {
+  "angle": "시차·왜",
+  "fallback": "제철",
+  "click": "장 볼 때 무·채소값이 궁금한 20~30대가 왜 지금 싸졌는지 알고 싶어서 누르고 같이 장 보는 사람에게 보냄",
+  "exclude": "마트 할인 소식이라 조회가 낮았던 갈래이고 값이 이마트 자료 한 가지라 근거가 약함",
+  "others": [
+   {
+    "name": "롯데마트 K-연어회·방어회 연말 홈파티 할인",
+    "click": "홈파티 준비하는 사람이 값이 궁금해서 누름",
+    "exclude": "할인 나열이라 이야기로 묶이지 않음"
+   },
+   {
+    "name": "풀무원 외식간편식 '본격' 론칭",
+    "click": "간편식 관심자가 라인업이 궁금해서 누름",
+    "exclude": "원문을 열어 확인하지 못함"
+   }
+  ]
+ },
+ "thumb": {
+  "head": "제주 무값\n[[1,280원]]",
+  "sub": "행사 전 [[1,980원]]이었어요",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1762710526515-b5c1f45d69ef?w=2000&q=85&fm=jpg",
+   "crop": [
+    350,
+    0,
+    1900,
+    860
+   ],
+   "shows": "상자에 담긴 흰 무 더미 (제주무와 같은 종류의 무 일반 사진, 제주산은 아님)",
+   "match": "같은 종류",
+   "general": true,
+   "about": "무 일반",
+   "rights": "Unsplash 무료 라이선스",
+   "credit": "사진: liam matthews / Unsplash",
+   "page": "https://unsplash.com/photos/white-radishes-and-bitter-melons-in-a-crate-0BCwHPrs9hM",
+   "fit": "cover"
+  }
+ },
+ "cover": {
+  "label": "제철 알고 먹기",
+  "title": "제주 무값\n[[35.4% 내렸다고?]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1762710526515-b5c1f45d69ef?w=2000&q=85&fm=jpg",
+   "crop": [
+    360,
+    0,
+    1890,
+    850
+   ],
+   "shows": "상자에 담긴 흰 무 더미 (제주무와 같은 종류의 무 일반 사진, 제주산은 아님)",
+   "match": "같은 종류",
+   "general": true,
+   "about": "무 일반",
+   "rights": "Unsplash 무료 라이선스",
+   "credit": "사진: liam matthews / Unsplash",
+   "page": "https://unsplash.com/photos/white-radishes-and-bitter-melons-in-a-crate-0BCwHPrs9hM"
+  }
+ },
+ "cards": [
+  {
+   "tag": "가격",
+   "headline": "제주무\n[[1,280원]]",
+   "big": "35.4% ↓",
+   "basis": "행사 전 1,980원 대비 · 이마트 행사가",
+   "why": [
+    "브로콜리는 천원대,",
+    "양배추는 2천원대로 내렸어요"
+   ],
+   "src": "이마트 · 12월 11일 보도",
+   "q": "무값은 얼마나 내렸어?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1762710526515-b5c1f45d69ef?w=2000&q=85&fm=jpg",
+    "crop": [
+     300,
+     20,
+     1500,
+     800
+    ],
+    "shows": "상자에 담긴 흰 무 더미 (제주무와 같은 종류의 무 일반 사진, 제주산은 아님)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "무 일반",
+    "rights": "Unsplash 무료 라이선스",
+    "credit": "사진: liam matthews / Unsplash",
+    "page": "https://unsplash.com/photos/white-radishes-and-bitter-melons-in-a-crate-0BCwHPrs9hM",
+    "pos": "50% 50%"
+   }
+  },
+  {
+   "tag": "까닭",
+   "headline": "날씨가 따뜻해\n[[출하가 빨라졌어요]]",
+   "big": "일주일 앞당김",
+   "why": [
+    "제주 월동채소 출하가 빨라졌어요",
+    "행사를 예년보다 일주일 앞당겼어요"
+   ],
+   "src": "테크M · 12월 11일",
+   "q": "왜 지금이야?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1762565594570-f525e80765f4?w=2000&q=85&fm=jpg",
+    "shows": "나무 탁자 위 브로콜리 두 송이 (브로콜리 일반 사진)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "브로콜리 일반",
+    "rights": "Unsplash 무료 라이선스",
+    "credit": "사진: KC Shum / Unsplash",
+    "page": "https://unsplash.com/photos/RhWOB4vuxTI"
+   }
+  },
+  {
+   "tag": "제철",
+   "headline": "감귤도 같이\n[[9천원대]]",
+   "big": "11브릭스 이상",
+   "basis": "비파괴 당도선별기 전량 검사 · 이마트",
+   "why": [
+    "고당도 감귤·황금향 9천원대"
+   ],
+   "src": "테크M · 12월 11일",
+   "q": "과일은 어때?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1766750573595-52d16e580d47?w=2000&q=85&fm=jpg",
+    "shows": "잎 달린 감귤류(귤) 더미 (감귤 일반 사진)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "감귤 일반",
+    "rights": "Unsplash 무료 라이선스",
+    "credit": "사진: Osama Mohamed / Unsplash",
+    "page": "https://unsplash.com/photos/hPmSVboudyQ"
+   }
+  },
+  {
+   "type": "summary",
+   "tag": "정리",
+   "headline": "제주 겨울채소,\n[[16일까지 행사]]",
+   "points": [
+    "제주무 1,980원 → 1,280원이에요",
+    "따뜻한 날씨에 출하가 빨라졌어요",
+    "감귤·황금향은 9천원대예요"
+   ],
+   "ask": "요즘 무 얼마에 사세요?",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/12/2704212.jpg",
+    "shows": "제주 감귤 과수원 나무에 열린 귤 (제주 감귤 일반, 2020년 11월 촬영)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "제주 감귤 일반",
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ김지호",
+    "credit": "ⓒ한국관광공사 포토코리아-김지호"
+   }
+  }
+ ],
+ "caption": "제주 무값이 35.4% 내렸다는데, 왜 지금일까요?\n제주 무값 · 월동채소 · 겨울 제철, 12월 12일 알고 먹기\n\n이마트는 12월 16일까지 제주물산전을 열어요. 제주무는 1,980원에서 1,280원으로 내렸고(35.4%), 브로콜리는 천원대, 양배추는 2천원대로 값을 낮췄다고 해요. 신세계포인트를 적립하면 구좌 흙당근과 세척당근은 30% 할인이에요.\n\n따뜻한 날씨로 제주 월동채소 출하가 빨라지자 이마트가 행사를 예년보다 일주일 앞당겼다고 테크M이 전했어요. 비파괴 당도선별기로 11브릭스 이상만 고른 고당도 감귤과 황금향은 9천원대예요. 참조기는 11월 어획량이 4,334톤으로 평년보다 약 50% 늘어 산지 시세가 15% 이상 떨어져, 평소보다 약 25% 싸게 판대요.\n\n값은 이마트가 밝힌 행사가라 매장·시기별로 다를 수 있어요. 사진은 일반 식재료 사진이에요.\n\n요즘 무 얼마에 사세요? 댓글로 알려 주세요.\n\n출처: 테크M(12월 11일), 뉴시안(12월 11일)",
+ "tags": [
+  "제주무",
+  "월동채소",
+  "겨울제철",
+  "장바구니물가"
+ ],
+ "sources": [
+  "https://www.techm.kr/news/articleView.html?idxno=158263",
+  "https://www.newsian.co.kr/news/articleView.html?idxno=103062"
+ ],
+ "credits": [
+  "사진: liam matthews / Unsplash",
+  "사진: KC Shum / Unsplash",
+  "사진: Osama Mohamed / Unsplash",
+  "ⓒ한국관광공사 포토코리아-김지호"
+ ],
+ "yt_title": "제주 무 가격 1,980원에서 1,280원, 이마트가 행사를 앞당긴 이유",
+ "yt_keyword": "제주 무 가격",
+ "yt_related": [
+  "제주 월동채소",
+  "이마트 제주물산전",
+  "겨울 제철 채소",
+  "감귤 가격"
+ ],
+ "yt_tags": [
+  "제주 무 가격",
+  "제주 월동채소",
+  "이마트 제주물산전",
+  "겨울 채소",
+  "감귤 가격"
+ ],
+ "yt_hashtags": [
+  "제주무",
+  "월동채소",
+  "장바구니물가"
+ ],
+ "yt_lead": "이마트 제주물산전에서 제주무가 1,980원에서 1,280원으로 내렸어요.",
+ "dates": {
+  "checked": "2026-12-12",
+  "sources": [
+   {
+    "url": "https://www.techm.kr/news/articleView.html?idxno=158263",
+    "published": "2026-12-11"
+   },
+   {
+    "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103062",
+    "published": "2026-12-11"
+   }
+  ],
+  "event": {
+   "name": "이마트 제주물산전",
+   "start": "2026-12-10",
+   "end": "2026-12-16"
+  },
+  "stat_period": "2026년 12월 행사가 기준"
+ },
+ "followup": {
+  "of": "2026-11-29/4-find",
+  "new": "감귤이 아니라 제주 월동무·채소값 이마트 행사가(1,980원→1,280원)가 새 소식"
+ },
+ "review": {
+  "photo_sheet": "b8189f8cc07b"
+ }
+}
