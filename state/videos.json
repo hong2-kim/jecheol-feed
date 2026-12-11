@@ -1,5 +1,140 @@
 [
   {
+    "id": "2026-12-12-4-find",
+    "date": "2026-12-12",
+    "kind": "발견",
+    "title": "붕어빵 3개 2천 원, 팥값이 평년보다 43.6% 올랐대요",
+    "summary": "서울 한 전철역 근처 노점은 붕어빵을 지난겨울 2개 1,000원에서 올해 3개 2,000원으로 올렸어요(개당 약 33% ↑). 11월 초 국산 붉은 팥 40kg 중도매가는 678,000원으로 평년보다 43.6%, 2년 전보다 85.8% 높고, 취사용 LPG도 1년 전보다 15.2% 올랐어요.",
+    "caption": "붕어빵 2개 1,000원이던 시절, 기억나세요?\n\n세계일보에 따르면 서울의 한 전철역 근처 노점은 지난겨울 2개 1,000원이던 붕어빵을 올해 3개 2,000원으로 올렸어요. 개당 500원에서 약 667원이 된 거라 약 33% 오른 셈이에요(한 노점 사례라 전국 평균은 아니에요).\n\n까닭으로는 팥값이 꼽혀요. 한국농수산식품유통공사(aT) 자료로 11월 초 국산 붉은 팥 40kg 중도매 평균가는 678,000원이에요. 평년(472,316원)보다 43.6%, 2년 전(364,873원)보다 85.8% 높아요. 반죽을 굽는 취사용 LPG 값도 10월에 1년 전보다 15.2% 올랐대요(국가데이터처).\n\n값은 조사한 날 기준이라 지금과 다를 수 있어요.\n\n여러분 동네 붕어빵은 지금 얼마예요? 댓글로 알려 주세요.\n\n출처: 세계일보(11월 15일), 서울경제(12월 8일), aT 농산물유통정보",
+    "tags": [
+      "붕어빵",
+      "붕어빵가격",
+      "팥값",
+      "겨울간식",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://www.segye.com/newsView/20261115501559",
+      "https://m.news.nate.com/view/20261208n27436"
+    ],
+    "credits": [
+      "ⓒ한국관광공사 포토코리아-알렉스분도, 토라이 리퍼블릭",
+      "Chae Ji-young (CC BY 4.0) · commons.wikimedia.org/?curid=114384554"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-12/2026-12-12-4-find.mp4",
+    "seconds": 17.8,
+    "size_mb": 4.3,
+    "yt_title": "붕어빵 가격 3개 2천 원, 팥값이 평년보다 43.6% 올랐대요",
+    "sha256": "f51abe0e07843cefcc08916ee4f9337717799952adffbdda40efdefbbd557b96"
+  },
+  {
+    "id": "2026-12-12-3-dinner",
+    "date": "2026-12-12",
+    "kind": "저녁",
+    "title": "토요일 저녁 내가 골라 줄게요, 치킨·만두전골·조개구이·백반",
+    "summary": "토요일 저녁 메뉴로 치킨·만두전골·조개구이·백반 넷을 추천해요.",
+    "caption": "토요일 저녁, 아직 못 골랐다면?\n\n바삭바삭 소리부터 맛있는 치킨\n뜨끈하게 끓여 먹는 만두전골\n불 위에서 입 벌리는 조개구이\n반찬 가득 차려 먹는 백반 한 상\n\n오늘 저녁은 넷 중 뭐예요? 댓글로 알려 주세요.",
+    "tags": [
+      "토요일저녁메뉴",
+      "저녁메뉴추천",
+      "오늘뭐먹지",
+      "치킨",
+      "먹고갈지도"
+    ],
+    "sources": [],
+    "credits": [
+      "ⓒ한국관광공사 포토코리아-우창민, 천준교"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-12/2026-12-12-3-dinner.mp4",
+    "seconds": 24.1,
+    "size_mb": 10.4,
+    "yt_title": "토요일 저녁 메뉴 내가 골라 줄게! 치킨·만두전골·조개구이·백반",
+    "sha256": "d5faf80c9ca89f869e1044d060606d38c24e225024771556f6fabfe852184d5a"
+  },
+  {
+    "id": "2026-12-12-2-news",
+    "date": "2026-12-12",
+    "kind": "소식",
+    "title": "제주 무값 1,980원에서 1,280원, 이마트가 행사를 일주일 앞당긴 까닭",
+    "summary": "이마트가 12월 16일까지 여는 제주물산전에서 제주무가 1,980원에서 1,280원으로 내렸어요. 따뜻한 날씨로 제주 월동채소 출하가 빨라져 행사를 예년보다 일주일 앞당겼어요.",
+    "caption": "제주 무값이 35.4% 내렸다는데, 왜 지금일까요?\n제주 무값 · 월동채소 · 겨울 제철, 12월 12일 알고 먹기\n\n이마트는 12월 16일까지 제주물산전을 열어요. 제주무는 1,980원에서 1,280원으로 내렸고(35.4%), 브로콜리는 천원대, 양배추는 2천원대로 값을 낮췄다고 해요. 신세계포인트를 적립하면 구좌 흙당근과 세척당근은 30% 할인이에요.\n\n따뜻한 날씨로 제주 월동채소 출하가 빨라지자 이마트가 행사를 예년보다 일주일 앞당겼다고 테크M이 전했어요. 비파괴 당도선별기로 11브릭스 이상만 고른 고당도 감귤과 황금향은 9천원대예요. 참조기는 11월 어획량이 4,334톤으로 평년보다 약 50% 늘어 산지 시세가 15% 이상 떨어져, 평소보다 약 25% 싸게 판대요.\n\n값은 이마트가 밝힌 행사가라 매장·시기별로 다를 수 있어요. 사진은 일반 식재료 사진이에요.\n\n요즘 무 얼마에 사세요? 댓글로 알려 주세요.\n\n출처: 테크M(12월 11일), 뉴시안(12월 11일)",
+    "tags": [
+      "제주무",
+      "월동채소",
+      "겨울제철",
+      "장바구니물가",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://www.techm.kr/news/articleView.html?idxno=158263",
+      "https://www.newsian.co.kr/news/articleView.html?idxno=103062"
+    ],
+    "credits": [
+      "사진: liam matthews / Unsplash",
+      "사진: KC Shum / Unsplash",
+      "사진: Osama Mohamed / Unsplash",
+      "ⓒ한국관광공사 포토코리아-김지호"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-12/2026-12-12-2-news-1.jpg",
+    "seconds": null,
+    "size_mb": 1.6,
+    "yt_title": "제주 무 가격 1,980원에서 1,280원, 이마트가 행사를 앞당긴 이유",
+    "format": "cards",
+    "files": [
+      "2026-12-12-2-news-1.jpg",
+      "2026-12-12-2-news-2.jpg",
+      "2026-12-12-2-news-3.jpg",
+      "2026-12-12-2-news-4.jpg",
+      "2026-12-12-2-news-5.jpg"
+    ],
+    "urls": [
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-12/2026-12-12-2-news-1.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-12/2026-12-12-2-news-2.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-12/2026-12-12-2-news-3.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-12/2026-12-12-2-news-4.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-12/2026-12-12-2-news-5.jpg"
+    ],
+    "sha256": "64be904530b71e9cbd797edb596f2a00e372fd83ac9c30f41953fa974bd6ec77"
+  },
+  {
+    "id": "2026-12-12-10-voice",
+    "date": "2026-12-12",
+    "kind": "해설",
+    "title": "양배추 한 통 9천 원 하던 2년 전, 지금은 얼마일까?",
+    "summary": null,
+    "caption": "2년 전 봄엔 일부 시장에서 양배추 한 통이 9천 원에 팔렸어요. 지금은 얼마일까요?\n\n2024년 4월 22일 aT 조사로 소매 평균은 5,674원, 전년 평균 3,922원보다 44.7% 높았어요. 그해 겨울 비가 평년의 2.7배 내려 겨울 양배추 생산이 11.2% 줄었다는 보도가 있었어요(서울신문).\n\n12월 11일 KAMIS 전국 평균 소매가는 한 포기 3,697원이에요. 2024년 값은 aT, 지금 값은 KAMIS 조사라 기준이 다를 수 있고, 가게마다도 달라요.\n\n올해산 제주 양배추는 드론 1차 관측으로 재배면적 1,741ha(14.6%↓), 생산 예상량 9만 4,122t(5.3%↓)이에요. 12월 물량은 줄고 내년 2월 이후 제주·전남 물량이 몰릴 걸로 보여, 제주에서는 12월에 1,720t 통합마케팅(식자재 납품 1,000t, 마트 할인 720t)을 해요(한라일보 12월 1일). 제주 비중 32.9%는 2018년 기준이에요.\n\n사진은 일반 사진이에요(제주산 아님).\n\n여러분은 양배추, 지금 사 두는 편이에요? 기다리는 편이에요? 댓글로 알려 주세요.\n\n출처: 서울신문(2024년 4월 23일), KAMIS(12월 11일), 한라일보(12월 1일), 제주투자진흥(2018년 기준)",
+    "tags": [
+      "양배추",
+      "양배추가격",
+      "장바구니물가",
+      "제주양배추",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://m.seoul.co.kr/news/2024/04/23/20240423001005",
+      "https://m.ihalla.com/article.php?aid=1796106017793440010",
+      "https://www.kamis.or.kr/customer/info/retail/period.do",
+      "https://www.investkorea.org/jj-kr/cntnts/i-1167/web.do"
+    ],
+    "credits": [
+      "사진: jason hu / Unsplash",
+      "사진: Peggie Mishra / Unsplash",
+      "사진: Everest Louis / Unsplash",
+      "사진: Anna Evans / Unsplash",
+      "사진: Roger Starnes Sr / Unsplash",
+      "사진: shilpa poonattil / Unsplash",
+      "사진: Eric Prouzet / Unsplash",
+      "사진: ibuki Tsubo / Unsplash",
+      "영상: Pexels (pexels.com/video/35536429, pexels.com/video/27704279)"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-12/2026-12-12-10-voice.mp4",
+    "seconds": 46.1,
+    "size_mb": 9.5,
+    "yt_title": "양배추 가격 3,697원, 2년 전 일부 시장 9천 원이었대요",
+    "sha256": "0b016fda5eb4ff24318e103236d84b7a2ec87d66c0bf12c5d8b0c6fd76ade8b5",
+    "held": "확인 필요"
+  },
+  {
     "id": "2026-12-11-4-find",
     "date": "2026-12-11",
     "kind": "발견",
