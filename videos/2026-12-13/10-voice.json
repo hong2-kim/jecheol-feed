@@ -1,0 +1,256 @@
+{
+ "plan_hook": {
+  "pick": "가격",
+  "why": "한 주 36% 올랐다는 숫자를 물음으로 걸고 끝에서 작년 같은 기간보다 약 20% 싸다는 비교로 답함",
+  "others": [
+   "호기심",
+   "제철"
+  ]
+ },
+ "title_pick": {
+  "candidates": [
+   "대파 값 한 주 만에 36% 올랐다는데, 작년보다 비쌀까?",
+   "대파 1kg 1,769원, 작년보다 20% 싼 겨울 대파",
+   "대파 값 36% 뛰었다며, 지금 사도 될까?"
+  ],
+  "pick": "대파 값 한 주 만에 36% 올랐다는데, 작년보다 비쌀까?",
+  "like": "계란 난각번호 읽는 법, 특란 30구 6,741원 (1,255회)·군고구마 vs 찐고구마 (1,136회) — 물음+숫자 꼴",
+  "sure": "낮음"
+ },
+ "script_check": {
+  "score": 8,
+  "fix": "2번 예고를 7~8번 작년 비교로 이어 줌, 도매가(경락가)와 12월 1일 도매가의 기준이 다름을 6번·caption 에 밝힘, 전망·효능 장담은 뺌"
+ },
+ "inspired": {
+  "from": "2026-12-12",
+  "id": "Tq7giTtWlpU",
+  "food": "대파(터진 쇼츠 '대파 무조건 이렇게 보관하세요'에서 음식만, 우리 각도는 겨울 대파 도매값과 작년 비교)"
+ },
+ "format": "voice",
+ "kind": "해설",
+ "subject": "대파 · 한 주 36% 오른 도매값과 작년 비교",
+ "title": "대파 값 한 주 만에 36% 올랐다는데, 작년보다 비쌀까?",
+ "yt_title": "대파 가격 36% 올랐다는데, 작년보다 비쌀까?",
+ "headline": "36% 뛴 대파,\n[[작년보다 싸?]]",
+ "thumb": {
+  "sub": "1kg [[1,769원]], 36%↑"
+ },
+ "narrator": "charon",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "charon"
+  ],
+  "why": "도매 경락가와 증감률을 차분하게 짚는 가격·통계 이야기라 Charon 솔로"
+ },
+ "lines": [
+  {
+   "say": "대파 값이 한 주 만에 [[36%]] 올랐다는데, 작년보다도 비쌀까요?",
+   "read": "대파 값이 한 주 만에 삼십육 퍼센트 올랐다는데, 작년보다도 비쌀까요?",
+   "video": {
+    "url": "https://www.pexels.com/download/video/7652493/",
+    "from": 0,
+    "shows": "흰 그릇에 담긴 송송 썬 대파 클로즈업(만두 재료 준비 장면, 대파 일반 영상)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "대파 일반",
+    "rights": "Pexels 무료 라이선스"
+   },
+   "chip": "한 주 새 36%↑",
+   "about": "대파 일반",
+   "general": true
+  },
+  {
+   "say": "끝까지 보면, 작년과 견준 답까지 알려 드려요.",
+   "chip": "끝까지 보면 작년 값",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1602769515559-e15133a7e992?w=1600&q=85&fm=jpg",
+    "shows": "초록 줄기와 흰 뿌리 쪽을 끈으로 묶은 대파 단 여러 개(대파 일반 사진)",
+    "match": "같은 종류",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "대파 일반",
+    "general": true,
+    "page": "https://unsplash.com/photos/7CcXR5wIhEY",
+    "credit": "사진: Christopher Previte / Unsplash"
+   },
+   "about": "대파 일반",
+   "general": true
+  },
+  {
+   "say": "가락시장 대파 1kg이, 한 주 새 [[1,454원]]에서, [[1,978원]]으로 올랐어요.",
+   "read": "가락시장 대파 일 킬로그램이, 한 주 새 천사백오십사 원에서, 천구백칠십팔 원으로 올랐어요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1654722346666-fc814e4457a5?w=1600&q=85&fm=jpg",
+    "shows": "나무 상자에 쌓아 둔 대파 한 무더기와 가격표(대파 일반 사진)",
+    "match": "같은 종류",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "대파 일반",
+    "general": true,
+    "page": "https://unsplash.com/photos/bym2Hsm-JF8",
+    "credit": "사진: David Trinks / Unsplash"
+   },
+   "chip": "1kg 1,454→1,978원",
+   "about": "대파 일반",
+   "general": true
+  },
+  {
+   "say": "[[524원]] 오른 거예요, 11월 30일부터 12월 7일 기준이에요.",
+   "read": "오백이십사 원 오른 거예요, 십일 월 삼십 일부터 십이 월 칠 일 기준이에요.",
+   "about": "대파 일반",
+   "general": true
+  },
+  {
+   "say": "12월 1일 도매가도, 11월 평균보다 [[9.6%]] 높았어요.",
+   "read": "십이 월 일 일 도매가도, 십일 월 평균보다 구 점 육 퍼센트 높았어요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1777499699424-e26d608008f4?w=1600&q=85&fm=jpg",
+    "shows": "밭에 줄지어 자란 대파(대파밭 일반 사진, 산지 불명)",
+    "match": "같은 종류",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "대파밭 일반",
+    "general": true,
+    "page": "https://unsplash.com/photos/axSodkReJ-0",
+    "credit": "사진: Trac Vu / Unsplash"
+   },
+   "chip": "11월 평균보다 9.6%↑",
+   "about": "대파밭 일반",
+   "general": true
+  },
+  {
+   "say": "다만 도매가는 시장 거래 값이라, 마트 값과는 달라요.",
+   "chip": "도매가 ≠ 마트 값",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1765295218728-8e29bb47c1ef?w=1600&q=85&fm=jpg",
+    "shows": "그릇에 담긴 송송 썬 대파(썬 대파 일반 사진)",
+    "match": "같은 종류",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "대파 일반",
+    "general": true,
+    "page": "https://unsplash.com/photos/PG3dNne6FfU",
+    "credit": "사진: Leongsan / Unsplash"
+   },
+   "about": "대파 일반",
+   "general": true
+  },
+  {
+   "say": "그럼 작년 같은 기간은요? 평균 [[2,226원]]이었어요.",
+   "read": "그럼 작년 같은 기간은요? 평균 이천이백이십육 원이었어요.",
+   "card": {
+    "type": "bars",
+    "title": "대파 [[1kg]] 평균 경락가",
+    "sub": "가락시장 · 11월 30일~12월 7일 · 원",
+    "rows": [
+     {
+      "name": "작년 같은 기간",
+      "value": 2226,
+      "label": "2,226"
+     },
+     {
+      "name": "올해",
+      "value": 1769,
+      "label": "1,769 · [[20%↓]]",
+      "hl": true
+     }
+    ],
+    "scale": 0.55,
+    "src": "농수축산신문 · 12월 7일"
+   }
+  },
+  {
+   "say": "올해가 [[457원]], 약 [[20%]] 싸요.",
+   "read": "올해가 사백오십칠 원, 약 이십 퍼센트 싸요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1559836833-2a2c99b1f54f?w=1600&q=85&fm=jpg",
+    "shows": "흰 바탕 위 대파 세 줄기(대파 일반 사진)",
+    "match": "같은 종류",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "대파 일반",
+    "general": true,
+    "page": "https://unsplash.com/photos/CQOm4U4E71M",
+    "credit": "사진: Laura Mitulla / Unsplash"
+   },
+   "chip": "작년보다 457원↓",
+   "about": "대파 일반",
+   "general": true
+  },
+  {
+   "say": "뛴 건 사실이니, 쓸 만큼만 사는 게 마음 편해요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1768860382695-e79bdb937ba0?w=1600&q=85&fm=jpg",
+    "shows": "송송 썬 대파의 흰 부분과 초록 부분(썬 대파 일반 사진)",
+    "match": "같은 종류",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "대파 일반",
+    "general": true,
+    "page": "https://unsplash.com/photos/QzLNjVz8cPM",
+    "credit": "사진: SarahCreates / Unsplash"
+   },
+   "about": "대파 일반",
+   "general": true,
+   "gap": 0.6
+  },
+  {
+   "say": "여러분은 대파, 한 단씩 사세요? 아니면 쟁여 두세요?"
+  }
+ ],
+ "caption": "대파 값이 한 주 만에 36% 올랐다는데, 작년보다도 비쌀까요?\n\n서울 가락동 농수산물 도매시장 대파(일반) 1kg 평균 경락가는 11월 30일~12월 7일 한 주 사이 1,454원에서 1,978원으로 524원(36.0%) 올랐어요. 그 기간 평균은 1,769원으로, 지난해 같은 기간 평균 2,226원보다 457원(약 20%) 낮았어요(농수축산신문 12월 7일).\n\n12월 1일 가락시장 상품 기준 도매가는 대파 1kg이 11월 평균보다 9.6% 높았어요(팜인사이트 12월 7일). 두 숫자는 조사 날짜와 기준이 달라요.\n\n모두 도매시장 값이라 마트·시장에서 사는 값과는 다를 수 있어요. 사진은 일반 대파 사진이에요.\n\n여러분은 대파, 한 단씩 사세요? 아니면 쟁여 두세요? 댓글로 알려 주세요.\n\n출처: 농수축산신문(12월 7일), 팜인사이트(12월 7일)",
+ "tags": [
+  "대파",
+  "대파가격",
+  "장바구니물가",
+  "겨울채소"
+ ],
+ "yt_keyword": "대파 가격",
+ "yt_related": [
+  "대파값",
+  "대파 시세",
+  "대파 도매가격",
+  "장바구니 물가",
+  "겨울 대파"
+ ],
+ "yt_tags": [
+  "대파 가격",
+  "대파값",
+  "대파 시세",
+  "대파 도매가격",
+  "장바구니 물가",
+  "겨울 대파",
+  "가락시장 대파"
+ ],
+ "yt_hashtags": [
+  "대파가격",
+  "대파값",
+  "장바구니물가"
+ ],
+ "yt_lead": "한 주 만에 36% 오른 대파 도매값, 작년 같은 기간과 견주면 어떨까요?",
+ "sources": [
+  "https://www.aflnews.co.kr/news/articleView.html?idxno=333289",
+  "https://www.farminsight.net/news/articleView.html?idxno=17336"
+ ],
+ "credits": [
+  "사진: Christopher Previte / Unsplash",
+  "사진: David Trinks / Unsplash",
+  "사진: SarahCreates / Unsplash",
+  "사진: Trac Vu / Unsplash",
+  "사진: Leongsan / Unsplash",
+  "사진: Laura Mitulla / Unsplash",
+  "영상: Pexels (pexels.com/video/7652493)"
+ ],
+ "dates": {
+  "checked": "2026-12-13",
+  "sources": [
+   {
+    "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=333289",
+    "published": "2026-12-07"
+   },
+   {
+    "url": "https://www.farminsight.net/news/articleView.html?idxno=17336",
+    "published": "2026-12-07"
+   }
+  ],
+  "stat_period": "2026년 11월 30일~12월 7일 가락시장 경락가, 12월 1일 가락시장 도매가"
+ },
+ "review": {
+  "photo_sheet": "359f79df3016"
+ }
+}

@@ -1,0 +1,443 @@
+{
+ "format": "voice",
+ "layout": "rec",
+ "kind": "저녁",
+ "intro": 7,
+ "length": [
+  20,
+  30
+ ],
+ "narrator": "achird",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "achird"
+  ],
+  "why": "추운 일요일 저녁 친구에게 권하는 친근한 추천이라 Achird 솔로(어제 Puck 과 다르게)"
+ },
+ "subject": "일요일 저녁 (방어회·순대국밥·일본식함박스테이크·달걀비빔밥)",
+ "title": "일요일 저녁 아직 못 골랐어? 방어회·순대국밥·일본식함박스테이크·달걀비빔밥",
+ "summary": "일요일 저녁 메뉴로 방어회·순대국밥·일본식함박스테이크·달걀비빔밥 넷을 추천해요.",
+ "headline": "일요일 저녁\n[[아직 못 골랐어?]]",
+ "small": "일요일 저녁, 오늘의 넷",
+ "thumb": {
+  "head": "일요일 저녁\n[[아직 못 골랐어?]]",
+  "sub": "영하 날씨엔 [[뜨끈·든든]] 위주",
+  "photo": {
+   "url": "https://tong.visitkorea.or.kr/cms2/website/26/3097226.jpg",
+   "shows": "뚝배기에 순대와 고기가 든 얼큰한 순대국밥",
+   "match": "같은 종류",
+   "about": "순대국밥",
+   "general": true,
+   "credit": "ⓒ한국관광공사 포토코리아-김지영",
+   "rights": "한국관광공사 포토코리아 공공누리 1유형"
+  }
+ },
+ "yt_title": "일요일 저녁 메뉴 아직 못 골랐어? 방어회·순대국밥·일본식함박스테이크·달걀비빔밥 중에 골라 줄게",
+ "yt_keyword": "일요일 저녁 메뉴",
+ "yt_related": [
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "주말 저녁 메뉴",
+  "방어회",
+  "순대국밥",
+  "함박스테이크"
+ ],
+ "yt_tags": [
+  "일요일 저녁 메뉴",
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "주말 저녁 메뉴",
+  "방어회",
+  "순대국밥",
+  "함박스테이크",
+  "달걀비빔밥"
+ ],
+ "yt_hashtags": [
+  "일요일저녁메뉴",
+  "오늘뭐먹지",
+  "저녁메뉴추천"
+ ],
+ "yt_lead": "일요일 저녁 메뉴 고민될 때, 방어회·순대국밥·일본식함박스테이크·달걀비빔밥 넷 중에 골라 줄게요.",
+ "caption": "일요일 저녁, 아직 못 골랐다면?\n\n기름 오른 겨울 방어회\n얼큰하게 끓인 순대국밥\n소스 듬뿍 일본식함박스테이크\n노른자 톡 달걀비빔밥\n\n오늘 저녁은 넷 중 뭐예요? 댓글로 알려 줘.",
+ "tags": [
+  "일요일저녁메뉴",
+  "저녁메뉴추천",
+  "오늘뭐먹지",
+  "방어회"
+ ],
+ "sources": [],
+ "credits": [
+  "ⓒ한국관광공사 포토코리아-김지영",
+  "사진: Kouji Tsuru / Unsplash"
+ ],
+ "menu_pick": {
+  "menus": [
+   "방어회",
+   "순대국밥",
+   "일본식함박스테이크",
+   "달걀비빔밥"
+  ],
+  "from": "dinner_pick(후보 18개 확인, 날씨 cold)",
+  "why": {
+   "방어회": "겨울 제철 회, 처음 나오는 메뉴",
+   "순대국밥": "영하권 추운 날 뜨끈한 국물, 31일 만, 예전 반응 좋음",
+   "일본식함박스테이크": "든든한 양식 한 끼, 아직 안 나옴",
+   "달걀비빔밥": "가볍게 먹는 밥 메뉴, 32일 만, 예전 반응 좋음"
+  }
+ },
+ "dates": {
+  "checked": "2026-12-13"
+ },
+ "lines": [
+  {
+   "say": "일요일 저녁, 아직 못 골랐어?",
+   "nosub": true,
+   "show": {
+    "thumb": true
+   }
+  },
+  {
+   "say": "그럼 오늘은 이 넷 어때요?",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bangeo-hoe.jpg?width=1600",
+       "shows": "접시에 길게 썰어 담은 방어회 한 상",
+       "match": "같은 종류",
+       "about": "방어회",
+       "general": true,
+       "rights": "위키미디어 공용 CC0 Bangeo-hoe.jpg"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/26/3097226.jpg",
+       "shows": "뚝배기에 순대와 고기가 든 얼큰한 순대국밥",
+       "match": "같은 종류",
+       "about": "순대국밥",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-김지영",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1742626586945-47543e50fd82?w=1600&q=85&fm=jpg",
+       "page": "https://unsplash.com/photos/a-delicious-japanese-meal-with-hamburger-steak-VuirHlnf6sk",
+       "shows": "소스와 달걀 올린 일본식함박스테이크와 흰밥 정식",
+       "match": "같은 종류",
+       "about": "일본식함박스테이크",
+       "general": true,
+       "credit": "사진: Kouji Tsuru / Unsplash",
+       "rights": "Unsplash 무료 라이선스"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17860724887117879.jpg",
+       "shows": "밥 위에 달걀프라이를 올린 달걀비빔밥",
+       "match": "같은 종류",
+       "about": "달걀비빔밥",
+       "general": true,
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     }
+    ],
+    "fade": 0.45
+   }
+  },
+  {
+   "say": "겨울엔 기름 오른 방어회, 한 점이면 끝이죠!",
+   "read": "겨울에는 기름 오른 방어회, 한 점이면 끝이죠!",
+   "subs": [
+    "겨울엔 기름 오른 방어회,",
+    "한 점이면 끝이죠!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bangeo-hoe.jpg?width=1600",
+       "shows": "접시에 길게 썰어 담은 방어회 한 상",
+       "match": "같은 종류",
+       "about": "방어회",
+       "general": true,
+       "rights": "위키미디어 공용 CC0 Bangeo-hoe.jpg"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/26/3097226.jpg",
+       "shows": "뚝배기에 순대와 고기가 든 얼큰한 순대국밥",
+       "match": "같은 종류",
+       "about": "순대국밥",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-김지영",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1742626586945-47543e50fd82?w=1600&q=85&fm=jpg",
+       "page": "https://unsplash.com/photos/a-delicious-japanese-meal-with-hamburger-steak-VuirHlnf6sk",
+       "shows": "소스와 달걀 올린 일본식함박스테이크와 흰밥 정식",
+       "match": "같은 종류",
+       "about": "일본식함박스테이크",
+       "general": true,
+       "credit": "사진: Kouji Tsuru / Unsplash",
+       "rights": "Unsplash 무료 라이선스"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17860724887117879.jpg",
+       "shows": "밥 위에 달걀프라이를 올린 달걀비빔밥",
+       "match": "같은 종류",
+       "about": "달걀비빔밥",
+       "general": true,
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     }
+    ],
+    "hl": 0
+   }
+  },
+  {
+   "say": "얼큰한 국물에 순대 듬뿍, 순대국밥은 어때요?",
+   "subs": [
+    "얼큰한 국물에 순대 듬뿍,",
+    "순대국밥은 어때요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bangeo-hoe.jpg?width=1600",
+       "shows": "접시에 길게 썰어 담은 방어회 한 상",
+       "match": "같은 종류",
+       "about": "방어회",
+       "general": true,
+       "rights": "위키미디어 공용 CC0 Bangeo-hoe.jpg"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/26/3097226.jpg",
+       "shows": "뚝배기에 순대와 고기가 든 얼큰한 순대국밥",
+       "match": "같은 종류",
+       "about": "순대국밥",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-김지영",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1742626586945-47543e50fd82?w=1600&q=85&fm=jpg",
+       "page": "https://unsplash.com/photos/a-delicious-japanese-meal-with-hamburger-steak-VuirHlnf6sk",
+       "shows": "소스와 달걀 올린 일본식함박스테이크와 흰밥 정식",
+       "match": "같은 종류",
+       "about": "일본식함박스테이크",
+       "general": true,
+       "credit": "사진: Kouji Tsuru / Unsplash",
+       "rights": "Unsplash 무료 라이선스"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17860724887117879.jpg",
+       "shows": "밥 위에 달걀프라이를 올린 달걀비빔밥",
+       "match": "같은 종류",
+       "about": "달걀비빔밥",
+       "general": true,
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     }
+    ],
+    "hl": 1
+   }
+  },
+  {
+   "say": "소스 듬뿍 일본식함박스테이크, 밥 한 공기 뚝딱!",
+   "read": "소스 듬뿍 일본식 함박스테이크, 밥 한 공기 뚝딱!",
+   "subs": [
+    "소스 듬뿍 일본식함박스테이크,",
+    "밥 한 공기 뚝딱!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bangeo-hoe.jpg?width=1600",
+       "shows": "접시에 길게 썰어 담은 방어회 한 상",
+       "match": "같은 종류",
+       "about": "방어회",
+       "general": true,
+       "rights": "위키미디어 공용 CC0 Bangeo-hoe.jpg"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/26/3097226.jpg",
+       "shows": "뚝배기에 순대와 고기가 든 얼큰한 순대국밥",
+       "match": "같은 종류",
+       "about": "순대국밥",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-김지영",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1742626586945-47543e50fd82?w=1600&q=85&fm=jpg",
+       "page": "https://unsplash.com/photos/a-delicious-japanese-meal-with-hamburger-steak-VuirHlnf6sk",
+       "shows": "소스와 달걀 올린 일본식함박스테이크와 흰밥 정식",
+       "match": "같은 종류",
+       "about": "일본식함박스테이크",
+       "general": true,
+       "credit": "사진: Kouji Tsuru / Unsplash",
+       "rights": "Unsplash 무료 라이선스"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17860724887117879.jpg",
+       "shows": "밥 위에 달걀프라이를 올린 달걀비빔밥",
+       "match": "같은 종류",
+       "about": "달걀비빔밥",
+       "general": true,
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     }
+    ],
+    "hl": 2
+   }
+  },
+  {
+   "say": "노른자 톡 터뜨려, 달걀비빔밥으로 가볍게 먹어요.",
+   "subs": [
+    "노른자 톡 터뜨려,",
+    "달걀비빔밥으로 가볍게 먹어요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bangeo-hoe.jpg?width=1600",
+       "shows": "접시에 길게 썰어 담은 방어회 한 상",
+       "match": "같은 종류",
+       "about": "방어회",
+       "general": true,
+       "rights": "위키미디어 공용 CC0 Bangeo-hoe.jpg"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/26/3097226.jpg",
+       "shows": "뚝배기에 순대와 고기가 든 얼큰한 순대국밥",
+       "match": "같은 종류",
+       "about": "순대국밥",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-김지영",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1742626586945-47543e50fd82?w=1600&q=85&fm=jpg",
+       "page": "https://unsplash.com/photos/a-delicious-japanese-meal-with-hamburger-steak-VuirHlnf6sk",
+       "shows": "소스와 달걀 올린 일본식함박스테이크와 흰밥 정식",
+       "match": "같은 종류",
+       "about": "일본식함박스테이크",
+       "general": true,
+       "credit": "사진: Kouji Tsuru / Unsplash",
+       "rights": "Unsplash 무료 라이선스"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17860724887117879.jpg",
+       "shows": "밥 위에 달걀프라이를 올린 달걀비빔밥",
+       "match": "같은 종류",
+       "about": "달걀비빔밥",
+       "general": true,
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     }
+    ],
+    "hl": 3
+   }
+  },
+  {
+   "say": "넷 중에 오늘 뭐 먹을래? 댓글로 알려 줘.",
+   "subs": [
+    "넷 중에 오늘 뭐 먹을래?",
+    "댓글로 알려 줘."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bangeo-hoe.jpg?width=1600",
+       "shows": "접시에 길게 썰어 담은 방어회 한 상",
+       "match": "같은 종류",
+       "about": "방어회",
+       "general": true,
+       "rights": "위키미디어 공용 CC0 Bangeo-hoe.jpg"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/26/3097226.jpg",
+       "shows": "뚝배기에 순대와 고기가 든 얼큰한 순대국밥",
+       "match": "같은 종류",
+       "about": "순대국밥",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-김지영",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1742626586945-47543e50fd82?w=1600&q=85&fm=jpg",
+       "page": "https://unsplash.com/photos/a-delicious-japanese-meal-with-hamburger-steak-VuirHlnf6sk",
+       "shows": "소스와 달걀 올린 일본식함박스테이크와 흰밥 정식",
+       "match": "같은 종류",
+       "about": "일본식함박스테이크",
+       "general": true,
+       "credit": "사진: Kouji Tsuru / Unsplash",
+       "rights": "Unsplash 무료 라이선스"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17860724887117879.jpg",
+       "shows": "밥 위에 달걀프라이를 올린 달걀비빔밥",
+       "match": "같은 종류",
+       "about": "달걀비빔밥",
+       "general": true,
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "review": {
+  "photo_sheet": "7ed136608dd2"
+ }
+}
