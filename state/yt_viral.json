@@ -1,82 +1,5 @@
 {
   "days": {
-    "2026-11-11": {
-      "picks": [
-        {
-          "id": "rd6fVa3xzxU",
-          "title": "김장 어렵다고요? 홍윤화가 알려주는 쉽게 김치 담그는 꿀팁🥬",
-          "channel": "유자픽",
-          "subs": 80200,
-          "views": 56240,
-          "median": 1947,
-          "n": 47,
-          "multiple": 28.9,
-          "hours": 51,
-          "formulas": [
-            "물음",
-            "방법·꿀팁"
-          ],
-          "query": "음식 꿀팁",
-          "url": "https://youtube.com/shorts/rd6fVa3xzxU"
-        },
-        {
-          "id": "KawltGwzQfI",
-          "title": "꼬막 이렇게 삶으면 절대 후회합니다! 쫄깃함이 사라지는 이유",
-          "channel": "새로운 농업",
-          "subs": 11200,
-          "views": 72282,
-          "median": 5239,
-          "n": 32,
-          "multiple": 13.8,
-          "hours": 47,
-          "formulas": [
-            "경고·실수",
-            "몰랐던 사실",
-            "방법·꿀팁"
-          ],
-          "query": "제철 음식",
-          "url": "https://youtube.com/shorts/KawltGwzQfI"
-        },
-        {
-          "id": "WatXH9OrM6Q",
-          "title": "예쁜데 다이어트에도 최고!",
-          "channel": "JJinjubu 찐주부",
-          "subs": 61600,
-          "views": 22327,
-          "median": 10792,
-          "n": 47,
-          "multiple": 2.1,
-          "hours": 65,
-          "formulas": [],
-          "query": "다이어트 음식",
-          "url": "https://youtube.com/shorts/WatXH9OrM6Q"
-        },
-        {
-          "id": "ZzG34GpeJ5E",
-          "title": "코끼리만큼 먹어도 살안찌는 식단 3가지?",
-          "channel": "다이어트 레시피 택배",
-          "subs": 16500,
-          "views": 14855,
-          "median": 7077,
-          "n": 48,
-          "multiple": 2.1,
-          "hours": 65,
-          "formulas": [
-            "숫자·순위",
-            "물음"
-          ],
-          "query": "다이어트 음식",
-          "url": "https://youtube.com/shorts/ZzG34GpeJ5E"
-        }
-      ],
-      "leaders": [],
-      "stats": {
-        "searched": 212,
-        "shorts": 200,
-        "channels": 120,
-        "thin": 4
-      }
-    },
     "2026-11-12": {
       "picks": [
         {
@@ -2694,6 +2617,98 @@
         "shorts": 193,
         "channels": 120,
         "thin": 4
+      }
+    },
+    "2026-12-12": {
+      "picks": [
+        {
+          "id": "Tq7giTtWlpU",
+          "title": "대파 무조건 이렇게 보관하세요※요리꿀팁/건강정보/음식/집...",
+          "channel": "건강과 삶",
+          "subs": 41000,
+          "views": 114422,
+          "median": 2738,
+          "n": 15,
+          "multiple": 41.8,
+          "hours": 29,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/Tq7giTtWlpU"
+        },
+        {
+          "id": "fGPjDrvoN04",
+          "title": "편의점 신상 스낵 3종 순위 맥이기🏅리뷰 전문 점주의 찐후기",
+          "channel": "일미남",
+          "subs": 7420,
+          "views": 10611,
+          "median": 1292,
+          "n": 30,
+          "multiple": 8.2,
+          "hours": 69,
+          "formulas": [
+            "숫자·순위",
+            "신상·한정",
+            "경고·실수",
+            "직접 해 봄"
+          ],
+          "query": "편의점 신상",
+          "url": "https://youtube.com/shorts/fGPjDrvoN04"
+        },
+        {
+          "id": "rlB2t4WFDG0",
+          "title": "구구콘 + 티라미수맛 그릭레시피",
+          "channel": "에이핏 맛있고 건강한 다이어트",
+          "subs": 20700,
+          "views": 16463,
+          "median": 2878,
+          "n": 49,
+          "multiple": 5.7,
+          "hours": 44,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/rlB2t4WFDG0"
+        },
+        {
+          "id": "mfvO73fdT5w",
+          "title": "대파 무조건 이렇게 보관하세요🍀요리꿀팁/건강정보/음식/집밥/건강한 밥상",
+          "channel": "식물조아~ ☘️",
+          "subs": 121000,
+          "views": 32766,
+          "median": 6182,
+          "n": 21,
+          "multiple": 5.3,
+          "hours": 56,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/mfvO73fdT5w"
+        },
+        {
+          "id": "1-5ydRcNuLQ",
+          "title": "저녁밥대신",
+          "channel": "요새피나🪴",
+          "subs": 86500,
+          "views": 16503,
+          "median": 5562,
+          "n": 38,
+          "multiple": 3.0,
+          "hours": 58,
+          "formulas": [],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/1-5ydRcNuLQ"
+        }
+      ],
+      "leaders": [],
+      "stats": {
+        "searched": 212,
+        "shorts": 194,
+        "channels": 120,
+        "thin": 6
       }
     }
   }
