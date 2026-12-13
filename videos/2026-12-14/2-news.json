@@ -1,0 +1,236 @@
+{
+ "kind": "소식",
+ "format": "cards",
+ "mode": "story",
+ "pill": "이슈",
+ "subject": "2026-12-14 저가 뷔페 · 한 달마다 바뀌는 신메뉴",
+ "title": "저가 뷔페는 왜 한 달마다 메뉴를 바꿀까, 애슐리퀸즈 올해 약 128종",
+ "summary": "고물가 속 저가 뷔페 시장이 커지자 프랜차이즈들이 신메뉴 주기를 한 달 안팎으로 줄였어요. 애슐리퀸즈는 올해 시즌 신메뉴가 약 128종이고, 뷔페·무한리필 프랜차이즈 9곳 소비액은 1년 전보다 8.7% 늘었어요.",
+ "kicker": "12월 14일 월요일",
+ "meta": {
+  "angle": "시차·왜",
+  "fallback": "",
+  "click": "2030 직장인·가족 외식 담당이 요즘 뷔페 메뉴가 왜 이렇게 자주 바뀌는지 궁금해 누르고, 뷔페 가자는 친구에게 보냄",
+  "exclude": "기사 한 곳(조선비즈)에 숫자가 몰려 있고 소비액은 시장조사 업체 추정치임",
+  "others": [
+   {
+    "name": "CU 머랭롤",
+    "click": "편의점 디저트 관심자",
+    "exclude": "오늘 발견형·블로그 소재로 씀"
+   },
+   {
+    "name": "세븐일레븐 해외 디저트 600만 개",
+    "click": "연말 홈파티 준비자",
+    "exclude": "원문(아이뉴스24)이 열리지 않아 숫자를 못 맞춤"
+   },
+   {
+    "name": "소비자물가 3개월 연속 둔화",
+    "click": "장보기 부담 느끼는 사람",
+    "exclude": "11월 통계는 12월 2일 발표라 오늘 소식이 아님·12월 3일 카드와 겹침"
+   }
+  ]
+ },
+ "thumb": {
+  "head": "뷔페 메뉴\n[[한 달마다]] 바뀜",
+  "sub": "올해 신메뉴 [[약 128종]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1696940823960-ee5242bddc47?w=2000&q=85&fm=jpg",
+   "shows": "조명 아래 철판·팬에 구운 고기와 요리가 놓인 뷔페 줄(뷔페 일반 사진, 특정 브랜드 아님)",
+   "match": "분위기",
+   "general": true,
+   "about": "뷔페 일반",
+   "rights": "Unsplash 무료 라이선스",
+   "credit": "사진: Swipe / Unsplash",
+   "page": "https://unsplash.com/photos/QoH5d7E0jCk",
+   "fit": "cover"
+  }
+ },
+ "cover": {
+  "label": "오늘의 먹거리 이슈",
+  "title": "뷔페 메뉴,\n[[왜 자꾸 바뀔까?]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1696940823960-ee5242bddc47?w=2000&q=85&fm=jpg",
+   "shows": "조명 아래 철판·팬에 구운 고기와 요리가 놓인 뷔페 줄(뷔페 일반 사진, 특정 브랜드 아님)",
+   "match": "분위기",
+   "general": true,
+   "about": "뷔페 일반",
+   "rights": "Unsplash 무료 라이선스",
+   "credit": "사진: Swipe / Unsplash",
+   "page": "https://unsplash.com/photos/QoH5d7E0jCk"
+  }
+ },
+ "cards": [
+  {
+   "tag": "외식",
+   "headline": "한 달마다\n[[새 메뉴]]",
+   "big": "약 128종",
+   "basis": "애슐리퀸즈 올해 시즌 신메뉴 · 회사 발표 기준 기사",
+   "why": [
+    "2024년 한 해 출시 가짓수의",
+    "두 배가 넘는다고 해요"
+   ],
+   "src": "조선비즈 · 12월 13일",
+   "q": "왜 자꾸 바뀌어?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1722477936580-84aa10762b0b?w=2000&q=85&fm=jpg",
+    "shows": "뚜껑 달린 보온 용기에 담긴 여러 요리가 놓인 뷔페 테이블(뷔페 일반 사진)",
+    "match": "분위기",
+    "general": true,
+    "about": "뷔페 일반",
+    "rights": "Unsplash 무료 라이선스",
+    "credit": "사진: Edwin Petrus / Unsplash",
+    "page": "https://unsplash.com/photos/Ri2dPW_kP0k"
+   }
+  },
+  {
+   "tag": "까닭",
+   "headline": "한 번 오면\n[[여러 메뉴]]를",
+   "big": "방문 빈도",
+   "basis": "외식업계 관계자 설명 · 기사 인용",
+   "why": [
+    "뷔페는 신메뉴가 객단가로 안 이어져",
+    "자주 오게 하는 게 중요하대요"
+   ],
+   "src": "조선비즈 · 12월 13일",
+   "q": "효과는 있어?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1662982693758-f69fcb81e7d2?w=2000&q=85&fm=jpg",
+    "shows": "큰 그릇에 담긴 샐러드와 채소 음식이 줄지은 뷔페 줄(뷔페 일반 사진)",
+    "match": "분위기",
+    "general": true,
+    "about": "뷔페 일반",
+    "rights": "Unsplash 무료 라이선스",
+    "credit": "사진: engin akyurt / Unsplash",
+    "page": "https://unsplash.com/photos/gaLpc1k6AXo"
+   }
+  },
+  {
+   "tag": "효과",
+   "headline": "망고 메뉴 기간\n방문객 [[33% ↑]]",
+   "big": "33% ↑",
+   "basis": "빕스 생망고 페스티벌 · 전년 동기 대비",
+   "why": [
+    "방문객의 약 20%는",
+    "망고 메뉴가 목적이었어요"
+   ],
+   "src": "조선비즈 · 12월 13일",
+   "q": "시장은 커졌어?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1675949873154-7496809f1c9b?w=2000&q=85&fm=jpg",
+    "shows": "트레이에 놓인 컵 디저트와 케이크가 진열된 뷔페 디저트 코너(뷔페 일반 사진)",
+    "match": "분위기",
+    "general": true,
+    "about": "뷔페 디저트 일반",
+    "rights": "Unsplash 무료 라이선스",
+    "credit": "사진: Encal Media / Unsplash",
+    "page": "https://unsplash.com/photos/JJOQ1gezuF8"
+   }
+  },
+  {
+   "type": "chart",
+   "tag": "시장",
+   "headline": "뷔페 소비액\n[[8.7% ↑]]",
+   "chart": {
+    "unit": "%",
+    "note": "뷔페·무한리필 프랜차이즈 9곳 · 2025.9~2026.8 소비액 · 전년 동기 대비",
+    "bars": [
+     {
+      "label": "빕스",
+      "value": 47.6
+     },
+     {
+      "label": "샤브올데이",
+      "value": 9.5
+     },
+     {
+      "label": "9곳 전체",
+      "value": 8.7
+     },
+     {
+      "label": "애슐리퀸즈",
+      "value": 7.6
+     }
+    ],
+    "hi": 0
+   },
+   "why": [
+    "9곳 합계는 약 1조 8,946억 원으로",
+    "2년 전보다 약 48% 늘었어요"
+   ],
+   "src": "엠브레인 구매딥데이터 · 조선비즈 12월 13일",
+   "q": "전체 시장은?"
+  },
+  {
+   "type": "summary",
+   "tag": "정리",
+   "headline": "메뉴 주기가\n[[짧아졌어요]]",
+   "points": [
+    "애슐리퀸즈 올해 신메뉴 약 128종",
+    "빕스 망고 기간 방문객 33% ↑",
+    "뷔페 9곳 소비액 1년 새 8.7% ↑"
+   ],
+   "ask": "요즘 뷔페, 몇 번 가 보셨어요?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1555244162-803834f70033?w=2000&q=85&fm=jpg",
+    "shows": "꽃 장식 옆 보온 용기에 담긴 여러 요리가 놓인 뷔페 테이블(뷔페 일반 사진)",
+    "match": "분위기",
+    "general": true,
+    "about": "뷔페 일반",
+    "rights": "Unsplash 무료 라이선스",
+    "credit": "사진: Saile Ilyas / Unsplash",
+    "page": "https://unsplash.com/photos/SiwrpBnxDww"
+   }
+  }
+ ],
+ "caption": "뷔페 메뉴가 왜 이렇게 자주 바뀌는지 아세요?\n저가 뷔페 · 신메뉴 주기 · 뷔페 소비액, 12월 14일 먹거리 이슈\n\n조선비즈에 따르면 애슐리퀸즈는 올해 10월까지 일곱 차례 대규모 메뉴 개편을 했고, 한정 메뉴와 이번 겨울 메뉴(17종)까지 합치면 최소 11차례예요. 올해 시즌 신메뉴는 약 128종으로 2024년 연간 출시 가짓수의 두 배가 넘는다고 해요.\n\n외식업계 관계자는 뷔페가 신메뉴로 객단가를 올리기 어려워서 방문 빈도를 높이는 게 중요하다고 설명했어요. 빕스는 생망고 페스티벌 기간 방문객이 전년 동기보다 33% 늘었고, 방문객의 약 20%는 망고 메뉴가 목적이었다고 해요.\n\n시장조사 업체 엠브레인은 뷔페·무한리필 프랜차이즈 9곳의 2025년 9월~2026년 8월 소비액을 약 1조 8,946억 원으로 추산했고, 1년 전보다 8.7%, 2년 전보다 약 48% 늘었다고 했어요. 소비액은 추정치예요. 사진은 일반 뷔페 사진이에요.\n\n요즘 뷔페, 몇 번 가 보셨어요? 댓글로 알려 주세요.\n\n출처: 조선비즈(12월 13일), 엠브레인 구매딥데이터(조선비즈 인용)",
+ "tags": [
+  "뷔페",
+  "저가뷔페",
+  "애슐리퀸즈",
+  "오늘의뉴스"
+ ],
+ "sources": [
+  "https://biz.chosun.com/distribution/channel/2026/12/13/DDYTUT3YERBWLJTRA22KFNAMNY/"
+ ],
+ "credits": [
+  "사진: Swipe / Unsplash",
+  "사진: Edwin Petrus / Unsplash",
+  "사진: engin akyurt / Unsplash",
+  "사진: Encal Media / Unsplash",
+  "사진: Saile Ilyas / Unsplash"
+ ],
+ "yt_title": "저가 뷔페 신메뉴 주기, 애슐리퀸즈 올해 약 128종 왜?",
+ "yt_keyword": "저가 뷔페",
+ "yt_related": [
+  "애슐리퀸즈 신메뉴",
+  "뷔페 신메뉴",
+  "빕스 신메뉴",
+  "뷔페 물가"
+ ],
+ "yt_tags": [
+  "저가 뷔페",
+  "애슐리퀸즈 신메뉴",
+  "뷔페 신메뉴",
+  "빕스",
+  "샤브올데이"
+ ],
+ "yt_hashtags": [
+  "저가뷔페",
+  "애슐리퀸즈",
+  "뷔페"
+ ],
+ "yt_lead": "저가 뷔페가 한 달마다 메뉴를 바꾸는 까닭을 숫자로 따라가 봤어요.",
+ "dates": {
+  "checked": "2026-12-14",
+  "sources": [
+   {
+    "url": "https://biz.chosun.com/distribution/channel/2026/12/13/DDYTUT3YERBWLJTRA22KFNAMNY/",
+    "published": "2026-12-13"
+   }
+  ],
+  "stat_period": "애슐리퀸즈 2026년 신메뉴 가짓수, 엠브레인 소비액 2025년 9월~2026년 8월"
+ },
+ "review": {
+  "photo_sheet": "e690139e10db"
+ }
+}

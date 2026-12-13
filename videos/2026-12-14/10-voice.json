@@ -1,0 +1,281 @@
+{
+ "plan_hook": {
+  "pick": "호기심",
+  "why": "600만 개 팔린 디저트가 배로 왔다는 의외의 물음을 걸고 끝에서 할인 기간으로 답함",
+  "others": [
+   "혜택",
+   "가격"
+  ]
+ },
+ "title_pick": {
+  "candidates": [
+   "일본 디저트 600만 개, 세븐일레븐은 배로 105번 날랐다",
+   "600만 개 팔린 일본 디저트, 비행기 아니고 배로 왔다고?",
+   "세븐일레븐 일본 디저트 20% 할인, 14일부터 31일까지"
+  ],
+  "pick": "세븐일레븐 일본 디저트 600만 개, 배로 105번 날랐다",
+  "like": "편의점 김밥 난리 난 이유, GS25 36% 늘었대 (1843회, 4.8배) — 편의점 숫자+의외의 이유 꼴. 세븐일레븐 샐러드 소식(0.4배)은 나열형이라 피함",
+  "sure": "낮음"
+ },
+ "script_check": {
+  "score": 8,
+  "fix": "2번 예고(할인 기간)를 9번에서 답함, 마진 문장은 회사 설명임을 밝힘, 효능·맛 평가 없음"
+ },
+ "followup": {
+  "of": "2026-10-16/4-find",
+  "new": "일본 디저트 7종 누적 600만 개, 생초코파이 국내 150만 개, 해상 콜드체인 105회 운항, 겨울 한정 딸기 60만 개"
+ },
+ "format": "voice",
+ "kind": "해설",
+ "subject": "세븐일레븐 일본 디저트 600만 개 · 해상 운송 105회",
+ "title": "일본 디저트 600만 개, 비행기 아니고 배로 왔다고?",
+ "yt_title": "세븐일레븐 일본 디저트 600만 개, 배로 105번 날랐다",
+ "headline": "600만 개 팔린\n[[일본 디저트]]",
+ "thumb": {
+  "sub": "배로 [[105번]] 날랐대요"
+ },
+ "narrator": "achird",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "achird"
+  ],
+  "why": "편의점 신상 디저트 소식을 친구에게 알려 주듯 전하는 발견 이야기라 Achird 솔로(어제 Charon과 다르게)"
+ },
+ "lines": [
+  {
+   "say": "일본 디저트 [[600만 개]], 비행기가 아니라 배로 왔다는데요?",
+   "read": "일본 디저트 육백만 개, 비행기가 아니라 배로 왔다는데요?",
+   "video": {
+    "url": "https://www.pexels.com/download/video/26893767/",
+    "from": 9,
+    "shows": "컨테이너를 가득 실은 화물선을 위에서 본 장면(컨테이너선 일반 영상)",
+    "match": "분위기",
+    "about": "컨테이너선 영상",
+    "rights": "Pexels 무료 라이선스"
+   },
+   "chip": "600만 개, 배로 왔다?",
+   "about": "컨테이너선 영상"
+  },
+  {
+   "say": "끝까지 보면, 지금 [[할인]]하는 것까지 알려 드려요.",
+   "chip": "끝까지 보면 할인 기간",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1780798465831-de1e4d58ee46?w=1600&q=85&fm=jpg",
+    "shows": "그릇에 담긴 캐러멜 푸딩과 숟가락(푸딩 일반 사진)",
+    "match": "같은 종류",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "푸딩 일반",
+    "general": true,
+    "page": "https://unsplash.com/photos/gynfA2P1dis",
+    "credit": "사진: Kamara Rahmat / Unsplash"
+   },
+   "about": "푸딩 일반",
+   "general": true
+  },
+  {
+   "say": "일본에서 들여온 디저트 [[7종]], 누적 [[600만 개]]를 넘었대요.",
+   "read": "일본에서 들여온 디저트 일곱 종, 누적 육백만 개를 넘었대요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1768203635611-c8542d3d1c6f?w=1600&q=85&fm=jpg",
+    "shows": "유리병에 담긴 우유빛 크림 푸딩(푸딩 일반 사진)",
+    "match": "분위기",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "푸딩 일반",
+    "page": "https://unsplash.com/photos/AuW5yjwnOUo",
+    "credit": "사진: Lee Milo / Unsplash"
+   },
+   "chip": "7종 누적 600만 개",
+   "about": "푸딩 일반"
+  },
+  {
+   "say": "푸딩, 브륄레 밀크, 초코파이 같은 냉장 디저트예요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1763651004905-978eb62c157c?w=1600&q=85&fm=jpg",
+    "shows": "진열대에 놓인 캐러멜 커스터드 디저트(디저트 일반 사진)",
+    "match": "분위기",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "냉장 디저트 일반",
+    "page": "https://unsplash.com/photos/CyLQbfdsxvM",
+    "credit": "사진: Sameer Srivastava / Unsplash"
+   },
+   "about": "냉장 디저트 일반"
+  },
+  {
+   "say": "온도에 까다로운 디저트라, 냉장 컨테이너로 부산항까지 직접 날랐어요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1636545256808-c2f40f2b6cdb?w=1600&q=85&fm=jpg",
+    "shows": "바다 위 컨테이너선 갑판의 컨테이너(일반 사진)",
+    "match": "분위기",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "컨테이너선 일반",
+    "general": true,
+    "page": "https://unsplash.com/photos/u0AClDhw800",
+    "credit": "사진: Rinson Chory / Unsplash"
+   },
+   "about": "컨테이너선 일반",
+   "general": true
+  },
+  {
+   "say": "2년 동안 쾌속선이 [[105번]], 일본에서 부산항으로 달렸대요.",
+   "read": "이 년 동안 쾌속선이 백오 번, 일본에서 부산항으로 달렸대요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1724597500306-a4cbb7d1324e?w=1600&q=85&fm=jpg",
+    "shows": "바다 위를 달리는 컨테이너선 항공 사진(일반 사진)",
+    "match": "분위기",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "컨테이너선 일반",
+    "general": true,
+    "page": "https://unsplash.com/photos/0A7YwYhZhWw",
+    "credit": "사진: Bent Van Aeken / Unsplash"
+   },
+   "chip": "2년간 105회 운항",
+   "about": "컨테이너선 일반",
+   "general": true,
+   "gap": 0.6
+  },
+  {
+   "say": "생초코파이는 국내에서만 [[150만 개]], 딸기 한정판은 [[60만 개]]예요.",
+   "read": "생초코파이는 국내에서만 백오십만 개, 딸기 한정판은 육십만 개예요.",
+   "chip": "생초코파이 150만 개",
+   "card": {
+    "type": "bars",
+    "title": "일본 디저트 [[누적 판매]]",
+    "sub": "세븐일레븐 · 2026년 12월 13일 발표 · 만 개",
+    "rows": [
+     {
+      "name": "딸기 한정판",
+      "value": 60,
+      "label": "60 한정"
+     },
+     {
+      "name": "생초코파이",
+      "value": 150,
+      "label": "150"
+     },
+     {
+      "name": "7종 전체",
+      "value": 600,
+      "label": "600",
+      "hl": true
+     }
+    ],
+    "scale": 0.55,
+    "src": "뉴시스·이투데이 · 12월 13일"
+   }
+  },
+  {
+   "say": "다만 회사 말로는, 물류비와 관세 때문에 마진은 낮다고 해요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1590496793907-4d66e2994b4d?w=1600&q=85&fm=jpg",
+    "shows": "크레인으로 컨테이너를 싣는 항구(일반 사진, 부산항 아님)",
+    "match": "분위기",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "항구 일반",
+    "general": true,
+    "page": "https://unsplash.com/photos/yx20mpDyr2I",
+    "credit": "사진: Timelab / Unsplash"
+   },
+   "about": "항구 일반",
+   "general": true
+  },
+  {
+   "say": "14일부터 31일까지, 7종은 [[2개 이상]] 사면 [[20%]] 할인이에요.",
+   "read": "십사 일부터 삼십일 일까지, 일곱 종은 두 개 이상 사면 이십 퍼센트 할인이에요.",
+   "video": {
+    "url": "https://www.pexels.com/download/video/30513156/",
+    "from": 0,
+    "shows": "접시 위 캐러멜 푸딩 한 조각과 숟가락(푸딩 일반 영상)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "푸딩 일반",
+    "rights": "Pexels 무료 라이선스"
+   },
+   "chip": "2개 이상 20% 할인",
+   "about": "푸딩 일반",
+   "general": true
+  },
+  {
+   "say": "여러분은 푸딩파예요? 아니면 초코파이파예요?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1584982890941-b788ae5a54df?w=1600&q=85&fm=jpg",
+    "shows": "딸기를 얹은 크림 케이크(딸기 디저트 일반 사진, 제품 아님)",
+    "match": "같은 종류",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "딸기 디저트 일반",
+    "general": true,
+    "page": "https://unsplash.com/photos/J-46sdLKbRY",
+    "credit": "사진: David Holifield / Unsplash"
+   },
+   "about": "딸기 디저트 일반",
+   "general": true
+  }
+ ],
+ "caption": "일본 디저트 600만 개가 비행기가 아니라 배로 왔다는데, 무슨 얘기일까요?\n\n세븐일레븐은 해외 직소싱으로 들여온 일본 디저트 7종(오하요브륄레밀크, 생 초코파이 2종, 토라쿠푸딩 2종, 오하요저지우유푸딩 2종)의 누적 판매량이 600만 개를 넘었다고 13일 밝혔어요. 국내 누적 150만 개를 넘은 생 초코파이는 겨울 한정 딸기 맛을 60만 개 한정으로 내놨어요.\n\n온도와 소비기한이 까다로운 냉장·냉동 디저트라, 2024년 12월부터 2년간 총 105회 쾌속선으로 일본에서 부산항까지 냉장·냉동 컨테이너로 직접 옮겼다고 해요. 회사는 물류비와 관세 때문에 마진이 낮다고 설명했어요.\n\n14일부터 31일까지 이 7종은 2개 이상 사면 20% 할인이에요. 사진은 일반 디저트·선박 사진이에요.\n\n여러분은 푸딩파예요? 아니면 초코파이파예요? 댓글로 알려 주세요.\n\n출처: 뉴시스(12월 13일), 이투데이(12월 13일)",
+ "tags": [
+  "세븐일레븐",
+  "편의점디저트",
+  "일본디저트",
+  "생초코파이"
+ ],
+ "yt_keyword": "세븐일레븐 일본 디저트",
+ "yt_related": [
+  "편의점 디저트",
+  "생초코파이",
+  "세븐일레븐 푸딩",
+  "연말 홈파티 디저트",
+  "직소싱 디저트"
+ ],
+ "yt_tags": [
+  "세븐일레븐 일본 디저트",
+  "편의점 디저트",
+  "생초코파이",
+  "세븐일레븐 푸딩",
+  "연말 홈파티 디저트",
+  "해외 직소싱",
+  "디저트 할인"
+ ],
+ "yt_hashtags": [
+  "세븐일레븐",
+  "편의점디저트",
+  "생초코파이"
+ ],
+ "yt_lead": "세븐일레븐 일본 디저트 7종이 600만 개 팔렸고, 배로 105번 날랐다고 해요.",
+ "sources": [
+  "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261213_0003906574",
+  "https://www.etoday.co.kr/news/view/2660148"
+ ],
+ "credits": [
+  "사진: Kamara Rahmat / Unsplash",
+  "사진: Lee Milo / Unsplash",
+  "사진: Sameer Srivastava / Unsplash",
+  "사진: Rinson Chory / Unsplash",
+  "사진: Bent Van Aeken / Unsplash",
+  "사진: kaouther djouada / Unsplash",
+  "사진: Timelab / Unsplash",
+  "사진: David Holifield / Unsplash",
+  "영상: Pexels (pexels.com/video/26893767, 30513156)"
+ ],
+ "dates": {
+  "checked": "2026-12-14",
+  "sources": [
+   {
+    "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261213_0003906574",
+    "published": "2026-12-13"
+   },
+   {
+    "url": "https://www.etoday.co.kr/news/view/2660148",
+    "published": "2026-12-13"
+   }
+  ],
+  "event": {
+   "name": "세븐일레븐 글로벌 디저트 7종 20% 할인",
+   "start": "2026-12-14",
+   "end": "2026-12-31"
+  },
+  "stat_period": "누적 판매량(2026년 12월 13일 발표 기준), 해상 운항 2024년 12월부터 2년간"
+ },
+ "review": {
+  "photo_sheet": "c2675fb73939"
+ }
+}

@@ -1,0 +1,493 @@
+{
+ "format": "voice",
+ "layout": "rec",
+ "kind": "저녁",
+ "intro": 7,
+ "length": [
+  20,
+  30
+ ],
+ "narrator": "puck",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "puck"
+  ],
+  "why": "쌀쌀한 월요일 퇴근길 저녁을 경쾌하게 권하는 추천이라 Puck 솔로(어제 Achird 와 다르게)"
+ },
+ "subject": "월요일 저녁 (바쿠테·보쌈·탕수육·팔보채)",
+ "title": "월요일 저녁 내가 골라 줄게 바쿠테·보쌈·탕수육·팔보채",
+ "summary": "월요일 저녁 메뉴로 바쿠테·보쌈·탕수육·팔보채 넷을 추천해요.",
+ "headline": "월요일 저녁\n[[내가 골라 줄게]]",
+ "small": "월요일 저녁, 오늘의 넷",
+ "thumb": {
+  "head": "월요일 저녁\n[[내가 골라 줄게]]",
+  "sub": "쌀쌀한 퇴근길 [[뜨끈·푸짐]]",
+  "photo": {
+   "url": "https://tong.visitkorea.or.kr/cms2/website/45/2706945.jpg",
+   "shows": "검은 접시에 썬 보쌈 수육과 무채·보쌈김치",
+   "match": "같은 종류",
+   "about": "보쌈",
+   "general": true,
+   "credit": "ⓒ한국관광공사 포토코리아-알렉스 분도",
+   "rights": "한국관광공사 포토코리아 공공누리 1유형"
+  }
+ },
+ "yt_title": "월요일 저녁 메뉴 내가 골라 줄게, 바쿠테·보쌈·탕수육·팔보채 중에 뭐 먹을래?",
+ "yt_keyword": "월요일 저녁 메뉴",
+ "yt_related": [
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "월요일 퇴근 저녁",
+  "바쿠테",
+  "보쌈",
+  "탕수육"
+ ],
+ "yt_tags": [
+  "월요일 저녁 메뉴",
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "월요일 퇴근 저녁",
+  "바쿠테",
+  "보쌈",
+  "탕수육",
+  "팔보채"
+ ],
+ "yt_hashtags": [
+  "월요일저녁메뉴",
+  "오늘뭐먹지",
+  "저녁메뉴추천"
+ ],
+ "yt_lead": "월요일 저녁 메뉴 고민될 때, 바쿠테·보쌈·탕수육·팔보채 넷 중에 골라 줄게요.",
+ "caption": "월요일 저녁, 뭐 먹을지 고민이라면?\n\n뜨끈한 국물의 바쿠테\n김치에 싸 먹는 보쌈\n바삭한 탕수육\n푸짐한 해물 팔보채\n\n오늘 저녁은 넷 중 뭐예요? 댓글로 알려 줘.",
+ "tags": [
+  "월요일저녁메뉴",
+  "저녁메뉴추천",
+  "오늘뭐먹지",
+  "보쌈"
+ ],
+ "sources": [],
+ "credits": [
+  "Yutaka Tsutano (CC BY 2.0) · www.flickr.com/photos/23208360@N07/5844271627",
+  "ⓒ한국관광공사 포토코리아-알렉스 분도, 프레임스튜디오, 부산관광공사"
+ ],
+ "menu_pick": {
+  "menus": [
+   "바쿠테",
+   "보쌈",
+   "탕수육",
+   "팔보채"
+  ],
+  "from": "dinner_pick(후보 18개 확인, 날씨 cold)",
+  "why": {
+   "바쿠테": "추운 날 뜨끈한 국물, 아직 안 나온 새로운 메뉴",
+   "보쌈": "한식 수육, 아직 안 나옴",
+   "탕수육": "바삭한 튀김 한 칸, 27일 만, 예전 반응 좋음",
+   "팔보채": "푸짐한 볶음, 아직 안 나옴"
+  }
+ },
+ "dates": {
+  "checked": "2026-12-14"
+ },
+ "lines": [
+  {
+   "say": "월요일 저녁, 내가 골라 줄게!",
+   "nosub": true,
+   "show": {
+    "thumb": true
+   }
+  },
+  {
+   "say": "퇴근길 날이 찬데, 오늘 후보는 이 넷이야.",
+   "subs": [
+    "퇴근길 날이 찬데,",
+    "오늘 후보는 이 넷이야."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://live.staticflickr.com/3343/5844271627_9ff9a0f7d0_b.jpg",
+       "shows": "파란 그릇에 담긴 바쿠테 국물과 흰밥·유탸오가 놓인 한 상",
+       "match": "같은 종류",
+       "about": "바쿠테",
+       "general": true,
+       "credit": "Yutaka Tsutano (CC BY 2.0) · www.flickr.com/photos/23208360@N07/5844271627",
+       "page": "https://www.flickr.com/photos/23208360@N07/5844271627",
+       "rights": "오픈버스 플리커 CC BY 2.0",
+       "terms": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "checked": "2026-12-14",
+        "scope": "CC BY 2.0, 상업적 이용·수정 가능",
+        "ok": true
+       }
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/45/2706945.jpg",
+       "shows": "검은 접시에 썬 보쌈 수육과 무채·보쌈김치",
+       "match": "같은 종류",
+       "about": "보쌈",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-알렉스 분도",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/86/1826286.jpg",
+       "shows": "접시에 수북이 담긴 소스 얹은 탕수육",
+       "match": "같은 종류",
+       "about": "탕수육",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-프레임스튜디오",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/11/2928411.jpg",
+       "shows": "새우·해물·채소를 볶은 팔보채 접시",
+       "match": "같은 종류",
+       "about": "팔보채",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-부산관광공사",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     }
+    ],
+    "fade": 0.45
+   }
+  },
+  {
+   "say": "뜨끈한 국물에 돼지갈비, 바쿠테는 어때요?",
+   "subs": [
+    "뜨끈한 국물에 돼지갈비,",
+    "바쿠테는 어때요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://live.staticflickr.com/3343/5844271627_9ff9a0f7d0_b.jpg",
+       "shows": "파란 그릇에 담긴 바쿠테 국물과 흰밥·유탸오가 놓인 한 상",
+       "match": "같은 종류",
+       "about": "바쿠테",
+       "general": true,
+       "credit": "Yutaka Tsutano (CC BY 2.0) · www.flickr.com/photos/23208360@N07/5844271627",
+       "page": "https://www.flickr.com/photos/23208360@N07/5844271627",
+       "rights": "오픈버스 플리커 CC BY 2.0",
+       "terms": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "checked": "2026-12-14",
+        "scope": "CC BY 2.0, 상업적 이용·수정 가능",
+        "ok": true
+       }
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/45/2706945.jpg",
+       "shows": "검은 접시에 썬 보쌈 수육과 무채·보쌈김치",
+       "match": "같은 종류",
+       "about": "보쌈",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-알렉스 분도",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/86/1826286.jpg",
+       "shows": "접시에 수북이 담긴 소스 얹은 탕수육",
+       "match": "같은 종류",
+       "about": "탕수육",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-프레임스튜디오",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/11/2928411.jpg",
+       "shows": "새우·해물·채소를 볶은 팔보채 접시",
+       "match": "같은 종류",
+       "about": "팔보채",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-부산관광공사",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     }
+    ],
+    "hl": 0
+   }
+  },
+  {
+   "say": "야들야들 수육을 김치에 싸서, 보쌈 한 점!",
+   "subs": [
+    "야들야들 수육을 김치에 싸서,",
+    "보쌈 한 점!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://live.staticflickr.com/3343/5844271627_9ff9a0f7d0_b.jpg",
+       "shows": "파란 그릇에 담긴 바쿠테 국물과 흰밥·유탸오가 놓인 한 상",
+       "match": "같은 종류",
+       "about": "바쿠테",
+       "general": true,
+       "credit": "Yutaka Tsutano (CC BY 2.0) · www.flickr.com/photos/23208360@N07/5844271627",
+       "page": "https://www.flickr.com/photos/23208360@N07/5844271627",
+       "rights": "오픈버스 플리커 CC BY 2.0",
+       "terms": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "checked": "2026-12-14",
+        "scope": "CC BY 2.0, 상업적 이용·수정 가능",
+        "ok": true
+       }
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/45/2706945.jpg",
+       "shows": "검은 접시에 썬 보쌈 수육과 무채·보쌈김치",
+       "match": "같은 종류",
+       "about": "보쌈",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-알렉스 분도",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/86/1826286.jpg",
+       "shows": "접시에 수북이 담긴 소스 얹은 탕수육",
+       "match": "같은 종류",
+       "about": "탕수육",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-프레임스튜디오",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/11/2928411.jpg",
+       "shows": "새우·해물·채소를 볶은 팔보채 접시",
+       "match": "같은 종류",
+       "about": "팔보채",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-부산관광공사",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     }
+    ],
+    "hl": 1
+   }
+  },
+  {
+   "say": "바삭하게 튀겨 소스를 듬뿍, 탕수육이에요.",
+   "subs": [
+    "바삭하게 튀겨 소스를 듬뿍,",
+    "탕수육이에요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://live.staticflickr.com/3343/5844271627_9ff9a0f7d0_b.jpg",
+       "shows": "파란 그릇에 담긴 바쿠테 국물과 흰밥·유탸오가 놓인 한 상",
+       "match": "같은 종류",
+       "about": "바쿠테",
+       "general": true,
+       "credit": "Yutaka Tsutano (CC BY 2.0) · www.flickr.com/photos/23208360@N07/5844271627",
+       "page": "https://www.flickr.com/photos/23208360@N07/5844271627",
+       "rights": "오픈버스 플리커 CC BY 2.0",
+       "terms": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "checked": "2026-12-14",
+        "scope": "CC BY 2.0, 상업적 이용·수정 가능",
+        "ok": true
+       }
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/45/2706945.jpg",
+       "shows": "검은 접시에 썬 보쌈 수육과 무채·보쌈김치",
+       "match": "같은 종류",
+       "about": "보쌈",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-알렉스 분도",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/86/1826286.jpg",
+       "shows": "접시에 수북이 담긴 소스 얹은 탕수육",
+       "match": "같은 종류",
+       "about": "탕수육",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-프레임스튜디오",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/11/2928411.jpg",
+       "shows": "새우·해물·채소를 볶은 팔보채 접시",
+       "match": "같은 종류",
+       "about": "팔보채",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-부산관광공사",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     }
+    ],
+    "hl": 2
+   }
+  },
+  {
+   "say": "새우에 해물까지 푸짐하게, 팔보채 한 접시!",
+   "subs": [
+    "새우에 해물까지 푸짐하게,",
+    "팔보채 한 접시!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://live.staticflickr.com/3343/5844271627_9ff9a0f7d0_b.jpg",
+       "shows": "파란 그릇에 담긴 바쿠테 국물과 흰밥·유탸오가 놓인 한 상",
+       "match": "같은 종류",
+       "about": "바쿠테",
+       "general": true,
+       "credit": "Yutaka Tsutano (CC BY 2.0) · www.flickr.com/photos/23208360@N07/5844271627",
+       "page": "https://www.flickr.com/photos/23208360@N07/5844271627",
+       "rights": "오픈버스 플리커 CC BY 2.0",
+       "terms": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "checked": "2026-12-14",
+        "scope": "CC BY 2.0, 상업적 이용·수정 가능",
+        "ok": true
+       }
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/45/2706945.jpg",
+       "shows": "검은 접시에 썬 보쌈 수육과 무채·보쌈김치",
+       "match": "같은 종류",
+       "about": "보쌈",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-알렉스 분도",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/86/1826286.jpg",
+       "shows": "접시에 수북이 담긴 소스 얹은 탕수육",
+       "match": "같은 종류",
+       "about": "탕수육",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-프레임스튜디오",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/11/2928411.jpg",
+       "shows": "새우·해물·채소를 볶은 팔보채 접시",
+       "match": "같은 종류",
+       "about": "팔보채",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-부산관광공사",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     }
+    ],
+    "hl": 3
+   }
+  },
+  {
+   "say": "넷 중에 오늘 뭐 먹고 싶어요? 댓글로 알려 주세요.",
+   "subs": [
+    "넷 중에 오늘 뭐 먹고 싶어요?",
+    "댓글로 알려 주세요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://live.staticflickr.com/3343/5844271627_9ff9a0f7d0_b.jpg",
+       "shows": "파란 그릇에 담긴 바쿠테 국물과 흰밥·유탸오가 놓인 한 상",
+       "match": "같은 종류",
+       "about": "바쿠테",
+       "general": true,
+       "credit": "Yutaka Tsutano (CC BY 2.0) · www.flickr.com/photos/23208360@N07/5844271627",
+       "page": "https://www.flickr.com/photos/23208360@N07/5844271627",
+       "rights": "오픈버스 플리커 CC BY 2.0",
+       "terms": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "checked": "2026-12-14",
+        "scope": "CC BY 2.0, 상업적 이용·수정 가능",
+        "ok": true
+       }
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/45/2706945.jpg",
+       "shows": "검은 접시에 썬 보쌈 수육과 무채·보쌈김치",
+       "match": "같은 종류",
+       "about": "보쌈",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-알렉스 분도",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/86/1826286.jpg",
+       "shows": "접시에 수북이 담긴 소스 얹은 탕수육",
+       "match": "같은 종류",
+       "about": "탕수육",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-프레임스튜디오",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/11/2928411.jpg",
+       "shows": "새우·해물·채소를 볶은 팔보채 접시",
+       "match": "같은 종류",
+       "about": "팔보채",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-부산관광공사",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "review": {
+  "photo_sheet": "6893d47f4220"
+ }
+}
