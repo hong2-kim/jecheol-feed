@@ -49,3 +49,6 @@
 {"time": "2026-12-11T18:59:43+09:00", "where": "fetch:caa-jp", "message": "not well-formed (invalid token): line 118, column 47"}
 {"time": "2026-12-12T19:26:20+09:00", "where": "fetch:caa-jp", "message": "not well-formed (invalid token): line 118, column 47"}
 {"time": "2026-12-12T19:26:36+09:00", "where": "fetch:news:식품 신제품 출시", "message": "HTTP Error 429: Too Many Requests"}
+{"time": "2026-12-13T17:24:34+09:00", "where": "fetch:mfds-notice", "message": "<urlopen error timed out>"}
+{"time": "2026-12-13T17:24:35+09:00", "where": "fetch:caa-jp", "message": "not well-formed (invalid token): line 118, column 47"}
+{"time": "2026-12-13T17:25:35+09:00", "where": "fetch:tat-th", "message": "<urlopen error [Errno 101] Network is unreachable>"}
