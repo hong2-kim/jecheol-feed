@@ -1,95 +1,5 @@
 {
   "days": {
-    "2026-11-12": {
-      "picks": [
-        {
-          "id": "cj0CgZKZhWc",
-          "title": "DQC- 한음 식 # 건강정보 * 제 철음식",
-          "channel": "꼭 알아두세요",
-          "subs": 9550,
-          "views": 48396,
-          "median": 4284,
-          "n": 39,
-          "multiple": 11.3,
-          "hours": 51,
-          "formulas": [],
-          "query": "제철 음식",
-          "url": "https://youtube.com/shorts/cj0CgZKZhWc"
-        },
-        {
-          "id": "ZfjbyKbInLc",
-          "title": "영양소: 전분(찹쌀), 단백질(돼지고기, 그린빈), 지방(지방이 많은 고기), 비타민 및 미네랄(양파, 동잎) 등 4가지 물질을 모두 제공합니다.",
-          "channel": "Namvlogs",
-          "subs": 17700,
-          "views": 12811,
-          "median": 1536,
-          "n": 18,
-          "multiple": 8.3,
-          "hours": 71,
-          "formulas": [
-            "숫자·순위"
-          ],
-          "query": "제철 음식",
-          "url": "https://youtube.com/shorts/ZfjbyKbInLc"
-        },
-        {
-          "id": "WZSlFyMQIu4",
-          "title": "절대 생으로 먹지 마세요 가장 위 험한 해산물 3가지",
-          "channel": "LYN123",
-          "subs": 41400,
-          "views": 21300,
-          "median": 4780,
-          "n": 11,
-          "multiple": 4.5,
-          "hours": 39,
-          "formulas": [
-            "숫자·순위",
-            "경고·실수"
-          ],
-          "query": "해외 음식",
-          "url": "https://youtube.com/shorts/WZSlFyMQIu4"
-        },
-        {
-          "id": "_e_56mngbKU",
-          "title": "다이어트 할따 빵 참지 말고 맘껏드세요",
-          "channel": "찬밥",
-          "subs": 33200,
-          "views": 33383,
-          "median": 7635,
-          "n": 47,
-          "multiple": 4.4,
-          "hours": 45,
-          "formulas": [
-            "비교",
-            "경고·실수",
-            "방법·꿀팁"
-          ],
-          "query": "다이어트 음식",
-          "url": "https://youtube.com/shorts/_e_56mngbKU"
-        },
-        {
-          "id": "RKwEukaPlaY",
-          "title": "다이어트 빼빼로의 신강자💦 안먹어보면 후회함!!",
-          "channel": "워나 WANNA",
-          "subs": 67700,
-          "views": 138215,
-          "median": 70018,
-          "n": 48,
-          "multiple": 2.0,
-          "hours": 61,
-          "formulas": [],
-          "query": "다이어트 음식",
-          "url": "https://youtube.com/shorts/RKwEukaPlaY"
-        }
-      ],
-      "leaders": [],
-      "stats": {
-        "searched": 205,
-        "shorts": 193,
-        "channels": 120,
-        "thin": 3
-      }
-    },
     "2026-11-13": {
       "picks": [
         {
@@ -2709,6 +2619,80 @@
         "shorts": 194,
         "channels": 120,
         "thin": 6
+      }
+    },
+    "2026-12-13": {
+      "picks": [
+        {
+          "id": "zUwpYBmeb_U",
+          "title": "싱거운 김장김치 10초만에 맛 살리는 꿀팁 🍀요리꿀팁/건강정보/음식/집밥/건강한 밥상",
+          "channel": "식물조아~ ☘️",
+          "subs": 121000,
+          "views": 114281,
+          "median": 7740,
+          "n": 21,
+          "multiple": 14.8,
+          "hours": 28,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/zUwpYBmeb_U"
+        },
+        {
+          "id": "6-fr30wBuMo",
+          "title": "대파 무조건 이렇게 보관하세요",
+          "channel": "LYN123",
+          "subs": 45900,
+          "views": 17966,
+          "median": 1615,
+          "n": 19,
+          "multiple": 11.1,
+          "hours": 48,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "제철 음식",
+          "url": "https://youtube.com/shorts/6-fr30wBuMo"
+        },
+        {
+          "id": "pRke8xD-KKc",
+          "title": "김민의 크리스마스 특식 식사 장소가 트리 안？",
+          "channel": "FUN펀하게",
+          "subs": 10000,
+          "views": 48948,
+          "median": 13179,
+          "n": 44,
+          "multiple": 3.7,
+          "hours": 9,
+          "formulas": [],
+          "query": "먹방 쇼츠",
+          "url": "https://youtube.com/shorts/pRke8xD-KKc"
+        }
+      ],
+      "leaders": [
+        {
+          "id": "yJRdB_mHRN8",
+          "title": "17초 다이어트 떡볶이 레시피",
+          "channel": "요리하는 과장 요과장",
+          "subs": 266000,
+          "views": 43022,
+          "median": 35900,
+          "n": 47,
+          "multiple": 1.2,
+          "hours": 50,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/yJRdB_mHRN8"
+        }
+      ],
+      "stats": {
+        "searched": 214,
+        "shorts": 196,
+        "channels": 120,
+        "thin": 4
       }
     }
   }
