@@ -1,5 +1,149 @@
 [
   {
+    "id": "2026-12-15-6-story",
+    "date": "2026-12-15",
+    "kind": "이야기",
+    "title": "겨울 시금치는 왜 더 달까?",
+    "summary": "시금치는 추위에 얼지 않으려고 세포 안에 당분을 쌓는다고 설명돼요. 신안 섬초와 포항초를 견준 연구에서는 섬초의 당 함량이 더 높게 나왔어요.",
+    "caption": "겨울 시금치가 유독 달다는 말, 들어 보셨어요?\n\n식물은 날이 추워지면 얼지 않으려고 세포 안에 포도당이나 자당 같은 당분을 쌓는다고 설명해요. 사람 입에는 단맛이지만, 시금치에게는 겨울나기예요.\n\n신안 섬초와 포항초를 견준 연구도 있어요. 2010년 연구(시료 20건)에서는 섬초 잎이 가장 두툼했고 포항초가 가장 단단했어요. 당 함량은 섬초 시료들이 높은 쪽에 많았고요. 2009년 연구에서도 유당을 뺀 대부분의 당이 포항초보다 섬초에서 높게 나왔어요. 다만 오래된 연구라 시료도 많지 않고, 추운 곳에서 자랐다고 늘 더 단 건 아니에요. 품종과 재배 환경, 일조량에 따라 달라져요.\n\n여러분은 섬초파예요, 포항초파예요?",
+    "tags": [
+      "겨울시금치",
+      "섬초",
+      "포항초",
+      "12월제철음식",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://koreascience.kr/article/JAKO201011949347151.page?lang=en",
+      "https://koreascience.kr/article/JAKO200933057719780.page?lang=ko",
+      "https://lady.khan.co.kr/cooking/article/202611261434001"
+    ],
+    "credits": [
+      "사진: engin akyurt / Unsplash",
+      "사진: Elianna Friedman / Unsplash",
+      "사진: Shutter Sphere Collective / Unsplash",
+      "사진: Andrijana Bozic / Unsplash"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-15/2026-12-15-6-story.mp4",
+    "seconds": 12.4,
+    "size_mb": 3.9,
+    "yt_title": "겨울 시금치 왜 더 달까? 섬초 포항초 차이까지",
+    "sha256": "0c95fc27e6269534391d6c0fcf062893425ca8164c27471a53057eb04ace2053"
+  },
+  {
+    "id": "2026-12-15-3-dinner",
+    "date": "2026-12-15",
+    "kind": "저녁",
+    "title": "화요일 저녁 아직 못 골랐어? 아귀찜·부타동·순두부찌개·숯불닭갈비",
+    "summary": "화요일 저녁 메뉴로 아귀찜·부타동·순두부찌개·숯불닭갈비 넷을 추천해요.",
+    "caption": "화요일 저녁, 뭐 먹을지 아직 못 골랐다면?\n\n매콤하고 쫄깃한 아귀찜\n밥 위에 듬뿍 올린 부타동\n속까지 뜨끈한 순두부찌개\n지글지글 구워 먹는 숯불닭갈비\n\n오늘 저녁은 어느 쪽이에요? 댓글로 알려 주세요.",
+    "tags": [
+      "화요일저녁메뉴",
+      "저녁메뉴추천",
+      "오늘뭐먹지",
+      "아귀찜",
+      "먹고갈지도"
+    ],
+    "sources": [],
+    "credits": [
+      "gaku. (CC BY 2.0) · www.flickr.com/photos/95926172@N00/3143314722",
+      "사진: Ellen Chaffin / Unsplash",
+      "ⓒ한국관광공사 포토코리아-부산관광공사, 김지호"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-15/2026-12-15-3-dinner.mp4",
+    "seconds": 24.1,
+    "size_mb": 9.1,
+    "yt_title": "화요일 저녁 메뉴 아직 못 골랐어? 아귀찜·부타동·순두부찌개·숯불닭갈비 중에 골라 줄게",
+    "sha256": "896a8e2302b6b0c9bff3f16796afa1c78139a7dfdaa6b31d13b79e2bdfdc676c",
+    "held": "확인 필요"
+  },
+  {
+    "id": "2026-12-15-2-news",
+    "date": "2026-12-15",
+    "kind": "소식",
+    "title": "서울시·풀무원 세 번째 협업 서울칼국수 출시, 서울라면 누적 733만 봉이라는데",
+    "summary": "서울시와 풀무원이 '로스팅 서울칼국수'를 12월 15일 내놔요. 서울라면·서울짜장은 11월 말 기준 누적 약 733만 봉이 팔렸고, 칼국수는 4개입 5,450원이에요.",
+    "caption": "서울시가 만든 칼국수가 오늘 나온대요.\n서울칼국수 · 서울라면 · 서울짜장, 12월 15일 먹거리 이슈\n\n서울시와 풀무원은 '로스팅 서울칼국수'를 12월 15일 출시해요. 서울라면·서울짜장에 이은 세 번째 협업 제품이고, 명동 닭칼국수와 동대문 닭한마리 골목, 남대문·광장시장 멸치칼국수 같은 노포 음식에서 착안했다고 서울시가 밝혔어요. 닭육수에 멸치육수를 더하고 도톰한 건면을 썼고, 1인분 열량은 330kcal예요.\n\n가격은 4개입 한 묶음에 5,450원이고, 15일부터 서울마이소울샵과 온·오프라인 DDP 디자인스토어에서 팔아요. 서울윈터페스티벌 기간인 2027년 1월 10일까지는 광화문광장 '서울마이소울 라운지'에서도 판매한대요. 풀무원 온라인몰과 쿠팡 등으로도 넓힐 예정이라고 해요.\n\n앞서 나온 서울라면·서울짜장은 출시 5개월 만에 100만 봉을 넘겼고, 11월 말 기준 누적 약 733만 봉, 누적 매출 약 45억 원이라고 서울시가 밝혔어요. 사진은 칼국수·라면 일반 사진이에요.\n\n서울라면, 먹어 보셨어요? 댓글로 알려 주세요.\n\n출처: 푸드투데이(12월 14일), 서울시 발표(연합뉴스·뉴스핌 보도)",
+    "tags": [
+      "서울칼국수",
+      "서울라면",
+      "풀무원",
+      "오늘의뉴스",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://www.foodtoday.or.kr/news/article.html?no=210606"
+    ],
+    "credits": [
+      "사진: note thanun / Unsplash",
+      "ⓒ한국관광공사 포토코리아-이범수",
+      "사진: ikhsan baihaqi / Unsplash",
+      "사진: Daniel / Unsplash",
+      "사진: sq lim / Unsplash"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-15/2026-12-15-2-news-1.jpg",
+    "seconds": null,
+    "size_mb": 1.6,
+    "yt_title": "서울칼국수 출시, 서울라면 누적 733만 봉 다음 서울시 협업",
+    "format": "cards",
+    "files": [
+      "2026-12-15-2-news-1.jpg",
+      "2026-12-15-2-news-2.jpg",
+      "2026-12-15-2-news-3.jpg",
+      "2026-12-15-2-news-4.jpg",
+      "2026-12-15-2-news-5.jpg",
+      "2026-12-15-2-news-6.jpg"
+    ],
+    "urls": [
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-15/2026-12-15-2-news-1.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-15/2026-12-15-2-news-2.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-15/2026-12-15-2-news-3.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-15/2026-12-15-2-news-4.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-15/2026-12-15-2-news-5.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-15/2026-12-15-2-news-6.jpg"
+    ],
+    "sha256": "1e01eb748acdc24aa8dfd1632855ca12d384bfa67d49061a39c122b4577f4e1d"
+  },
+  {
+    "id": "2026-12-15-10-voice",
+    "date": "2026-12-15",
+    "kind": "해설",
+    "title": "달걀보다 단백질 많은 음식, 닭가슴살만 있는 게 아니에요",
+    "summary": null,
+    "caption": "달걀보다 단백질이 많은 음식, 닭가슴살 말고 또 있을까요?\n\n미국 농무부 식품 성분 자료로 날것 100g당 단백질을 보면 달걀 12.6g, 닭가슴살 22.5g, 아몬드 21.5g, 단단한 두부 17.3g, 무지방 그릭 요거트 10.3g이에요. 두부는 종류마다 달라서 일반 두부는 8.1g이에요.\n\n열량은 닭가슴살 120kcal, 달걀 143kcal, 단단한 두부 144kcal, 아몬드는 600kcal 안팎이라 단백질만 보지 말고 열량도 같이 보면 좋아요. 사진·영상은 일반 음식 사진이에요.\n\n여러분은 단백질, 달걀파예요? 아니면 닭가슴살파예요? 댓글로 알려 주세요.",
+    "tags": [
+      "단백질많은음식",
+      "닭가슴살",
+      "달걀",
+      "다이어트식단",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://fdc.nal.usda.gov/food-details/171287/nutrients",
+      "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+      "https://fdc.nal.usda.gov/food-details/2346393/nutrients",
+      "https://fdc.nal.usda.gov/food-details/172475/nutrients",
+      "https://fdc.nal.usda.gov/food-details/172476/nutrients",
+      "https://fdc.nal.usda.gov/food-details/330137/nutrients"
+    ],
+    "credits": [
+      "사진: Anh Nguyen / Unsplash",
+      "사진: Erol Ahmed / Unsplash",
+      "사진: micheile henderson / Unsplash",
+      "사진: joe boshra / Unsplash",
+      "사진: hartono subagio / Unsplash",
+      "사진: Mockupo / Unsplash",
+      "사진: Kamala Bright / Unsplash",
+      "영상: Pexels (pexels.com/video/6715420, 5769417, 5337016)"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-15/2026-12-15-10-voice.mp4",
+    "seconds": 45.6,
+    "size_mb": 7.1,
+    "yt_title": "계란보다 단백질 많은 음식, 닭가슴살 말고 또 있다",
+    "sha256": "bb5e9fbe0d3704375168631f566cc0510ab76387bf6295f0d9bfb8acd90a4673",
+    "held": "확인 필요"
+  },
+  {
     "id": "2026-12-14-4-find",
     "date": "2026-12-14",
     "kind": "발견",
