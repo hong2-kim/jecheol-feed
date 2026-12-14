@@ -1,0 +1,170 @@
+{
+ "kind": "이야기",
+ "subject": "겨울 시금치 · 왜 더 달까, 섬초와 포항초",
+ "title": "겨울 시금치는 왜 더 달까?",
+ "yt_title": "겨울 시금치 왜 더 달까? 섬초 포항초 차이까지",
+ "plan_hook": {
+  "pick": "호기심",
+  "why": "겨울 채소가 달아지는 까닭과 섬초·포항초 차이는 12월 장바구니에서 바로 궁금한 물음이고, 연구 논문 초록으로 받쳐진다",
+  "others": [
+   "먹거리",
+   "가격"
+  ]
+ },
+ "summary": "시금치는 추위에 얼지 않으려고 세포 안에 당분을 쌓는다고 설명돼요. 신안 섬초와 포항초를 견준 연구에서는 섬초의 당 함량이 더 높게 나왔어요.",
+ "scenes": [
+  {
+   "type": "cover",
+   "dur": 2.0,
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1784043436675-dbe53cbcec88?w=1600&q=85&fm=jpg",
+    "shows": "분홍빛 뿌리 줄기가 보이는 시금치 잎을 수북이 쌓아 둔 모습",
+    "match": "같은 종류",
+    "about": "시금치 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스",
+    "page": "https://unsplash.com/photos/NoxzzaDGkfs",
+    "credit": "사진: engin akyurt / Unsplash"
+   },
+   "kicker": "맛의 이야기 · 시금치",
+   "title": "겨울 시금치는\n왜 더 달까?\n[[먹고갈지도]]에서 볼까?",
+   "size": 96
+  },
+  {
+   "type": "card",
+   "dur": 2.6,
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=1600&q=85&fm=jpg",
+    "shows": "고무줄로 묶어 세워 둔 시금치로 보이는 잎채소 한 단, 줄기와 넓은 잎",
+    "match": "같은 종류",
+    "about": "시금치 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스",
+    "page": "https://unsplash.com/photos/4jpNPu7IW8k",
+    "credit": "사진: Elianna Friedman / Unsplash"
+   },
+   "chip": "추위 스트레스",
+   "headline": "얼지 않으려고\n[[당분]]을 쌓아요",
+   "line": "추위에 적응하며 세포에 당을 모아요"
+  },
+  {
+   "type": "card",
+   "dur": 2.6,
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1574316071802-0d684efa7bf5?w=1600&q=85&fm=jpg",
+    "shows": "가는 줄기가 달린 시금치 잎 더미(섬초·포항초 구분은 안 되는 시금치 일반 사진, 신안·포항 산지 사진 아님)",
+    "match": "같은 종류",
+    "about": "시금치 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스",
+    "page": "https://unsplash.com/photos/6AAptb2kBak",
+    "credit": "사진: Shutter Sphere Collective / Unsplash"
+   },
+   "chip": "신안 섬초 vs 포항초",
+   "headline": "섬초는 [[두툼]]\n포항초는 [[단단]]",
+   "line": "2010년 연구 시료 20건을 견줬어요"
+  },
+  {
+   "type": "card",
+   "dur": 2.8,
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1565006114230-83988e94d432?w=1600&q=85&fm=jpg",
+    "shows": "접시에 담긴 어린 시금치 잎과 소금 그릇(섬초·포항초 구분은 안 되는 시금치 일반 사진, 단맛을 보여 주는 사진 아님)",
+    "match": "같은 종류",
+    "about": "시금치 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스",
+    "page": "https://unsplash.com/photos/J26QsYZsVLA",
+    "credit": "사진: Andrijana Bozic / Unsplash"
+   },
+   "chip": "그래서 단맛은",
+   "headline": "당 함량은\n[[섬초가 더]] 높았어요",
+   "line": "2009년 연구에서도 포항초보다 높았어요"
+  }
+ ],
+ "caption": "겨울 시금치가 유독 달다는 말, 들어 보셨어요?\n\n식물은 날이 추워지면 얼지 않으려고 세포 안에 포도당이나 자당 같은 당분을 쌓는다고 설명해요. 사람 입에는 단맛이지만, 시금치에게는 겨울나기예요.\n\n신안 섬초와 포항초를 견준 연구도 있어요. 2010년 연구(시료 20건)에서는 섬초 잎이 가장 두툼했고 포항초가 가장 단단했어요. 당 함량은 섬초 시료들이 높은 쪽에 많았고요. 2009년 연구에서도 유당을 뺀 대부분의 당이 포항초보다 섬초에서 높게 나왔어요. 다만 오래된 연구라 시료도 많지 않고, 추운 곳에서 자랐다고 늘 더 단 건 아니에요. 품종과 재배 환경, 일조량에 따라 달라져요.\n\n여러분은 섬초파예요, 포항초파예요?",
+ "tags": [
+  "겨울시금치",
+  "섬초",
+  "포항초",
+  "12월제철음식"
+ ],
+ "sources": [
+  "https://koreascience.kr/article/JAKO201011949347151.page?lang=en",
+  "https://koreascience.kr/article/JAKO200933057719780.page?lang=ko",
+  "https://lady.khan.co.kr/cooking/article/202611261434001"
+ ],
+ "credits": [
+  "사진: engin akyurt / Unsplash",
+  "사진: Elianna Friedman / Unsplash",
+  "사진: Shutter Sphere Collective / Unsplash",
+  "사진: Andrijana Bozic / Unsplash"
+ ],
+ "yt_keyword": "겨울 시금치",
+ "yt_related": [
+  "섬초",
+  "포항초",
+  "섬초 포항초 차이",
+  "12월 제철 채소",
+  "시금치 단맛"
+ ],
+ "yt_tags": [
+  "겨울 시금치",
+  "섬초",
+  "포항초",
+  "섬초 포항초 차이",
+  "12월 제철 채소",
+  "시금치 단맛",
+  "신안 섬초"
+ ],
+ "yt_hashtags": [
+  "겨울시금치",
+  "섬초",
+  "포항초"
+ ],
+ "yt_lead": "겨울 시금치가 더 단 까닭과 섬초·포항초 차이를 연구 자료로 정리했어요.",
+ "dates": {
+  "checked": "2026-12-15",
+  "sources": [
+   {
+    "url": "https://koreascience.kr/article/JAKO201011949347151.page?lang=en",
+    "published": "2010-10-30"
+   },
+   {
+    "url": "https://koreascience.kr/article/JAKO200933057719780.page?lang=ko",
+    "published": "2009-10-31"
+   },
+   {
+    "url": "https://lady.khan.co.kr/cooking/article/202611261434001",
+    "published": "2026-11-26"
+   }
+  ]
+ },
+ "thumb": {
+  "head": "겨울 시금치\n[[왜 더 달까]]",
+  "sub": "섬초 vs 포항초 [[승자는]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1784043436675-dbe53cbcec88?w=1600&q=85&fm=jpg",
+   "shows": "분홍빛 줄기가 보이는 시금치 잎 더미(섬초·포항초 구분은 안 되는 시금치 일반 사진, 달까 물음용 분위기 사진)",
+   "match": "같은 종류",
+   "about": "시금치 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스",
+   "page": "https://unsplash.com/photos/NoxzzaDGkfs",
+   "credit": "사진: engin akyurt / Unsplash"
+  }
+ },
+ "title_pick": {
+  "candidates": [
+   "겨울 시금치 왜 더 달까? 섬초 포항초 차이까지",
+   "섬초 vs 포항초, 어느 쪽이 더 달까",
+   "겨울 시금치가 단 진짜 이유"
+  ],
+  "pick": "겨울 시금치 왜 더 달까? 섬초 포항초 차이까지",
+  "like": "붕어빵 유래 12-01, 황태 덕장 11-24 같은 물음형 이야기(배수 미확인)",
+  "sure": "낮음"
+ },
+ "review": {
+  "photo_sheet": "7ad13e2bee5f"
+ }
+}

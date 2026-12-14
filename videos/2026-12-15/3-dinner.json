@@ -1,0 +1,500 @@
+{
+ "format": "voice",
+ "layout": "rec",
+ "kind": "저녁",
+ "intro": 7,
+ "length": [
+  20,
+  30
+ ],
+ "narrator": "achird",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "achird"
+  ],
+  "why": "추운 화요일 저녁을 친구에게 권하듯 알려 주는 추천이라 친근한 Achird 솔로(어제 Puck 과 다르게)"
+ },
+ "subject": "화요일 저녁 (아귀찜·부타동·순두부찌개·숯불닭갈비)",
+ "title": "화요일 저녁 아직 못 골랐어? 아귀찜·부타동·순두부찌개·숯불닭갈비",
+ "summary": "화요일 저녁 메뉴로 아귀찜·부타동·순두부찌개·숯불닭갈비 넷을 추천해요.",
+ "headline": "화요일 저녁\n[[아직 못 골랐어?]]",
+ "small": "화요일 저녁, 오늘의 넷",
+ "thumb": {
+  "head": "화요일 저녁\n[[아직 못 골랐어?]]",
+  "sub": "매콤파·뜨끈파 [[다 있음]]",
+  "photo": {
+   "url": "https://tong.visitkorea.or.kr/cms2/website/82/2928582.jpg",
+   "shows": "접시에 수북이 담긴 콩나물·해물 매운 아귀찜과 반찬들",
+   "match": "같은 종류",
+   "about": "아귀찜",
+   "general": true,
+   "credit": "ⓒ한국관광공사 포토코리아-부산관광공사",
+   "rights": "한국관광공사 포토코리아 공공누리 1유형"
+  }
+ },
+ "yt_title": "화요일 저녁 메뉴 아직 못 골랐어? 아귀찜·부타동·순두부찌개·숯불닭갈비 중에 골라 줄게",
+ "yt_keyword": "화요일 저녁 메뉴",
+ "yt_related": [
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "추운 날 저녁 메뉴",
+  "아귀찜",
+  "부타동",
+  "순두부찌개"
+ ],
+ "yt_tags": [
+  "화요일 저녁 메뉴",
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "추운 날 저녁 메뉴",
+  "아귀찜",
+  "부타동",
+  "순두부찌개",
+  "숯불닭갈비"
+ ],
+ "yt_hashtags": [
+  "화요일저녁메뉴",
+  "오늘뭐먹지",
+  "저녁메뉴추천"
+ ],
+ "yt_lead": "화요일 저녁 메뉴 고민될 때, 아귀찜·부타동·순두부찌개·숯불닭갈비 넷 중에 골라 줄게요.",
+ "caption": "화요일 저녁, 뭐 먹을지 아직 못 골랐다면?\n\n매콤하고 쫄깃한 아귀찜\n밥 위에 듬뿍 올린 부타동\n속까지 뜨끈한 순두부찌개\n지글지글 구워 먹는 숯불닭갈비\n\n오늘 저녁은 어느 쪽이에요? 댓글로 알려 주세요.",
+ "tags": [
+  "화요일저녁메뉴",
+  "저녁메뉴추천",
+  "오늘뭐먹지",
+  "아귀찜"
+ ],
+ "sources": [],
+ "credits": [
+  "gaku. (CC BY 2.0) · www.flickr.com/photos/95926172@N00/3143314722",
+  "사진: Ellen Chaffin / Unsplash",
+  "ⓒ한국관광공사 포토코리아-부산관광공사, 김지호"
+ ],
+ "menu_pick": {
+  "menus": [
+   "아귀찜",
+   "부타동",
+   "순두부찌개",
+   "숯불닭갈비"
+  ],
+  "from": "dinner_pick(후보 18개 확인, 날씨 cold)",
+  "why": {
+   "아귀찜": "추운 날 매콤한 해물찜, 31일 만, 제철",
+   "부타동": "밥 위에 얹는 일식 덮밥 한 칸, 아직 안 나옴",
+   "순두부찌개": "추운 날 뜨끈한 국물, 36일 만, 예전 반응 좋음",
+   "숯불닭갈비": "지글지글 구이 한 칸, 오랜만에, 아직 안 나옴"
+  }
+ },
+ "dates": {
+  "checked": "2026-12-15"
+ },
+ "lines": [
+  {
+   "say": "화요일 저녁, 아직 못 골랐어?",
+   "nosub": true,
+   "show": {
+    "thumb": true
+   }
+  },
+  {
+   "say": "찬바람 부는 화요일, 오늘 후보는 이 넷이에요.",
+   "subs": [
+    "찬바람 부는 화요일,",
+    "오늘 후보는 이 넷이에요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/82/2928582.jpg",
+       "shows": "접시에 수북이 담긴 콩나물·해물 매운 아귀찜과 반찬들",
+       "match": "같은 종류",
+       "about": "아귀찜",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-부산관광공사",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://live.staticflickr.com/3206/3143314722_27eeff2afd_b.jpg",
+       "shows": "흰 그릇 밥 위에 간장 양념 돼지고기와 대파를 올린 부타동",
+       "match": "같은 종류",
+       "about": "부타동",
+       "general": true,
+       "credit": "gaku. (CC BY 2.0) · www.flickr.com/photos/95926172@N00/3143314722",
+       "page": "https://www.flickr.com/photos/95926172@N00/3143314722",
+       "rights": "오픈버스 플리커 CC BY 2.0",
+       "terms": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "checked": "2026-12-15",
+        "scope": "CC BY 2.0, 상업적 이용·수정 가능",
+        "ok": true
+       }
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1785166285093-d25b0ac6ca8a?w=2000&q=85&fm=jpg",
+       "shows": "검은 뚝배기에 순두부 덩이가 보이는 빨간 순두부찌개",
+       "match": "같은 종류",
+       "about": "순두부찌개",
+       "general": true,
+       "credit": "사진: Ellen Chaffin / Unsplash",
+       "page": "https://unsplash.com/photos/YwPR-zfKD_U",
+       "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/14/4252514.jpg",
+       "shows": "석쇠 불판 위에서 연기 나며 구워지는 빨간 양념 숯불닭갈비",
+       "match": "같은 종류",
+       "about": "숯불닭갈비",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-김지호",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     }
+    ],
+    "fade": 0.45
+   }
+  },
+  {
+   "say": "매콤한 양념에 쫄깃한 살, 아귀찜 어때요?",
+   "subs": [
+    "매콤한 양념에 쫄깃한 살,",
+    "아귀찜 어때요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/82/2928582.jpg",
+       "shows": "접시에 수북이 담긴 콩나물·해물 매운 아귀찜과 반찬들",
+       "match": "같은 종류",
+       "about": "아귀찜",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-부산관광공사",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://live.staticflickr.com/3206/3143314722_27eeff2afd_b.jpg",
+       "shows": "흰 그릇 밥 위에 간장 양념 돼지고기와 대파를 올린 부타동",
+       "match": "같은 종류",
+       "about": "부타동",
+       "general": true,
+       "credit": "gaku. (CC BY 2.0) · www.flickr.com/photos/95926172@N00/3143314722",
+       "page": "https://www.flickr.com/photos/95926172@N00/3143314722",
+       "rights": "오픈버스 플리커 CC BY 2.0",
+       "terms": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "checked": "2026-12-15",
+        "scope": "CC BY 2.0, 상업적 이용·수정 가능",
+        "ok": true
+       }
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1785166285093-d25b0ac6ca8a?w=2000&q=85&fm=jpg",
+       "shows": "검은 뚝배기에 순두부 덩이가 보이는 빨간 순두부찌개",
+       "match": "같은 종류",
+       "about": "순두부찌개",
+       "general": true,
+       "credit": "사진: Ellen Chaffin / Unsplash",
+       "page": "https://unsplash.com/photos/YwPR-zfKD_U",
+       "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/14/4252514.jpg",
+       "shows": "석쇠 불판 위에서 연기 나며 구워지는 빨간 양념 숯불닭갈비",
+       "match": "같은 종류",
+       "about": "숯불닭갈비",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-김지호",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     }
+    ],
+    "hl": 0
+   }
+  },
+  {
+   "say": "달짝지근한 돼지고기 듬뿍, 부타동 한 그릇!",
+   "subs": [
+    "달짝지근한 돼지고기 듬뿍,",
+    "부타동 한 그릇!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/82/2928582.jpg",
+       "shows": "접시에 수북이 담긴 콩나물·해물 매운 아귀찜과 반찬들",
+       "match": "같은 종류",
+       "about": "아귀찜",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-부산관광공사",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://live.staticflickr.com/3206/3143314722_27eeff2afd_b.jpg",
+       "shows": "흰 그릇 밥 위에 간장 양념 돼지고기와 대파를 올린 부타동",
+       "match": "같은 종류",
+       "about": "부타동",
+       "general": true,
+       "credit": "gaku. (CC BY 2.0) · www.flickr.com/photos/95926172@N00/3143314722",
+       "page": "https://www.flickr.com/photos/95926172@N00/3143314722",
+       "rights": "오픈버스 플리커 CC BY 2.0",
+       "terms": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "checked": "2026-12-15",
+        "scope": "CC BY 2.0, 상업적 이용·수정 가능",
+        "ok": true
+       }
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1785166285093-d25b0ac6ca8a?w=2000&q=85&fm=jpg",
+       "shows": "검은 뚝배기에 순두부 덩이가 보이는 빨간 순두부찌개",
+       "match": "같은 종류",
+       "about": "순두부찌개",
+       "general": true,
+       "credit": "사진: Ellen Chaffin / Unsplash",
+       "page": "https://unsplash.com/photos/YwPR-zfKD_U",
+       "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/14/4252514.jpg",
+       "shows": "석쇠 불판 위에서 연기 나며 구워지는 빨간 양념 숯불닭갈비",
+       "match": "같은 종류",
+       "about": "숯불닭갈비",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-김지호",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     }
+    ],
+    "hl": 1
+   }
+  },
+  {
+   "say": "뜨끈한 순두부찌개로 속부터 풀어 볼까요?",
+   "subs": [
+    "뜨끈한 순두부찌개로",
+    "속부터 풀어 볼까요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/82/2928582.jpg",
+       "shows": "접시에 수북이 담긴 콩나물·해물 매운 아귀찜과 반찬들",
+       "match": "같은 종류",
+       "about": "아귀찜",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-부산관광공사",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://live.staticflickr.com/3206/3143314722_27eeff2afd_b.jpg",
+       "shows": "흰 그릇 밥 위에 간장 양념 돼지고기와 대파를 올린 부타동",
+       "match": "같은 종류",
+       "about": "부타동",
+       "general": true,
+       "credit": "gaku. (CC BY 2.0) · www.flickr.com/photos/95926172@N00/3143314722",
+       "page": "https://www.flickr.com/photos/95926172@N00/3143314722",
+       "rights": "오픈버스 플리커 CC BY 2.0",
+       "terms": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "checked": "2026-12-15",
+        "scope": "CC BY 2.0, 상업적 이용·수정 가능",
+        "ok": true
+       }
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1785166285093-d25b0ac6ca8a?w=2000&q=85&fm=jpg",
+       "shows": "검은 뚝배기에 순두부 덩이가 보이는 빨간 순두부찌개",
+       "match": "같은 종류",
+       "about": "순두부찌개",
+       "general": true,
+       "credit": "사진: Ellen Chaffin / Unsplash",
+       "page": "https://unsplash.com/photos/YwPR-zfKD_U",
+       "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/14/4252514.jpg",
+       "shows": "석쇠 불판 위에서 연기 나며 구워지는 빨간 양념 숯불닭갈비",
+       "match": "같은 종류",
+       "about": "숯불닭갈비",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-김지호",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     }
+    ],
+    "hl": 2
+   }
+  },
+  {
+   "say": "지글지글 불판 위 숯불닭갈비, 오늘은 이거예요!",
+   "subs": [
+    "지글지글 불판 위 숯불닭갈비,",
+    "오늘은 이거예요!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/82/2928582.jpg",
+       "shows": "접시에 수북이 담긴 콩나물·해물 매운 아귀찜과 반찬들",
+       "match": "같은 종류",
+       "about": "아귀찜",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-부산관광공사",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://live.staticflickr.com/3206/3143314722_27eeff2afd_b.jpg",
+       "shows": "흰 그릇 밥 위에 간장 양념 돼지고기와 대파를 올린 부타동",
+       "match": "같은 종류",
+       "about": "부타동",
+       "general": true,
+       "credit": "gaku. (CC BY 2.0) · www.flickr.com/photos/95926172@N00/3143314722",
+       "page": "https://www.flickr.com/photos/95926172@N00/3143314722",
+       "rights": "오픈버스 플리커 CC BY 2.0",
+       "terms": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "checked": "2026-12-15",
+        "scope": "CC BY 2.0, 상업적 이용·수정 가능",
+        "ok": true
+       }
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1785166285093-d25b0ac6ca8a?w=2000&q=85&fm=jpg",
+       "shows": "검은 뚝배기에 순두부 덩이가 보이는 빨간 순두부찌개",
+       "match": "같은 종류",
+       "about": "순두부찌개",
+       "general": true,
+       "credit": "사진: Ellen Chaffin / Unsplash",
+       "page": "https://unsplash.com/photos/YwPR-zfKD_U",
+       "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/14/4252514.jpg",
+       "shows": "석쇠 불판 위에서 연기 나며 구워지는 빨간 양념 숯불닭갈비",
+       "match": "같은 종류",
+       "about": "숯불닭갈비",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-김지호",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     }
+    ],
+    "hl": 3
+   }
+  },
+  {
+   "say": "여러분은 어느 쪽이에요? 댓글로 알려 주세요.",
+   "subs": [
+    "여러분은 어느 쪽이에요?",
+    "댓글로 알려 주세요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/82/2928582.jpg",
+       "shows": "접시에 수북이 담긴 콩나물·해물 매운 아귀찜과 반찬들",
+       "match": "같은 종류",
+       "about": "아귀찜",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-부산관광공사",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://live.staticflickr.com/3206/3143314722_27eeff2afd_b.jpg",
+       "shows": "흰 그릇 밥 위에 간장 양념 돼지고기와 대파를 올린 부타동",
+       "match": "같은 종류",
+       "about": "부타동",
+       "general": true,
+       "credit": "gaku. (CC BY 2.0) · www.flickr.com/photos/95926172@N00/3143314722",
+       "page": "https://www.flickr.com/photos/95926172@N00/3143314722",
+       "rights": "오픈버스 플리커 CC BY 2.0",
+       "terms": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "checked": "2026-12-15",
+        "scope": "CC BY 2.0, 상업적 이용·수정 가능",
+        "ok": true
+       }
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1785166285093-d25b0ac6ca8a?w=2000&q=85&fm=jpg",
+       "shows": "검은 뚝배기에 순두부 덩이가 보이는 빨간 순두부찌개",
+       "match": "같은 종류",
+       "about": "순두부찌개",
+       "general": true,
+       "credit": "사진: Ellen Chaffin / Unsplash",
+       "page": "https://unsplash.com/photos/YwPR-zfKD_U",
+       "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/14/4252514.jpg",
+       "shows": "석쇠 불판 위에서 연기 나며 구워지는 빨간 양념 숯불닭갈비",
+       "match": "같은 종류",
+       "about": "숯불닭갈비",
+       "general": true,
+       "credit": "ⓒ한국관광공사 포토코리아-김지호",
+       "rights": "한국관광공사 포토코리아 공공누리 1유형"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "review": {
+  "photo_sheet": "17ec17a98228"
+ }
+}

@@ -1,0 +1,365 @@
+{
+ "inspired": {
+  "from": "2026-12-14",
+  "id": "wHM_UBsQmSE",
+  "food": "단백질 많은 음식(달걀·닭가슴살)"
+ },
+ "plan_hook": {
+  "pick": "호기심",
+  "why": "흔히 달걀이 단백질 대표라 믿는데, 100g으로 놓으면 달걀이 아래서 두 번째라는 반전을 걸고 끝에서 열량 비교로 답함",
+  "others": [
+   "비교",
+   "혜택"
+  ]
+ },
+ "title_pick": {
+  "candidates": [
+   "계란보다 단백질 많은 음식, 닭가슴살 말고 또 있다",
+   "그릭 요거트는 달걀한테 졌다? 단백질 100g 비교",
+   "닭가슴살 단백질 22.5g, 아몬드는 열량이 5배"
+  ],
+  "pick": "계란보다 단백질 많은 음식, 닭가슴살 말고 또 있다",
+  "like": "삶은 달걀 vs 달걀프라이, 열량이 61킬로칼로리 다른 까닭 (2.6배) · 계란 난각번호 읽는 법 (3.3배) — 달걀+공식 숫자 비교 꼴",
+  "sure": "중간"
+ },
+ "script_check": {
+  "score": 8,
+  "fix": "숫자는 모두 미국 농무부 자료에서만, 효능 장담 없음, 두부 종류차를 밝혀 오해 방지, 2번 예고(열량)를 9번에서 답함"
+ },
+ "format": "voice",
+ "kind": "해설",
+ "subject": "단백질 100g 비교 달걀 닭가슴살 아몬드 두부 그릭요거트",
+ "title": "달걀보다 단백질 많은 음식, 닭가슴살만 있는 게 아니에요",
+ "yt_title": "계란보다 단백질 많은 음식, 닭가슴살 말고 또 있다",
+ "headline": "계란보다\n[[단백질 많은 것]]",
+ "thumb": {
+  "sub": "달걀은 아래서 [[2등]]"
+ },
+ "narrator": "charon",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "charon"
+  ],
+  "why": "100g당 g·kcal 숫자를 또렷하게 비교하는 영양 통계 이야기라 차분하고 정확한 Charon 솔로(어제 Achird와 다르게)"
+ },
+ "lines": [
+  {
+   "say": "달걀보다 단백질 많은 음식, 닭가슴살뿐일까요?",
+   "read": "달걀보다 단백질 많은 음식, 닭가슴살뿐일까요?",
+   "video": {
+    "url": "https://www.pexels.com/download/video/6715420/",
+    "from": 0.5,
+    "shows": "달걀을 깨서 프라이팬에 넣는 장면(달걀 일반 영상)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "달걀 일반",
+    "rights": "Pexels 무료 라이선스"
+   },
+   "about": "달걀 일반",
+   "general": true,
+   "chip": "달걀보다 단백질 많은 음식?"
+  },
+  {
+   "say": "끝까지 보면, [[열량]]까지 알려 드려요.",
+   "chip": "끝까지 보면 열량 비교",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1546069901-5ec6a79120b0?w=1600&q=85&fm=jpg",
+    "shows": "삶은 달걀과 구운 두부, 채소를 담은 샐러드 그릇(단백질 식단 일반 사진)",
+    "match": "분위기",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "단백질 식단 일반",
+    "page": "https://unsplash.com/photos/two-boiled-eggs-fdXnVBurIvU",
+    "credit": "사진: Anh Nguyen / Unsplash",
+    "general": true
+   },
+   "about": "단백질 식단 일반",
+   "general": true
+  },
+  {
+   "say": "달걀은 날것 100g에, 단백질이 [[12.6g]]이에요.",
+   "read": "달걀은 날것 백 그램에, 단백질이 십이 점 육 그램이에요.",
+   "chip": "달걀 100g 12.6g",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1506976785307-8732e854ad03?w=1600&q=85&fm=jpg",
+    "shows": "종이 상자에 가지런히 담긴 갈색 달걀(달걀 일반 사진)",
+    "match": "같은 종류",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "달걀 일반",
+    "page": "https://unsplash.com/photos/brown-chicken-eggs-in-carton-leOh1CzRZVQ",
+    "credit": "사진: Erol Ahmed / Unsplash",
+    "general": true
+   },
+   "about": "달걀 일반",
+   "general": true
+  },
+  {
+   "say": "닭가슴살은 [[22.5g]], 달걀의 거의 두 배예요.",
+   "read": "닭가슴살은 이십이 점 오 그램, 달걀의 거의 두 배예요.",
+   "chip": "닭가슴살 22.5g",
+   "video": {
+    "url": "https://www.pexels.com/download/video/5769417/",
+    "from": 2,
+    "shows": "흰 도마 위 껍질 없는 생 닭가슴살 두 덩이와 로즈마리(닭가슴살 일반 영상)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "닭가슴살 일반",
+    "rights": "Pexels 무료 라이선스"
+   },
+   "about": "닭가슴살 일반",
+   "general": true
+  },
+  {
+   "say": "아몬드는 [[21.5g]], 단단한 두부는 [[17.3g]]이에요.",
+   "read": "아몬드는 이십일 점 오 그램, 단단한 두부는 십칠 점 삼 그램이에요.",
+   "chip": "아몬드 21.5g · 두부 17.3g",
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1608797178974-15b35a64ede9?w=1600&q=85&fm=jpg",
+     "shows": "흰 그릇에 담긴 껍질 있는 아몬드(아몬드 일반 사진)",
+     "match": "같은 종류",
+     "rights": "Unsplash 무료 라이선스",
+     "about": "아몬드 일반",
+     "page": "https://unsplash.com/photos/8LvXmMZuAU0",
+     "credit": "사진: Mockupo / Unsplash",
+     "general": true
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1722635940350-d1b2e5129379?w=1600&q=85&fm=jpg",
+     "shows": "도마 위에 쌓인 네모난 두부 조각(두부 일반 사진)",
+     "match": "같은 종류",
+     "rights": "Unsplash 무료 라이선스",
+     "about": "두부 일반",
+     "page": "https://unsplash.com/photos/a-pile-of-tofu-cubes-sitting-on-top-of-a-cutting-board-SGSJOJcEIL8",
+     "credit": "사진: Kamala Bright / Unsplash",
+     "general": true
+    }
+   ],
+   "about": "아몬드·두부 일반",
+   "general": true
+  },
+  {
+   "say": "일반 두부는 [[8.1g]], 두부도 종류마다 달라요.",
+   "read": "일반 두부는 팔 점 일 그램, 두부도 종류마다 달라요.",
+   "chip": "일반 두부 8.1g",
+   "video": {
+    "url": "https://www.pexels.com/download/video/5337016/",
+    "from": 3,
+    "shows": "큰 칼로 흰 두부 한 모를 써는 장면(두부 일반 영상)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "두부 일반",
+    "rights": "Pexels 무료 라이선스"
+   },
+   "about": "두부 일반",
+   "general": true
+  },
+  {
+   "say": "단백질 간판 그릭 요거트는, [[10.3g]]으로 달걀한테 졌어요.",
+   "read": "단백질 간판 그릭 요거트는, 십 점 삼 그램으로 달걀한테 졌어요.",
+   "pace": "reveal",
+   "chip": "그릭 요거트(무지방) 10.3g",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1571212515416-fef01fc43637?w=1600&q=85&fm=jpg",
+    "shows": "민트 잎을 얹은 하얀 요거트 또는 크림 한 그릇(그릭 요거트 분위기 일반 사진)",
+    "match": "분위기",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "요거트 일반",
+    "page": "https://unsplash.com/photos/NFHeBysjCTI",
+    "credit": "사진: micheile henderson / Unsplash",
+    "general": true
+   },
+   "about": "요거트 일반",
+   "general": true,
+   "gap": 0.6
+  },
+  {
+   "say": "다섯 가지 중, 달걀은 아래에서 두 번째예요.",
+   "card": {
+    "type": "bars",
+    "title": "100g당 [[단백질]]",
+    "sub": "날것 기준 · 단위 g",
+    "rows": [
+     {
+      "name": "그릭 요거트",
+      "value": 10.3,
+      "label": "10.3"
+     },
+     {
+      "name": "달걀",
+      "value": 12.6,
+      "label": "12.6",
+      "hl": true
+     },
+     {
+      "name": "단단한 두부",
+      "value": 17.3,
+      "label": "17.3"
+     },
+     {
+      "name": "아몬드",
+      "value": 21.5,
+      "label": "21.5"
+     },
+     {
+      "name": "닭가슴살",
+      "value": 22.5,
+      "label": "22.5"
+     }
+    ],
+    "scale": 0.55,
+    "src": "미국 농무부 FoodData Central"
+   }
+  },
+  {
+   "say": "열량은 닭가슴살 [[120kcal]], 아몬드는 [[600kcal]] 안팎이에요.",
+   "read": "열량은 닭가슴살 백이십 킬로칼로리, 아몬드는 육백 킬로칼로리 안팎이에요.",
+   "card": {
+    "type": "bars",
+    "title": "100g당 [[열량]]",
+    "sub": "날것 기준 · 단위 kcal",
+    "rows": [
+     {
+      "name": "닭가슴살",
+      "value": 120,
+      "label": "120",
+      "hl": true
+     },
+     {
+      "name": "달걀",
+      "value": 143,
+      "label": "143"
+     },
+     {
+      "name": "단단한 두부",
+      "value": 144,
+      "label": "144"
+     },
+     {
+      "name": "아몬드",
+      "value": 600,
+      "label": "약 600 · [[5배]]"
+     }
+    ],
+    "scale": 0.55,
+    "src": "미국 농무부 FoodData Central"
+   }
+  },
+  {
+   "say": "단백질만 말고, 열량도 같이 보고 고르세요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1762631383520-df106b252f6a?w=1600&q=85&fm=jpg",
+    "shows": "밥, 샐러드와 함께 놓인 썬 구운 닭가슴살(단백질 식단 일반 사진)",
+    "match": "같은 종류",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "닭가슴살 요리 일반",
+    "page": "https://unsplash.com/photos/sliced-grilled-chicken-breast-with-rice-and-salad-3f4KbOE9M1w",
+    "credit": "사진: joe boshra / Unsplash",
+    "general": true
+   },
+   "about": "닭가슴살 요리 일반",
+   "general": true
+  },
+  {
+   "say": "여러분은 단백질, 달걀파예요? 아니면 닭가슴살파예요?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1760192716247-382af2aa9b35?w=1600&q=85&fm=jpg",
+    "shows": "검은 팬에서 지글거리는 달걀프라이 두 개(단백질 식품 일반 사진)",
+    "match": "같은 종류",
+    "rights": "Unsplash 무료 라이선스",
+    "about": "달걀 일반",
+    "page": "https://unsplash.com/photos/two-fried-eggs-sizzling-in-a-black-pan-erKGr4qNOH8",
+    "credit": "사진: hartono subagio / Unsplash",
+    "general": true
+   },
+   "about": "달걀 일반",
+   "general": true
+  }
+ ],
+ "caption": "달걀보다 단백질이 많은 음식, 닭가슴살 말고 또 있을까요?\n\n미국 농무부 식품 성분 자료로 날것 100g당 단백질을 보면 달걀 12.6g, 닭가슴살 22.5g, 아몬드 21.5g, 단단한 두부 17.3g, 무지방 그릭 요거트 10.3g이에요. 두부는 종류마다 달라서 일반 두부는 8.1g이에요.\n\n열량은 닭가슴살 120kcal, 달걀 143kcal, 단단한 두부 144kcal, 아몬드는 600kcal 안팎이라 단백질만 보지 말고 열량도 같이 보면 좋아요. 사진·영상은 일반 음식 사진이에요.\n\n여러분은 단백질, 달걀파예요? 아니면 닭가슴살파예요? 댓글로 알려 주세요.",
+ "tags": [
+  "단백질많은음식",
+  "닭가슴살",
+  "달걀",
+  "다이어트식단"
+ ],
+ "yt_keyword": "계란보다 단백질 많은 음식",
+ "yt_related": [
+  "단백질 많은 음식",
+  "달걀 단백질",
+  "닭가슴살",
+  "그릭 요거트 단백질",
+  "아몬드 두부 단백질"
+ ],
+ "yt_tags": [
+  "계란보다 단백질 많은 음식",
+  "단백질 많은 음식",
+  "달걀 단백질",
+  "닭가슴살",
+  "아몬드",
+  "두부",
+  "그릭 요거트",
+  "단백질 100g 비교"
+ ],
+ "yt_hashtags": [
+  "단백질많은음식",
+  "닭가슴살",
+  "달걀"
+ ],
+ "yt_lead": "달걀보다 단백질 많은 음식을 미국 농무부 자료로 100g씩 비교하고, 열량까지 따져 봤어요.",
+ "sources": [
+  "https://fdc.nal.usda.gov/food-details/171287/nutrients",
+  "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+  "https://fdc.nal.usda.gov/food-details/2346393/nutrients",
+  "https://fdc.nal.usda.gov/food-details/172475/nutrients",
+  "https://fdc.nal.usda.gov/food-details/172476/nutrients",
+  "https://fdc.nal.usda.gov/food-details/330137/nutrients"
+ ],
+ "credits": [
+  "사진: Anh Nguyen / Unsplash",
+  "사진: Erol Ahmed / Unsplash",
+  "사진: micheile henderson / Unsplash",
+  "사진: joe boshra / Unsplash",
+  "사진: hartono subagio / Unsplash",
+  "사진: Mockupo / Unsplash",
+  "사진: Kamala Bright / Unsplash",
+  "영상: Pexels (pexels.com/video/6715420, 5769417, 5337016)"
+ ],
+ "dates": {
+  "checked": "2026-12-15",
+  "sources": [
+   {
+    "url": "https://fdc.nal.usda.gov/food-details/171287/nutrients",
+    "published": "2026-12-15"
+   },
+   {
+    "url": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+    "published": "2026-12-15"
+   },
+   {
+    "url": "https://fdc.nal.usda.gov/food-details/2346393/nutrients",
+    "published": "2026-12-15"
+   },
+   {
+    "url": "https://fdc.nal.usda.gov/food-details/172475/nutrients",
+    "published": "2026-12-15"
+   },
+   {
+    "url": "https://fdc.nal.usda.gov/food-details/172476/nutrients",
+    "published": "2026-12-15"
+   },
+   {
+    "url": "https://fdc.nal.usda.gov/food-details/330137/nutrients",
+    "published": "2026-12-15"
+   }
+  ],
+  "stat_period": "미국 농무부 FoodData Central(SR Legacy·Foundation), 날것 100g 기준"
+ },
+ "review": {
+  "photo_sheet": "02f340111576"
+ },
+ "followup": {
+  "of": "2026-11-23/10-voice",
+  "new": "달걀 열량 이야기의 후속: 달걀·닭가슴살·아몬드·두부·그릭 요거트 100g당 단백질 5종 비교와 열량 순위(새 숫자 12.6·22.5·21.5·17.3·10.3g)"
+ }
+}

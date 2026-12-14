@@ -1,0 +1,264 @@
+{
+ "kind": "소식",
+ "format": "cards",
+ "mode": "story",
+ "pill": "이슈",
+ "subject": "2026-12-15 서울칼국수 · 서울라면 733만 봉",
+ "title": "서울시·풀무원 세 번째 협업 서울칼국수 출시, 서울라면 누적 733만 봉이라는데",
+ "summary": "서울시와 풀무원이 '로스팅 서울칼국수'를 12월 15일 내놔요. 서울라면·서울짜장은 11월 말 기준 누적 약 733만 봉이 팔렸고, 칼국수는 4개입 5,450원이에요.",
+ "kicker": "12월 15일 화요일",
+ "meta": {
+  "angle": "유행",
+  "fallback": "",
+  "click": "편의점·마트 신상 좋아하는 20~40대가 서울시가 만든 라면 다음 제품이 뭔지, 얼마인지 궁금해 눌러서 친구에게 보냄",
+  "exclude": "제품 실사 사진을 못 써서 같은 종류 사진으로 풀어야 하고, 숫자 대부분이 서울시 발표라 한 곳 근거",
+  "others": [
+   {
+    "name": "GS25 신선강화매장 연매출 1조",
+    "click": "편의점 장보기 관심자",
+    "exclude": "12-01 카드와 겹침"
+   },
+   {
+    "name": "CU 플래터 매출 652.6%↑",
+    "click": "연말 홈파티 준비자",
+    "exclude": "어제 10-voice 와 겹침"
+   },
+   {
+    "name": "오뚜기 닭한마리칼국수 400만 개",
+    "click": "간편식 관심자",
+    "exclude": "원문 미확인, 사진 부족"
+   }
+  ]
+ },
+ "thumb": {
+  "head": "서울시가 만든\n[[칼국수]] 나옴",
+  "sub": "서울라면 [[733만 봉]] 다음",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1775883374700-bddbb6c80fcb?w=2000&q=85&fm=jpg",
+   "shows": "스테인리스 그릇에 담긴 만두·애호박 칼국수와 김가루, 옆 김치(칼국수 일반 사진, 서울칼국수 제품 아님)",
+   "match": "같은 종류",
+   "general": true,
+   "about": "칼국수 일반",
+   "rights": "Unsplash 무료 라이선스",
+   "credit": "사진: note thanun / Unsplash",
+   "page": "https://unsplash.com/photos/vCfQOMDW8R0",
+   "fit": "cover"
+  }
+ },
+ "cover": {
+  "label": "오늘의 먹거리 이슈",
+  "title": "서울시가 또\n[[칼국수를 냈다고?]]",
+  "photo": {
+   "url": "https://tong.visitkorea.or.kr/cms2/website/56/1940356.jpg",
+   "shows": "김가루와 파가 올라간 초록빛 국물의 제주 보말칼국수 한 그릇(칼국수 일반 사진)",
+   "match": "같은 종류",
+   "general": true,
+   "about": "칼국수 일반",
+   "rights": "한국관광공사 포토코리아 공공누리 1유형",
+   "credit": "ⓒ한국관광공사 포토코리아-이범수"
+  }
+ },
+ "cards": [
+  {
+   "tag": "신상",
+   "headline": "서울라면 다음\n[[서울칼국수]]",
+   "big": "12월 15일",
+   "basis": "로스팅 서울칼국수 출시일 · 서울시 발표",
+   "why": [
+    "서울시·풀무원이 낸",
+    "세 번째 협업 제품이에요"
+   ],
+   "src": "푸드투데이 · 12월 14일",
+   "q": "뭐가 나왔어?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1775883374700-bddbb6c80fcb?w=2000&q=85&fm=jpg",
+    "shows": "스테인리스 그릇에 담긴 만두·애호박 칼국수와 김가루, 옆 김치(칼국수 일반 사진, 서울칼국수 제품 아님)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "칼국수 일반",
+    "rights": "Unsplash 무료 라이선스",
+    "credit": "사진: note thanun / Unsplash",
+    "page": "https://unsplash.com/photos/vCfQOMDW8R0"
+   }
+  },
+  {
+   "type": "compare",
+   "tag": "판매",
+   "headline": "서울라면·짜장\n[[2년 만에 733만 봉]]",
+   "sides": [
+    {
+     "label": "출시 5개월",
+     "value": "100만 봉",
+     "note": "2024년 2월 출시",
+     "photo": {
+      "url": "https://images.unsplash.com/photo-1709433420422-731e1be1c9aa?w=2000&q=85&fm=jpg",
+      "shows": "냄비에서 젓가락으로 들어 올린 라면 면발(라면 일반 사진)",
+      "match": "같은 종류",
+      "general": true,
+      "about": "라면 일반",
+      "rights": "Unsplash 무료 라이선스",
+      "credit": "사진: Daniel / Unsplash",
+      "page": "https://unsplash.com/photos/gNAa2jhyshM"
+     }
+    },
+    {
+     "label": "11월 말",
+     "value": "733만 봉",
+     "note": "누적 매출 약 45억 원",
+     "photo": {
+      "url": "https://images.unsplash.com/photo-1628610688436-e635552020fc?w=2000&q=85&fm=jpg",
+      "shows": "흰 컵용기에 담긴 라면과 숟가락(컵라면 일반 사진)",
+      "match": "같은 종류",
+      "general": true,
+      "about": "라면 일반",
+      "rights": "Unsplash 무료 라이선스",
+      "credit": "사진: sq lim / Unsplash",
+      "page": "https://unsplash.com/photos/klAwNfxM9-g"
+     }
+    }
+   ],
+   "arrow": true,
+   "hi": 1,
+   "why": [
+    "미국·호주·싱가포르로도",
+    "판매 지역을 넓혔대요"
+   ],
+   "src": "서울시 발표 · 푸드투데이 12월 14일 · 11월 말 기준",
+   "q": "전에 얼마나 팔렸어?"
+  },
+  {
+   "tag": "맛",
+   "headline": "닭육수에\n[[멸치육수]] 더했대요",
+   "big": "330kcal",
+   "basis": "로스팅 서울칼국수 1인분 열량 · 서울시 발표",
+   "why": [
+    "도톰한 건면이고",
+    "명동·동대문 노포에서 착안했대요"
+   ],
+   "src": "푸드투데이 · 12월 14일",
+   "q": "어떤 맛이야?",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/55/1940355.jpg",
+    "shows": "김가루와 파가 올라간 초록빛 국물의 제주 보말칼국수 한 그릇(칼국수 일반 사진)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "칼국수 일반",
+    "rights": "한국관광공사 포토코리아 공공누리 1유형",
+    "credit": "ⓒ한국관광공사 포토코리아-이범수"
+   }
+  },
+  {
+   "tag": "가격",
+   "headline": "4개입 한 묶음\n[[5,450원]]",
+   "big": "5,450원",
+   "basis": "4개입 1번들 기준 · 서울시 발표",
+   "why": [
+    "15일부터 서울마이소울샵·",
+    "DDP 디자인스토어에서 팔아요"
+   ],
+   "src": "푸드투데이 · 12월 14일",
+   "q": "얼마야? 어디서 사?",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/53/1940353.jpg",
+    "shows": "김가루와 파가 올라간 초록빛 국물의 제주 보말칼국수 한 그릇(칼국수 일반 사진)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "칼국수 일반",
+    "rights": "한국관광공사 포토코리아 공공누리 1유형",
+    "credit": "ⓒ한국관광공사 포토코리아-이범수"
+   }
+  },
+  {
+   "type": "summary",
+   "tag": "정리",
+   "headline": "이번 신상,\n[[오늘 나와요]]",
+   "points": [
+    "서울라면·짜장 누적 약 733만 봉",
+    "4개입 5,450원 · 1인분 330kcal",
+    "1월 10일까지 광화문 라운지 판매"
+   ],
+   "ask": "서울라면 먹어 보셨어요?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1612927601601-6638404737ce?w=2000&q=85&fm=jpg",
+    "shows": "검은 그릇에 담긴 비빔 라면과 반숙란·고추·파(라면 일반 사진, 서울라면 제품 아님)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "라면 일반",
+    "rights": "Unsplash 무료 라이선스",
+    "credit": "사진: ikhsan baihaqi / Unsplash",
+    "page": "https://unsplash.com/photos/RwAXb8Hv_sU"
+   }
+  }
+ ],
+ "caption": "서울시가 만든 칼국수가 오늘 나온대요.\n서울칼국수 · 서울라면 · 서울짜장, 12월 15일 먹거리 이슈\n\n서울시와 풀무원은 '로스팅 서울칼국수'를 12월 15일 출시해요. 서울라면·서울짜장에 이은 세 번째 협업 제품이고, 명동 닭칼국수와 동대문 닭한마리 골목, 남대문·광장시장 멸치칼국수 같은 노포 음식에서 착안했다고 서울시가 밝혔어요. 닭육수에 멸치육수를 더하고 도톰한 건면을 썼고, 1인분 열량은 330kcal예요.\n\n가격은 4개입 한 묶음에 5,450원이고, 15일부터 서울마이소울샵과 온·오프라인 DDP 디자인스토어에서 팔아요. 서울윈터페스티벌 기간인 2027년 1월 10일까지는 광화문광장 '서울마이소울 라운지'에서도 판매한대요. 풀무원 온라인몰과 쿠팡 등으로도 넓힐 예정이라고 해요.\n\n앞서 나온 서울라면·서울짜장은 출시 5개월 만에 100만 봉을 넘겼고, 11월 말 기준 누적 약 733만 봉, 누적 매출 약 45억 원이라고 서울시가 밝혔어요. 사진은 칼국수·라면 일반 사진이에요.\n\n서울라면, 먹어 보셨어요? 댓글로 알려 주세요.\n\n출처: 푸드투데이(12월 14일), 서울시 발표(연합뉴스·뉴스핌 보도)",
+ "tags": [
+  "서울칼국수",
+  "서울라면",
+  "풀무원",
+  "오늘의뉴스"
+ ],
+ "sources": [
+  "https://www.foodtoday.or.kr/news/article.html?no=210606"
+ ],
+ "credits": [
+  "사진: note thanun / Unsplash",
+  "ⓒ한국관광공사 포토코리아-이범수",
+  "사진: ikhsan baihaqi / Unsplash",
+  "사진: Daniel / Unsplash",
+  "사진: sq lim / Unsplash"
+ ],
+ "yt_title": "서울칼국수 출시, 서울라면 누적 733만 봉 다음 서울시 협업",
+ "yt_keyword": "서울칼국수",
+ "yt_related": [
+  "서울라면",
+  "서울짜장",
+  "풀무원 칼국수",
+  "서울마이소울",
+  "서울시 협업 제품"
+ ],
+ "yt_tags": [
+  "서울칼국수",
+  "서울라면",
+  "서울짜장",
+  "풀무원 칼국수",
+  "서울마이소울"
+ ],
+ "yt_hashtags": [
+  "서울칼국수",
+  "서울라면",
+  "풀무원"
+ ],
+ "yt_lead": "서울시와 풀무원이 서울칼국수를 12월 15일 내놔요. 서울라면 733만 봉 다음 제품이에요.",
+ "dates": {
+  "checked": "2026-12-15",
+  "sources": [
+   {
+    "url": "https://www.foodtoday.or.kr/news/article.html?no=210606",
+    "published": "2026-12-14"
+   }
+  ],
+  "released": {
+   "name": "로스팅 서울칼국수",
+   "date": "2026-12-15",
+   "state": "판매 중"
+  },
+  "stat_period": "서울라면·짜장 누적 2024년 2월 출시~2026년 11월 말"
+ },
+ "followup": {
+  "of": "2026-11-24/10-voice",
+  "new": "서울시·풀무원 세 번째 협업 서울칼국수 12월 15일 출시, 4개입 5,450원, 서울라면·짜장 누적 733만 봉·매출 약 45억 원(11월 말)"
+ },
+ "review": {
+  "photo_sheet": "b97708d8925b"
+ },
+ "title_pick": {
+  "candidates": [
+   "서울칼국수 출시, 서울라면 누적 733만 봉 다음 서울시 협업",
+   "서울시가 만든 칼국수 나왔다, 4개입 5,450원",
+   "서울라면 733만 봉 팔렸다는데 이번엔 칼국수"
+  ],
+  "pick": "서울칼국수 출시, 서울라면 누적 733만 봉 다음 서울시 협업",
+  "like": "2026-11-24 삼양 해외 매출(숫자+아는 이름 꼴, 1,064회)",
+  "sure": "낮음"
+ }
+}
