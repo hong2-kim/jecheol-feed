@@ -52,3 +52,4 @@
 {"time": "2026-12-13T17:24:34+09:00", "where": "fetch:mfds-notice", "message": "<urlopen error timed out>"}
 {"time": "2026-12-13T17:24:35+09:00", "where": "fetch:caa-jp", "message": "not well-formed (invalid token): line 118, column 47"}
 {"time": "2026-12-13T17:25:35+09:00", "where": "fetch:tat-th", "message": "<urlopen error [Errno 101] Network is unreachable>"}
+{"time": "2026-12-14T17:55:19+09:00", "where": "fetch:caa-jp", "message": "not well-formed (invalid token): line 136, column 47"}
