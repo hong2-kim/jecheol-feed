@@ -59,3 +59,4 @@
 {"time": "2026-12-15T23:56:21+09:00", "where": "fetch:news:편의점 도시락 판매량", "message": "HTTP Error 429: Too Many Requests"}
 {"time": "2026-12-15T23:56:23+09:00", "where": "fetch:news:대상 OR 동원F&B OR 풀무원 OR 하림 신제품", "message": "HTTP Error 429: Too Many Requests"}
 {"time": "2026-12-15T23:56:28+09:00", "where": "fetch:news:\"푸드 인플루언서\" OR \"먹방 유튜버\" 협업", "message": "HTTP Error 429: Too Many Requests"}
+{"time": "2026-12-16T01:21:45+09:00", "where": "notify", "message": "2026-12-16 글이 없어요"}
