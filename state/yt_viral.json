@@ -1,112 +1,5 @@
 {
   "days": {
-    "2026-11-14": {
-      "picks": [
-        {
-          "id": "gcz8BJEffg0",
-          "title": "무나물 볶을 때 제발 기름에 바로 볶지마세요 🍀요리꿀팁/건강정보/음식/집밥/건강한 밥상",
-          "channel": "식물조아~ ☘️",
-          "subs": 116000,
-          "views": 27720,
-          "median": 3354,
-          "n": 20,
-          "multiple": 8.3,
-          "hours": 67,
-          "formulas": [
-            "경고·실수",
-            "방법·꿀팁"
-          ],
-          "query": "음식 꿀팁",
-          "url": "https://youtube.com/shorts/gcz8BJEffg0"
-        },
-        {
-          "id": "pxjJGUQInys",
-          "title": "이거 알고 빵집 끊었어요! 🍪 1분 완성 다이어트 간식 레시피",
-          "channel": "일등감의 쉬운 레시피",
-          "subs": 277000,
-          "views": 272259,
-          "median": 51586,
-          "n": 48,
-          "multiple": 5.3,
-          "hours": 16,
-          "formulas": [
-            "방법·꿀팁"
-          ],
-          "query": "다이어트 음식",
-          "url": "https://youtube.com/shorts/pxjJGUQInys"
-        },
-        {
-          "id": "FBNP9vKKRg0",
-          "title": "깊은맛의 김장양념 황금레시피! 이렇게 해보세요",
-          "channel": "순덕이네 반찬가게",
-          "subs": 58100,
-          "views": 17561,
-          "median": 3504,
-          "n": 36,
-          "multiple": 5.0,
-          "hours": 41,
-          "formulas": [
-            "방법·꿀팁"
-          ],
-          "query": "제철 음식",
-          "url": "https://youtube.com/shorts/FBNP9vKKRg0"
-        },
-        {
-          "id": "K55tEeuq6cU",
-          "title": "절대 살이 찔 수 없는 계란빵!! 다이어트 간식",
-          "channel": "쑤미쿡",
-          "subs": 91600,
-          "views": 80981,
-          "median": 26816,
-          "n": 49,
-          "multiple": 3.0,
-          "hours": 41,
-          "formulas": [
-            "경고·실수"
-          ],
-          "query": "다이어트 음식",
-          "url": "https://youtube.com/shorts/K55tEeuq6cU"
-        }
-      ],
-      "leaders": [
-        {
-          "id": "FdXeK5hVtbg",
-          "title": "상금에 초인적인 먹방 스킬 발휘한 엄마",
-          "channel": "애니소환",
-          "subs": 21300,
-          "views": 51192,
-          "median": 43880,
-          "n": 45,
-          "multiple": 1.2,
-          "hours": 26,
-          "formulas": [],
-          "query": "먹방 쇼츠",
-          "url": "https://youtube.com/shorts/FdXeK5hVtbg"
-        },
-        {
-          "id": "LvbkNxZJ9Kg",
-          "title": "코스트코 신상 나오자마자 담았다는 디저트템",
-          "channel": "코코왕",
-          "subs": 7350,
-          "views": 43459,
-          "median": 24388,
-          "n": 14,
-          "multiple": 1.8,
-          "hours": 43,
-          "formulas": [
-            "신상·한정"
-          ],
-          "query": "디저트 신상",
-          "url": "https://youtube.com/shorts/LvbkNxZJ9Kg"
-        }
-      ],
-      "stats": {
-        "searched": 212,
-        "shorts": 201,
-        "channels": 120,
-        "thin": 4
-      }
-    },
     "2026-11-15": {
       "picks": [
         {
@@ -2701,6 +2594,107 @@
         "shorts": 195,
         "channels": 120,
         "thin": 9
+      }
+    },
+    "2026-12-16": {
+      "picks": [
+        {
+          "id": "pRke8xD-KKc",
+          "title": "김민의 크리스마스 특식 식사 장소가 트리 안？",
+          "channel": "FUN펀하게",
+          "subs": 10200,
+          "views": 746601,
+          "median": 12280,
+          "n": 45,
+          "multiple": 60.8,
+          "hours": 64,
+          "formulas": [],
+          "query": "먹방 쇼츠",
+          "url": "https://youtube.com/shorts/pRke8xD-KKc"
+        },
+        {
+          "id": "p1M6kZGmYCU",
+          "title": "뜨거운 음식 빠르게 식히는 방법",
+          "channel": "더 편한 오늘의 발견",
+          "subs": 11500,
+          "views": 185920,
+          "median": 5452,
+          "n": 46,
+          "multiple": 34.1,
+          "hours": 43,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/p1M6kZGmYCU"
+        },
+        {
+          "id": "rXpYEV75U6k",
+          "title": "맛있고 건강한 양파 요리를 만드는 비결",
+          "channel": "Anhquanvloglog",
+          "subs": 22300,
+          "views": 24036,
+          "median": 1833,
+          "n": 34,
+          "multiple": 13.1,
+          "hours": 69,
+          "formulas": [],
+          "query": "제철 음식",
+          "url": "https://youtube.com/shorts/rXpYEV75U6k"
+        },
+        {
+          "id": "zqZuDRfuUKY",
+          "title": "자기 전, 저는 이렇게 네 개를 만들어 놓고 잡니다🫡",
+          "channel": "나의새벽",
+          "subs": 53100,
+          "views": 45671,
+          "median": 4005,
+          "n": 29,
+          "multiple": 11.4,
+          "hours": 29,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/zqZuDRfuUKY"
+        },
+        {
+          "id": "AOUH7QLnSFo",
+          "title": "나잇살 고민 해결한 장윤정 굶지 않고 맘껏 먹는 다이어트 식단",
+          "channel": "셀럽잇템",
+          "subs": 27100,
+          "views": 10323,
+          "median": 3092,
+          "n": 47,
+          "multiple": 3.3,
+          "hours": 57,
+          "formulas": [],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/AOUH7QLnSFo"
+        },
+        {
+          "id": "FptNmVl2ciI",
+          "title": "해외에서 핫한",
+          "channel": "위드혀니",
+          "subs": 69500,
+          "views": 14109,
+          "median": 4392,
+          "n": 47,
+          "multiple": 3.2,
+          "hours": 63,
+          "formulas": [
+            "해외·여행"
+          ],
+          "query": "해외 음식",
+          "url": "https://youtube.com/shorts/FptNmVl2ciI"
+        }
+      ],
+      "leaders": [],
+      "stats": {
+        "searched": 216,
+        "shorts": 198,
+        "channels": 120,
+        "thin": 5
       }
     }
   }
