@@ -1,0 +1,231 @@
+{
+ "format": "voice",
+ "kind": "해설",
+ "subject": "비비고 김 · 미국 틱톡 5천만 뷰와 판매",
+ "plan_hook": {
+  "pick": "호기심",
+  "why": "한국 김을 미국에서 과자처럼 판다는 의외의 그림으로 열고, 5천만 회·3주 완판·2.5배 재입고라는 회사 발표 숫자로 답한다. 11-10 김 수출 1등 나라와 다른 새 사실(캠페인 성과). 편의점·해외 비교 갈래",
+  "others": [
+   "가격",
+   "유머"
+  ]
+ },
+ "title": "미국에서 김이 과자처럼 팔려요, 비비고 김 영상 5천만 뷰",
+ "yt_title": "미국에서 김을 과자처럼 먹는다? 비비고 김 영상 5천만 뷰",
+ "headline": "김을 과자처럼\n[[5천만 뷰]]",
+ "thumb": {
+  "sub": "미국 틱톡샵 [[3주 만에 완판]]"
+ },
+ "narrator": "achird",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "achird"
+  ],
+  "why": "해외에서 김을 과자처럼 파는 신기한 이야기를 친구에게 알려 주듯 전하는 발견형 해설이라 친근한 Achird 솔로(오늘 저녁 Puck 과 다르게)"
+ },
+ "summary": "CJ제일제당은 미국에서 연 비비고 김 캠페인 영상이 틱톡·인스타그램·유튜브 합산 5천만 회를 넘었고, 틱톡샵 물량이 3주 만에 동나 첫 물량의 2.5배를 다시 채웠다고 15일 밝혔어요.",
+ "lines": [
+  {
+   "say": "미국 사람들이 김을 [[과자]]처럼 먹는다는 거 아세요?",
+   "about": "김",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korean%20seaweed%20Gim%20%282%29.jpg?width=1600",
+    "shows": "손으로 집어 든 구운 김 여러 장(일반 사진)",
+    "match": "같은 종류",
+    "rights": "위키미디어 공용 CC0 · Korean seaweed Gim (2).jpg",
+    "general": true
+   },
+   "general": true
+  },
+  {
+   "say": "끝까지 보면, [[어떻게 팔았는지]]까지 알려 드려요.",
+   "chip": "끝까지 보면 판매 방법",
+   "read": "끝까지 보면, 어떻게 팔았는지까지 알려 드려요."
+  },
+  {
+   "say": "CJ제일제당은 비비고 김 영상이, [[5천만 번]] 넘게 재생됐다고 밝혔어요.",
+   "chip": "조회 5천만 회 넘음",
+   "about": "CJ제일제당 해외용 비비고 김스낵",
+   "photo": {
+    "url": "https://img.cjnews.cj.net/wp-content/uploads/2020/09/Food-Global-BibigoSeaweed_FoodFood-Service_-2.jpg",
+    "shows": "CJ제일제당 글로벌 비비고 조미김 스낵 3종(불고기·와사비·참기름 맛, 영어 포장 'CRISPY SEAWEED SNACKS')",
+    "match": "정확",
+    "fit": "contain",
+    "no_grade": true,
+    "rights": "CJ 뉴스룸 포토 아카이브 '비비고 김 글로벌 제품 이미지_02' · 사진: CJ제일제당 제공",
+    "label": "사진: CJ제일제당 제공",
+    "terms": {
+     "ok": true,
+     "url": "https://cjnews.cj.net/%ec%b1%84%eb%84%90cj-%ec%bd%98%ed%85%90%ec%b8%a0-%ec%9d%b4%ec%9a%a9%ec%95%88%eb%82%b4/",
+     "checked": "2026-11-10",
+     "scope": "CJ 뉴스룸 콘텐츠 이용안내: SNS 등에 자유 배포·공유, 'CJ 뉴스룸' 출처와 링크 표기",
+     "note": "변형·임의 가공 금지, 상업적 목적 사용 금지(이용안내). 사용자 결정(2026-11-10 '글로벌 비비고 김 이거 찾아서 저걸로 바꿔줘'). 보정 없이 통째로(contain) 씀. 광고 수익을 켜기 전에 다시 볼 것"
+    },
+    "about": "CJ제일제당 해외용 비비고 김스낵"
+   }
+  },
+  {
+   "say": "미국 틱톡샵 물량은 [[3주 만에]] 동났고, 첫 물량의 [[두 배 반]]을 다시 채웠대요.",
+   "card": {
+    "type": "bars",
+    "title": "틱톡샵 [[물량]]",
+    "sub": "첫 물량을 100으로 본 비교",
+    "rows": [
+     {
+      "name": "첫 물량",
+      "value": 100,
+      "label": "100"
+     },
+     {
+      "name": "다시 채움",
+      "value": 250,
+      "label": "250 · [[2.5배]]",
+      "hl": true
+     }
+    ],
+    "scale": 0.55,
+    "src": "CJ제일제당 발표 · 12월 15일"
+   }
+  },
+  {
+   "say": "올해 1월부터 10월까지, 미국 매출은 [[30%]]쯤 늘었어요.",
+   "chip": "미국 매출 30%쯤↑",
+   "about": "김",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gim-garu.jpg?width=1600",
+    "shows": "흰 접시에 담긴 김가루(김 가공품 일반 사진)",
+    "match": "같은 종류",
+    "rights": "위키미디어 공용 CC0 · Gim-garu.jpg",
+    "general": true
+   },
+   "general": true
+  },
+  {
+   "say": "회사는, [[건강 간식]]이라는 점이 먹혔다고 봐요.",
+   "about": "한국 김 양식장",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Seaweed%20Farms%20in%20South%20Korea.jpg?width=1600",
+    "shows": "남해안 바다에 바둑판처럼 펼쳐진 김·해조류 양식장 위성 사진(NASA)",
+    "match": "분위기",
+    "rights": "위키미디어 공용 퍼블릭 도메인 · NASA Earth Observatory · Seaweed Farms in South Korea.jpg",
+    "general": true
+   },
+   "general": true
+  },
+  {
+   "say": "영상은 두 가지, [[AI 애니메이션]]과 인플루언서 영상이에요.",
+   "about": "미국의 김밥",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beef%20kimbap%20from%20a%20DC%20lunch%20counter.jpg?width=1600",
+    "shows": "미국 워싱턴 DC 한 점심 가게에서 파는 소고기 김밥 한 판",
+    "match": "분위기",
+    "rights": "위키미디어 공용 CC0 · Beef kimbap from a DC lunch counter.jpg",
+    "general": true
+   },
+   "general": true
+  },
+  {
+   "say": "대형 인플루언서 [[7명]]과, 미국 크리에이터 [[650명]]쯤이 함께했어요.",
+   "card": {
+    "type": "bars",
+    "title": "함께한 [[크리에이터]]",
+    "sub": "회사가 밝힌 숫자, 단위: 명",
+    "rows": [
+     {
+      "name": "대형 인플루언서",
+      "value": 7,
+      "label": "7"
+     },
+     {
+      "name": "미국 크리에이터",
+      "value": 650,
+      "label": "650쯤 · [[약 93배]]",
+      "hl": true
+     }
+    ],
+    "scale": 0.5,
+    "src": "CJ제일제당 발표 · 12월 15일"
+   }
+  },
+  {
+   "say": "여러분은 김, 과자처럼 드셔 보셨어요? [[댓글]]로 알려 주세요.",
+   "about": "김밥",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gimbap%20%28pixabay%29.jpg?width=1600",
+    "shows": "접시에 가지런히 썬 김밥과 국 한 그릇(일반 사진)",
+    "match": "같은 종류",
+    "rights": "위키미디어 공용 CC0 · Gimbap (pixabay).jpg",
+    "general": true
+   },
+   "general": true
+  }
+ ],
+ "caption": "미국에서는 김을 과자처럼 먹는대요.\n\nCJ제일제당이 지난달 4일 시작해 이달 말 끝나는 미국 비비고 김 캠페인 영상이 틱톡·인스타그램·유튜브 합산 5천만 회를 넘었다고 12월 15일 밝혔어요. 미국 틱톡샵 물량은 3주 만에 동나 첫 물량의 2.5배를 다시 채웠고, 올해 1~10월 미국 비비고 김 매출은 한 해 전보다 30%쯤 늘었다고 해요. 영상은 AI 애니메이션과 대형 인플루언서 7명, 미국 크리에이터 650명쯤이 참여한 영상으로 나뉘어요. 모두 회사가 밝힌 숫자예요.\n\n여러분은 김, 과자처럼 드셔 보셨어요? 댓글로 알려 주세요.\n\n출처: 투어코리아(12월 15일)",
+ "tags": [
+  "비비고김",
+  "김스낵",
+  "K푸드",
+  "조미김"
+ ],
+ "sources": [
+  "https://www.tournews21.com/news/articleView.html?idxno=150479"
+ ],
+ "credits": [
+  "CJ제일제당 제공 · CJ 뉴스룸 포토 아카이브(cjnews.cj.net/photoarchive)"
+ ],
+ "yt_keyword": "비비고 김",
+ "yt_related": [
+  "김 스낵",
+  "미국 김 인기",
+  "K푸드",
+  "틱톡샵",
+  "조미김"
+ ],
+ "yt_tags": [
+  "비비고 김",
+  "김 스낵",
+  "미국 김",
+  "K푸드",
+  "조미김",
+  "틱톡샵",
+  "CJ제일제당"
+ ],
+ "yt_hashtags": [
+  "비비고김",
+  "김스낵",
+  "K푸드"
+ ],
+ "yt_lead": "CJ제일제당 미국 비비고 김 캠페인 영상이 5천만 회를 넘었고, 틱톡샵 물량이 3주 만에 동났다고 밝혔어요.",
+ "dates": {
+  "checked": "2026-12-16",
+  "sources": [
+   {
+    "url": "https://www.tournews21.com/news/articleView.html?idxno=150479",
+    "published": "2026-12-15"
+   }
+  ],
+  "stat_period": "조회수는 2026년 11월 4일 시작 캠페인 누적, 매출은 2026년 1~10월"
+ },
+ "followup": {
+  "of": "2026-11-10/12-gim",
+  "new": "11-10 김 수출 순위와 달리 미국 비비고 김 캠페인 영상 5천만 회, 틱톡샵 3주 완판·2.5배 재입고, 미국 매출 30%쯤 증가가 새 사실"
+ },
+ "script_check": {
+  "score": 8,
+  "fix": "첫 문장을 '과자처럼 먹는다는 거 아세요?' 물음으로 열고 회사 발표 숫자는 모두 '밝혔어요'로 출처를 밝힘"
+ },
+ "title_pick": {
+  "candidates": [
+   "미국에서 김을 과자처럼 먹는다? 비비고 김 영상 5천만 뷰",
+   "비비고 김 미국 틱톡샵 3주 완판, 2.5배 다시 채웠대요",
+   "김이 감자칩 자리를 뺏는다? 미국 매출 30%쯤 늘었대요"
+  ],
+  "pick": "미국에서 김을 과자처럼 먹는다? 비비고 김 영상 5천만 뷰",
+  "like": "2026-11-10 한국 김 1등 손님은 일본일까 (김·물음 꼴, 1천 회대) · 2026-12-10 일본 다케벤토 도시락",
+  "sure": "낮음"
+ },
+ "review": {
+  "photo_sheet": "db6d4d82c5d0"
+ }
+}

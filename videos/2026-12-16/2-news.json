@@ -1,0 +1,256 @@
+{
+ "kind": "소식",
+ "format": "cards",
+ "mode": "story",
+ "pill": "알고 먹기",
+ "subject": "2026-12-16 이슈 · 제주 겨울무 우박 피해와 약세",
+ "title": "제주 겨울무 생산량 22.8% 줄었는데 값은 왜 28.9% 내렸을까",
+ "summary": "우박 피해로 올해 제주 겨울무 생산 전망이 39만 5천 톤에서 30만 5천 톤으로 줄었는데, 가락시장 도매가는 작년보다 28.9% 내렸어요. 제주도가 수급 안정 대책에 나섰어요.",
+ "kicker": "12월 16일 수요일",
+ "meta": {
+  "angle": "역전·비교",
+  "fallback": "제철",
+  "click": "장 볼 때 무값이 싸다고 느낀 20~30대가 '귀한 줄 알았는데 왜 싸지?'를 알고 싶어서 누르고 같이 장 보는 사람에게 보냄",
+  "exclude": "12-12 제주 무 카드와 같은 품목이라 새 숫자(우박 피해, 가락시장 도매가)가 없으면 반복으로 보임",
+  "others": [
+   {
+    "name": "이마트 창립 33주년 방어회 반값·양배추 3입 3,480원",
+    "click": "방어회 철에 반값이 궁금해서 누름",
+    "exclude": "할인 나열이라 이야기로 묶이지 않음"
+   },
+   {
+    "name": "현대백화점 식품관 2030 매출 21.8%↑",
+    "click": "2030 소비가 궁금해서 누름",
+    "exclude": "원문을 열어 확인하지 않음"
+   }
+  ]
+ },
+ "thumb": {
+  "head": "무 생산 줄었는데\n[[값은 28.9%↓]]",
+  "sub": "가락시장 [[9,127원]] 20kg",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1762710526515-b5c1f45d69ef?w=2000&q=85&fm=jpg",
+   "shows": "나무 상자에 쌓인 긴 흰 무와 아래쪽 여주(한국 무와 모양이 다른 시장 일반 사진, 뒤에 간판 글씨가 조금 보임)",
+   "match": "같은 종류",
+   "general": true,
+   "about": "무 일반",
+   "rights": "Unsplash 무료 라이선스",
+   "page": "https://unsplash.com/photos/white-radishes-and-bitter-melons-in-a-crate-0BCwHPrs9hM",
+   "credit": "사진: liam matthews / Unsplash",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-11-19",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   },
+   "fit": "cover",
+   "crop": [
+    350,
+    0,
+    1900,
+    860
+   ]
+  }
+ },
+ "cover": {
+  "label": "제철 알고 먹기",
+  "title": "무 농사 망쳤다며\n[[값은 왜 28.9%↓?]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1762710526515-b5c1f45d69ef?w=2000&q=85&fm=jpg",
+   "shows": "나무 상자에 쌓인 긴 흰 무와 아래쪽 여주(한국 무와 모양이 다른 시장 일반 사진, 뒤에 간판 글씨가 조금 보임)",
+   "match": "같은 종류",
+   "general": true,
+   "about": "무 일반",
+   "rights": "Unsplash 무료 라이선스",
+   "page": "https://unsplash.com/photos/white-radishes-and-bitter-melons-in-a-crate-0BCwHPrs9hM",
+   "credit": "사진: liam matthews / Unsplash",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-11-19",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   },
+   "crop": [
+    360,
+    0,
+    1890,
+    850
+   ]
+  }
+ },
+ "cards": [
+  {
+   "tag": "가격",
+   "headline": "가락시장 무\n[[28.9% 내렸어요]]",
+   "big": "28.9% ↓",
+   "basis": "작년 12월 9일 대비 · 도매 경락 평균(20kg 상품)",
+   "why": [
+    "20kg 한 상자가",
+    "12,845원 → 9,127원이에요"
+   ],
+   "src": "한국농어민신문 · 12월 9일 가락시장 경매가",
+   "q": "값은 얼마나 내렸어?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1762710526515-b5c1f45d69ef?w=2000&q=85&fm=jpg",
+    "shows": "나무 상자에 쌓인 긴 흰 무와 아래쪽 여주(한국 무와 모양이 다른 시장 일반 사진, 뒤에 간판 글씨가 조금 보임)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "무 일반",
+    "rights": "Unsplash 무료 라이선스",
+    "page": "https://unsplash.com/photos/white-radishes-and-bitter-melons-in-a-crate-0BCwHPrs9hM",
+    "credit": "사진: liam matthews / Unsplash",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-11-19",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    },
+    "crop": [
+     300,
+     20,
+     1500,
+     800
+    ],
+    "pos": "50% 50%"
+   }
+  },
+  {
+   "type": "chart",
+   "tag": "생산",
+   "headline": "우박 맞고\n[[9만 톤 줄어요]]",
+   "chart": {
+    "unit": "만 톤",
+    "note": "제주 겨울무 생산 예상량",
+    "bars": [
+     {
+      "label": "당초 전망",
+      "value": 39.5
+     },
+     {
+      "label": "수정 전망",
+      "value": 30.5
+     }
+    ],
+    "hi": 1
+   },
+   "why": [
+    "당초 전망보다 22.8% 줄었어요"
+   ],
+   "src": "제주농산물수급관리센터 · 12월 15일 보도",
+   "q": "농사는 어땠어?"
+  },
+  {
+   "tag": "까닭",
+   "headline": "수확 못 하는 밭\n[[997ha]]",
+   "big": "997ha",
+   "basis": "우박 피해 예상 3,000ha 가운데 도매시장 출하가 어려운 면적",
+   "why": [
+    "수확 가능 면적은",
+    "5,580ha → 4,583ha로 줄어요"
+   ],
+   "src": "제주농산물수급관리센터 · 12월 15일 보도",
+   "q": "왜 줄었어?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1768113802385-59b5bb8e8c34?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/GOqvT_8COTg",
+    "credit": "사진: Peggie Mishra / Unsplash",
+    "shows": "밭 흙에서 잎을 펼치고 자라는 흰 무",
+    "match": "같은 종류",
+    "about": "무 재배 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)"
+   }
+  },
+  {
+   "tag": "대책",
+   "headline": "제주도가\n[[2만 톤 공동판매]]",
+   "big": "2만 톤",
+   "basis": "공동 판매·통합마케팅 물량, 전년보다 31.2% 늘림",
+   "why": [
+    "수출 5,000톤,",
+    "소비촉진 활동도 늘려요"
+   ],
+   "src": "제주도 12월 11일 회의 · 한국농어민신문",
+   "q": "어떻게 막아?",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korean%20radish%20field.jpg?width=1600",
+    "shows": "물방울이 맺힌 무 잎이 빽빽한 한국 무밭",
+    "match": "분위기",
+    "about": "무 재배 일반",
+    "general": true,
+    "rights": "위키미디어 공용 CC0 · Korean radish field.jpg"
+   }
+  },
+  {
+   "type": "summary",
+   "tag": "정리",
+   "headline": "무 농사는 줄었는데\n[[값은 내렸어요]]",
+   "points": [
+    "생산 전망 39.5만→30.5만 톤이에요",
+    "가락시장 20kg 9,127원, 28.9% ↓",
+    "제주도가 수급 안정 대책을 냈어요"
+   ],
+   "ask": "요즘 무 얼마에 사세요?",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korean%20radish%20-%20Massachusetts.jpg?width=1600",
+    "shows": "잎이 달린 흰 무와 푸른 무청 여러 개가 쌓인 가게 진열(무 일반 사진)",
+    "match": "같은 종류",
+    "about": "무 일반",
+    "general": true,
+    "rights": "위키미디어 공용 CC0 · Korean radish - Massachusetts.jpg"
+   }
+  }
+ ],
+ "caption": "무 농사는 망쳤다는데 값은 왜 내렸을까요?\n제주 겨울무 · 우박 피해 · 무 가격, 12월 16일 먹거리 이슈\n\n제주농산물수급관리센터는 우박 피해로 올해 제주 겨울무 생산 예상량이 당초 39만 5천 톤에서 30만 5천 톤으로 22.8% 줄 것으로 수정 전망했어요. 우박 피해 예상 면적 3,000ha 가운데 997ha는 도매시장에 내기 어려운 수준으로 추정돼, 수확 가능한 면적은 5,580ha에서 4,583ha로 줄어요.\n\n그런데 서울 가락시장 겨울무 평균 경매가는 12월 9일 20kg 상품 기준 9,127원으로, 작년 같은 때 12,845원보다 28.9% 내렸어요. 제주도는 12월 11일 회의에서 공동 판매·통합마케팅 물량을 전년보다 31.2% 늘린 2만 톤으로 키우고 5,000톤 수출과 소비촉진을 늘리겠다고 밝혔어요.\n\n값은 조사한 날 기준이라 지금과 다를 수 있어요.\n요즘 무 얼마에 사세요?\n\n출처: 한국농어민신문(12월 15일), 제주농산물수급관리센터",
+ "tags": [
+  "제주무",
+  "겨울무",
+  "무가격",
+  "장바구니물가"
+ ],
+ "sources": [
+  "https://www.agrinet.co.kr/news/articleView.html?idxno=409706"
+ ],
+ "credits": [
+  "사진: liam matthews / Unsplash",
+  "사진: Peggie Mishra / Unsplash"
+ ],
+ "yt_title": "무 가격 28.9% 내렸어요, 우박으로 생산은 줄었는데 왜?",
+ "yt_keyword": "무 가격",
+ "yt_related": [
+  "제주 겨울무",
+  "우박 피해",
+  "가락시장 무",
+  "월동채소"
+ ],
+ "yt_tags": [
+  "무 가격",
+  "제주 겨울무",
+  "우박 피해",
+  "가락시장",
+  "월동채소"
+ ],
+ "yt_hashtags": [
+  "무가격",
+  "제주무",
+  "장바구니물가"
+ ],
+ "yt_lead": "제주 겨울무 생산 전망이 22.8% 줄었는데 가락시장 무값은 작년보다 28.9% 내렸어요.",
+ "dates": {
+  "checked": "2026-12-16",
+  "sources": [
+   {
+    "url": "https://www.agrinet.co.kr/news/articleView.html?idxno=409706",
+    "published": "2026-12-15"
+   }
+  ],
+  "stat_period": "2026년 12월 9일 가락시장 경매가"
+ },
+ "followup": {
+  "of": "2026-12-12/2-news",
+  "new": "12-12 이마트 행사가가 아니라 우박 피해로 생산 전망 22.8%↓, 가락시장 도매가 28.9%↓가 새 사실"
+ },
+ "review": {
+  "photo_sheet": "8afcf55457e6"
+ }
+}
