@@ -53,3 +53,9 @@
 {"time": "2026-12-13T17:24:35+09:00", "where": "fetch:caa-jp", "message": "not well-formed (invalid token): line 118, column 47"}
 {"time": "2026-12-13T17:25:35+09:00", "where": "fetch:tat-th", "message": "<urlopen error [Errno 101] Network is unreachable>"}
 {"time": "2026-12-14T17:55:19+09:00", "where": "fetch:caa-jp", "message": "not well-formed (invalid token): line 136, column 47"}
+{"time": "2026-12-15T23:55:35+09:00", "where": "fetch:caa-jp", "message": "not well-formed (invalid token): line 163, column 47"}
+{"time": "2026-12-15T23:56:15+09:00", "where": "fetch:news:로컬푸드 축제", "message": "HTTP Error 429: Too Many Requests"}
+{"time": "2026-12-15T23:56:19+09:00", "where": "fetch:news:\"GS25\" 출시", "message": "HTTP Error 429: Too Many Requests"}
+{"time": "2026-12-15T23:56:21+09:00", "where": "fetch:news:편의점 도시락 판매량", "message": "HTTP Error 429: Too Many Requests"}
+{"time": "2026-12-15T23:56:23+09:00", "where": "fetch:news:대상 OR 동원F&B OR 풀무원 OR 하림 신제품", "message": "HTTP Error 429: Too Many Requests"}
+{"time": "2026-12-15T23:56:28+09:00", "where": "fetch:news:\"푸드 인플루언서\" OR \"먹방 유튜버\" 협업", "message": "HTTP Error 429: Too Many Requests"}
