@@ -1,0 +1,306 @@
+{
+ "format": "voice",
+ "kind": "해설",
+ "subject": "K라면 수출 · 나라별 1위와 멕시코 190.4%",
+ "plan_hook": {
+  "pick": "호기심",
+  "why": "'미국이겠지' 하는 흔한 생각을 물음으로 걸고 aT 숫자(중국 1위, 네덜란드 3위, 멕시코 190.4%)로 뒤집는다. 해외 비교·식품 수출 갈래, 11-10 김 쇼츠와 같은 꼴",
+  "others": [
+   "가격",
+   "유머"
+  ]
+ },
+ "title_pick": {
+  "candidates": [
+   "한국 라면 수출 1등 손님은 미국일까? 멕시코는 190.4%↑",
+   "라면 수출 10개월 만에 작년 넘었어요, 1등 나라는 중국",
+   "한국 라면 수출 1등 나라는? 미국 아니고 중국이래요"
+  ],
+  "pick": "한국 라면 수출 1등 손님은 미국일까? 멕시코는 190.4%↑",
+  "like": "2026-11-10 한국 김 1등 손님은 일본일까 (물음 꼴, 1천 회대) · 2026-11-24 삼양식품 해외 83%",
+  "sure": "낮음"
+ },
+ "title": "한국 라면 1등 손님은 미국일까? 중국·네덜란드·멕시코 숫자",
+ "yt_title": "한국 라면 수출 1등 손님은 미국일까? 멕시코는 190.4%↑",
+ "headline": "라면 1등 손님\n[[미국일까?]]",
+ "thumb": {
+  "sub": "[[멕시코]] 190.4%↑"
+ },
+ "narrator": "puck",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "puck"
+  ],
+  "why": "'미국일 것 같죠?' 하고 물음을 걸고 놀라운 숫자를 짚어 주는 경쾌한 발견 이야기라 Puck 솔로(오늘 앞서 만든 다른 영상과 목소리를 달리함)"
+ },
+ "summary": "aT·농식품부 자료로 올해 1~10월 한국 라면 수출은 중국(3억 9,550만 달러)이 1위, 미국이 2위, 네덜란드가 3위예요. 전체는 15억 8,510만 달러로 지난해 한 해를 넘었고, 멕시코는 190.4% 늘었어요.",
+ "caption": "한국 라면을 가장 많이 사 가는 나라, 미국일까요?\n\n농림축산식품부와 aT 자료로 올해 1~10월 한국 라면 수출액은 15억 8,510만 달러로 지난해 같은 기간보다 26.3% 늘어, 지난해 한 해 수출액(15억 2천만 달러)을 열 달 만에 넘었어요. 나라별로는 중국이 3억 9,550만 달러로 가장 많고, 미국 2억 7,652만 달러, 네덜란드 9,572만 달러 순이에요. 영국은 6,039만 달러(41.9%↑), 독일은 3,360만 달러(17.4%↑)예요.\n\n가장 가파르게 늘어난 곳은 멕시코예요. 수출액이 5,194만 달러로 1년 전보다 190.4% 늘었어요. 세계라면협회(WINA)에 따르면 멕시코는 지난해 인스턴트 라면을 약 15억 9천만 개 먹었고, KOTRA는 현지에서 라면에 살사와 라임을 넣어 먹는다고 설명했어요.\n\n여러분이 해외에서 본 한국 라면은 뭐였어요? 댓글로 알려 주세요.\n\n출처: 연합뉴스(11월 22일), 헤럴드경제(11월 24일), 매일경제(12월 16일)",
+ "tags": [
+  "라면수출",
+  "K라면",
+  "멕시코라면",
+  "한국라면"
+ ],
+ "sources": [
+  "https://www.yna.co.kr/view/AKR20261121023200030",
+  "https://biz.heraldcorp.com/article/10947845",
+  "https://m.mk.co.kr/amp/12235678"
+ ],
+ "credits": [
+  "사진: Zoshua Colah / Unsplash",
+  "사진: Cai Fang / Unsplash",
+  "사진: Artem Korolev / Unsplash",
+  "사진: Jorge L. Valdivia / Unsplash",
+  "사진: ikhsan baihaqi / Unsplash",
+  "사진: Nathan Cima / Unsplash",
+  "영상: Polina Tankilevitch / Pexels",
+  "영상: Taryn Elliott / Pexels"
+ ],
+ "yt_keyword": "라면 수출",
+ "yt_related": [
+  "K라면",
+  "라면 수출액",
+  "멕시코 라면",
+  "중국 라면 수출",
+  "네덜란드 라면"
+ ],
+ "yt_tags": [
+  "라면 수출",
+  "K라면",
+  "한국 라면 수출국",
+  "멕시코 라면",
+  "라면 수출액",
+  "aT 라면"
+ ],
+ "yt_hashtags": [
+  "라면수출",
+  "K라면",
+  "멕시코라면"
+ ],
+ "yt_lead": "올해 1~10월 한국 라면 수출은 15억 8,510만 달러로 지난해 한 해를 넘었고, 1위 나라는 미국이 아니라 중국이에요.",
+ "dates": {
+  "checked": "2026-12-17",
+  "sources": [
+   {
+    "url": "https://www.yna.co.kr/view/AKR20261121023200030",
+    "published": "2026-11-22"
+   },
+   {
+    "url": "https://biz.heraldcorp.com/article/10947845",
+    "published": "2026-11-24"
+   },
+   {
+    "url": "https://m.mk.co.kr/amp/12235678",
+    "published": "2026-12-16"
+   }
+  ],
+  "stat_period": "2026년 1~10월 aT 수출 통계, 멕시코 소비량은 2025년 WINA"
+ },
+ "followup": {
+  "of": "2026-11-24/10-voice",
+  "new": "11-24 삼양식품 해외 매출 비중과 달리, 라면 수출이 열 달 만에 지난해 한 해(15억 2천만 달러)를 넘었고 나라별 1~3위(중국 3억 9,550만·미국 2억 7,652만·네덜란드 9,572만 달러)와 멕시코 190.4%↑가 새 사실"
+ },
+ "script_check": {
+  "score": 8,
+  "fix": "첫 문장을 '미국일까요?' 물음으로 걸고 답(중국·멕시코)을 뒤쪽에 둠, 모든 숫자는 aT·농식품부 자료로 연합·헤럴드 두 곳에서 맞춤"
+ },
+ "lines": [
+  {
+   "say": "한국 라면을 가장 많이 사 가는 나라, [[미국]]일까요?",
+   "about": "라면 일반",
+   "video": {
+    "url": "https://www.pexels.com/download/video/4518676/",
+    "from": 0,
+    "page": "https://www.pexels.com/video/pouring-hot-water-on-noodles-on-white-bowl-4518676/",
+    "credit": "영상: Polina Tankilevitch / Pexels",
+    "shows": "흰 그릇에 담긴 마른 라면 사리에 뜨거운 물을 붓는 영상",
+    "rights": "Pexels 무료 라이선스(상업적 이용·수정 가능, 표기 의무 없음)",
+    "match": "같은 종류"
+   },
+   "general": true
+  },
+  {
+   "say": "끝까지 보면, [[제일 빨리 늘어난 나라]]까지 알려 드려요.",
+   "chip": "끝까지 보면 제일 빨리 늘어난 나라",
+   "about": "해외 마트 라면",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1788519036479-4745805551e2?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/ZDPEItfYyP4",
+    "credit": "사진: Zoshua Colah / Unsplash",
+    "shows": "달러 가격표가 붙은 해외 마트 진열대에 놓인 봉지 라면들(한국 라면 포장이 많이 보이는 일반 사진)",
+    "match": "같은 종류",
+    "about": "해외 마트 라면 진열대",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-17",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "general": true
+  },
+  {
+   "say": "정답은 [[중국]]이에요, 올해 1~10월 [[3억 9,550만 달러]]어치예요.",
+   "card": {
+    "type": "bars",
+    "title": "한국 라면 [[수출액]]",
+    "sub": "올해 1~10월, 단위: 만 달러",
+    "rows": [
+     {
+      "name": "중국",
+      "value": 39550,
+      "label": "39,550 · [[1위]]",
+      "hl": true
+     },
+     {
+      "name": "미국",
+      "value": 27652,
+      "label": "27,652"
+     },
+     {
+      "name": "네덜란드",
+      "value": 9572,
+      "label": "9,572"
+     }
+    ],
+    "scale": 0.55,
+    "src": "aT·농식품부 자료 · 연합뉴스 11월 22일"
+   },
+   "read": "정답은 중국이에요, 올해 1월부터 10월까지, 3억 9천5백50만 달러어치예요."
+  },
+  {
+   "say": "미국은 [[2억 7,652만 달러]]로 2위, 3위는 [[네덜란드]]예요.",
+   "chip": "3위 네덜란드 9,572만 달러",
+   "about": "라면 일반",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1786278009779-85af491f2766?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/Kjka0KQ0rdo",
+    "credit": "사진: Cai Fang / Unsplash",
+    "shows": "매장 선반에 빼곡히 진열된 색색의 봉지 라면(일반 사진)",
+    "match": "분위기",
+    "about": "봉지 라면 진열대",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-17",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "general": true,
+   "read": "미국은 2억 7천6백52만 달러로 2위, 3위는 네덜란드예요."
+  },
+  {
+   "say": "전체 수출액은 1~10월 [[15억 8,510만 달러]]예요.",
+   "chip": "1~10월 15억 8,510만 달러",
+   "about": "라면 일반",
+   "video": {
+    "url": "https://www.pexels.com/download/video/9508945/",
+    "from": 0,
+    "page": "https://www.pexels.com/video/a-close-up-video-of-boiling-noodles-9508945/",
+    "credit": "영상: Taryn Elliott / Pexels",
+    "shows": "냄비에서 향신료와 옥수수를 넣고 끓는 라면을 위에서 본 영상",
+    "rights": "Pexels 무료 라이선스(상업적 이용·수정 가능, 표기 의무 없음)",
+    "match": "분위기"
+   },
+   "general": true,
+   "read": "전체 수출액은 1월부터 10월까지, 15억 8천5백10만 달러예요."
+  },
+  {
+   "say": "지난해 한 해 [[15억 2천만 달러]]를, 열 달 만에 넘었어요.",
+   "card": {
+    "type": "bars",
+    "title": "라면 [[수출액]]",
+    "sub": "단위: 만 달러",
+    "rows": [
+     {
+      "name": "지난해 한 해",
+      "value": 152000,
+      "label": "15억 2천만"
+     },
+     {
+      "name": "올해 1~10월",
+      "value": 158510,
+      "label": "15억 8,510만 · [[열 달 만에]]",
+      "hl": true
+     }
+    ],
+    "scale": 0.5,
+    "src": "aT 자료 · 연합뉴스 11월 22일"
+   }
+  },
+  {
+   "say": "그런데 가장 가파르게 늘어난 곳은 [[멕시코]], [[190.4%]]예요.",
+   "chip": "멕시코 190.4%↑ (5,194만 달러)",
+   "about": "멕시코 거리",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1775264049145-4506ce3d17e6?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/t7IXugwbTKk",
+    "credit": "사진: Jorge L. Valdivia / Unsplash",
+    "shows": "교회 첨탑 아래 색색의 식민지풍 건물이 늘어선 멕시코 도시 거리(분위기 사진)",
+    "match": "분위기",
+    "about": "멕시코 거리",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-17",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "general": true,
+   "read": "그런데 가장 가파르게 늘어난 곳은 멕시코, 190점 4퍼센트예요."
+  },
+  {
+   "say": "멕시코는 지난해, 라면 약 [[15억 9천만 개]]를 먹었고, 살사와 라임도 넣어 먹어요.",
+   "chip": "멕시코 라면 15억 9천만 개",
+   "about": "라면 일반",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1612927601601-6638404737ce?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/RwAXb8Hv_sU",
+    "credit": "사진: ikhsan baihaqi / Unsplash",
+    "shows": "반숙 계란 반쪽과 고추, 파를 올린 라면 한 그릇(일반 사진)",
+    "match": "같은 종류",
+    "about": "라면 한 그릇",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-17",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "general": true
+  },
+  {
+   "say": "여러분이 해외에서 본 한국 라면은 뭐였어요? [[댓글]]로 알려 주세요.",
+   "about": "라면 일반",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1766871139471-6d381e37b651?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/6tSVxZ3SnEY",
+    "credit": "사진: Nathan Cima / Unsplash",
+    "shows": "선반에 가득 진열된 컵라면과 봉지 라면(일반 사진)",
+    "match": "같은 종류",
+    "about": "컵라면·봉지 라면 진열",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-17",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "general": true
+  }
+ ],
+ "review": {
+  "photo_sheet": "80f3718bdbe6"
+ }
+}

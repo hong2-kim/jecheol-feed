@@ -1,0 +1,292 @@
+{
+ "kind": "소식",
+ "format": "cards",
+ "mode": "story",
+ "pill": "알고 먹기",
+ "subject": "2026-12-17 이슈 · 겨울 딸기값 하락과 시금치값 상승",
+ "title": "딸기 17.09% 내렸는데 시금치는 28.3% 올랐어요, 왜 엇갈릴까",
+ "summary": "aT 소매가로 딸기(설향) 500g은 1년 전보다 17.09% 내린 10,016원인데, 시금치 100g은 28.3% 오른 1,183원이에요. 포근한 날씨 탓에 과일은 빨리 익고, 채소는 생육이 부진하다고 전해요.",
+ "kicker": "12월 17일 목요일",
+ "meta": {
+  "angle": "역전·비교",
+  "fallback": "",
+  "click": "딸기는 싸졌다는데 시금치는 왜 비싼지 궁금한 20~40대가 장보기 전에 누르고 같이 장 보는 사람에게 보냄",
+  "exclude": "12-10 카드가 딸기값을 다뤄서, 일주일 새 값(12,308→10,016원)과 시금치 대비가 새 사실이 아니면 반복으로 보임",
+  "others": [
+   {
+    "name": "짜장면·빅맥 10년 새 1만 원의 가치",
+    "click": "외식비가 얼마나 올랐나 궁금해서 누름",
+    "exclude": "짜장면 7,253원이 기사 한 곳 인용뿐이라 공식 원자료로 못 맞춤"
+   },
+   {
+    "name": "육수당 국밥 소비 트렌드",
+    "click": "국밥 인기 메뉴가 궁금해서 누름",
+    "exclude": "한 회사 가맹점 자료라 광고처럼 보임"
+   }
+  ]
+ },
+ "thumb": {
+  "head": "딸기는 싸지고\n시금치는 [[비싸]]",
+  "sub": "[[17.09%↓]] [[28.3%↑]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1587393855524-087f83d95bc9?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/fresh-red-strawberries-in-pile-I497Uc8xWXQ",
+   "credit": "사진: Sviatoslav Huzii / Unsplash",
+   "shows": "줄기가 달린 붉은 딸기를 상자에 수북이 쌓아 둔 모습(딸기 일반 사진)",
+   "match": "같은 종류",
+   "about": "딸기 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-17",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   },
+   "fit": "cover"
+  }
+ },
+ "cover": {
+  "label": "제철 알고 먹기",
+  "title": "딸기는 싸졌다며\n시금치는 왜 [[28.3%↑?]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1587393855524-087f83d95bc9?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/fresh-red-strawberries-in-pile-I497Uc8xWXQ",
+   "credit": "사진: Sviatoslav Huzii / Unsplash",
+   "shows": "줄기가 달린 붉은 딸기를 상자에 수북이 쌓아 둔 모습(딸기 일반 사진)",
+   "match": "같은 종류",
+   "about": "딸기 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-17",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   }
+  }
+ },
+ "cards": [
+  {
+   "type": "compare",
+   "tag": "가격",
+   "headline": "한 해 새\n[[값이 엇갈려요]]",
+   "sides": [
+    {
+     "label": "딸기",
+     "value": "17.09% ↓",
+     "note": "500g 10,016원",
+     "photo": {
+      "url": "https://images.unsplash.com/photo-1759686762997-64cd99f76846?w=2000&q=85&fm=jpg",
+      "page": "https://unsplash.com/photos/a-pile-of-fresh-ripe-strawberries-with-green-leaves-Ztd6qEfqrZ0",
+      "credit": "사진: Ioana Cristiana / Unsplash",
+      "shows": "꼭지 잎이 달린 잘 익은 딸기 더미 가까이(딸기 일반 사진)",
+      "match": "같은 종류",
+      "about": "딸기 일반",
+      "general": true,
+      "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+      "terms": {
+       "url": "https://unsplash.com/license",
+       "checked": "2026-12-17",
+       "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+       "ok": true
+      }
+     }
+    },
+    {
+     "label": "시금치",
+     "value": "28.3% ↑",
+     "note": "100g 1,183원",
+     "photo": {
+      "url": "https://images.unsplash.com/photo-1784043436675-dbe53cbcec88?w=2000&q=85&fm=jpg",
+      "page": "https://unsplash.com/photos/NoxzzaDGkfs",
+      "credit": "사진: engin akyurt / Unsplash",
+      "shows": "분홍빛 줄기가 섞인 시금치 잎 더미(시금치 일반 사진)",
+      "match": "같은 종류",
+      "about": "시금치 일반",
+      "general": true,
+      "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+      "terms": {
+       "url": "https://unsplash.com/license",
+       "checked": "2026-12-17",
+       "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+       "ok": true
+      }
+     }
+    }
+   ],
+   "arrow": false,
+   "hi": 1,
+   "why": [
+    "딸기(설향 상품)는 내리고",
+    "시금치는 올랐어요"
+   ],
+   "src": "aT 소매가 · 12월 15일",
+   "basis": "1년 전 대비 · 소매가",
+   "q": "값은 얼마나 달라?"
+  },
+  {
+   "type": "chart",
+   "tag": "가격",
+   "headline": "딸기는 일주일 새\n[[2천 원 넘게 내렸어요]]",
+   "chart": {
+    "unit": "원",
+    "note": "설향 딸기 상품 500g 소매가 (aT)",
+    "bars": [
+     {
+      "label": "12월 7일",
+      "value": 12308
+     },
+     {
+      "label": "12월 15일",
+      "value": 10016
+     }
+    ],
+    "hi": 1
+   },
+   "why": [
+    "12월 7일 12,308원에서",
+    "12월 15일 10,016원이에요"
+   ],
+   "src": "aT 소매가 · 12월 7일·15일",
+   "q": "딸기는 더 내렸어?"
+  },
+  {
+   "tag": "까닭",
+   "headline": "과일은\n[[빨리 익었어요]]",
+   "fact": "숙기 단축 · 작황 호조",
+   "why": [
+    "높은 기온에 익는 때가 빨라지고",
+    "작황이 좋아 값이 내렸어요"
+   ],
+   "src": "세계일보 · 12월 16일 보도",
+   "q": "왜 딸기는 싸?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1783083531142-c4a768ce9634?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/a-pile-of-fresh-vibrant-red-strawberries-1uk0iJEAXho",
+    "credit": "사진: Tati Niki / Unsplash",
+    "shows": "윤기 나는 붉은 딸기 여러 알 가까이(딸기 일반 사진)",
+    "match": "같은 종류",
+    "about": "딸기 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-17",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "tag": "까닭",
+   "headline": "시금치는\n[[생육이 부진해요]]",
+   "fact": "생육 부진 · 값 상승",
+   "why": [
+    "포근한 날씨와 잦은 비 속에",
+    "생육이 부진한 채소는 올랐어요"
+   ],
+   "src": "세계일보 · 12월 16일 보도",
+   "q": "왜 시금치는 비싸?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1574316071802-0d684efa7bf5?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/6AAptb2kBak",
+    "credit": "사진: Shutter Sphere Collective / Unsplash",
+    "shows": "수북이 쌓인 시금치 잎(시금치 일반 사진)",
+    "match": "같은 종류",
+    "about": "시금치 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-17",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "type": "summary",
+   "tag": "정리",
+   "headline": "과일은 싸지고\n[[채소는 비싸요]]",
+   "points": [
+    "딸기 500g 10,016원, 1년 전보다 17.09% ↓",
+    "시금치 100g 1,183원, 28.3% ↑",
+    "포근한 날씨와 잦은 비 영향이라고 전해요"
+   ],
+   "ask": "요즘 딸기 얼마에 사세요?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1770361516629-372c38e966e1?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/a-pile-of-fresh-ripe-strawberries-j5fDx2O_7Yo",
+    "credit": "사진: Dare Artworks / Unsplash",
+    "shows": "붉은 딸기를 가득 쌓아 둔 모습(딸기 일반 사진)",
+    "match": "같은 종류",
+    "about": "딸기 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-17",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  }
+ ],
+ "caption": "딸기는 싸졌다는데 시금치는 왜 비쌀까요?\n딸기값 · 시금치값 · 겨울 장바구니, 12월 17일 먹거리 이슈\n\naT 소매가로 12월 15일 설향 딸기 상품 500g은 평균 10,016원으로 1년 전보다 17.09% 내렸어요. 12월 7일 12,308원보다도 2천 원 넘게 낮아졌어요. 같은 날 시금치 100g은 1,183원으로 1년 전보다 28.3% 올랐어요.\n\n세계일보는 올겨울 포근한 날씨와 잦은 비 속에 과일은 높은 기온 탓에 익는 때가 빨라지고 작황이 좋아 값이 내렸고, 생육이 부진한 채소는 값이 올랐다고 전했어요.\n\n값은 조사한 날 기준이라 지금과 다를 수 있어요.\n요즘 딸기 얼마에 사세요?\n\n출처: aT(12월 15일), 세계일보(12월 16일)",
+ "tags": [
+  "딸기가격",
+  "시금치값",
+  "장바구니물가",
+  "겨울제철"
+ ],
+ "sources": [
+  "https://www.segye.com/newsView/20261216516440"
+ ],
+ "credits": [
+  "사진: Sviatoslav Huzii / Unsplash",
+  "사진: Ioana Cristiana / Unsplash",
+  "사진: engin akyurt / Unsplash",
+  "사진: Tati Niki / Unsplash",
+  "사진: Shutter Sphere Collective / Unsplash",
+  "사진: Dare Artworks / Unsplash"
+ ],
+ "yt_title": "딸기 가격 17.09% 내렸는데 시금치는 28.3% 올랐어요, 왜?",
+ "yt_keyword": "딸기 가격",
+ "yt_related": [
+  "시금치 가격",
+  "겨울 딸기",
+  "설향 딸기",
+  "장바구니 물가"
+ ],
+ "yt_tags": [
+  "딸기 가격",
+  "시금치 가격",
+  "설향 딸기",
+  "겨울 장바구니 물가",
+  "aT 소매가"
+ ],
+ "yt_hashtags": [
+  "딸기가격",
+  "시금치값",
+  "장바구니물가"
+ ],
+ "yt_lead": "설향 딸기 500g은 1년 전보다 17.09% 내린 10,016원인데 시금치 100g은 28.3% 오른 1,183원이에요.",
+ "dates": {
+  "checked": "2026-12-17",
+  "sources": [
+   {
+    "url": "https://www.segye.com/newsView/20261216516440",
+    "published": "2026-12-16"
+   }
+  ],
+  "stat_period": "2026년 12월 15일 aT 소매가"
+ },
+ "followup": {
+  "of": "2026-12-11/2-news",
+  "new": "12-10 카드의 딸기 500g 12,308원(12월 7일)이 12월 15일 10,016원(1년 전보다 17.09%↓)으로 더 내렸고, 시금치는 12-11 '한 달 새' 기준과 달리 1년 전 대비 28.3%↑(100g 1,183원, aT 12월 15일)로 딸기와 엇갈린다는 점이 새 사실"
+ },
+ "review": {
+  "photo_sheet": "fd7c062abd7c"
+ }
+}

@@ -1,0 +1,53 @@
+{
+  "category": "해외 제철",
+  "country": "독일",
+  "region": "작센 드레스덴",
+  "subject": "드레스덴 슈톨렌과 슈트리첼마르크트",
+  "angle": "12월 24일까지 열리는 드레스덴 크리스마스 시장과 슈톨렌 축제",
+  "season": "11월 25일~12월 24일",
+  "length_sec": 25,
+  "title": "드레스덴 슈톨렌은 2톤이 넘는 걸 잘라 팔아요",
+  "summary": [
+    "독일 드레스덴 알트마르크트에서 슈트리첼마르크트(크리스마스 시장)가 11월 25일부터 12월 24일까지 열려요.",
+    "시장에는 1434년 날짜의 원조 허가 문서가 있다고 소개돼요.",
+    "12월 5일 열린 제31회 드레스덴 슈톨렌 축제에서는 무게 2,440kg, 길이 302cm의 거대 슈톨렌을 잘라 팔았어요."
+  ],
+  "facts": [
+    "슈톨렌 축제는 1994년부터 열렸고 올해가 31번째예요.",
+    "거대 슈톨렌은 행렬로 알트마르크트까지 옮겨 전용 칼로 자른 뒤 조각으로 팔아요.",
+    "드레스덴 크리스트슈톨렌은 이 지역의 대표 별미로 소개돼요."
+  ],
+  "script": {
+    "hook": "크리스마스 빵이 2톤이 넘는다면 믿어져요?",
+    "flow": "드레스덴 시장 12월 24일까지|슈톨렌 축제 31회|2,440kg 거대 슈톨렌",
+    "closing": "한 조각 먹어 보고 싶죠?"
+  },
+  "visuals": "슈톨렌 사진(위키미디어), 드레스덴 풍경",
+  "cautions": [
+    "올해 시장 일정·방문객 수는 공식 누리집을 열지 못했어요",
+    "효능 이야기는 쓰지 않아요"
+  ],
+  "unverified": [
+    "공식 누리집(striezelmarkt.dresden.de, dresden.de)이 503 이라 열지 못했어요. 일정은 elberadweg.de 행사 안내와 evangelisch.de 보도로 확인했어요",
+    "1434년은 '원조 허가 문서 날짜'이고 정확한 시작 해는 확인하지 못했어요"
+  ],
+  "sources": [
+    {
+      "name": "evangelisch.de 드레스덴 슈톨렌 축제 (12월 5일)",
+      "url": "https://www.evangelisch.de/inhalte/261627/02-12-2026/tausende-menschen-zum-dresdner-stollenfest-erwartet",
+      "official": false
+    },
+    {
+      "name": "엘베 자전거길 행사 안내 슈트리첼마르크트 2026",
+      "url": "https://www.elberadweg.de/veranstaltung/striezelmarkt-dresden-2026/",
+      "official": false
+    }
+  ],
+  "date": "2026-12-17",
+  "checked": "2026-12-17",
+  "id": "2026-12-17-world-dresden-striezelmarkt",
+  "pairing": {
+    "drink": "",
+    "note": ""
+  }
+}
