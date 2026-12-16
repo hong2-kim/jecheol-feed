@@ -2599,29 +2599,15 @@
     "2026-12-16": {
       "picks": [
         {
-          "id": "pRke8xD-KKc",
-          "title": "김민의 크리스마스 특식 식사 장소가 트리 안？",
-          "channel": "FUN펀하게",
-          "subs": 10200,
-          "views": 746601,
-          "median": 12280,
-          "n": 45,
-          "multiple": 60.8,
-          "hours": 64,
-          "formulas": [],
-          "query": "먹방 쇼츠",
-          "url": "https://youtube.com/shorts/pRke8xD-KKc"
-        },
-        {
           "id": "p1M6kZGmYCU",
           "title": "뜨거운 음식 빠르게 식히는 방법",
           "channel": "더 편한 오늘의 발견",
           "subs": 11500,
-          "views": 185920,
-          "median": 5452,
-          "n": 46,
-          "multiple": 34.1,
-          "hours": 43,
+          "views": 195946,
+          "median": 5463,
+          "n": 45,
+          "multiple": 35.9,
+          "hours": 60,
           "formulas": [
             "방법·꿀팁"
           ],
@@ -2629,29 +2615,15 @@
           "url": "https://youtube.com/shorts/p1M6kZGmYCU"
         },
         {
-          "id": "rXpYEV75U6k",
-          "title": "맛있고 건강한 양파 요리를 만드는 비결",
-          "channel": "Anhquanvloglog",
-          "subs": 22300,
-          "views": 24036,
-          "median": 1833,
-          "n": 34,
-          "multiple": 13.1,
-          "hours": 69,
-          "formulas": [],
-          "query": "제철 음식",
-          "url": "https://youtube.com/shorts/rXpYEV75U6k"
-        },
-        {
           "id": "zqZuDRfuUKY",
           "title": "자기 전, 저는 이렇게 네 개를 만들어 놓고 잡니다🫡",
           "channel": "나의새벽",
-          "subs": 53100,
-          "views": 45671,
-          "median": 4005,
-          "n": 29,
-          "multiple": 11.4,
-          "hours": 29,
+          "subs": 53200,
+          "views": 50336,
+          "median": 4372,
+          "n": 25,
+          "multiple": 11.5,
+          "hours": 46,
           "formulas": [
             "방법·꿀팁"
           ],
@@ -2659,42 +2631,76 @@
           "url": "https://youtube.com/shorts/zqZuDRfuUKY"
         },
         {
-          "id": "AOUH7QLnSFo",
-          "title": "나잇살 고민 해결한 장윤정 굶지 않고 맘껏 먹는 다이어트 식단",
-          "channel": "셀럽잇템",
-          "subs": 27100,
-          "views": 10323,
-          "median": 3092,
-          "n": 47,
-          "multiple": 3.3,
-          "hours": 57,
-          "formulas": [],
-          "query": "다이어트 음식",
-          "url": "https://youtube.com/shorts/AOUH7QLnSFo"
+          "id": "fDlxfvWSons",
+          "title": "콜라와 달걀 껍질의 충격적인 조합 생활꿀팁 청소비법 직장생활 꿀팁 지식 추천",
+          "channel": "가족의 순간",
+          "subs": 77900,
+          "views": 58463,
+          "median": 9833,
+          "n": 44,
+          "multiple": 5.9,
+          "hours": 36,
+          "formulas": [
+            "방법·꿀팁",
+            "감탄·강조"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/fDlxfvWSons"
         },
         {
-          "id": "FptNmVl2ciI",
-          "title": "해외에서 핫한",
-          "channel": "위드혀니",
-          "subs": 69500,
-          "views": 14109,
-          "median": 4392,
-          "n": 47,
-          "multiple": 3.2,
-          "hours": 63,
+          "id": "5siWKy7XFmk",
+          "title": "과자 먹고 -5kg 바삭한 단백질 간식?",
+          "channel": "다이어트 레시피 택배",
+          "subs": 17400,
+          "views": 18192,
+          "median": 6192,
+          "n": 48,
+          "multiple": 2.9,
+          "hours": 47,
+          "formulas": [
+            "물음"
+          ],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/5siWKy7XFmk"
+        },
+        {
+          "id": "W-aDZopYD84",
+          "title": "가위바위보 달인",
+          "channel": "조재원",
+          "subs": 2170000,
+          "views": 88466,
+          "median": 42436,
+          "n": 28,
+          "multiple": 2.1,
+          "hours": 23,
+          "formulas": [],
+          "query": "먹방 쇼츠",
+          "url": "https://youtube.com/shorts/W-aDZopYD84"
+        }
+      ],
+      "leaders": [
+        {
+          "id": "SFah7-yuRcc",
+          "title": "해외에서 화제라는 한국 식당의 수상한 도구",
+          "channel": "감동인",
+          "subs": 11800,
+          "views": 21087,
+          "median": 13498,
+          "n": 22,
+          "multiple": 1.6,
+          "hours": 51,
           "formulas": [
             "해외·여행"
           ],
           "query": "해외 음식",
-          "url": "https://youtube.com/shorts/FptNmVl2ciI"
+          "url": "https://youtube.com/shorts/SFah7-yuRcc"
         }
       ],
-      "leaders": [],
       "stats": {
-        "searched": 216,
-        "shorts": 198,
+        "searched": 218,
+        "shorts": 204,
         "channels": 120,
-        "thin": 5
+        "thin": 6
       }
     }
   }
