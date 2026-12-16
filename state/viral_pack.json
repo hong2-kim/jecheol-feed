@@ -2688,8 +2688,8 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] p1M6kZGmYCU: This content isn’t available.",
-        "sec": 10
+        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
+        "sec": 60
       }
     },
     "zqZuDRfuUKY": {
@@ -2750,8 +2750,8 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] zqZuDRfuUKY: This content isn’t available.",
-        "sec": 30
+        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
+        "sec": 60
       }
     },
     "fDlxfvWSons": {
@@ -2808,8 +2808,8 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] fDlxfvWSons: This content isn’t available.",
-        "sec": 99
+        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
+        "sec": 60
       }
     },
     "W-aDZopYD84": {
@@ -2868,8 +2868,8 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] W-aDZopYD84: This content isn’t available.",
-        "sec": 47
+        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
+        "sec": 60
       }
     },
     "5siWKy7XFmk": {
@@ -2921,8 +2921,8 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] 5siWKy7XFmk: This content isn’t available.",
-        "sec": 8
+        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
+        "sec": 60
       }
     },
     "SFah7-yuRcc": {
