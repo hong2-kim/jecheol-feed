@@ -2646,74 +2646,14 @@
     }
   },
   "2026-12-16": {
-    "pRke8xD-KKc": {
-      "title": "김민의 크리스마스 특식 식사 장소가 트리 안？",
-      "channel": "FUN펀하게",
-      "subs": 10200,
-      "views": 746601,
-      "median": 12280,
-      "multiple": 60.8,
-      "hours": 64,
-      "formulas": [],
-      "query": "먹방 쇼츠",
-      "url": "https://youtube.com/shorts/pRke8xD-KKc",
-      "desc": "",
-      "tags": [],
-      "likes": 2272,
-      "comments": 75,
-      "auto": {
-        "rise": 25,
-        "size": 9.4,
-        "fresh": 1.1,
-        "sum": 35.5
-      },
-      "thumbs": {
-        "vertical": "https://i.ytimg.com/vi/pRke8xD-KKc/oardefault.jpg",
-        "frames": [
-          "https://i.ytimg.com/vi/pRke8xD-KKc/hq1.jpg",
-          "https://i.ytimg.com/vi/pRke8xD-KKc/hq2.jpg",
-          "https://i.ytimg.com/vi/pRke8xD-KKc/hq3.jpg"
-        ]
-      },
-      "top_comments": [
-        {
-          "t": "와.... 방송나오기전까지 겁나 프리하고행복했을듯.",
-          "like": 117
-        },
-        {
-          "t": "앗 추운데 건강 조심하세요",
-          "like": 54
-        },
-        {
-          "t": "진짜 낭만적으로 사네 멋있는 사람이네",
-          "like": 53
-        },
-        {
-          "t": "진짜 멋진 사나이!!",
-          "like": 48
-        },
-        {
-          "t": "나혼산 김민으러 뽑아먹는다고 신낫겟네 ㅋㅋㅋㅋㅋ",
-          "like": 38
-        },
-        {
-          "t": "와 맛있게 먹네요 라면은 역시 야외에서 먹는게 최고예요",
-          "like": 36
-        }
-      ],
-      "video": {
-        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
-        "sec": 60
-      }
-    },
     "p1M6kZGmYCU": {
       "title": "뜨거운 음식 빠르게 식히는 방법",
       "channel": "더 편한 오늘의 발견",
       "subs": 11500,
-      "views": 185920,
-      "median": 5452,
-      "multiple": 34.1,
-      "hours": 43,
+      "views": 195946,
+      "median": 5463,
+      "multiple": 35.9,
+      "hours": 60,
       "formulas": [
         "방법·꿀팁"
       ],
@@ -2721,13 +2661,13 @@
       "url": "https://youtube.com/shorts/p1M6kZGmYCU",
       "desc": "매일 아기 이유식, 유아식 하면서 미니 선풍기로 밥을 식혀서 줬는데요 🥲 선풍기가 밥에 빠질때도 있고, 입으로 불어서 주자니 혹시모를 세균때문에 안되고, 난감한적이 한두번 아니였는데요 🫠 요고 하나있으니까 귀엽게 식혀두고, 성격 급한 첫째는 밥시간 못기다리는데 식히면서 밥먹일 수 있어서 좋더라구요 🫡 귀여움은 덤으로가져가는 공룡 뿐만 아니라 다양한캐릭터 만나볼 수 있답니다! 🔴🟡🟢 정보는 프로필 링크 66번에서 확인 가능합니다! #baby #babyshorts #이유식 #유아식 #꿀템 #꿀템추천",
       "tags": [],
-      "likes": 572,
+      "likes": 594,
       "comments": 2,
       "auto": {
         "rise": 25,
-        "size": 6.3,
-        "fresh": 4.0,
-        "sum": 35.4
+        "size": 6.5,
+        "fresh": 1.7,
+        "sum": 33.1
       },
       "thumbs": {
         "vertical": "https://i.ytimg.com/vi/p1M6kZGmYCU/oardefault.jpg",
@@ -2748,18 +2688,18 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
-        "sec": 60
+        "error": "yt-dlp: ERROR: [youtube] p1M6kZGmYCU: This content isn’t available.",
+        "sec": 10
       }
     },
     "zqZuDRfuUKY": {
       "title": "자기 전, 저는 이렇게 네 개를 만들어 놓고 잡니다🫡",
       "channel": "나의새벽",
-      "subs": 53100,
-      "views": 45671,
-      "median": 4005,
-      "multiple": 11.4,
-      "hours": 29,
+      "subs": 53200,
+      "views": 50336,
+      "median": 4372,
+      "multiple": 11.5,
+      "hours": 46,
       "formulas": [
         "방법·꿀팁"
       ],
@@ -2767,13 +2707,13 @@
       "url": "https://youtube.com/shorts/zqZuDRfuUKY",
       "desc": "",
       "tags": [],
-      "likes": 204,
+      "likes": 220,
       "comments": 9,
       "auto": {
-        "rise": 21.9,
-        "size": 3.3,
-        "fresh": 6.0,
-        "sum": 31.2
+        "rise": 22.0,
+        "size": 3.5,
+        "fresh": 3.6,
+        "sum": 29.1
       },
       "thumbs": {
         "vertical": "https://i.ytimg.com/vi/zqZuDRfuUKY/oardefault.jpg",
@@ -2810,128 +2750,227 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
-        "sec": 60
+        "error": "yt-dlp: ERROR: [youtube] zqZuDRfuUKY: This content isn’t available.",
+        "sec": 30
       }
     },
-    "rXpYEV75U6k": {
-      "title": "맛있고 건강한 양파 요리를 만드는 비결",
-      "channel": "Anhquanvloglog",
-      "subs": 22300,
-      "views": 24036,
-      "median": 1833,
-      "multiple": 13.1,
-      "hours": 69,
-      "formulas": [],
-      "query": "제철 음식",
-      "url": "https://youtube.com/shorts/rXpYEV75U6k",
+    "fDlxfvWSons": {
+      "title": "콜라와 달걀 껍질의 충격적인 조합 생활꿀팁 청소비법 직장생활 꿀팁 지식 추천",
+      "channel": "가족의 순간",
+      "subs": 77900,
+      "views": 58463,
+      "median": 9833,
+      "multiple": 5.9,
+      "hours": 36,
+      "formulas": [
+        "방법·꿀팁",
+        "감탄·강조"
+      ],
+      "query": "음식 꿀팁",
+      "url": "https://youtube.com/shorts/fDlxfvWSons",
       "desc": "",
-      "tags": [],
-      "likes": 348,
+      "tags": [
+        "romance intenso",
+        "historias románticas",
+        "jefe y empleada",
+        "celos románticos",
+        "millonario arrogante",
+        "audiocuento romántico",
+        "historias para escuchar",
+        "historias en español",
+        "CEO enamorado",
+        "CEO y asistente"
+      ],
+      "likes": 833,
       "comments": 2,
       "auto": {
-        "rise": 23.2,
-        "size": 1.9,
-        "fresh": 0.4,
-        "sum": 25.5
+        "rise": 16.0,
+        "size": 3.8,
+        "fresh": 5.0,
+        "sum": 24.8
       },
       "thumbs": {
-        "vertical": "https://i.ytimg.com/vi/rXpYEV75U6k/oardefault.jpg",
+        "vertical": "https://i.ytimg.com/vi/fDlxfvWSons/oardefault.jpg",
         "frames": [
-          "https://i.ytimg.com/vi/rXpYEV75U6k/hq1.jpg",
-          "https://i.ytimg.com/vi/rXpYEV75U6k/hq2.jpg",
-          "https://i.ytimg.com/vi/rXpYEV75U6k/hq3.jpg"
+          "https://i.ytimg.com/vi/fDlxfvWSons/hq1.jpg",
+          "https://i.ytimg.com/vi/fDlxfvWSons/hq2.jpg",
+          "https://i.ytimg.com/vi/fDlxfvWSons/hq3.jpg"
         ]
       },
       "top_comments": [
         {
-          "t": "두번눌러도 정답은없넹ᆢ",
+          "t": "찌든 냄비 후라이팬 닦기. 말린달걀껍질5ㅡ콜라 200mlㅡ소금 2spㅡ 주방세제 150mlㅡ 물1컵 믹서기갈음",
           "like": 1
         },
         {
-          "t": "😢",
+          "t": "충북요",
           "like": 0
         }
       ],
       "video": {
-        "skipped": "먹방·동물·브이로그 꼴이라 받지 않았어요"
+        "error": "yt-dlp: ERROR: [youtube] fDlxfvWSons: This content isn’t available.",
+        "sec": 99
       }
     },
-    "AOUH7QLnSFo": {
-      "title": "나잇살 고민 해결한 장윤정 굶지 않고 맘껏 먹는 다이어트 식단",
-      "channel": "셀럽잇템",
-      "subs": 27100,
-      "views": 10323,
-      "median": 3092,
-      "multiple": 3.3,
-      "hours": 57,
+    "W-aDZopYD84": {
+      "title": "가위바위보 달인",
+      "channel": "조재원",
+      "subs": 2170000,
+      "views": 88466,
+      "median": 42436,
+      "multiple": 2.1,
+      "hours": 23,
       "formulas": [],
-      "query": "다이어트 음식",
-      "url": "https://youtube.com/shorts/AOUH7QLnSFo",
-      "desc": "나이 들수록 관리하기 까다로운 나잇살을 굶지 않고 챙길 수 있는 장윤정 다이어트 식단으로, 새우와 계란, 브로콜리니가 어우러진 볶음 레시피예요 #장윤정식단 #장윤정다이어트 #다이어트식단 #나잇살다이어트 #다이어트레시피 #새우요리 #연예인추천템 #연예인식단 #식단관리 #건강레시피 #다이어트볶음 #연예인다이어트레시피",
+      "query": "먹방 쇼츠",
+      "url": "https://youtube.com/shorts/W-aDZopYD84",
+      "desc": "#shorts #쇼츠 #먹방",
       "tags": [],
-      "likes": 94,
-      "comments": 0,
+      "likes": 1434,
+      "comments": 36,
       "auto": {
-        "rise": 10.8,
-        "size": 0.1,
-        "fresh": 2.1,
-        "sum": 12.9
+        "rise": 6.7,
+        "size": 4.7,
+        "fresh": 6.8,
+        "sum": 18.2
       },
       "thumbs": {
-        "vertical": "https://i.ytimg.com/vi/AOUH7QLnSFo/oardefault.jpg",
+        "vertical": "https://i.ytimg.com/vi/W-aDZopYD84/oardefault.jpg",
         "frames": [
-          "https://i.ytimg.com/vi/AOUH7QLnSFo/hq1.jpg",
-          "https://i.ytimg.com/vi/AOUH7QLnSFo/hq2.jpg",
-          "https://i.ytimg.com/vi/AOUH7QLnSFo/hq3.jpg"
-        ]
-      },
-      "top_comments": [],
-      "video": {
-        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
-        "sec": 60
-      }
-    },
-    "FptNmVl2ciI": {
-      "title": "해외에서 핫한",
-      "channel": "위드혀니",
-      "subs": 69500,
-      "views": 14109,
-      "median": 4392,
-      "multiple": 3.2,
-      "hours": 63,
-      "formulas": [
-        "해외·여행"
-      ],
-      "query": "해외 음식",
-      "url": "https://youtube.com/shorts/FptNmVl2ciI",
-      "desc": "해외에서 유명한 샐러드레시피🙌 저는 이거 넘 맛있어서 이미 여러번 해먹었는데 첨가물 없는 베이컨 넣어 좀더 건강하게 만들었어요🩵 베이컨은 공구중입니다!",
-      "tags": [],
-      "likes": 131,
-      "comments": 1,
-      "auto": {
-        "rise": 10.5,
-        "size": 0.7,
-        "fresh": 1.2,
-        "sum": 12.5
-      },
-      "thumbs": {
-        "vertical": "https://i.ytimg.com/vi/FptNmVl2ciI/oardefault.jpg",
-        "frames": [
-          "https://i.ytimg.com/vi/FptNmVl2ciI/hq1.jpg",
-          "https://i.ytimg.com/vi/FptNmVl2ciI/hq2.jpg",
-          "https://i.ytimg.com/vi/FptNmVl2ciI/hq3.jpg"
+          "https://i.ytimg.com/vi/W-aDZopYD84/hq1.jpg",
+          "https://i.ytimg.com/vi/W-aDZopYD84/hq2.jpg",
+          "https://i.ytimg.com/vi/W-aDZopYD84/hq3.jpg"
         ]
       },
       "top_comments": [
         {
-          "t": "해외에서 유명한 샐러드레시피🙌 저는 이거 넘 맛있어서 이미 여러번 해먹었는데 첨가물 없는 베이컨 넣어 좀더 건강하게 만들었어요🩵 베이컨은 공구중입니다!",
+          "t": "근데 그런 친구 꼭 있음 뭐 낼지 예상되는 친구 ㅋㅋ",
+          "like": 45
+        },
+        {
+          "t": "어머님 주먹만 내시니까 하루종일 달리기만하시잖아요 ㅠㅠ",
+          "like": 9
+        },
+        {
+          "t": "어무이 가위바위보는 보고해야해요 ㅋ ㅋ ㅣㅣ",
+          "like": 5
+        },
+        {
+          "t": "아닠ㅋㅋㅋㅋ 모자케미 중독되서 아침에 혼자밥먹을때도 영상보는데 ㅋㅋㅋㅋ 즐거워요 ㅋㅋ 앞으로도 재밌는영상 많이 올려주세요!!!!>< 제도파민중독입니당 저 유튜브 잘안보는타입인데 다른거 알림 다끄고 여기알람만 받게 해뒀어요!!!ㅋㅋㅋㅋ언제나 재밌는영상 ",
+          "like": 4
+        },
+        {
+          "t": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ😂ㅎㅎㅎㅎㅎㅎㅎ😂",
+          "like": 2
+        },
+        {
+          "t": "아니 왜 자꾸 주먹만😂😂",
           "like": 1
         }
       ],
       "video": {
-        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
-        "sec": 60
+        "error": "yt-dlp: ERROR: [youtube] W-aDZopYD84: This content isn’t available.",
+        "sec": 47
+      }
+    },
+    "5siWKy7XFmk": {
+      "title": "과자 먹고 -5kg 바삭한 단백질 간식?",
+      "channel": "다이어트 레시피 택배",
+      "subs": 17400,
+      "views": 18192,
+      "median": 6192,
+      "multiple": 2.9,
+      "hours": 47,
+      "formulas": [
+        "물음"
+      ],
+      "query": "다이어트 음식",
+      "url": "https://youtube.com/shorts/5siWKy7XFmk",
+      "desc": "#다이어트간식 #박정민 #트와이스사나 #사나 #단백이 #단백질간식 #다이어트레시피 #연예인다이어트레시피 #집밥 #자취요리",
+      "tags": [
+        "다이어트간식",
+        "박정민",
+        "트와이스사나",
+        "사나",
+        "단백이",
+        "단백질간식",
+        "다이어트레시피",
+        "연예인다이어트레시피",
+        "집밥",
+        "자취요리"
+      ],
+      "likes": 43,
+      "comments": 1,
+      "auto": {
+        "rise": 9.6,
+        "size": 1.3,
+        "fresh": 3.5,
+        "sum": 14.4
+      },
+      "thumbs": {
+        "vertical": "https://i.ytimg.com/vi/5siWKy7XFmk/oardefault.jpg",
+        "frames": [
+          "https://i.ytimg.com/vi/5siWKy7XFmk/hq1.jpg",
+          "https://i.ytimg.com/vi/5siWKy7XFmk/hq2.jpg",
+          "https://i.ytimg.com/vi/5siWKy7XFmk/hq3.jpg"
+        ]
+      },
+      "top_comments": [
+        {
+          "t": "🫘템페:발효콩식품,고단백,고식이섬유,혈당스파이크완화,클루텐프리 ☑️ 영상 속 제품: ‘템페스넥’는 화면 오른쪽 위 ‘스티커’ 누르시면 정보 및 구매 가능합니다. 더 많은 연예인 다이어트·항염·뷰티 레시피를 놓치지 않으려면? 지금 바로 구독하고 매일 ‘",
+          "like": 1
+        }
+      ],
+      "video": {
+        "error": "yt-dlp: ERROR: [youtube] 5siWKy7XFmk: This content isn’t available.",
+        "sec": 8
+      }
+    },
+    "SFah7-yuRcc": {
+      "title": "해외에서 화제라는 한국 식당의 수상한 도구",
+      "channel": "감동인",
+      "subs": 11800,
+      "views": 21087,
+      "median": 13498,
+      "multiple": 1.6,
+      "hours": 51,
+      "formulas": [
+        "해외·여행"
+      ],
+      "query": "해외 음식",
+      "url": "https://youtube.com/shorts/SFah7-yuRcc",
+      "desc": "해외에서 화제라는 한국 식당의 수상한 도구 해외에서 화제라는 한국 식당의 수상한 도구 한국에 처음 온 외국인이 현지 식당에서 밥을 먹다가 식탁 위에 놓인 물건 하나를 보고 큰 충격을 받았습니다 커다란 고기와 국수가 나와서 당연히 나이프나 칼을 줄 거라 생각했는데 식탁 위에서 커다란 쇠가위를 꺼내 들어 음식을 자르기 시작했다고 하는데요 삼겹살부터 김치 냉면까지 가위로 싹둑 잘라 먹는 모습에 깜짝 놀란 이유까지 확인해 보세요 #한국 #해외반응 #국뽕 #가위 #삼겹살 #김치 #냉면 #외국인반응 #공감 #쇼츠 #감동인 ⚠️ [저작권 안내] 본 영상은 대한민국 저작권법 제28조(공표된 저작물의 인용) 및 제35조의5(공정이용)를 준수하여 교육, 비평 및 문화적 교류를 목적으로 제작되었습니다 본 채널의 모든 영상과 대본의 무단 복제, 2차 편집 및 재업로드를 엄격히 금지합니다 Unauthorized reproduction and redistribution of this video are strictly prohibited #한국 #해외반응 #국뽕 #가위 #삼겹살 #김치 #냉면 #쇼츠 🔗 참고 영상 알코발: https://www.youtube.com/watch?v=4yG",
+      "tags": [
+        "대한민국",
+        "한국"
+      ],
+      "likes": 291,
+      "comments": 2,
+      "auto": {
+        "rise": 4.2,
+        "size": 1.6,
+        "fresh": 2.9,
+        "sum": 8.8
+      },
+      "thumbs": {
+        "vertical": "https://i.ytimg.com/vi/SFah7-yuRcc/oardefault.jpg",
+        "frames": [
+          "https://i.ytimg.com/vi/SFah7-yuRcc/hq1.jpg",
+          "https://i.ytimg.com/vi/SFah7-yuRcc/hq2.jpg",
+          "https://i.ytimg.com/vi/SFah7-yuRcc/hq3.jpg"
+        ]
+      },
+      "top_comments": [
+        {
+          "t": "나이프나 칼? 다른건가? 같은거아님? 제대로 나레이션 해라",
+          "like": 2
+        },
+        {
+          "t": "우습다~~^^",
+          "like": 1
+        }
+      ],
+      "video": {
+        "skipped": "점수 위 5개만 받아요"
       }
     }
   }
