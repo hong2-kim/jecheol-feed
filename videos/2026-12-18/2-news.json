@@ -1,0 +1,239 @@
+{
+ "kind": "소식",
+ "format": "cards",
+ "mode": "story",
+ "pill": "알고 먹기",
+ "subject": "2026-12-18 이슈 · 국산 포도 수출 급증과 역전",
+ "title": "국산 포도 수출 1억 달러 돌파, 10년 전엔 수입이 28배였어요",
+ "summary": "농림축산식품부에 따르면 국산 포도 수출이 올해 1억 3,290만 달러(12월 12일 기준)로 전년 동기보다 77.8% 늘었어요. 10년 전 수입이 수출의 28배였지만 올해 10월 처음 수출이 수입을 앞질렀어요.",
+ "kicker": "12월 18일 금요일",
+ "meta": {
+  "angle": "역전·비교",
+  "fallback": "",
+  "click": "포도가 수출 효자가 됐다는 반전이 궁금한 20~40대가 마트 포도를 보며 누르고 친구에게 보냄",
+  "exclude": "12-17 라면 수출·11-24 불닭 소재와 겹치지 않게 포도 한 품목으로 좁힘",
+  "others": [
+   {
+    "name": "컬리푸드페스타 개막",
+    "click": "연말 시식 행사가 궁금해서 누름",
+    "exclude": "회사 행사 홍보로 보이고 소식 글에서 다룸"
+   },
+   {
+    "name": "세븐일레븐 비빔밥 AI 광고제",
+    "click": "도시락 매출 24%가 궁금해서 누름",
+    "exclude": "한 회사 마케팅 소식이고 11-16에 비빔밥 소재를 다룸"
+   }
+  ]
+ },
+ "thumb": {
+  "head": "포도 수출\n1억 달러↑",
+  "sub": "10년 전엔 수입이 [[28배]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1632576883732-f131be0be48a?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/l6sBLZr9mkQ",
+   "credit": "사진: Bernd Dittrich / Unsplash",
+   "shows": "빽빽한 청포도 송이 가까이(포도 일반 사진)",
+   "match": "같은 종류",
+   "about": "포도 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-18",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   },
+   "fit": "cover"
+  }
+ },
+ "cover": {
+  "label": "제철 알고 먹기",
+  "title": "포도 한 품목이\n1억 달러 [[넘겼다고?]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1632576883732-f131be0be48a?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/l6sBLZr9mkQ",
+   "credit": "사진: Bernd Dittrich / Unsplash",
+   "shows": "빽빽한 청포도 송이 가까이(포도 일반 사진)",
+   "match": "같은 종류",
+   "about": "포도 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-18",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   }
+  }
+ },
+ "cards": [
+  {
+   "type": "chart",
+   "tag": "수출",
+   "headline": "지난해 한 해보다\n[[올해가 더 커요]]",
+   "chart": {
+    "unit": "만 달러",
+    "note": "국산 포도 수출액 (농식품부)",
+    "bars": [
+     {
+      "label": "지난해",
+      "value": 8574
+     },
+     {
+      "label": "올해 누적",
+      "value": 13290
+     }
+    ],
+    "hi": 1
+   },
+   "why": [
+    "지난해 연간 8,574만 달러에서",
+    "올해 1억 3,290만 달러예요"
+   ],
+   "src": "농림축산식품부 · 12월 12일·지난해 연간",
+   "basis": "지난해 연간 수출액 대비",
+   "q": "얼마나 늘었어?"
+  },
+  {
+   "tag": "시장",
+   "headline": "미국 수출이\n[[2.8배 가까이]]",
+   "big": "177.3% ↑",
+   "why": [
+    "코스트코 등 주류 유통망에",
+    "들어가며 늘었어요"
+   ],
+   "src": "농림축산식품부 · 10월 말 기준(노컷뉴스 11월 19일)",
+   "basis": "미국 수출액 · 전년 동기 대비",
+   "q": "어디서 팔려?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1578829779691-99b60bd8c7be?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/y2MeW00BdBo",
+    "credit": "사진: Rajesh Rajput / Unsplash",
+    "shows": "수북이 쌓인 검붉은 포도알(포도 일반 사진)",
+    "match": "같은 종류",
+    "about": "포도 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-18",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "tag": "역전",
+   "headline": "10년 전엔\n수입이 [[28배]]",
+   "big": "수출 > 수입",
+   "why": [
+    "올해 10월 처음 수출이",
+    "수입을 앞질렀어요"
+   ],
+   "src": "농림축산식품부 · 12월 17일 발표(데일리안)",
+   "q": "언제 뒤집혔어?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1767416901111-0296234e0f77?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/abUZLZ517Ms",
+    "credit": "사진: You Le / Unsplash",
+    "shows": "포도나무에 매달린 붉은 포도 송이(포도 일반 사진)",
+    "match": "같은 종류",
+    "about": "포도 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-18",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "type": "summary",
+   "tag": "정리",
+   "headline": "개방 피해 품목이\n[[수출 효자로]]",
+   "points": [
+    "올해 포도 수출 1억 3,290만 달러, 77.8% ↑",
+    "농식품 수출 104.7억 달러로 지난해 연간 넘음",
+    "수치는 12월 12일 기준 잠정이에요"
+   ],
+   "ask": "요즘 포도 어떤 걸 드세요?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1763661281564-d36f417df90f?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/Folu-wI9R04",
+    "credit": "사진: Christine Zhang / Unsplash",
+    "shows": "청포도와 적포도 두 송이(포도 일반 사진)",
+    "match": "같은 종류",
+    "about": "포도 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-18",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  }
+ ],
+ "caption": "포도 한 품목이 수출 1억 달러를 넘겼다는데, 10년 전엔 수입이 수출의 28배였대요.\n국산 포도 수출 · 농식품 수출 · 샤인머스캣, 12월 18일 먹거리 이슈\n\n농림축산식품부가 17일 밝힌 자료로 올해 국산 포도 수출액은 12월 12일 기준 1억 3,290만 달러로 전년 동기보다 77.8% 늘었어요. 지난해 연간 수출액 8,574만 달러를 이미 넘었고, 11월에는 신선 농산물 가운데 처음으로 단일 품목 1억 달러를 넘겼어요.\n\n10월 말 기준으로 미국 수출은 177.3%, 대만은 114.4% 늘었다고 해요. 미국은 코스트코 등 주류 유통망에 들어가며 크게 늘었다고 농식품부가 설명했어요. 10년 전만 해도 포도 수입액이 수출액의 28배였는데, 올해 10월 처음 수출이 수입을 앞질렀어요.\n\n수치는 잠정이고 조사한 날 기준이라 달라질 수 있어요.\n요즘 포도 어떤 걸 드세요?\n\n출처: 농림축산식품부(12월 17일), 데일리안(12월 17일), 노컷뉴스(11월 19일)",
+ "tags": [
+  "포도수출",
+  "샤인머스캣",
+  "농식품수출",
+  "K푸드"
+ ],
+ "sources": [
+  "https://m.dailian.co.kr/news/view/1728463/",
+  "https://www.nocutnews.co.kr/news/6609603"
+ ],
+ "credits": [
+  "사진: Bernd Dittrich / Unsplash",
+  "사진: Rajesh Rajput / Unsplash",
+  "사진: You Le / Unsplash",
+  "사진: Christine Zhang / Unsplash"
+ ],
+ "yt_title": "국산 포도 수출 1억 달러 돌파, 10년 전엔 수입이 28배였대요",
+ "yt_keyword": "포도 수출",
+ "yt_related": [
+  "국산 포도",
+  "농식품 수출",
+  "K푸드 수출",
+  "샤인머스캣 수출"
+ ],
+ "yt_tags": [
+  "포도 수출",
+  "국산 포도 수출",
+  "농식품 수출 사상 최대",
+  "샤인머스캣 수출",
+  "K푸드 수출"
+ ],
+ "yt_hashtags": [
+  "포도수출",
+  "농식품수출",
+  "K푸드"
+ ],
+ "yt_lead": "국산 포도 수출이 12월 12일 기준 1억 3,290만 달러로 전년 동기보다 77.8% 늘었어요.",
+ "dates": {
+  "checked": "2026-12-18",
+  "sources": [
+   {
+    "url": "https://m.dailian.co.kr/news/view/1728463/",
+    "published": "2026-12-17"
+   },
+   {
+    "url": "https://www.nocutnews.co.kr/news/6609603",
+    "published": "2026-11-19"
+   }
+  ],
+  "stat_period": "2026년 12월 12일 기준 잠정(미국·대만 증가율은 10월 말 기준)"
+ },
+ "followup": {
+  "of": "2026-12-17/10-voice",
+  "new": "라면 수출이 아닌 국산 포도 한 품목: 올해 1억 3,290만 달러(77.8%↑), 10년 전 수입이 수출의 28배였다가 10월 처음 수출이 수입을 앞섬(12-17 이후 새 사실)"
+ },
+ "review": {
+  "photo_sheet": "395a6f177e42"
+ }
+}

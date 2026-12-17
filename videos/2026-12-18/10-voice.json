@@ -1,0 +1,326 @@
+{
+ "format": "voice",
+ "kind": "해설",
+ "subject": "김치전 · CNN 세계 팬케이크 18종",
+ "inspired": {
+  "from": "yt_viral 2026-12-17",
+  "id": "SWaTX07A8jM",
+  "food": "한국 음식(김치전)"
+ },
+ "plan_hook": {
+  "pick": "호기심",
+  "why": "'한국 대표는 파전일까 감자전일까'로 물음을 걸고 CNN 18종 목록(김치전 1, 파전은 중국 항목)으로 뒤집는다. 해외 비교·국내외 음식 갈래",
+  "others": [
+   "유머",
+   "가격"
+  ]
+ },
+ "title_pick": {
+  "candidates": [
+   "CNN 팬케이크 18종에 김치전, 파전은 중국 몫이래요",
+   "CNN이 뽑은 한국 팬케이크, 파전일까 김치전일까",
+   "김치전이 팬케이크라고? CNN 세계 18종에 한국은 한 자리"
+  ],
+  "pick": "CNN 팬케이크 18종에 김치전, 파전은 중국 몫이래요",
+  "like": "2026-11-10 한국 김 1등 손님은 일본일까 (뜻밖의 답, 1천 회대) · 2026-12-17 라면 수출 1등 손님은 미국일까",
+  "sure": "낮음"
+ },
+ "title": "CNN 세계 팬케이크 18종, 한국은 김치전 하나 파전은 중국 몫",
+ "yt_title": "CNN 팬케이크 18종에 김치전, 파전은 중국 몫이래요",
+ "headline": "CNN 팬케이크\n[[한국은 김치전]]",
+ "thumb": {
+  "sub": "파전은 [[중국 몫]]?"
+ },
+ "narrator": "achird",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "achird"
+  ],
+  "why": "친구에게 '파전 아니었대' 하고 알려 주는 일반 음식 발견 이야기라 Achird 솔로"
+ },
+ "summary": "CNN Travel이 '세계에서 가장 맛있는 팬케이크' 18종을 꼽았고 한국 몫은 김치전 하나예요. 파전이라는 이름은 중국 항목(총유빙)에 붙었다고 위키트리가 전했어요.",
+ "caption": "CNN이 꼽은 세계 팬케이크 18종, 한국 대표는 파전일까요 김치전일까요?\n\nCNN Travel의 특집 '세계에서 가장 맛있는 팬케이크'(The world's most delicious pancakes)에는 팬케이크 18종이 올랐고, 한국 몫으로는 김치전이 이름을 올렸어요. 위키트리는 18종 가운데 프랑스가 세 항목, 미국·중국·스위스가 두 항목씩이고 한국은 김치전 하나라고 정리했어요. 파전이라는 이름은 중국 항목에 붙었고, 감자 팬케이크는 이스라엘 몫이라고 해요.\n\n위키트리에 따르면 한국 항목 설명은 매콤하고 바삭한 김치 부침개, 소스에 찍어 먹는 음식이라는 두 줄이에요. 헤럴드경제는 한국민속대백과사전을 들어 김치전에는 갓 담근 김치보다 신맛이 강해진 김치가 어울린다고 전했어요. 이 목록은 CNN이 고른 것이고, 순위가 아니에요.\n\n여러분은 김치전, 파전, 감자전 중에 어느 쪽이 더 좋아요? 댓글로 알려 주세요.\n\n출처: 위키트리(12월 3일), 헤럴드경제(12월 1일), 머니투데이(12월 6일)",
+ "tags": [
+  "김치전",
+  "CNN팬케이크",
+  "파전",
+  "한국음식"
+ ],
+ "sources": [
+  "https://www.wikitree.co.kr/articles/1179794",
+  "https://biz.heraldcorp.com/article/10955362",
+  "https://www.mt.co.kr/world/2026/12/06/2026120608315092357",
+  "https://www.ggilbo.com/news/articleView.html?idxno=1197016"
+ ],
+ "credits": [
+  "사진: Maddi Bazzocco / Unsplash",
+  "사진: Yulia Khlebnikova / Unsplash",
+  "T.Tseng (CC BY 2.0) · commons.wikimedia.org/?curid=101595775",
+  "영상: cottonbro studio / Pexels",
+  "영상: Taryn Elliott / Pexels"
+ ],
+ "yt_keyword": "CNN 팬케이크",
+ "yt_related": [
+  "CNN 팬케이크",
+  "세계 팬케이크",
+  "파전",
+  "김치전 신김치",
+  "한국 음식 외신"
+ ],
+ "yt_tags": [
+  "김치전 CNN",
+  "CNN 팬케이크",
+  "세계에서 가장 맛있는 팬케이크",
+  "김치전",
+  "파전",
+  "한국 음식 외신"
+ ],
+ "yt_hashtags": [
+  "김치전",
+  "CNN팬케이크",
+  "파전"
+ ],
+ "yt_lead": "CNN이 꼽은 세계 팬케이크 18종에 한국 몫은 김치전 하나였고, 파전이라는 이름은 중국 항목에 붙었어요.",
+ "dates": {
+  "checked": "2026-12-18",
+  "sources": [
+   {
+    "url": "https://www.ggilbo.com/news/articleView.html?idxno=1197016",
+    "published": "2026-12-07"
+   },
+   {
+    "url": "https://www.wikitree.co.kr/articles/1179794",
+    "published": "2026-12-03"
+   },
+   {
+    "url": "https://biz.heraldcorp.com/article/10955362",
+    "published": "2026-12-01"
+   },
+   {
+    "url": "https://www.mt.co.kr/world/2026/12/06/2026120608315092357",
+    "published": "2026-12-06"
+   }
+  ],
+  "stat_period": "CNN Travel 팬케이크 특집(2026년 12월 초 보도)"
+ },
+ "script_check": {
+  "score": 8,
+  "fix": "첫 문장을 파전/감자전 물음으로 걸고 답(김치전·파전은 중국 항목)을 뒤쪽에 둠. 18종·김치전은 위키트리·헤럴드·머니투데이 세 곳, 나라별 항목 수·파전 이름은 위키트리 한 곳이라 매체 이름을 밝힘(CNN 원문은 못 열었음)"
+ },
+ "lines": [
+  {
+   "say": "외신이 꼽은 세계 팬케이크 18종, 한국 음식은 [[무엇]]일까요?",
+   "about": "팬케이크 일반",
+   "video": {
+    "url": "https://www.pexels.com/download/video/3704774/",
+    "from": 0,
+    "page": "https://www.pexels.com/video/flipping-a-pancake-from-the-pan-using-fork-3704774/",
+    "credit": "영상: cottonbro studio / Pexels",
+    "shows": "팬에서 포크로 팬케이크를 뒤집는 영상(손만 보임)",
+    "rights": "Pexels 무료 라이선스(상업적 이용·수정 가능, 표기 의무 없음)",
+    "match": "같은 종류"
+   },
+   "general": true
+  },
+  {
+   "say": "끝까지 보면, [[파전]]이 어느 나라 몫인지까지 알려 드려요.",
+   "chip": "끝까지 보면 파전은 어느 나라 몫?",
+   "about": "파전",
+   "photo": {
+    "url": "vault:photos/ig-17849407984185997.jpg",
+    "shows": "접시에 담긴 해물 파전과 양념장(직접 찍은 사진)",
+    "match": "정확",
+    "about": "파전",
+    "own": true,
+    "general": false
+   }
+  },
+  {
+   "say": "정답은 [[김치전]]이에요, 18종 가운데 한국 몫은 [[한 자리]]예요.",
+   "chip": "한국 몫은 김치전 하나",
+   "about": "김치전",
+   "photos": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kimchibuchimgae%20%28kimchi%20pancake%29.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Kimchibuchimgae_(kimchi_pancake).jpg",
+     "shows": "접시에 담겨 작은 양념장 그릇이 놓인 붉은 김치전 한 장",
+     "match": "정확",
+     "about": "김치전",
+     "rights": "위키미디어 공용 CC0",
+     "terms": {
+      "url": "https://commons.wikimedia.org/wiki/File:Kimchibuchimgae_(kimchi_pancake).jpg",
+      "checked": "2026-12-18",
+      "scope": "위키미디어 공용 CC0",
+      "ok": true
+     }
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Seafood%20Kimchi%20Pancake.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Seafood_Kimchi_Pancake.jpg",
+     "shows": "철판 위에서 잘라 놓은 해물 김치전",
+     "match": "정확",
+     "about": "김치전",
+     "rights": "위키미디어 공용 CC0",
+     "terms": {
+      "url": "https://commons.wikimedia.org/wiki/File:Seafood_Kimchi_Pancake.jpg",
+      "checked": "2026-12-18",
+      "scope": "위키미디어 공용 CC0",
+      "ok": true
+     }
+    }
+   ],
+   "read": "정답은 김치전이에요, 열여덟 종 가운데 한국 몫은 한 자리예요."
+  },
+  {
+   "say": "나라별로는 프랑스가 [[세 항목]], 미국·중국·스위스는 [[두 항목]]씩이에요.",
+   "card": {
+    "type": "bars",
+    "title": "CNN 팬케이크 [[나라별 항목]]",
+    "sub": "18종 가운데, 단위: 개",
+    "rows": [
+     {
+      "name": "프랑스",
+      "value": 3,
+      "label": "3 · [[최다]]",
+      "hl": true
+     },
+     {
+      "name": "미국",
+      "value": 2,
+      "label": "2"
+     },
+     {
+      "name": "중국",
+      "value": 2,
+      "label": "2"
+     },
+     {
+      "name": "스위스",
+      "value": 2,
+      "label": "2"
+     },
+     {
+      "name": "한국",
+      "value": 1,
+      "label": "1"
+     }
+    ],
+    "scale": 0.55,
+    "src": "CNN 목록 정리 · 위키트리 12월 3일"
+   }
+  },
+  {
+   "say": "프랑스는 얇은 크레프와 메밀 갈레트, 병아리콩 소카까지 올랐어요.",
+   "about": "프랑스 팬케이크",
+   "photos": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marion%20Cr%C3%AApes%20in%20Harajuku%20Takeshita%202.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Marion_Cr%C3%AApes_in_Harajuku_Takeshita_2.jpg",
+     "shows": "딸기·크림·초콜릿 시럽을 채워 말아 든 거리 크레페",
+     "match": "같은 종류",
+     "about": "크레프",
+     "rights": "위키미디어 공용 CC0",
+     "terms": {
+      "url": "https://commons.wikimedia.org/wiki/File:Marion_Cr%C3%AApes_in_Harajuku_Takeshita_2.jpg",
+      "checked": "2026-12-18",
+      "scope": "위키미디어 공용 CC0",
+      "ok": true
+     },
+     "general": true
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Galettes%20-%20Oui%20Cr%C3%AAperie%202023-08-14.jpg?width=1600",
+     "page": "https://commons.wikimedia.org/wiki/File:Galettes_-_Oui_Cr%C3%AAperie_2023-08-14.jpg",
+     "shows": "접시에 네모로 접어 담은 메밀 갈레트 두 접시",
+     "match": "같은 종류",
+     "about": "갈레트",
+     "rights": "위키미디어 공용 CC0",
+     "terms": {
+      "url": "https://commons.wikimedia.org/wiki/File:Galettes_-_Oui_Cr%C3%AAperie_2023-08-14.jpg",
+      "checked": "2026-12-18",
+      "scope": "위키미디어 공용 CC0",
+      "ok": true
+     },
+     "general": true
+    }
+   ],
+   "general": true
+  },
+  {
+   "say": "그럼 파전은요? [[중국]] 항목에 파전이라는 이름이 붙었대요, 파를 넣은 바삭한 총유빙이에요.",
+   "chip": "파전 이름은 중국 항목",
+   "about": "중국 총유빙",
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20onion%20pancake%20%2826927985775%29.jpg?width=1600",
+    "page": "https://commons.wikimedia.org/wiki/File:Green_onion_pancake_(26927985775).jpg",
+    "shows": "접시에 접어 담은 중국식 파 부침(총유빙, 파전 아님)",
+    "match": "같은 종류",
+    "about": "중국 총유빙",
+    "rights": "위키미디어 공용 CC BY 2.0",
+    "terms": {
+     "url": "https://commons.wikimedia.org/wiki/File:Green_onion_pancake_(26927985775).jpg",
+     "checked": "2026-12-18",
+     "scope": "위키미디어 공용 CC BY 2.0",
+     "ok": true
+    },
+    "credit": "T.Tseng (CC BY 2.0) · commons.wikimedia.org/?curid=101595775",
+    "general": true
+   },
+   "general": true,
+   "read": "그럼 파전은요? 중국 항목에 파전이라는 이름이 붙었대요, 파를 넣은 바삭한 총유빙이에요."
+  },
+  {
+   "say": "한국 항목 설명은 [[두 줄]]이에요, 매콤하고 바삭한 부침개, 소스에 찍어 먹는 음식이래요.",
+   "about": "팬케이크 일반",
+   "video": {
+    "url": "https://www.pexels.com/download/video/6743367/",
+    "from": 0,
+    "page": "https://www.pexels.com/video/close-up-shot-of-a-pancake-cooking-in-a-pan-6743367/",
+    "credit": "영상: Taryn Elliott / Pexels",
+    "shows": "팬 위에서 구멍이 송송 나며 익는 팬케이크 클로즈업",
+    "rights": "Pexels 무료 라이선스(상업적 이용·수정 가능, 표기 의무 없음)",
+    "match": "같은 종류"
+   },
+   "general": true
+  },
+  {
+   "say": "김치전엔 갓 담근 김치보다, [[푹 익은 김치]]가 어울려요, 신맛 덕분이에요.",
+   "chip": "푹 익은 김치가 어울려요",
+   "about": "김치전 백반",
+   "photo": {
+    "url": "vault:photos/ig-17871479584039223.jpg",
+    "shows": "밥·미역국과 함께 나온 작은 접시의 김치전(백반 상차림, 직접 찍은 사진)",
+    "match": "같은 종류",
+    "about": "김치전 백반",
+    "own": true,
+    "general": false
+   },
+   "general": true
+  },
+  {
+   "say": "여러분은 짭짤한 쪽이 좋아요, 달콤한 쪽이 좋아요? [[댓글]]로 알려 주세요.",
+   "about": "팬케이크 일반",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1543168691-518c24c546ea?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/L9LhLw3-_R4",
+    "credit": "사진: Maddi Bazzocco / Unsplash",
+    "shows": "쟁반 위에 베리를 올려 쌓은 팬케이크와 머그잔",
+    "match": "같은 종류",
+    "about": "팬케이크 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-18",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "general": true
+  }
+ ],
+ "review": {
+  "photo_sheet": "41112d44b59a"
+ }
+}
