@@ -1,0 +1,242 @@
+{
+ "kind": "소식",
+ "format": "cards",
+ "mode": "story",
+ "pill": "알고 먹기",
+ "subject": "2026-12-19 이슈 · 전통시장 vs 대형마트 연말 장보기",
+ "title": "연말 장보기, 전통시장이 대형마트보다 63,999원 쌌어요",
+ "summary": "소상공인시장진흥공단 조사로 연말 품목 30개 평균 구매 비용이 전통시장 284,811원, 대형마트 348,810원이에요. 굴은 47.6% 차이가 났어요.",
+ "kicker": "12월 19일 토요일",
+ "meta": {
+  "angle": "내 지갑",
+  "fallback": "",
+  "click": "연말 모임 장 보는 20~40대가 마트와 시장 값 차이가 궁금해서 누르고 가족에게 보냄",
+  "exclude": "소비자물가 개편은 내레이션 쇼츠로 돌림",
+  "others": [
+   {
+    "name": "소비자물가지수 개편",
+    "click": "마라탕이 물가에 들어갔다는 점이 궁금해서 누름",
+    "exclude": "내레이션 쇼츠에서 다룸"
+   },
+   {
+    "name": "CU 외국인 매출",
+    "click": "외국인이 뭘 사는지 궁금해서 누름",
+    "exclude": "회사 발표 위주, 소식 글에서 다룸"
+   }
+  ]
+ },
+ "thumb": {
+  "head": "굴 값 차이\n[[47.6%]]",
+  "sub": "굴 [[47.6%]] 저렴",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1729269524124-1645db0b0ff5?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/TnZnJO4DSdQ",
+   "credit": "사진: Mitili Mitili / Unsplash",
+   "shows": "얼음 위 접시에 담긴 굴 여섯 개와 레몬(굴 일반 사진)",
+   "match": "같은 종류",
+   "about": "굴 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-19",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   },
+   "pos": "50% 30%",
+   "fit": "cover"
+  }
+ },
+ "cover": {
+  "label": "알고 먹는 정보",
+  "title": "굴 값이\n[[47.6%나 쌌다고?]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1729269524124-1645db0b0ff5?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/TnZnJO4DSdQ",
+   "credit": "사진: Mitili Mitili / Unsplash",
+   "shows": "얼음 위 접시에 담긴 굴 여섯 개와 레몬(굴 일반 사진)",
+   "match": "같은 종류",
+   "about": "굴 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-19",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   },
+   "pos": "50% 30%"
+  }
+ },
+ "cards": [
+  {
+   "type": "chart",
+   "tag": "가격",
+   "headline": "30개 품목 평균\n[[시장이 가장 낮아요]]",
+   "chart": {
+    "unit": "원",
+    "note": "연말 품목 30개 평균 구매 비용",
+    "bars": [
+     {
+      "label": "전통시장",
+      "value": 284811
+     },
+     {
+      "label": "온라인",
+      "value": 296944
+     },
+     {
+      "label": "대형마트",
+      "value": 348810
+     }
+    ],
+    "hi": 0
+   },
+   "why": [
+    "대형마트보다 18.3%,",
+    "온라인플랫폼보다 4.1% 낮아요"
+   ],
+   "src": "소상공인시장진흥공단 · 12월 7~11일 조사",
+   "basis": "전통시장 43곳·대형마트 43곳·온라인 3곳 평균",
+   "q": "얼마나 차이 나?"
+  },
+  {
+   "tag": "수산물",
+   "headline": "굴은\n[[47.6%]] 차이",
+   "big": "47.6% ↓",
+   "why": [
+    "전통시장이 대형마트보다",
+    "품목 중 가장 많이 쌌어요"
+   ],
+   "src": "소상공인시장진흥공단 · 12월 7~11일 조사",
+   "basis": "대형마트 대비 · 굴 값",
+   "q": "뭐가 제일 달라?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1774041673172-3b870cccf45f?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/U1SvgtmoBfM",
+    "credit": "사진: Marina Baranova / Unsplash",
+    "shows": "수북이 쌓인 굴 껍데기 가까이(굴 일반 사진)",
+    "match": "같은 종류",
+    "about": "굴 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-19",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "tag": "과일",
+   "headline": "감귤도\n[[30.8%]] 쌌어요",
+   "big": "30.8% ↓",
+   "why": [
+    "한우 국거리 36.9%, 시금치 30.0%",
+    "도 시장이 더 쌌어요"
+   ],
+   "src": "소상공인시장진흥공단 · 12월 7~11일 조사",
+   "basis": "대형마트 대비 · 감귤 값",
+   "q": "또 뭐가 쌌어?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1579169326371-ccb4e63f7889?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/4XoCxdMnWFg",
+    "credit": "사진: Hoyoung Choi / Unsplash",
+    "shows": "나무에 달린 귤 여러 개(감귤 일반 사진)",
+    "match": "같은 종류",
+    "about": "감귤 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-19",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    },
+    "pos": "50% 70%"
+   }
+  },
+  {
+   "type": "summary",
+   "tag": "정리",
+   "headline": "굴 사러 갈 땐\n[[시장부터]]",
+   "points": [
+    "30개 평균 전통시장 284,811원",
+    "대형마트보다 63,999원(18.3%) 낮음",
+    "조사 시점·품목에 따라 달라질 수 있어요"
+   ],
+   "ask": "장은 시장·마트·온라인 중 어디서 보세요?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1729269524124-1645db0b0ff5?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/TnZnJO4DSdQ",
+    "credit": "사진: Mitili Mitili / Unsplash",
+    "shows": "얼음 위 접시에 담긴 굴 여섯 개와 레몬(굴 일반 사진)",
+    "match": "같은 종류",
+    "about": "굴 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-19",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    },
+    "pos": "50% 30%"
+   }
+  }
+ ],
+ "caption": "연말 장보기, 전통시장이 대형마트보다 6만 원 넘게 싸다는 조사가 나왔어요.\n전통시장 장보기 · 연말 장바구니 · 굴 값, 12월 19일 먹거리 이슈\n\n소상공인시장진흥공단이 12월 7~11일 전국 전통시장 43곳, 대형마트 43곳, 온라인플랫폼 3곳에서 연말 품목 30개 값을 조사해 18일 발표했어요. 평균 구매 비용은 전통시장 284,811원, 온라인플랫폼 296,944원, 대형마트 348,810원이에요.\n\n전통시장은 대형마트보다 18.3%(63,999원), 온라인보다 4.1% 쌌어요. 굴은 대형마트보다 47.6%, 한우 국거리 36.9%, 감귤 30.8%, 시금치 30.0% 저렴했어요.\n\n값은 조사한 날 기준이라 지금과 다를 수 있어요.\n장은 시장·마트·온라인 중 어디서 보세요?\n\n출처: 소상공인시장진흥공단(12월 18일), 서울파이낸스(12월 18일)",
+ "tags": [
+  "전통시장",
+  "장바구니물가",
+  "굴",
+  "연말장보기"
+ ],
+ "sources": [
+  "https://www.seoulfn.com/news/articleView.html?idxno=646180"
+ ],
+ "credits": [
+  "사진: Mitili Mitili / Unsplash",
+  "사진: Marina Baranova / Unsplash",
+  "사진: Hoyoung Choi / Unsplash"
+ ],
+ "yt_title": "전통시장 장보기, 대형마트보다 63,999원 쌌어요 굴은 47.6%",
+ "yt_keyword": "전통시장 장보기",
+ "yt_related": [
+  "연말 장보기",
+  "대형마트 가격",
+  "굴 값",
+  "감귤 값"
+ ],
+ "yt_tags": [
+  "전통시장 장보기",
+  "연말 장보기",
+  "전통시장 대형마트 가격",
+  "굴 가격",
+  "장바구니 물가"
+ ],
+ "yt_hashtags": [
+  "전통시장",
+  "장바구니물가",
+  "연말장보기"
+ ],
+ "yt_lead": "전통시장에서 연말 품목 30개를 사면 대형마트보다 18.3% 저렴했어요.",
+ "dates": {
+  "checked": "2026-12-19",
+  "sources": [
+   {
+    "url": "https://www.seoulfn.com/news/articleView.html?idxno=646180",
+    "published": "2026-12-18"
+   }
+  ],
+  "stat_period": "2026년 12월 7~11일 조사"
+ },
+ "followup": {
+  "of": "2026-12-05/2-news",
+  "new": "장바구니 값 비교가 아니라 소진공 12월 7~11일 연말 품목 30개 조사(전통시장 18.3% 저렴, 굴 47.6%) 새 발표"
+ },
+ "review": {
+  "photo_sheet": "e230fdacb826"
+ }
+}
