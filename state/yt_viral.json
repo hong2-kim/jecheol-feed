@@ -1,97 +1,5 @@
 {
   "days": {
-    "2026-11-16": {
-      "picks": [
-        {
-          "id": "uHY40KCs3Dw",
-          "title": "자주 품절되는 쿠팡 다이어트 고기꿀템",
-          "channel": "장수집밥",
-          "subs": 15700,
-          "views": 19913,
-          "median": 1898,
-          "n": 45,
-          "multiple": 10.5,
-          "hours": 45,
-          "formulas": [
-            "신상·한정"
-          ],
-          "query": "다이어트 음식",
-          "url": "https://youtube.com/shorts/uHY40KCs3Dw"
-        },
-        {
-          "id": "c83SLwEbzk4",
-          "title": "시래기된장국에 된장만 넣지 마세요 #",
-          "channel": "바람이될거야 꽃이될거야",
-          "subs": 33700,
-          "views": 12830,
-          "median": 1808,
-          "n": 46,
-          "multiple": 7.1,
-          "hours": 38,
-          "formulas": [
-            "경고·실수"
-          ],
-          "query": "제철 음식",
-          "url": "https://youtube.com/shorts/c83SLwEbzk4"
-        },
-        {
-          "id": "POWVRHIQ7h4",
-          "title": "전자렌지 15분이면 야들야들한 수육 완성",
-          "channel": "찬밥",
-          "subs": 33300,
-          "views": 22407,
-          "median": 7797,
-          "n": 48,
-          "multiple": 2.9,
-          "hours": 67,
-          "formulas": [],
-          "query": "다이어트 음식",
-          "url": "https://youtube.com/shorts/POWVRHIQ7h4"
-        },
-        {
-          "id": "qgHtilbk1bU",
-          "title": "우사기 먹방 소리, 음식마다 왜 달라ㅋㅋ | 요구르트 vs 피자만두 한일 더빙",
-          "channel": "틀딱감성",
-          "subs": 25400,
-          "views": 23207,
-          "median": 9983,
-          "n": 44,
-          "multiple": 2.3,
-          "hours": 19,
-          "formulas": [
-            "물음",
-            "비교"
-          ],
-          "query": "먹방 쇼츠",
-          "url": "https://youtube.com/shorts/qgHtilbk1bU"
-        }
-      ],
-      "leaders": [
-        {
-          "id": "eNU6FuXbPHU",
-          "title": "gs25 신상..이거 뭐냐 ㄷㄷ",
-          "channel": "냠냠",
-          "subs": 412000,
-          "views": 417793,
-          "median": 222837,
-          "n": 47,
-          "multiple": 1.9,
-          "hours": 68,
-          "formulas": [
-            "신상·한정",
-            "감탄·강조"
-          ],
-          "query": "편의점 신상",
-          "url": "https://youtube.com/shorts/eNU6FuXbPHU"
-        }
-      ],
-      "stats": {
-        "searched": 220,
-        "shorts": 208,
-        "channels": 120,
-        "thin": 2
-      }
-    },
     "2026-11-17": {
       "picks": [
         {
@@ -2682,6 +2590,129 @@
         "shorts": 205,
         "channels": 120,
         "thin": 5
+      }
+    },
+    "2026-12-18": {
+      "picks": [
+        {
+          "id": "hS68j4uDv8s",
+          "title": "밤 12시에 먹고 자도 살 안 찐다는 김완선 다이어트 레시피 공개",
+          "channel": "셀럽잇템",
+          "subs": 27600,
+          "views": 124018,
+          "median": 4107,
+          "n": 47,
+          "multiple": 30.2,
+          "hours": 18,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/hS68j4uDv8s"
+        },
+        {
+          "id": "mH0NhKfhuRI",
+          "title": "생활 고수들만 아는 인생 살림 꿀팁 11가지!",
+          "channel": "gultipbalgyeon",
+          "subs": 16800,
+          "views": 140080,
+          "median": 10348,
+          "n": 49,
+          "multiple": 13.5,
+          "hours": 48,
+          "formulas": [
+            "숫자·순위",
+            "방법·꿀팁"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/mH0NhKfhuRI"
+        },
+        {
+          "id": "7gKJmFqq2fA",
+          "title": "밀가루 없이 딱 4가지! 단백질 28g 초간단 단백질빵 💚",
+          "channel": "온꾸리마더",
+          "subs": 18100,
+          "views": 40428,
+          "median": 5080,
+          "n": 48,
+          "multiple": 8.0,
+          "hours": 39,
+          "formulas": [
+            "숫자·순위"
+          ],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/7gKJmFqq2fA"
+        },
+        {
+          "id": "J2-oZfD7Kgo",
+          "title": "설마 이거 모르고 이마트 가는거 아니죠? 돈아끼는꿀팁3가지",
+          "channel": "먹고살고홈",
+          "subs": 16500,
+          "views": 24614,
+          "median": 3593,
+          "n": 48,
+          "multiple": 6.9,
+          "hours": 67,
+          "formulas": [
+            "숫자·순위",
+            "물음",
+            "방법·꿀팁"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/J2-oZfD7Kgo"
+        },
+        {
+          "id": "sZgFYqKjUc4",
+          "title": "요즘 SNS 유행 딸기 바나나 크림 롤 🍓🍌 | Smashed Banana Ice Cream",
+          "channel": "초딸레 CHOTTALLE",
+          "subs": 16800,
+          "views": 19129,
+          "median": 3313,
+          "n": 47,
+          "multiple": 5.8,
+          "hours": 18,
+          "formulas": [],
+          "query": "요즘 유행 음식",
+          "url": "https://youtube.com/shorts/sZgFYqKjUc4"
+        },
+        {
+          "id": "2YbWI8Wu0Uo",
+          "title": "왜 햄버거는 건강식품이 아닐까요?",
+          "channel": "신강",
+          "subs": 25200,
+          "views": 31252,
+          "median": 14642,
+          "n": 44,
+          "multiple": 2.1,
+          "hours": 28,
+          "formulas": [
+            "물음"
+          ],
+          "query": "해외 음식",
+          "url": "https://youtube.com/shorts/2YbWI8Wu0Uo"
+        }
+      ],
+      "leaders": [
+        {
+          "id": "ERk0T2HdXw4",
+          "title": "세상에서 제일 맛있는 통닭 서리 😋",
+          "channel": "썰국수",
+          "subs": 56800,
+          "views": 110914,
+          "median": 76370,
+          "n": 44,
+          "multiple": 1.5,
+          "hours": 41,
+          "formulas": [],
+          "query": "먹방 쇼츠",
+          "url": "https://youtube.com/shorts/ERk0T2HdXw4"
+        }
+      ],
+      "stats": {
+        "searched": 215,
+        "shorts": 198,
+        "channels": 120,
+        "thin": 7
       }
     }
   }
