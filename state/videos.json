@@ -1,5 +1,48 @@
 [
   {
+    "id": "2026-12-19-2-news",
+    "date": "2026-12-19",
+    "kind": "소식",
+    "title": "연말 장보기, 전통시장이 대형마트보다 63,999원 쌌어요",
+    "summary": "소상공인시장진흥공단 조사로 연말 품목 30개 평균 구매 비용이 전통시장 284,811원, 대형마트 348,810원이에요. 굴은 47.6% 차이가 났어요.",
+    "caption": "연말 장보기, 전통시장이 대형마트보다 6만 원 넘게 싸다는 조사가 나왔어요.\n전통시장 장보기 · 연말 장바구니 · 굴 값, 12월 19일 먹거리 이슈\n\n소상공인시장진흥공단이 12월 7~11일 전국 전통시장 43곳, 대형마트 43곳, 온라인플랫폼 3곳에서 연말 품목 30개 값을 조사해 18일 발표했어요. 평균 구매 비용은 전통시장 284,811원, 온라인플랫폼 296,944원, 대형마트 348,810원이에요.\n\n전통시장은 대형마트보다 18.3%(63,999원), 온라인보다 4.1% 쌌어요. 굴은 대형마트보다 47.6%, 한우 국거리 36.9%, 감귤 30.8%, 시금치 30.0% 저렴했어요.\n\n값은 조사한 날 기준이라 지금과 다를 수 있어요.\n장은 시장·마트·온라인 중 어디서 보세요?\n\n출처: 소상공인시장진흥공단(12월 18일), 서울파이낸스(12월 18일)",
+    "tags": [
+      "전통시장",
+      "장바구니물가",
+      "굴",
+      "연말장보기",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://www.seoulfn.com/news/articleView.html?idxno=646180"
+    ],
+    "credits": [
+      "사진: Mitili Mitili / Unsplash",
+      "사진: Marina Baranova / Unsplash",
+      "사진: Hoyoung Choi / Unsplash"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-19/2026-12-19-2-news-1.jpg",
+    "seconds": null,
+    "size_mb": 1.6,
+    "yt_title": "전통시장 장보기, 대형마트보다 63,999원 쌌어요 굴은 47.6%",
+    "format": "cards",
+    "files": [
+      "2026-12-19-2-news-1.jpg",
+      "2026-12-19-2-news-2.jpg",
+      "2026-12-19-2-news-3.jpg",
+      "2026-12-19-2-news-4.jpg",
+      "2026-12-19-2-news-5.jpg"
+    ],
+    "urls": [
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-19/2026-12-19-2-news-1.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-19/2026-12-19-2-news-2.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-19/2026-12-19-2-news-3.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-19/2026-12-19-2-news-4.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-19/2026-12-19-2-news-5.jpg"
+    ],
+    "sha256": "53cf83cc9cee11fc16ef67fa8577b338ee3e76bbf5bb58337a7afcda4f5b4393"
+  },
+  {
     "id": "2026-12-18-8-trend",
     "date": "2026-12-18",
     "kind": "유행",

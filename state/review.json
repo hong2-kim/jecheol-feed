@@ -1816,5 +1816,11 @@
     "hash": "993e448ff7f7",
     "approved": false,
     "reasons": []
+  },
+  "2026-12-19-2-news": {
+    "verdict": "통과",
+    "hash": "69f516221d04",
+    "approved": false,
+    "reasons": []
   }
 }
