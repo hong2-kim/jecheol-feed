@@ -1,5 +1,140 @@
 [
   {
+    "id": "2026-12-20-4-find",
+    "date": "2026-12-20",
+    "kind": "발견",
+    "title": "꼬막 삶을 땐 한 방향으로? 까기 쉬워진다는 요령",
+    "summary": "꼬막은 끓는 물에 넣고 한 방향으로 저으면 살이 한쪽 껍데기에 붙어 까기 쉽다고 위키트리가 12월 6일 전했어요. 패류라 속까지 충분히 익혀야 안전하고, 제철은 늦가을부터 이듬해 봄까지예요.",
+    "caption": "꼬막 삶다가 껍데기 까느라 손톱 아픈 적 있나요? 지금 12월이 꼬막 제철이라 삶는 요령 몇 가지만 모았어요.\n\n위키트리(12월 6일)에 따르면 끓는 물에 꼬막을 넣고 국자로 한 방향으로만 저으면 살이 한쪽 껍데기에 붙어 나중에 까기 쉽대요. 한 매체 보도라 집에서 해 보고 판단해 주세요.\n\n안전은 따로 챙겨요. 꼬막 같은 패류는 노로바이러스 같은 식중독균이 있을 수 있어서, 입이 벌어진 뒤에도 잠깐 더 익혀 속까지 충분히 가열하라고 안내돼요(보도 기준 중심온도 85℃에서 1분 이상). 해감은 씻은 꼬막을 소금물에 담가 어둡게 1~2시간 두면 된다고 해요.\n\n꼬막은 늦가을부터 이듬해 봄까지가 제철이고, 보성·벌교꼬막은 수산물 지리적표시 1호예요(프레시안 보도).\n\n여러분은 꼬막을 어떻게 드세요, 무침이에요 비빔밥이에요? 댓글로 알려 주세요.\n\n※ 사진은 꼬막 일반 사진이며 삶는 장면이 아니에요.\n\n출처: 위키트리(12월 6일), 프레시안(11월 23일)",
+    "tags": [
+      "꼬막",
+      "꼬막삶는법",
+      "꼬막해감",
+      "벌교꼬막",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://www.wikitree.co.kr/articles/1180488",
+      "https://www.pressian.com/pages/articles/2026112311580486374"
+    ],
+    "credits": [
+      "ⓒ한국관광공사 포토코리아-스튜디오 4cats"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-20/2026-12-20-4-find.mp4",
+    "seconds": 19.0,
+    "size_mb": 3.5,
+    "yt_title": "꼬막 삶는 법, 한 방향으로 저으면 까기 쉬워진다고?",
+    "sha256": "ed6b89463403fb56e350f88b83e603ce46cb9c29428ce765f224cd64a2eb3f9d"
+  },
+  {
+    "id": "2026-12-20-3-dinner",
+    "date": "2026-12-20",
+    "kind": "저녁",
+    "title": "일요일 저녁 아직 못 골랐어? 팥죽·꼬막비빔밥·족발·오므라이스",
+    "summary": "추운 일요일 저녁 메뉴로 팥죽·꼬막비빔밥·족발·오므라이스 넷을 추천해요.",
+    "caption": "일요일 저녁, 뭐 먹을지 아직 못 골랐어요?\n\n동지 앞 따끈한 팥죽\n새콤달콤 꼬막비빔밥\n윤기 나는 쫀득한 족발\n폭신한 오므라이스\n\n넷 중에 오늘은 뭐가 끌려요? 댓글로 알려 주세요.",
+    "tags": [
+      "일요일저녁메뉴",
+      "저녁메뉴추천",
+      "오늘뭐먹지",
+      "팥죽",
+      "먹고갈지도"
+    ],
+    "sources": [],
+    "credits": [
+      "ⓒ한국관광공사 포토코리아-토라이 리퍼블릭, 스튜디오 4cats, 부산관광공사",
+      "Kanesue (CC BY 2.0) · commons.wikimedia.org/?curid=117728507"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-20/2026-12-20-3-dinner.mp4",
+    "seconds": 23.6,
+    "size_mb": 2.3,
+    "yt_title": "일요일 저녁 메뉴 못 골랐어? 팥죽·꼬막비빔밥·족발·오므라이스",
+    "sha256": "23aec8cab6cd3161eb10e282f07bae598200250da3153d309ac8953719bfe6ad"
+  },
+  {
+    "id": "2026-12-20-2-news",
+    "date": "2026-12-20",
+    "kind": "소식",
+    "title": "딸기 도매가 11월 7만 9천 원에서 12월 3만 8천 원 전망, 왜 이렇게 싸졌을까",
+    "summary": "농촌경제연구원은 12월 가락시장 딸기 상품 도매가를 2kg당 38,000원 안팎으로 전망했어요. 11월 상순 79,000원의 절반 수준이고, 12월 출하량은 전년보다 7.7% 늘 것으로 봤어요.",
+    "caption": "딸기값이 11월의 절반이라는데, 왜 이렇게 싸졌을까요?\n딸기 가격 · 딸기 출하량 · 딸기 도매가, 12월 20일 먹거리 이슈\n\n딸기 도매가: 농촌경제연구원은 12월 가락시장 딸기 상품 도매가를 2kg당 38,000원 안팎으로 전망했어요. 11월 상순 79,000원의 절반 수준이고 지난해 12월 40,100원보다도 낮아요. 11월 하순은 50,000원이었어요.\n\n딸기 출하량: 12월 출하량은 지난해보다 7.7% 늘 것으로 봤어요. 재배 면적은 1.2% 줄었지만 같은 면적에서 거두는 양이 9.0% 늘었고, 모종 고사율도 평년 30% 안팎에서 올해 5% 안팎으로 낮아졌다고 해요.\n\n지난해와 비교: 지난해 12월 도매가는 40,100원이었어요. 올해 12월 전망은 그보다 낮지만 11월에는 지난해보다 높았던 만큼, 출하가 늘며 값이 빠르게 내려온 거예요.\n\n딸기 할인전: 업계에 따르면 이마트는 딸기 100톤으로 나흘간 할인전을 열었고 행사 기간 매출이 전년보다 44% 늘었어요. 값이 내리자 유통업계가 딸기 행사를 앞당긴 거예요.\n\n다만 11월 일조 시간이 짧고 비가 많아 딸기 색이 늦게 들고 알이 작아질 수 있다는 분석도 있어요. 값은 조사한 날 기준이라 지금과 다를 수 있어요.\n\n올겨울 딸기 몇 번 사 드셨어요?\n\n출처: 농촌경제연구원(12월 8일), 매일경제(12월 19일)",
+    "tags": [
+      "딸기가격",
+      "딸기",
+      "딸기출하량",
+      "오늘의뉴스",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://www.newsis.com/view/NISX20261208_0003899560",
+      "https://m.mk.co.kr/amp/12238443"
+    ],
+    "credits": [
+      "사진: Raghavendra Mithare / Unsplash",
+      "사진: Sviatoslav Huzii / Unsplash",
+      "사진: Ioana Cristiana / Unsplash",
+      "사진: Tati Niki / Unsplash",
+      "사진: Dare Artworks / Unsplash"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-20/2026-12-20-2-news-1.jpg",
+    "seconds": null,
+    "size_mb": 1.8,
+    "yt_title": "딸기 가격 11월의 절반, 12월 도매가 3만 8천 원 전망 왜?",
+    "format": "cards",
+    "files": [
+      "2026-12-20-2-news-1.jpg",
+      "2026-12-20-2-news-2.jpg",
+      "2026-12-20-2-news-3.jpg",
+      "2026-12-20-2-news-4.jpg",
+      "2026-12-20-2-news-5.jpg",
+      "2026-12-20-2-news-6.jpg"
+    ],
+    "urls": [
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-20/2026-12-20-2-news-1.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-20/2026-12-20-2-news-2.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-20/2026-12-20-2-news-3.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-20/2026-12-20-2-news-4.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-20/2026-12-20-2-news-5.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-20/2026-12-20-2-news-6.jpg"
+    ],
+    "sha256": "54ccd8ce92612a3f93ea94765ffbeccea147fb52eae57dec181609ef2311480f"
+  },
+  {
+    "id": "2026-12-20-10-voice",
+    "date": "2026-12-20",
+    "kind": "해설",
+    "title": "당근 한 상자, 작년보다 2만 원 넘게 비싸대요",
+    "summary": "서울 가락시장 당근(20kg 상자) 12월 8~14일 평균 도매 경락가는 4만 7,326원으로 작년 같은 기간 2만 7,267원보다 높고, 주 초 4만 8,875원에서 주 말 4만 6,828원으로 4.2% 내렸어요.",
+    "caption": "당근 한 상자, 작년보다 얼마나 비쌀까요?\n\n농수축산신문이 서울 가락동 도매시장 거래를 주간으로 정리한 자료예요. 12월 8일부터 14일까지 당근(20kg 상자) 평균 경락가는 4만 7,326원으로, 작년 같은 기간 평균 2만 7,267원보다 높았어요. 그 전주(11월 30일~12월 7일)에는 평균 4만 704원이었고 한 주 사이 40.1% 올랐는데, 이번 주에는 4만 8,875원에서 4만 6,828원으로 4.2% 내렸어요.\n\n이 값은 도매시장 상자 경락가라서 마트나 시장 소매가와는 달라요.\n\n당근, 요즘 장바구니에 담으세요 아니면 값 보고 내려놓으세요?\n\n출처: 농수축산신문(12월 7일, 12월 15일)",
+    "tags": [
+      "당근",
+      "당근값",
+      "장바구니물가",
+      "채소값",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://www.aflnews.co.kr/news/articleView.html?idxno=333724",
+      "https://www.aflnews.co.kr/news/articleView.html?idxno=333289"
+    ],
+    "credits": [
+      "사진: K8 / Unsplash",
+      "사진: Nick Fewings / Unsplash",
+      "사진: Rodrigo dos Reis / Unsplash",
+      "사진: Daniel Dan / Unsplash",
+      "사진: engin akyurt / Unsplash",
+      "사진: David Holifield / Unsplash",
+      "사진: Anka amarylis / Unsplash",
+      "사진: Mary Borozdina / Unsplash"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-20/2026-12-20-10-voice.mp4",
+    "seconds": 44.0,
+    "size_mb": 4.6,
+    "yt_title": "당근 가격, 한 상자 작년보다 2만 원 넘게 비싸다는데",
+    "sha256": "1c2d1f7763b4a7a60c2ba3479b7097dfa1c51a37e3a7230897ade3123c9617bf",
+    "held": "확인 필요"
+  },
+  {
     "id": "2026-12-19-2-news",
     "date": "2026-12-19",
     "kind": "소식",
