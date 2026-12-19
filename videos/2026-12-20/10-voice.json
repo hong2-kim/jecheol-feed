@@ -1,0 +1,299 @@
+{
+ "format": "voice",
+ "kind": "해설",
+ "subject": "당근 · 도매값 작년보다 높음, 이번 주 4.2% 하락",
+ "inspired": {
+  "from": "yt_viral 2026-12-19",
+  "id": "fLtt21SQcOU",
+  "food": "당근(당근라페)"
+ },
+ "plan_hook": {
+  "pick": "가격",
+  "why": "당근라페 다이어트 레시피 영상에서 음식(당근)만 가져와, 요리법·효능은 버리고 '작년보다 얼마나 비싼가'를 물음으로 걸고 도매 경락가(작년 2만 7,267원 vs 4만 7,326원)로 답한다. 생활 정보·가격 갈래",
+  "others": [
+   "제철",
+   "호기심"
+  ]
+ },
+ "title_pick": {
+  "candidates": [
+   "당근 한 상자 작년보다 2만 원 넘게 비싸다는데",
+   "당근값 작년보다 얼마나 비쌀까? 도매값 보니",
+   "당근라페 열풍 속 당근값, 작년 대비 높아요"
+  ],
+  "pick": "당근 한 상자 작년보다 2만 원 넘게 비싸다는데",
+  "like": "2026-11-10 한국 김 1등 손님은 일본일까 (뜻밖의 답, 1천 회대)",
+  "sure": "낮음"
+ },
+ "title": "당근 한 상자, 작년보다 2만 원 넘게 비싸대요",
+ "yt_title": "당근 가격, 한 상자 작년보다 2만 원 넘게 비싸다는데",
+ "headline": "당근 한 상자\n[[2만 원 더?]]",
+ "thumb": {
+  "sub": "작년 2만 7천 → 올해 [[4만 7천]]"
+ },
+ "narrator": "charon",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "charon"
+  ],
+  "why": "도매값·작년 비교 숫자가 중심인 가격 이야기라 차분하고 정확한 Charon 솔로"
+ },
+ "summary": "서울 가락시장 당근(20kg 상자) 12월 8~14일 평균 도매 경락가는 4만 7,326원으로 작년 같은 기간 2만 7,267원보다 높고, 주 초 4만 8,875원에서 주 말 4만 6,828원으로 4.2% 내렸어요.",
+ "lines": [
+  {
+   "say": "당근 한 상자, 작년보다 얼마나 [[비쌀까요]]?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/GHRT9j21m2M",
+    "shows": "잎 달린 주황 당근 한 묶음",
+    "match": "같은 종류",
+    "about": "당근 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-20",
+     "scope": "Unsplash 무료 라이선스(상업적 이용·수정 가능)",
+     "ok": true
+    }
+   }
+  },
+  {
+   "say": "끝까지 보면, 이번 주 [[값의 방향]]까지 알려 드려요.",
+   "chip": "끝까지 보면 이번 주 방향",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1633380110125-f6e685676160?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/IZq1FV87qpM",
+    "shows": "초록 잎이 달린 당근 다발 더미",
+    "match": "같은 종류",
+    "about": "당근 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-20",
+     "scope": "Unsplash 무료 라이선스(상업적 이용·수정 가능)",
+     "ok": true
+    }
+   }
+  },
+  {
+   "say": "가락시장 20킬로그램 상자 도매값, 12월 8일부터 14일까지예요.",
+   "read": "가락시장 20킬로그램 상자 도매값, 12월 8일부터 14일까지예요."
+  },
+  {
+   "say": "이번 주 평균은 [[4만 7,326원]], 작년 같은 기간보다 [[2만 원]] 넘게 높아요.",
+   "chip": "작년 2만 7,267원 → 올해 4만 7,326원",
+   "card": {
+    "type": "bars",
+    "title": "당근 20kg 상자 [[평균 도매값]]",
+    "sub": "가락시장 12월 8~14일, 단위: 원",
+    "rows": [
+     {
+      "name": "작년 같은 기간",
+      "value": 27267,
+      "label": "27,267"
+     },
+     {
+      "name": "올해",
+      "value": 47326,
+      "label": "47,326 · [[더 비쌈]]",
+      "hl": true
+     }
+    ],
+    "scale": 0.55,
+    "src": "농수축산신문 · 12월 8~14일"
+   },
+   "read": "이번 주 평균은 4만 7326원, 작년 같은 기간보다 2만 원 넘게 높아요."
+  },
+  {
+   "say": "그 전주에는 평균 4만 704원이었고, 한 주 새 [[40.1%]] 올랐었어요.",
+   "chip": "전주 40.1%↑",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1784043436919-8b07381556c4?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/dDacFNvYkrs",
+    "shows": "당근이 가득 쌓인 가판 클로즈업",
+    "match": "같은 종류",
+    "about": "당근 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-20",
+     "scope": "Unsplash 무료 라이선스(상업적 이용·수정 가능)",
+     "ok": true
+    }
+   },
+   "read": "그 전주에는 평균 4만 704원이었고, 한 주 새 사십 점 일 퍼센트 올랐었어요."
+  },
+  {
+   "say": "이번 주는 주 초 4만 8,875원에서, 주 말 4만 6,828원으로, [[4.2%]] 내렸어요.",
+   "chip": "이번 주 4.2%↓",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1582515073490-39981397c445?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/uidpH617Fb8",
+    "shows": "나무 상자에 담긴 잎 달린 당근",
+    "match": "같은 종류",
+    "about": "당근 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-20",
+     "scope": "Unsplash 무료 라이선스(상업적 이용·수정 가능)",
+     "ok": true
+    }
+   },
+   "card": {
+    "type": "bars",
+    "title": "당근 20kg [[이번 주 흐름]]",
+    "sub": "가락시장, 단위: 원",
+    "rows": [
+     {
+      "name": "주 초",
+      "value": 48875,
+      "label": "48,875"
+     },
+     {
+      "name": "주 말",
+      "value": 46828,
+      "label": "46,828 · [[4.2%↓]]",
+      "hl": true
+     }
+    ],
+    "scale": 0.55,
+    "src": "농수축산신문 · 12월 8~14일"
+   },
+   "read": "이번 주는 주 초 4만 8875원에서, 주 말 4만 6828원으로, 사 점 이 퍼센트 내렸어요."
+  },
+  {
+   "say": "정리하면 많이 오른 뒤 [[주춤하는 중]]이지만, 작년보다는 높아요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1763534315367-db5fe9c0dc79?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/sruz8Ao6RZM",
+    "shows": "주황 당근 더미",
+    "match": "같은 종류",
+    "about": "당근 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-20",
+     "scope": "Unsplash 무료 라이선스(상업적 이용·수정 가능)",
+     "ok": true
+    }
+   }
+  },
+  {
+   "say": "다만 이건 도매시장 상자 값이라, 마트 소매가와는 달라요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1761936648977-2d18d98367e8?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/4jppWvW_P9s",
+    "shows": "자루 바구니에 담긴 당근",
+    "match": "같은 종류",
+    "about": "당근 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-20",
+     "scope": "Unsplash 무료 라이선스(상업적 이용·수정 가능)",
+     "ok": true
+    }
+   }
+  },
+  {
+   "say": "당근, 요즘 장바구니에 담으세요? 아니면 값 보고 내려놓으세요?",
+   "subs": [
+    "당근, 요즘 장바구니에 담으세요?",
+    "아니면 값 보고 내려놓으세요?"
+   ],
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1590868309235-ea34bed7bd7f?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/ZgDHMMd72I8",
+    "shows": "잎을 자른 당근이 수북이 쌓인 모습",
+    "match": "같은 종류",
+    "about": "당근 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-20",
+     "scope": "Unsplash 무료 라이선스(상업적 이용·수정 가능)",
+     "ok": true
+    }
+   }
+  }
+ ],
+ "caption": "당근 한 상자, 작년보다 얼마나 비쌀까요?\n\n농수축산신문이 서울 가락동 도매시장 거래를 주간으로 정리한 자료예요. 12월 8일부터 14일까지 당근(20kg 상자) 평균 경락가는 4만 7,326원으로, 작년 같은 기간 평균 2만 7,267원보다 높았어요. 그 전주(11월 30일~12월 7일)에는 평균 4만 704원이었고 한 주 사이 40.1% 올랐는데, 이번 주에는 4만 8,875원에서 4만 6,828원으로 4.2% 내렸어요.\n\n이 값은 도매시장 상자 경락가라서 마트나 시장 소매가와는 달라요.\n\n당근, 요즘 장바구니에 담으세요 아니면 값 보고 내려놓으세요?\n\n출처: 농수축산신문(12월 7일, 12월 15일)",
+ "tags": [
+  "당근",
+  "당근값",
+  "장바구니물가",
+  "채소값"
+ ],
+ "sources": [
+  "https://www.aflnews.co.kr/news/articleView.html?idxno=333724",
+  "https://www.aflnews.co.kr/news/articleView.html?idxno=333289"
+ ],
+ "credits": [
+  "사진: K8 / Unsplash",
+  "사진: Nick Fewings / Unsplash",
+  "사진: Rodrigo dos Reis / Unsplash",
+  "사진: Daniel Dan / Unsplash",
+  "사진: engin akyurt / Unsplash",
+  "사진: David Holifield / Unsplash",
+  "사진: Anka amarylis / Unsplash",
+  "사진: Mary Borozdina / Unsplash"
+ ],
+ "yt_keyword": "당근 가격",
+ "yt_related": [
+  "당근값",
+  "당근 도매가",
+  "가락시장 당근",
+  "겨울 채소 값",
+  "장바구니 물가"
+ ],
+ "yt_tags": [
+  "당근 가격",
+  "당근값 폭등",
+  "가락시장 당근",
+  "당근 도매값",
+  "겨울 채소 값",
+  "장바구니 물가"
+ ],
+ "yt_hashtags": [
+  "당근가격",
+  "당근값",
+  "장바구니물가"
+ ],
+ "yt_lead": "가락시장 당근 20kg 상자 도매값은 이번 주 4만 7,326원으로 작년 같은 기간보다 높았어요.",
+ "dates": {
+  "checked": "2026-12-20",
+  "sources": [
+   {
+    "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=333724",
+    "published": "2026-12-15",
+    "modified": "2026-12-15"
+   },
+   {
+    "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=333289",
+    "published": "2026-12-07",
+    "modified": "2026-12-07"
+   }
+  ],
+  "stat_period": "2026년 12월 8~14일"
+ },
+ "script_check": {
+  "score": 8,
+  "fix": "첫 문장을 당근 한 상자 값 물음으로 열고 작년 비교(2만 원 넘게)를 4~5번에 답. 숫자는 농수축산신문 두 편(12/7·12/15, 원문 열어 확인)이라 매체 이름을 밝힘, 공식 원자료는 못 맞춤. 대본에서 당근라페·효능·요리법은 쓰지 않음"
+ },
+ "followup": {
+  "of": "2026-12-13/10-voice",
+  "new": "같은 농수축산신문 주간 경락가 정리의 다른 품목(당근)이고, 12월 8~14일 새 주간 값(평균 4만 7,326원·4.2% 하락)을 처음 다룸"
+ },
+ "review": {
+  "photo_sheet": "2c86da06c07c"
+ }
+}

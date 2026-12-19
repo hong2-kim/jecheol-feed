@@ -1,0 +1,44 @@
+{
+  "category": "예고",
+  "country": "한국",
+  "region": "경북 상주",
+  "subject": "상주곶감축제 2027",
+  "angle": "1월 말 겨울 간식 곶감 축제 일정 예고",
+  "season": "1월",
+  "length_sec": 25,
+  "title": "곶감의 고장 상주, 곶감축제가 1월 22일에 열려요",
+  "summary": [
+    "한국관광공사 행사 자료에 따르면 상주곶감축제는 2027년 1월 22일부터 24일까지 사흘간 열려요.",
+    "장소는 경북 상주시 삼백로 323이에요.",
+    "세부 프로그램은 공식 발표를 다시 확인해야 해요."
+  ],
+  "facts": [
+    "2027년 1월 22일은 금요일, 24일은 일요일이라 주말을 낀 일정이에요."
+  ],
+  "script": {
+    "hook": "겨울 간식 곶감, 어디서 유명한지 아세요?",
+    "flow": "1월 22~24일|경북 상주시|곶감 축제",
+    "closing": "곶감 좋아하세요?"
+  },
+  "visuals": "곶감 일반 사진",
+  "cautions": [
+    "일정이 바뀔 수 있어요"
+  ],
+  "unverified": [
+    "축제 공식 누리집은 열지 못했어요"
+  ],
+  "sources": [
+    {
+      "name": "한국관광공사 행사 자료(photos.py festival)",
+      "url": "https://tong.visitkorea.or.kr",
+      "official": true
+    }
+  ],
+  "date": "2026-12-20",
+  "checked": "2026-12-20",
+  "id": "2026-12-20-preview-sangju-gotgam-festival",
+  "pairing": {
+    "drink": "",
+    "note": ""
+  }
+}

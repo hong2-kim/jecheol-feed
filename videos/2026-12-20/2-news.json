@@ -1,0 +1,308 @@
+{
+ "kind": "소식",
+ "format": "cards",
+ "mode": "story",
+ "pill": "알고 먹기",
+ "subject": "2026-12-20 이슈 · 딸기값 하락과 딸기 상품 경쟁",
+ "title": "딸기 도매가 11월 7만 9천 원에서 12월 3만 8천 원 전망, 왜 이렇게 싸졌을까",
+ "summary": "농촌경제연구원은 12월 가락시장 딸기 상품 도매가를 2kg당 38,000원 안팎으로 전망했어요. 11월 상순 79,000원의 절반 수준이고, 12월 출하량은 전년보다 7.7% 늘 것으로 봤어요.",
+ "kicker": "12월 20일 일요일",
+ "meta": {
+  "angle": "시차·왜",
+  "fallback": "",
+  "click": "딸기가 11월보다 반값이라는 말에 지금 사도 되나 궁금한 20~40대가 누르고 친구에게 보냄",
+  "exclude": "12-19 소진공 전통시장 값 소식과 달리 딸기 한 품목의 값과 까닭으로 좁힘",
+  "others": [
+   {
+    "name": "오뚜기 비밀 즉석스프 2종",
+    "click": "밀가루 뺀 스프가 궁금해서 누름",
+    "exclude": "회사 제품 사진 이용 조건 미확인이라 제품 장을 만들 수 없음"
+   },
+   {
+    "name": "버거킹 플레임그라운드 신메뉴 6종",
+    "click": "전복·랍스터 버거가 궁금해서 누름",
+    "exclude": "버거킹 사진 이용 조건 미확인이고 성수 한 매장 소식"
+   },
+   {
+    "name": "겨울장마 채솟값(광주)",
+    "click": "오이·애호박 값이 올라 누름",
+    "exclude": "광주 전통시장 한 곳 기준 지역 방송 한 곳 보도"
+   }
+  ]
+ },
+ "thumb": {
+  "head": "딸기 값\n반값 됐다",
+  "sub": "11월 상순 대비 [[12월 전망]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1759686762997-64cd99f76846?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/a-pile-of-fresh-ripe-strawberries-with-green-leaves-Ztd6qEfqrZ0",
+   "credit": "사진: Ioana Cristiana / Unsplash",
+   "shows": "꼭지 잎이 달린 잘 익은 딸기 더미 가까이(딸기 일반 사진)",
+   "match": "같은 종류",
+   "about": "딸기 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-20",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   },
+   "fit": "cover"
+  }
+ },
+ "cover": {
+  "label": "제철 알고 먹기",
+  "title": "딸기값 절반인데\n[[왜 이렇게 싸졌어?]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1783083531142-c4a768ce9634?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/a-pile-of-fresh-vibrant-red-strawberries-1uk0iJEAXho",
+   "credit": "사진: Tati Niki / Unsplash",
+   "shows": "윤기 나는 붉은 딸기 여러 알 가까이(딸기 일반 사진)",
+   "match": "같은 종류",
+   "about": "딸기 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-20",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   }
+  }
+ },
+ "cards": [
+  {
+   "type": "chart",
+   "tag": "가격",
+   "headline": "가락시장 딸기\n[[11월의 절반]]",
+   "chart": {
+    "unit": "원",
+    "note": "가락시장 딸기 상품 도매가 2kg (농경연)",
+    "bars": [
+     {
+      "label": "11월 상순",
+      "value": 79000
+     },
+     {
+      "label": "11월 하순",
+      "value": 50000
+     },
+     {
+      "label": "12월 전망",
+      "value": 38000
+     }
+    ],
+    "hi": 2
+   },
+   "why": [
+    "11월 상순 79,000원에서",
+    "12월 38,000원 안팎 전망이에요"
+   ],
+   "src": "농촌경제연구원 12월 과채관측 · 12월 8일 발표(뉴시스)",
+   "basis": "가락시장 상품 도매가, 2kg 기준(12월은 전망)",
+   "q": "얼마나 내렸어?"
+  },
+  {
+   "tag": "까닭",
+   "headline": "작황이 좋아\n[[물량이 늘었어요]]",
+   "big": "7.7% ↑",
+   "why": [
+    "모종 고사율이 평년 30%쯤에서",
+    "올해는 5% 안팎이었어요"
+   ],
+   "src": "농촌경제연구원 12월 과채관측 · 12월 8일 발표(뉴시스)",
+   "basis": "12월 딸기 출하량 · 전년 같은 달 대비 전망",
+   "q": "왜 싸졌어?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1587393855524-087f83d95bc9?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/fresh-red-strawberries-in-pile-I497Uc8xWXQ",
+    "credit": "사진: Sviatoslav Huzii / Unsplash",
+    "shows": "줄기가 달린 붉은 딸기를 상자에 수북이 쌓아 둔 모습(딸기 일반 사진)",
+    "match": "같은 종류",
+    "about": "딸기 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-20",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "type": "compare",
+   "tag": "전년 비교",
+   "headline": "지난해 12월보다도\n[[낮아졌어요]]",
+   "sides": [
+    {
+     "label": "지난해 12월",
+     "value": "40,100원",
+     "note": "2kg 기준",
+     "photo": {
+      "url": "https://images.unsplash.com/photo-1623010424571-c1c8d09b475c?w=2000&q=85&fm=jpg",
+      "page": "https://unsplash.com/photos/cdS0S11bGoo",
+      "credit": "사진: Raghavendra Mithare / Unsplash",
+      "shows": "검은 상자마다 꼭지 달린 빨간 딸기가 수북이 담긴 모습(딸기 일반 사진)",
+      "match": "같은 종류",
+      "about": "딸기 일반",
+      "general": true,
+      "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+      "terms": {
+       "url": "https://unsplash.com/license",
+       "checked": "2026-12-20",
+       "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+       "ok": true
+      }
+     }
+    },
+    {
+     "label": "올해 12월",
+     "value": "38,000원",
+     "note": "2kg 기준 · 전망",
+     "photo": {
+      "url": "https://images.unsplash.com/photo-1770361516629-372c38e966e1?w=2000&q=85&fm=jpg",
+      "page": "https://unsplash.com/photos/a-pile-of-fresh-ripe-strawberries-j5fDx2O_7Yo",
+      "credit": "사진: Dare Artworks / Unsplash",
+      "shows": "붉은 딸기를 가득 쌓아 둔 모습(딸기 일반 사진)",
+      "match": "같은 종류",
+      "about": "딸기 일반",
+      "general": true,
+      "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+      "terms": {
+       "url": "https://unsplash.com/license",
+       "checked": "2026-12-20",
+       "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+       "ok": true
+      }
+     }
+    }
+   ],
+   "arrow": true,
+   "hi": 1,
+   "why": [
+    "가락시장 딸기 상품 값이에요",
+    "올해 값은 전망치예요"
+   ],
+   "src": "농촌경제연구원 12월 과채관측 · 12월 8일 발표(뉴시스)",
+   "basis": "가락시장 상품 도매가 2kg · 지난해 12월 대비(올해는 전망)",
+   "q": "작년보다는?"
+  },
+  {
+   "tag": "유통",
+   "headline": "딸기 할인전\n[[매출 44% 늘었어요]]",
+   "big": "44% ↑",
+   "why": [
+    "이마트가 딸기 100톤으로",
+    "나흘간 할인전을 열었어요"
+   ],
+   "src": "매일경제 · 12월 19일(업계 취재)",
+   "basis": "행사 기간 매출 · 전년 대비",
+   "q": "그래서 마트는?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1759686762997-64cd99f76846?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/a-pile-of-fresh-ripe-strawberries-with-green-leaves-Ztd6qEfqrZ0",
+    "credit": "사진: Ioana Cristiana / Unsplash",
+    "shows": "꼭지 잎이 달린 잘 익은 딸기 더미 가까이(딸기 일반 사진)",
+    "match": "같은 종류",
+    "about": "딸기 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-20",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "type": "summary",
+   "tag": "정리",
+   "headline": "딸기값 내림세,\n[[변수도 있어요]]",
+   "points": [
+    "12월 도매 38,000원 안팎 전망",
+    "비가 잦아 크기·색은 변수예요",
+    "연말 수요에 값이 달라질 수 있어요"
+   ],
+   "ask": "올겨울 딸기 몇 번 사 드셨어요?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1783083531142-c4a768ce9634?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/a-pile-of-fresh-vibrant-red-strawberries-1uk0iJEAXho",
+    "credit": "사진: Tati Niki / Unsplash",
+    "shows": "윤기 나는 붉은 딸기 여러 알 가까이(딸기 일반 사진)",
+    "match": "같은 종류",
+    "about": "딸기 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-20",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  }
+ ],
+ "caption": "딸기값이 11월의 절반이라는데, 왜 이렇게 싸졌을까요?\n딸기 가격 · 딸기 출하량 · 딸기 도매가, 12월 20일 먹거리 이슈\n\n딸기 도매가: 농촌경제연구원은 12월 가락시장 딸기 상품 도매가를 2kg당 38,000원 안팎으로 전망했어요. 11월 상순 79,000원의 절반 수준이고 지난해 12월 40,100원보다도 낮아요. 11월 하순은 50,000원이었어요.\n\n딸기 출하량: 12월 출하량은 지난해보다 7.7% 늘 것으로 봤어요. 재배 면적은 1.2% 줄었지만 같은 면적에서 거두는 양이 9.0% 늘었고, 모종 고사율도 평년 30% 안팎에서 올해 5% 안팎으로 낮아졌다고 해요.\n\n지난해와 비교: 지난해 12월 도매가는 40,100원이었어요. 올해 12월 전망은 그보다 낮지만 11월에는 지난해보다 높았던 만큼, 출하가 늘며 값이 빠르게 내려온 거예요.\n\n딸기 할인전: 업계에 따르면 이마트는 딸기 100톤으로 나흘간 할인전을 열었고 행사 기간 매출이 전년보다 44% 늘었어요. 값이 내리자 유통업계가 딸기 행사를 앞당긴 거예요.\n\n다만 11월 일조 시간이 짧고 비가 많아 딸기 색이 늦게 들고 알이 작아질 수 있다는 분석도 있어요. 값은 조사한 날 기준이라 지금과 다를 수 있어요.\n\n올겨울 딸기 몇 번 사 드셨어요?\n\n출처: 농촌경제연구원(12월 8일), 매일경제(12월 19일)",
+ "tags": [
+  "딸기가격",
+  "딸기",
+  "딸기출하량",
+  "오늘의뉴스"
+ ],
+ "sources": [
+  "https://www.newsis.com/view/NISX20261208_0003899560",
+  "https://m.mk.co.kr/amp/12238443"
+ ],
+ "credits": [
+  "사진: Raghavendra Mithare / Unsplash",
+  "사진: Sviatoslav Huzii / Unsplash",
+  "사진: Ioana Cristiana / Unsplash",
+  "사진: Tati Niki / Unsplash",
+  "사진: Dare Artworks / Unsplash"
+ ],
+ "yt_title": "딸기 가격 11월의 절반, 12월 도매가 3만 8천 원 전망 왜?",
+ "yt_keyword": "딸기 가격",
+ "yt_related": [
+  "딸기 출하량",
+  "딸기 도매가",
+  "겨울 딸기",
+  "가락시장 딸기"
+ ],
+ "yt_tags": [
+  "딸기 가격",
+  "딸기 출하량",
+  "딸기 도매가",
+  "겨울 딸기",
+  "가락시장 딸기"
+ ],
+ "yt_hashtags": [
+  "딸기가격",
+  "딸기",
+  "먹거리뉴스"
+ ],
+ "yt_lead": "12월 딸기 도매가가 2kg당 38,000원 안팎으로 11월 상순의 절반 수준이에요.",
+ "dates": {
+  "checked": "2026-12-20",
+  "sources": [
+   {
+    "url": "https://www.newsis.com/view/NISX20261208_0003899560",
+    "published": "2026-12-08"
+   },
+   {
+    "url": "https://m.mk.co.kr/amp/12238443",
+    "published": "2026-12-19"
+   }
+  ],
+  "stat_period": "2026년 11~12월(12월 도매가는 전망)"
+ },
+ "followup": {
+  "of": "2026-12-17/2-news",
+  "new": "17일 카드의 소매가(500g 10,016원)가 아니라 도매가·출하량: 11월 상순 79,000원→12월 38,000원 전망, 지난해 12월 40,100원, 출하량 7.7%↑, 모종 고사율 5%(12월 8일 농경연 관측)"
+ },
+ "review": {
+  "photo_sheet": "ffe7aacd95c2"
+ }
+}
