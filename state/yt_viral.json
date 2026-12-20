@@ -1,65 +1,5 @@
 {
   "days": {
-    "2026-11-18": {
-      "picks": [
-        {
-          "id": "VvCPxVwOPjU",
-          "title": "가을무 사오자마자 제발 그냥 넣어두지 마세요 오래보관 꿀팁 바람안들게보관법",
-          "channel": "순덕이네 반찬가게",
-          "subs": 61200,
-          "views": 47582,
-          "median": 4541,
-          "n": 37,
-          "multiple": 10.5,
-          "hours": 19,
-          "formulas": [
-            "경고·실수",
-            "방법·꿀팁"
-          ],
-          "query": "제철 음식",
-          "url": "https://youtube.com/shorts/VvCPxVwOPjU"
-        },
-        {
-          "id": "IiQWNC7-OII",
-          "title": "김치냉장고 없는 집, 김치 보관 꿀팁",
-          "channel": "지식과몰입",
-          "subs": 146000,
-          "views": 12613,
-          "median": 1482,
-          "n": 10,
-          "multiple": 8.5,
-          "hours": 46,
-          "formulas": [
-            "방법·꿀팁"
-          ],
-          "query": "음식 꿀팁",
-          "url": "https://youtube.com/shorts/IiQWNC7-OII"
-        },
-        {
-          "id": "epiP-jkFbvQ",
-          "title": "아침엔 샐러드 드세요",
-          "channel": "찬밥",
-          "subs": 33300,
-          "views": 17433,
-          "median": 8113,
-          "n": 48,
-          "multiple": 2.1,
-          "hours": 19,
-          "formulas": [
-            "방법·꿀팁"
-          ],
-          "query": "다이어트 음식",
-          "url": "https://youtube.com/shorts/epiP-jkFbvQ"
-        }
-      ],
-      "leaders": [],
-      "stats": {
-        "searched": 219,
-        "shorts": 211,
-        "channels": 120,
-        "thin": 5
-      }
-    },
     "2026-11-19": {
       "picks": [
         {
@@ -2757,6 +2697,93 @@
         "shorts": 202,
         "channels": 120,
         "thin": 3
+      }
+    },
+    "2026-12-20": {
+      "picks": [
+        {
+          "id": "azb_B6Wlcy8",
+          "title": "밥 없는 다이어트 김밥! 그릭요거트에 이 소스 넣어보세요",
+          "channel": "홈뷰",
+          "subs": 22100,
+          "views": 41170,
+          "median": 2148,
+          "n": 44,
+          "multiple": 19.2,
+          "hours": 43,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/azb_B6Wlcy8"
+        },
+        {
+          "id": "BqW8PtmrIlw",
+          "title": "늙은호박의 조리법",
+          "channel": "호두행복정원🌱자연밥상",
+          "subs": 119000,
+          "views": 63727,
+          "median": 4174,
+          "n": 32,
+          "multiple": 15.3,
+          "hours": 51,
+          "formulas": [],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/BqW8PtmrIlw"
+        },
+        {
+          "id": "9SLXm0QOv9E",
+          "title": "김치찌게 끓일때 김치부터 끓이지 마세요.# 김치찌게",
+          "channel": "내딸 은희tv",
+          "subs": 103000,
+          "views": 14552,
+          "median": 1307,
+          "n": 32,
+          "multiple": 11.1,
+          "hours": 62,
+          "formulas": [
+            "경고·실수"
+          ],
+          "query": "제철 음식",
+          "url": "https://youtube.com/shorts/9SLXm0QOv9E"
+        },
+        {
+          "id": "aIGaZ-I1fR8",
+          "title": "출출할 때 살 안 찌는 초간단 치즈과자",
+          "channel": "단기어트",
+          "subs": 10100,
+          "views": 57805,
+          "median": 12508,
+          "n": 42,
+          "multiple": 4.6,
+          "hours": 62,
+          "formulas": [],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/aIGaZ-I1fR8"
+        },
+        {
+          "id": "J6EzPmF5Low",
+          "title": "해외에서 화제라는 한국인의 이상한 말버릇",
+          "channel": "감동인",
+          "subs": 12300,
+          "views": 39676,
+          "median": 15683,
+          "n": 26,
+          "multiple": 2.5,
+          "hours": 72,
+          "formulas": [
+            "해외·여행"
+          ],
+          "query": "해외 음식",
+          "url": "https://youtube.com/shorts/J6EzPmF5Low"
+        }
+      ],
+      "leaders": [],
+      "stats": {
+        "searched": 214,
+        "shorts": 205,
+        "channels": 120,
+        "thin": 2
       }
     }
   }
