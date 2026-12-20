@@ -1,0 +1,239 @@
+{
+ "format": "voice",
+ "layout": "rec",
+ "kind": "저녁",
+ "intro": 7,
+ "length": [
+  20,
+  30
+ ],
+ "narrator": "achird",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "achird"
+  ],
+  "why": "추운 월요일 퇴근길, 친구에게 권하듯 친근하게 말하는 추천이라 Achird 솔로(어제 Aoede 와 다르게)"
+ },
+ "subject": "월요일 저녁 (부대찌개·굴보쌈·탄탄멘·마파두부)",
+ "title": "월요일 저녁 내가 골라 줄게, 부대찌개·굴보쌈·탄탄멘·마파두부",
+ "summary": "추운 월요일 저녁 메뉴로 부대찌개·굴보쌈·탄탄멘·마파두부 넷을 추천해요.",
+ "headline": "월요일 저녁\n[[내가 골라 줄게]]",
+ "small": "월요일 저녁, 오늘의 넷",
+ "thumb": {
+  "head": "월요일 저녁\n[[내가 골라 줄게]]",
+  "sub": "월요일 [[딱 넷]]만 추천",
+  "photo": {
+   "url": "https://tong.visitkorea.or.kr/cms2/website/75/2534275.jpg",
+   "shows": "냄비에서 국자로 건져 올린 햄·소시지·김치·대파가 든 빨간 부대찌개",
+   "match": "정확",
+   "about": "부대찌개",
+   "credit": "ⓒ한국관광공사 포토코리아-IR 스튜디오",
+   "rights": "한국관광공사 공공누리 1유형"
+  }
+ },
+ "yt_title": "월요일 저녁 메뉴 내가 골라 줄게! 부대찌개·굴보쌈·탄탄멘·마파두부",
+ "yt_keyword": "월요일 저녁 메뉴",
+ "yt_related": [
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "추운 날 저녁 메뉴",
+  "부대찌개",
+  "굴보쌈",
+  "탄탄멘"
+ ],
+ "yt_tags": [
+  "월요일 저녁 메뉴",
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "추운 날 저녁 메뉴",
+  "부대찌개",
+  "굴보쌈",
+  "탄탄멘",
+  "마파두부"
+ ],
+ "yt_hashtags": [
+  "월요일저녁메뉴",
+  "오늘뭐먹지",
+  "저녁메뉴추천"
+ ],
+ "yt_lead": "월요일 저녁 메뉴 고민될 때, 부대찌개·굴보쌈·탄탄멘·마파두부 넷 중에 골라 줄게요.",
+ "caption": "월요일 저녁, 뭐 먹을지 내가 골라 줄게요.\n\n보글보글 얼큰한 부대찌개\n제철 굴 올린 굴보쌈\n고소하고 칼칼한 탄탄멘\n불맛 나는 마파두부\n\n넷 중에 오늘은 뭐가 끌려요? 댓글로 알려 주세요.",
+ "tags": [
+  "월요일저녁메뉴",
+  "저녁메뉴추천",
+  "오늘뭐먹지",
+  "부대찌개"
+ ],
+ "sources": [],
+ "credits": [
+  "ⓒ한국관광공사 포토코리아-IR 스튜디오",
+  "lazy fri13th (CC BY 2.0) · commons.wikimedia.org/?curid=88310335",
+  "nesnad (CC BY 3.0) · commons.wikimedia.org/?curid=35451547",
+  "crd! (CC BY 2.0) · www.flickr.com/photos/61324768@N00/5007261302"
+ ],
+ "menu_pick": {
+  "menus": [
+   "부대찌개",
+   "굴보쌈",
+   "탄탄멘",
+   "마파두부"
+  ],
+  "from": "dinner_pick(후보 18개 확인, 날씨 cold)",
+  "why": {
+   "부대찌개": "40일 만, 추운 날 국물 칸",
+   "굴보쌈": "겨울 제철 굴, 아직 안 나온 찜 칸",
+   "탄탄멘": "34일 만, 새로운 면 칸",
+   "마파두부": "33일 만, 오랜만에 매콤한 밥반찬 칸"
+  }
+ },
+ "dates": {
+  "checked": "2026-12-21"
+ },
+ "lines": [
+  {
+   "say": "월요일 저녁, 내가 골라 줄게!",
+   "nosub": true,
+   "show": {
+    "thumb": true
+   }
+  },
+  {
+   "say": "넷 중에 하나만 골라 봐요.",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "fade": 0.45,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/75/2534275.jpg",
+       "shows": "냄비에서 국자로 건져 올린 햄·소시지·김치·대파가 든 빨간 부대찌개",
+       "match": "정확",
+       "about": "부대찌개",
+       "credit": "ⓒ한국관광공사 포토코리아-IR 스튜디오",
+       "rights": "한국관광공사 공공누리 1유형"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gul-bossam%202.jpg?width=1600",
+       "shows": "삶은 돼지고기 편육과 배춧잎, 무채 양념, 굴이 한 접시에 담긴 굴보쌈",
+       "match": "정확",
+       "about": "굴보쌈",
+       "general": false,
+       "rights": "위키미디어 CC BY 2.0",
+       "credit": "lazy fri13th (CC BY 2.0) · commons.wikimedia.org/?curid=88310335",
+       "page": "https://commons.wikimedia.org/?curid=88310335",
+       "license": "CC BY 2.0",
+       "terms": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "checked": "2026-11-23",
+        "scope": "CC BY 2.0, 상업적 이용·수정 가능",
+        "ok": true
+       }
+      }
+     },
+     {
+      "photo": {
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dandan%20noodles%20in%20Japan%20-%20tantanmen%20-%20September%202014.jpg?width=1600",
+       "shows": "흰 그릇에 담긴 붉은 국물 탄탄멘, 다진 고기와 푸른 채소가 올라간 모습",
+       "match": "정확",
+       "credit": "nesnad (CC BY 3.0) · commons.wikimedia.org/?curid=35451547",
+       "rights": "위키미디어 공용 CC BY 3.0",
+       "about": "탄탄멘"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://live.staticflickr.com/4108/5007261302_6087cdd8cd_b.jpg",
+       "shows": "흰 접시에 담긴 빨간 소스 마파두부, 네모난 두부와 다진 고기·파가 보임",
+       "match": "정확",
+       "credit": "crd! (CC BY 2.0) · www.flickr.com/photos/61324768@N00/5007261302",
+       "rights": "플리커 CC BY 2.0 (오픈버스)",
+       "page": "https://www.flickr.com/photos/61324768@N00/5007261302",
+       "terms": {
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "checked": "2026-11-18",
+        "scope": "CC BY 2.0, 상업적 이용·수정 가능",
+        "ok": true
+       },
+       "about": "마파두부"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "보글보글 얼큰한 부대찌개로 속부터 녹여 볼까요?",
+   "subs": [
+    "보글보글 얼큰한 부대찌개로",
+    "속부터 녹여 볼까요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 0
+   }
+  },
+  {
+   "say": "제철 굴 올린 굴보쌈, 오늘은 한 상 차려요!",
+   "subs": [
+    "제철 굴 올린 굴보쌈,",
+    "오늘은 한 상 차려요!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 1
+   }
+  },
+  {
+   "say": "고소하고 칼칼한 국물, 탄탄멘 후루룩!",
+   "subs": [
+    "고소하고 칼칼한 국물,",
+    "탄탄멘 후루룩!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 2
+   }
+  },
+  {
+   "say": "두부에 매콤한 소스 듬뿍, 마파두부는 밥이 필요해요.",
+   "subs": [
+    "두부에 매콤한 소스 듬뿍,",
+    "마파두부는 밥이 필요해요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 3
+   }
+  },
+  {
+   "say": "여러분은 오늘 어느 쪽이에요? 댓글로 알려 주세요.",
+   "subs": [
+    "여러분은 오늘 어느 쪽이에요?",
+    "댓글로 알려 주세요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true
+   }
+  }
+ ],
+ "review": {
+  "photo_sheet": "a8a1f452c54e"
+ },
+ "title_pick": {
+  "candidates": [
+   "월요일 저녁 내가 골라 줄게! 부대찌개·굴보쌈·탄탄멘·마파두부",
+   "월요일 저녁 아직 못 골랐어? 부대찌개·굴보쌈·탄탄멘·마파두부"
+  ],
+  "pick": "월요일 저녁 메뉴 내가 골라 줄게! 부대찌개·굴보쌈·탄탄멘·마파두부",
+  "like": "일요일 저녁 내가 골라 줄게(786회)",
+  "sure": "낮음"
+ }
+}

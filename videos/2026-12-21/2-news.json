@@ -1,0 +1,270 @@
+{
+ "kind": "소식",
+ "format": "cards",
+ "mode": "story",
+ "pill": "이슈",
+ "subject": "2026-12-21 이슈 · 농산물 유통비용률 47.8%, 1,000원 중 478원",
+ "title": "농산물 1,000원어치 사면 유통비가 478원, 마늘·양파는 60% 넘어요",
+ "summary": "농식품부가 aT 조사로 밝힌 지난해 농산물 유통비용률은 47.8%로 전년보다 1.4%p 낮아졌어요. 소비자가 1,000원을 내면 478원이 유통비, 522원이 생산자 몫이에요.",
+ "kicker": "12월 21일 월요일",
+ "meta": {
+  "angle": "내 지갑",
+  "fallback": "",
+  "click": "장 볼 때 낸 돈 1,000원 중 478원이 유통비라는 숫자가 놀랍고 친구에게 보내고 싶은 20~40대",
+  "exclude": "기사 한 건에 숫자가 많아 장을 단순하게 3개 숫자로 좁힘",
+  "others": [
+   {
+    "name": "CU 리센느 협업 상품 800만 개",
+    "click": "편의점 아이돌 협업 빵·도시락 판매량이 궁금해 누름",
+    "exclude": "회사 제품 사진 이용 조건 미확인"
+   },
+   {
+    "name": "스타벅스 리치 밀크 카페 라떼 3일 15만 잔",
+    "click": "신메뉴 판매량이 궁금해 누름",
+    "exclude": "스타벅스 사진 이용 조건 미확인이라 제품 장 불가"
+   },
+   {
+    "name": "세븐일레븐 로스카츠산도 매출 1위",
+    "click": "구매자 61% 남성이라는 숫자가 궁금해 누름",
+    "exclude": "세븐일레븐 사진 이용 조건 미확인"
+   }
+  ]
+ },
+ "thumb": {
+  "head": "장보기 천 원\n478원은 유통비",
+  "sub": "소매가 [[제일 커요]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1775677073681-194049b1a7d3?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/6qWr1uDQz-o",
+   "credit": "사진: Rudrendu Sharma / Unsplash",
+   "shows": "시장 좌판에 오이·호박·고추·당근 등 채소가 가득 쌓인 모습(채소 시장 일반 사진)",
+   "match": "분위기",
+   "about": "채소 시장 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-21",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   },
+   "fit": "cover"
+  }
+ },
+ "cover": {
+  "label": "오늘의 먹거리 이슈",
+  "title": "1,000원어치 사면\n[[유통비가 478원?]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1775677073681-194049b1a7d3?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/6qWr1uDQz-o",
+   "credit": "사진: Rudrendu Sharma / Unsplash",
+   "shows": "시장 좌판에 오이·호박·고추·당근 등 채소가 가득 쌓인 모습(채소 시장 일반 사진)",
+   "match": "분위기",
+   "about": "채소 시장 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-21",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   }
+  }
+ },
+ "cards": [
+  {
+   "tag": "유통비",
+   "headline": "1,000원 중\n[[478원이 유통비]]",
+   "big": "47.8%",
+   "why": [
+    "생산자 몫은 522원이에요",
+    "전년보다 1.4%p 낮아졌어요"
+   ],
+   "src": "농림축산식품부·aT 유통 실태조사 · 12월 20일 발표(SBS)",
+   "basis": "지난해 농산물 35개 품목 유통비용률 · 소비자 가격 기준",
+   "q": "얼마나 들어가?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1550989460-0adf9ea622e2?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/pRJhn4MbsMM",
+    "credit": "사진: Thomas Le / Unsplash",
+    "shows": "채소·과일 가판대가 줄지어 늘어선 시장 모습(시장 일반 사진)",
+    "match": "분위기",
+    "about": "채소 시장 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-21",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "type": "chart",
+   "tag": "단계별",
+   "headline": "가장 큰 몫은\n[[소매 단계]]",
+   "chart": {
+    "unit": "%",
+    "note": "단계별 유통비용률 (지난해)",
+    "bars": [
+     {
+      "label": "소매",
+      "value": 25.3
+     },
+     {
+      "label": "도매",
+      "value": 13.4
+     },
+     {
+      "label": "출하",
+      "value": 9.1
+     }
+    ],
+    "hi": 0
+   },
+   "why": [
+    "도매는 0.8%p 낮아졌고",
+    "출하·소매는 0.3%p 낮아졌어요"
+   ],
+   "src": "농림축산식품부·aT 유통 실태조사 · 12월 20일 발표(SBS)",
+   "basis": "35개 품목 평균, 소비자 가격 중 단계별 비용 비율",
+   "q": "어디서 드나?"
+  },
+  {
+   "type": "chart",
+   "tag": "품목별",
+   "headline": "마늘·양파는\n[[64.4%]]",
+   "chart": {
+    "unit": "%",
+    "note": "품목군별 유통비용률 (지난해)",
+    "bars": [
+     {
+      "label": "조미채소",
+      "value": 64.4
+     },
+     {
+      "label": "엽근채소",
+      "value": 55.3
+     },
+     {
+      "label": "식량작물",
+      "value": 32.7
+     }
+    ],
+    "hi": 0
+   },
+   "why": [
+    "조미채소는 마늘·양파 등",
+    "엽근채소는 무·배추 등이에요"
+   ],
+   "src": "농림축산식품부·aT 유통 실태조사 · 12월 20일 발표(SBS)",
+   "basis": "품목군별 유통비용률, 소비자 가격 기준",
+   "q": "품목마다 같아?"
+  },
+  {
+   "tag": "달라진 점",
+   "headline": "산지에서 바로 사는\n[[비중 35.2%]]",
+   "big": "35.2%",
+   "why": [
+    "대형 유통업체·식자재 업체가",
+    "산지에서 직접 산 비중이에요"
+   ],
+   "src": "농림축산식품부·aT 유통 실태조사 · 12월 20일 발표(SBS)",
+   "basis": "청과물 유통 경로 · 전년 대비 0.8%p 상승",
+   "q": "유통은 바뀌어?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1654727433983-1b72489e291e?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/hjdQ0lgB9wY",
+    "credit": "사진: Ashlyn Ciara / Unsplash",
+    "shows": "보랏빛 줄무늬 마늘 알뿌리가 수북이 쌓인 모습(마늘 일반 사진)",
+    "match": "같은 종류",
+    "about": "마늘 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-21",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "type": "summary",
+   "tag": "정리",
+   "headline": "마늘·양파는\n[[64.4%]]",
+   "points": [
+    "유통비용률 47.8%, 전년보다 1.4%p ↓",
+    "무·배추 55.3%, 마늘·양파 64.4%",
+    "직거래 비중 3.2%에서 3.6%로"
+   ],
+   "ask": "요즘 장 볼 때 어디서 사세요?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1757813027601-49030d3162ae?w=2000&q=85&fm=jpg",
+    "shows": "노랗고 하얀 양파 더미 (양파 일반 사진)",
+    "match": "같은 종류",
+    "general": true,
+    "about": "양파 일반",
+    "rights": "Unsplash 무료 라이선스",
+    "credit": "사진: Jim Petkiewicz / Unsplash",
+    "page": "https://unsplash.com/photos/a-pile-of-fresh-yellow-and-white-onions-r1ju831CZ8M",
+    "pos": "50% 50%"
+   }
+  }
+ ],
+ "caption": "장 볼 때 낸 1,000원 중 478원이 유통비라는데, 어떻게 나뉠까요?\n농산물 유통비용 · 유통비용률 · 채소 유통, 12월 21일 먹거리 이슈\n\n유통비용률: 농림축산식품부는 한국농수산식품유통공사(aT)의 주요 농산물 35개 품목 유통 실태 조사 결과, 지난해 유통비용률이 47.8%로 전년보다 1.4%p 낮아졌다고 밝혔어요. 소비자가 1,000원을 내면 478원은 유통비용, 522원은 생산자가 받은 금액이에요. 유통비에는 수확·선별·포장·운송 비용과 유통업체 이윤이 들어 있어요.\n\n단계별: 소매 25.3%, 도매 13.4%, 출하 9.1% 순으로 높았어요.\n\n품목별: 마늘·양파 같은 조미채소가 64.4%, 무·배추 같은 엽근채소가 55.3%, 쌀·콩 같은 식량작물이 32.7%였어요.\n\n유통 경로: 청과물의 도매시장 경유 비중은 49.1%로 1.7%p 낮아졌고, 대형 유통업체나 식자재 업체가 산지에서 직접 산 비중은 35.2%로 0.8%p 높아졌어요. 생산자와 소비자 직거래 비중은 3.2%에서 3.6%로 올랐어요.\n\n지난해 조사 결과라 지금 값과는 달라요.\n\n요즘 장 볼 때 어디서 사세요?\n\n출처: 농림축산식품부·aT(12월 20일 발표), SBS(12월 20일)",
+ "tags": [
+  "농산물유통비용",
+  "장바구니물가",
+  "채소값",
+  "오늘의뉴스"
+ ],
+ "sources": [
+  "https://news.sbs.co.kr/amp/news.amp?news_id=N1008901419"
+ ],
+ "credits": [
+  "사진: Rudrendu Sharma / Unsplash",
+  "사진: Thomas Le / Unsplash",
+  "사진: Ashlyn Ciara / Unsplash",
+  "사진: Jim Petkiewicz / Unsplash"
+ ],
+ "yt_title": "농산물 유통비용 47.8%, 1,000원 사면 유통비가 478원이래요",
+ "yt_keyword": "농산물 유통비용",
+ "yt_related": [
+  "유통비용률",
+  "마늘 양파 유통비",
+  "장바구니 물가",
+  "산지 직거래"
+ ],
+ "yt_tags": [
+  "농산물 유통비용",
+  "유통비용률",
+  "장바구니 물가",
+  "마늘 양파",
+  "산지 직거래"
+ ],
+ "yt_hashtags": [
+  "농산물유통비용",
+  "장바구니물가",
+  "먹거리뉴스"
+ ],
+ "yt_lead": "지난해 농산물 유통비용률은 47.8%로, 소비자 가격 1,000원 중 478원이 유통비였어요.",
+ "dates": {
+  "checked": "2026-12-21",
+  "sources": [
+   {
+    "url": "https://news.sbs.co.kr/amp/news.amp?news_id=N1008901419",
+    "published": "2026-12-20"
+   }
+  ],
+  "stat_period": "지난해(2025년) 기준"
+ },
+ "followup": {
+  "of": "2026-12-03/2-news",
+  "new": "12월 20일 새로 발표된 지난해 농산물 유통비용률 47.8%와 단계별·품목별 비율"
+ },
+ "review": {
+  "photo_sheet": "7bfed560b109"
+ }
+}

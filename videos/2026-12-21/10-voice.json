@@ -1,0 +1,269 @@
+{
+ "format": "voice",
+ "kind": "해설",
+ "subject": "편의점 협업 상품 · CU 리센느 800만 개·GS25 떡볶퀸 150만 개·세븐 로스카츠산도 1위",
+ "plan_hook": {
+  "pick": "호기심",
+  "why": "편의점 신상·편의점끼리 비교 갈래. 3사 숫자(800만·150만·1위)를 물음으로 걸고 끝에서 흥행 공식으로 답한다",
+  "others": [
+   "먹거리",
+   "가격"
+  ]
+ },
+ "title_pick": {
+  "candidates": [
+   "아이돌 빵이 편의점에서 800만 개? 3사 흥행 공식",
+   "편의점 협업 상품, CU 800만 개 GS25 150만 개",
+   "편의점 3사 협업 상품 누가 이겼을까"
+  ],
+  "pick": "편의점 협업 상품 CU 800만 개, GS25 150만 개 팔렸대요",
+  "like": "2026-10-22 편의점 협업 쇼츠(편의점 신상 갈래)",
+  "sure": "낮음"
+ },
+ "script_check": {
+  "score": 8,
+  "fix": "첫 문장을 800만 개 물음으로 열고 2번 예고(흥행 공식)를 9번에 시사1 분석으로 답함. 숫자는 시사1·전남일보·지디넷·자본시장뉴스 원문을 열어 확인, 회사 발표라 '밝혔어요'로 출처 표기"
+ },
+ "title": "아이돌 빵이 편의점에서 800만 개? 협업 상품 흥행 공식",
+ "yt_title": "편의점 협업 상품 CU 800만 개, GS25 150만 개 팔렸대요",
+ "headline": "편의점 협업\n[[800만 개?]]",
+ "thumb": {
+  "sub": "CU 800만 · GS25 [[150만]]"
+ },
+ "narrator": "puck",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "puck"
+  ],
+  "why": "편의점 신상 숫자 화제를 경쾌하게 전하는 이야기라 Puck 솔로(어제 Charon 과 다르게)"
+ },
+ "summary": "CU는 리센느 협업 빵·도시락이 3개월 만에 800만 개, GS25는 떡볶이 유튜버 협업 3종이 150만 개, 세븐일레븐 로스카츠산도는 샌드위치 매출 1위라고 12월 20일 밝혔어요.",
+ "lines": [
+  {
+   "say": "편의점 협업 빵이, [[800만 개]]나 나갔다고요?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1700937314577-898450cafe35?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/B5mZZcCe7to",
+    "credit": "사진: Crunch / Unsplash",
+    "shows": "노릇하게 구운 빵 사이에 고기·치즈가 든 샌드위치(구운 샌드위치 일반 사진)",
+    "match": "분위기",
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-21",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "say": "끝까지 보면, 3사의 [[흥행 공식]]을 알려 드려요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1758570764602-d57bc2922dea?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/PrqlDA95v3s",
+    "credit": "사진: Polina Kneis / Unsplash",
+    "shows": "GS25 간판이 걸린 동네 편의점 앞, 냉동고와 진열대 (편의점 매장 일반 사진)",
+    "match": "분위기",
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-21",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "chip": "끝까지 보면 흥행 공식"
+  },
+  {
+   "say": "CU가 리센느와 낸 빵과 도시락은, 석 달 만에 [[800만 개]]를 넘었어요.",
+   "chip": "CU 협업 석 달 800만 개",
+   "card": {
+    "type": "bars",
+    "title": "CU 협업 상품 [[누적 판매]]",
+    "sub": "출시 3개월 만, 단위: 만 개",
+    "rows": [
+     {
+      "name": "빵 5종",
+      "value": 680,
+      "label": "680"
+     },
+     {
+      "name": "도시락 2종",
+      "value": 120,
+      "label": "120 이상 · [[합쳐 800+]]",
+      "hl": true
+     }
+    ],
+    "scale": 0.55,
+    "src": "시사1·전남일보 · 12월 20일"
+   },
+   "read": "CU가 리센느와 낸 빵과 도시락은, 석 달 만에 800만 개를 넘었어요."
+  },
+  {
+   "say": "GS25도 만만치 않아요, 유튜버와 만든 떡볶이 세 종이, [[150만 개]]래요.",
+   "chip": "GS25 떡볶이 3종 150만 개",
+   "read": "GS25도 만만치 않아요, 유튜버와 만든 떡볶이 세 종이, 150만 개래요."
+  },
+  {
+   "say": "냉장 떡볶이 매출 1위부터 3위를, 이 세 종이 차지했대요.",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/14/3106014.jpg",
+    "shows": "초록 그릇에 담긴 떡볶이와 삶은 달걀, 튀김(떡볶이 일반 사진, 특정 상품 아님)",
+    "match": "같은 종류",
+    "about": "떡볶이 일반",
+    "general": true,
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · ⓒ토라이 리퍼블릭"
+   }
+  },
+  {
+   "say": "치즈를 [[90그램]] 넣은 떡볶이도, 한 달여 만에 [[30만 개]]를 넘겼대요.",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/38/2706838.jpg",
+    "shows": "팬에 담긴 치즈떡볶이를 포크로 들어 올리자 치즈가 길게 늘어나는 모습(치즈 떡볶이 일반 사진, 특정 상품 아님)",
+    "match": "같은 종류",
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · 알렉스 분도",
+    "credit": "ⓒ한국관광공사 포토코리아-알렉스 분도",
+    "about": "치즈 떡볶이 일반",
+    "general": true
+   },
+   "chip": "치즈 90g · 30만 개",
+   "read": "치즈를 90그램 넣은 떡볶이도, 한 달여 만에 30만 개를 넘겼대요."
+  },
+  {
+   "say": "통등심 돈가스 샌드위치는, 편의점 샌드위치 매출 [[1위]]에 올랐어요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1771398269757-0763f7ecd52c?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/RdDWM2gRtjY",
+    "credit": "사진: Moises Guillen / Unsplash",
+    "shows": "접시 위에 반으로 자른 두툼한 돈가스 샌드위치 두 쪽 (돈가스 샌드위치 일반 사진)",
+    "match": "같은 종류",
+    "about": "돈가스 샌드위치 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-21",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "chip": "샌드위치 매출 1위"
+  },
+  {
+   "say": "세븐일레븐에서 이 샌드위치를 산 사람은, 남성 [[61%]], 20~40대 [[84%]]였대요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1683142667313-49cb993d29e2?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/Nl5wErrZLmM",
+    "credit": "사진: Andrea De Santis / Unsplash",
+    "shows": "밤에 불이 켜진 세븐일레븐 간판 편의점 외관 (편의점 매장 일반 사진)",
+    "match": "분위기",
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-21",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "chip": "남성 61% · 2040 84%",
+   "card": {
+    "type": "bars",
+    "title": "통등심 돈가스 샌드위치 [[구매 고객]]",
+    "sub": "세븐일레븐 12월 8~18일, 단위: %",
+    "rows": [
+     {
+      "name": "남성",
+      "value": 61,
+      "label": "61 · [[더 많음]]",
+      "hl": true
+     },
+     {
+      "name": "여성",
+      "value": 39,
+      "label": "39"
+     }
+    ],
+    "scale": 0.55,
+    "src": "세븐일레븐 · 자본시장뉴스 12월 20일"
+   },
+   "read": "세븐일레븐에서 이 샌드위치를 산 사람은, 남성 61퍼센트, 20대부터 40대 84퍼센트였대요."
+  },
+  {
+   "say": "공식은 아이돌, 유튜버, 원재료래요. 여러분은 어느 쪽에 끌려요? [[댓글]]로 알려 주세요.",
+   "subs": [
+    "공식은 아이돌, 유튜버, 원재료래요.",
+    "여러분은 어느 쪽에 끌려요?",
+    "[[댓글]]로 알려 주세요."
+   ]
+  }
+ ],
+ "caption": "아이돌 빵이 편의점에서 800만 개나 팔렸다는데, 어떻게 된 걸까요?\n\nCU는 걸그룹 리센느와 낸 빵 5종과 도시락 2종이 출시 3개월 만에 누적 800만 개를 넘었다고 12월 20일 밝혔어요(빵 680만 개, 도시락 120만 개 이상). GS25는 구독자 65만 명 떡볶이 유튜버와 만든 떡볶이 3종이 누적 150만 개를 넘었고, 냉장 떡볶이 매출 1~3위라고 밝혔어요. 세븐일레븐은 국산 냉장 통등심 돈가스 샌드위치 로스카츠산도가 샌드위치 매출 1위에 올랐고, 12월 8~18일 구매 고객은 남성 61%, 20~40대 84%라고 했어요.\n\n모두 회사가 밝힌 숫자이고, 사진은 일반 사진이에요.\n\n편의점 협업 상품, 사 보신 적 있어요? 댓글로 알려 주세요.\n\n출처: 시사1(12월 20일), 지디넷코리아(12월 20일), 자본시장뉴스(12월 20일)",
+ "tags": [
+  "편의점신상",
+  "편의점협업",
+  "떡볶이",
+  "오늘뭐먹지"
+ ],
+ "sources": [
+  "https://www.sisaone.kr/news/article.html?no=2264005",
+  "https://www.jnilbo.com/news/articleView.html?idxno=90000095453",
+  "https://zdnet.co.kr/view/?no=20261220082636",
+  "https://www.jabon.co.kr/news/articleView.html?idxno=10293"
+ ],
+ "credits": [
+  "사진: Polina Kneis / Unsplash",
+  "사진: Andrea De Santis / Unsplash",
+  "사진: Moises Guillen / Unsplash",
+  "ⓒ한국관광공사 포토코리아-알렉스 분도",
+  "ⓒ한국관광공사 포토코리아-토라이 리퍼블릭",
+  "by jetalone (flickr) (CC BY 2.0) · commons.wikimedia.org/?curid=3405817"
+ ],
+ "yt_keyword": "편의점 협업 상품",
+ "yt_related": [
+  "CU 리센느",
+  "GS25 떡볶퀸",
+  "로스카츠산도",
+  "편의점 신상"
+ ],
+ "yt_tags": [
+  "편의점 협업 상품",
+  "CU 리센느",
+  "GS25 떡볶퀸",
+  "로스카츠산도",
+  "편의점 신상",
+  "편의점 떡볶이"
+ ],
+ "yt_hashtags": [
+  "편의점신상",
+  "편의점협업",
+  "GS25"
+ ],
+ "yt_lead": "CU 리센느 협업 800만 개, GS25 떡볶퀸 150만 개, 세븐일레븐 로스카츠산도 매출 1위 숫자를 정리했어요.",
+ "dates": {
+  "checked": "2026-12-21",
+  "sources": [
+   {
+    "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095453",
+    "published": "2026-12-20"
+   },
+   {
+    "url": "https://www.sisaone.kr/news/article.html?no=2264005",
+    "published": "2026-12-20"
+   },
+   {
+    "url": "https://zdnet.co.kr/view/?no=20261220082636",
+    "published": "2026-12-20"
+   },
+   {
+    "url": "https://www.jabon.co.kr/news/articleView.html?idxno=10293",
+    "published": "2026-12-20"
+   }
+  ],
+  "stat_period": "CU 출시 3개월, 세븐일레븐 12월 8~18일"
+ },
+ "products": [],
+ "review": {
+  "photo_sheet": "ab13be7f4157"
+ }
+}
