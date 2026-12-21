@@ -1,0 +1,220 @@
+{
+ "format": "voice",
+ "layout": "rec",
+ "kind": "저녁",
+ "intro": 7,
+ "length": [
+  20,
+  30
+ ],
+ "narrator": "aoede",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "aoede"
+  ],
+  "why": "추운 화요일 저녁, 부드럽게 권하는 추천이라 Aoede 솔로(어제 Achird 와 다르게)"
+ },
+ "subject": "화요일 저녁 (순두부찌개·오리주물럭·치즈피자·연어덮밥)",
+ "title": "화요일 저녁 아직 못 골랐어? 순두부찌개·오리주물럭·치즈피자·연어덮밥",
+ "summary": "추운 화요일 저녁 메뉴로 순두부찌개·오리주물럭·치즈피자·연어덮밥 넷을 추천해요.",
+ "headline": "화요일 저녁\n[[아직 못 골랐어?]]",
+ "small": "화요일 저녁, 오늘의 넷",
+ "thumb": {
+  "head": "화요일 저녁\n[[아직 못 골랐어?]]",
+  "sub": "화요일 [[딱 넷]]만 추천",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1785166285093-d25b0ac6ca8a?w=2000&q=85&fm=jpg",
+   "shows": "검은 뚝배기에 순두부 덩이가 보이는 빨간 순두부찌개",
+   "match": "같은 종류",
+   "about": "순두부찌개",
+   "general": true,
+   "credit": "사진: Ellen Chaffin / Unsplash",
+   "page": "https://unsplash.com/photos/YwPR-zfKD_U",
+   "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)"
+  }
+ },
+ "yt_title": "화요일 저녁 메뉴 아직 못 골랐어? 순두부찌개·오리주물럭·치즈피자·연어덮밥 중에 골라 줄게",
+ "yt_keyword": "화요일 저녁 메뉴",
+ "yt_related": [
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "추운 날 저녁 메뉴",
+  "순두부찌개",
+  "오리주물럭",
+  "치즈피자"
+ ],
+ "yt_tags": [
+  "화요일 저녁 메뉴",
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "추운 날 저녁 메뉴",
+  "순두부찌개",
+  "오리주물럭",
+  "치즈피자",
+  "연어덮밥"
+ ],
+ "yt_hashtags": [
+  "화요일저녁메뉴",
+  "오늘뭐먹지",
+  "저녁메뉴추천"
+ ],
+ "yt_lead": "화요일 저녁 메뉴 고민될 때, 순두부찌개·오리주물럭·치즈피자·연어덮밥 넷 중에 골라 줄게요.",
+ "caption": "화요일 저녁, 아직 못 골랐다면 내가 골라 줄게요.\n\n보글보글 뜨끈한 순두부찌개\n지글지글 매콤한 오리주물럭\n쭉 늘어나는 치즈피자\n입에서 녹는 연어덮밥\n\n넷 중에 오늘은 뭐가 끌려요? 댓글로 알려 주세요.",
+ "tags": [
+  "화요일저녁메뉴",
+  "저녁메뉴추천",
+  "오늘뭐먹지",
+  "순두부찌개"
+ ],
+ "sources": [],
+ "credits": [
+  "사진: Ellen Chaffin / Unsplash",
+  "사진: Jay / Unsplash"
+ ],
+ "menu_pick": {
+  "menus": [
+   "순두부찌개",
+   "오리주물럭",
+   "치즈피자",
+   "연어덮밥"
+  ],
+  "from": "dinner_pick(후보 18개 확인, 날씨 cold)",
+  "why": {
+   "순두부찌개": "추운 날 뜨끈한 국물 칸, 43일 만",
+   "오리주물럭": "45일 만, 매콤한 볶음 칸",
+   "치즈피자": "오랜만에 나오는 한 판 칸",
+   "연어덮밥": "가볍게 먹는 밥 칸, 어제 국물·보쌈과 다르게"
+  }
+ },
+ "dates": {
+  "checked": "2026-12-22"
+ },
+ "lines": [
+  {
+   "say": "화요일 저녁, 아직 못 골랐어?",
+   "nosub": true,
+   "show": {
+    "thumb": true
+   }
+  },
+  {
+   "say": "퇴근길에 딱 떠오를 넷이에요.",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "fade": 0.45,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1785166285093-d25b0ac6ca8a?w=2000&q=85&fm=jpg",
+       "shows": "검은 뚝배기에 순두부 덩이가 보이는 빨간 순두부찌개",
+       "match": "같은 종류",
+       "about": "순두부찌개",
+       "general": true,
+       "credit": "사진: Ellen Chaffin / Unsplash",
+       "page": "https://unsplash.com/photos/YwPR-zfKD_U",
+       "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17847912208120176.jpg",
+       "shows": "철판에 올린 양념 오리주물럭과 부추",
+       "match": "정확",
+       "about": "오리주물럭",
+       "rights": "사용자 촬영 비공개 보관함"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17855359873111617.jpg",
+       "shows": "치즈가 올라간 치즈 피자",
+       "match": "정확",
+       "about": "치즈피자",
+       "own": true
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1775889184873-9d74b093e791?w=1600&q=85&fm=jpg",
+       "page": "https://unsplash.com/photos/bowl-of-salmon-sashimi-with-wasabi-and-rice-h9dlbjjcXHs",
+       "shows": "무늬 그릇에 연어회와 와사비·양파를 올린 연어덮밥",
+       "match": "정확",
+       "about": "연어덮밥",
+       "credit": "사진: Jay / Unsplash",
+       "rights": "Unsplash 무료 라이선스"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "뜨끈한 국물이 당기면, 순두부찌개 한 뚝배기죠!",
+   "subs": [
+    "뜨끈한 국물이 당기면,",
+    "순두부찌개 한 뚝배기죠!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 0
+   }
+  },
+  {
+   "say": "지글지글 볶은 오리주물럭!",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 1
+   }
+  },
+  {
+   "say": "쭉 늘어나는 치즈피자로 기분 내 볼까요?",
+   "subs": [
+    "쭉 늘어나는 치즈피자로",
+    "기분 내 볼까요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 2
+   }
+  },
+  {
+   "say": "가볍게 먹고 싶다면, 연어덮밥 한 그릇.",
+   "subs": [
+    "가볍게 먹고 싶다면,",
+    "연어덮밥 한 그릇."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 3
+   }
+  },
+  {
+   "say": "넷 중에 오늘 뭐 먹을래? 댓글로 알려 줘.",
+   "subs": [
+    "넷 중에 오늘 뭐 먹을래?",
+    "댓글로 알려 줘."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true
+   }
+  }
+ ],
+ "title_pick": {
+  "candidates": [
+   "화요일 저녁 아직 못 골랐어? 순두부찌개·오리주물럭·치즈피자·연어덮밥",
+   "화요일 저녁 내가 골라 줄게! 순두부찌개·오리주물럭·치즈피자·연어덮밥"
+  ],
+  "pick": "화요일 저녁 메뉴 아직 못 골랐어? 순두부찌개·오리주물럭·치즈피자·연어덮밥 중에 골라 줄게",
+  "like": "수요일 저녁 아직 못 골랐어(149회)",
+  "sure": "낮음"
+ },
+ "review": {
+  "photo_sheet": "26bf000eae61"
+ }
+}
