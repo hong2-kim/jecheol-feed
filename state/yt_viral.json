@@ -1,99 +1,5 @@
 {
   "days": {
-    "2026-11-19": {
-      "picks": [
-        {
-          "id": "C0fgKC-nh_w",
-          "title": "무우나물 절대 기름에 볶지마세요",
-          "channel": "나의 꽃🌹집밥이 건강지킴",
-          "subs": 232000,
-          "views": 157037,
-          "median": 10062,
-          "n": 36,
-          "multiple": 15.6,
-          "hours": 48,
-          "formulas": [
-            "경고·실수"
-          ],
-          "query": "제철 음식",
-          "url": "https://youtube.com/shorts/C0fgKC-nh_w"
-        },
-        {
-          "id": "hoPMfXrU_iw",
-          "title": "세상에서 가장 간단한 동치미 레시피",
-          "channel": "갓잇꿀템",
-          "subs": 20800,
-          "views": 17758,
-          "median": 1226,
-          "n": 48,
-          "multiple": 14.5,
-          "hours": 40,
-          "formulas": [
-            "방법·꿀팁"
-          ],
-          "query": "음식 꿀팁",
-          "url": "https://youtube.com/shorts/hoPMfXrU_iw"
-        },
-        {
-          "id": "JYoQcfbAtgc",
-          "title": "다이어트할 때 배고프게 먹지 마세요! 🥬 양배추 한 통 순삭 레시피 2가지",
-          "channel": "온꾸리마더",
-          "subs": 17100,
-          "views": 35007,
-          "median": 5672,
-          "n": 49,
-          "multiple": 6.2,
-          "hours": 40,
-          "formulas": [
-            "숫자·순위",
-            "경고·실수",
-            "방법·꿀팁"
-          ],
-          "query": "다이어트 음식",
-          "url": "https://youtube.com/shorts/JYoQcfbAtgc"
-        },
-        {
-          "id": "ZPAP9XaP4LU",
-          "title": "뚜레쥬르 ㄹㅇ 맛도리 신상 빵 3가지",
-          "channel": "딩굴다현",
-          "subs": 19100,
-          "views": 19901,
-          "median": 6695,
-          "n": 48,
-          "multiple": 3.0,
-          "hours": 40,
-          "formulas": [
-            "숫자·순위",
-            "신상·한정"
-          ],
-          "query": "디저트 신상",
-          "url": "https://youtube.com/shorts/ZPAP9XaP4LU"
-        },
-        {
-          "id": "YuPscRqnxIo",
-          "title": "이 상황에서도 피클을 먹는다고?",
-          "channel": "쇼츠플래닛",
-          "subs": 42800,
-          "views": 99739,
-          "median": 43690,
-          "n": 47,
-          "multiple": 2.3,
-          "hours": 43,
-          "formulas": [
-            "물음"
-          ],
-          "query": "먹방 쇼츠",
-          "url": "https://youtube.com/shorts/YuPscRqnxIo"
-        }
-      ],
-      "leaders": [],
-      "stats": {
-        "searched": 217,
-        "shorts": 205,
-        "channels": 120,
-        "thin": 7
-      }
-    },
     "2026-11-20": {
       "picks": [
         {
@@ -2784,6 +2690,123 @@
         "shorts": 205,
         "channels": 120,
         "thin": 2
+      }
+    },
+    "2026-12-21": {
+      "picks": [
+        {
+          "id": "isseL_Y2oS4",
+          "title": "해외에서 화제라는 한국인의 기묘한 계산법",
+          "channel": "감동인",
+          "subs": 12400,
+          "views": 925047,
+          "median": 16063,
+          "n": 25,
+          "multiple": 57.6,
+          "hours": 67,
+          "formulas": [
+            "해외·여행"
+          ],
+          "query": "해외 음식",
+          "url": "https://youtube.com/shorts/isseL_Y2oS4"
+        },
+        {
+          "id": "xM9Ve_WtDz0",
+          "title": "대파 무조건 이렇게 보관하세요",
+          "channel": "건강과 삶",
+          "subs": 43000,
+          "views": 52551,
+          "median": 1357,
+          "n": 20,
+          "multiple": 38.7,
+          "hours": 39,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "제철 음식",
+          "url": "https://youtube.com/shorts/xM9Ve_WtDz0"
+        },
+        {
+          "id": "8vYXrRTcJcI",
+          "title": "외할머니 꿀팁, 물 안 생기는 부추만두",
+          "channel": "맛도리팸 레시피",
+          "subs": 27500,
+          "views": 55838,
+          "median": 2598,
+          "n": 45,
+          "multiple": 21.5,
+          "hours": 66,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/8vYXrRTcJcI"
+        },
+        {
+          "id": "9deLM8a68i0",
+          "title": "산골 먹거리3",
+          "channel": "태기산 산적TV",
+          "subs": 8540,
+          "views": 13770,
+          "median": 1284,
+          "n": 46,
+          "multiple": 10.7,
+          "hours": 40,
+          "formulas": [],
+          "query": "여행 먹거리",
+          "url": "https://youtube.com/shorts/9deLM8a68i0"
+        },
+        {
+          "id": "i5oaPxxXR-U",
+          "title": "한고은 당근라페 도시락 허니머스터드 다이어트 식단",
+          "channel": "별걸다찜",
+          "subs": 24600,
+          "views": 12660,
+          "median": 1940,
+          "n": 28,
+          "multiple": 6.5,
+          "hours": 70,
+          "formulas": [],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/i5oaPxxXR-U"
+        },
+        {
+          "id": "_qIUJt62nZI",
+          "title": "깡녀tv 대표님 식사 쇼츠 찍다 딱걸림 ㅋㅋㅋ",
+          "channel": "깡녀tv",
+          "subs": 175000,
+          "views": 49780,
+          "median": 8985,
+          "n": 17,
+          "multiple": 5.5,
+          "hours": 42,
+          "formulas": [],
+          "query": "먹방 쇼츠",
+          "url": "https://youtube.com/shorts/_qIUJt62nZI"
+        },
+        {
+          "id": "FsNUoPdlInA",
+          "title": "그릭요거트 진작 이렇게 먹을 걸..! 🥛 혈당 잡는 다이어트 요리 그릭요거트 롤 레시피",
+          "channel": "일등감의 쉬운 레시피",
+          "subs": 281000,
+          "views": 237205,
+          "median": 46499,
+          "n": 48,
+          "multiple": 5.1,
+          "hours": 63,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/FsNUoPdlInA"
+        }
+      ],
+      "leaders": [],
+      "stats": {
+        "searched": 215,
+        "shorts": 204,
+        "channels": 120,
+        "thin": 4
       }
     }
   }
