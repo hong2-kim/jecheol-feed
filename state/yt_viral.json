@@ -1,99 +1,5 @@
 {
   "days": {
-    "2026-11-20": {
-      "picks": [
-        {
-          "id": "Eij25nMFY3U",
-          "title": "시원하고 깊은맛의 김장김치 황금레시피",
-          "channel": "순덕이네 반찬가게",
-          "subs": 62900,
-          "views": 128080,
-          "median": 5273,
-          "n": 37,
-          "multiple": 24.3,
-          "hours": 43,
-          "formulas": [
-            "방법·꿀팁"
-          ],
-          "query": "제철 음식",
-          "url": "https://youtube.com/shorts/Eij25nMFY3U"
-        },
-        {
-          "id": "ic7jWeLNxgI",
-          "title": "과일 자르는 방법 #",
-          "channel": "hewady bwq",
-          "subs": 72700,
-          "views": 126494,
-          "median": 10457,
-          "n": 46,
-          "multiple": 12.1,
-          "hours": 53,
-          "formulas": [
-            "방법·꿀팁"
-          ],
-          "query": "음식 꿀팁",
-          "url": "https://youtube.com/shorts/ic7jWeLNxgI"
-        },
-        {
-          "id": "es4yR1TXp4A",
-          "title": "집에서 싸게 씨푸드보일 하는법",
-          "channel": "Show_Good",
-          "subs": 71800,
-          "views": 192577,
-          "median": 16797,
-          "n": 47,
-          "multiple": 11.5,
-          "hours": 31,
-          "formulas": [
-            "가격·돈",
-            "방법·꿀팁"
-          ],
-          "query": "먹방 쇼츠",
-          "url": "https://youtube.com/shorts/es4yR1TXp4A"
-        },
-        {
-          "id": "11F3FDoROYk",
-          "title": "다이어트 양배추요리 제발 이렇게 하세요! 양배추 사과 샐러드 만들기 레시피",
-          "channel": "램블부부 Ramble Couple",
-          "subs": 317000,
-          "views": 34878,
-          "median": 8636,
-          "n": 47,
-          "multiple": 4.0,
-          "hours": 48,
-          "formulas": [
-            "경고·실수",
-            "방법·꿀팁"
-          ],
-          "query": "다이어트 음식",
-          "url": "https://youtube.com/shorts/11F3FDoROYk"
-        }
-      ],
-      "leaders": [
-        {
-          "id": "AgWDyyY-bYk",
-          "title": "요즘은 이게 또 유행…? : 🍰찰리케이크 (둘세데레체 케이크)",
-          "channel": "조빵이Jo_BB",
-          "subs": 84400,
-          "views": 15061,
-          "median": 9698,
-          "n": 27,
-          "multiple": 1.6,
-          "hours": 44,
-          "formulas": [
-            "물음"
-          ],
-          "query": "요즘 유행 음식",
-          "url": "https://youtube.com/shorts/AgWDyyY-bYk"
-        }
-      ],
-      "stats": {
-        "searched": 215,
-        "shorts": 208,
-        "channels": 120,
-        "thin": 5
-      }
-    },
     "2026-11-21": {
       "picks": [
         {
@@ -2802,6 +2708,132 @@
         }
       ],
       "leaders": [],
+      "stats": {
+        "searched": 215,
+        "shorts": 204,
+        "channels": 120,
+        "thin": 4
+      }
+    },
+    "2026-12-22": {
+      "picks": [
+        {
+          "id": "glqPV4y3A64",
+          "title": "된장 맛없다고 버리지 마세요! 이것 넣으면 장맛 다시 살아납니다",
+          "channel": "LYN123",
+          "subs": 48100,
+          "views": 48102,
+          "median": 1326,
+          "n": 20,
+          "multiple": 36.3,
+          "hours": 51,
+          "formulas": [
+            "경고·실수",
+            "방법·꿀팁"
+          ],
+          "query": "제철 음식",
+          "url": "https://youtube.com/shorts/glqPV4y3A64"
+        },
+        {
+          "id": "Ue2zzgUMY2A",
+          "title": "해외에서 화제가 된 외국인들이 입이 떡 벌어진 한국 겨울 7가지",
+          "channel": "코리아이슈",
+          "subs": 20400,
+          "views": 45786,
+          "median": 1654,
+          "n": 41,
+          "multiple": 27.7,
+          "hours": 54,
+          "formulas": [
+            "숫자·순위",
+            "해외·여행"
+          ],
+          "query": "해외 음식",
+          "url": "https://youtube.com/shorts/Ue2zzgUMY2A"
+        },
+        {
+          "id": "hRl6QvoOQfY",
+          "title": "겨울에 안 먹으면 손해! 지금 꼭 챙겨 먹어야 할 제철 과일·채소 5가지",
+          "channel": "원뜰부부TV-집밥한끼!",
+          "subs": 24100,
+          "views": 64948,
+          "median": 3794,
+          "n": 35,
+          "multiple": 17.1,
+          "hours": 29,
+          "formulas": [
+            "숫자·순위"
+          ],
+          "query": "제철 음식",
+          "url": "https://youtube.com/shorts/hRl6QvoOQfY"
+        },
+        {
+          "id": "VTjdWM2qXdg",
+          "title": "직접 만든 캐비어를 한 숟갈 먹어봤더니?",
+          "channel": "꿀하우스",
+          "subs": 5180,
+          "views": 75938,
+          "median": 5212,
+          "n": 47,
+          "multiple": 14.6,
+          "hours": 70,
+          "formulas": [
+            "물음",
+            "직접 해 봄"
+          ],
+          "query": "먹방 쇼츠",
+          "url": "https://youtube.com/shorts/VTjdWM2qXdg"
+        },
+        {
+          "id": "VV1efXT1C2M",
+          "title": "방바닥을 덮은 쌀강정 공, 작은 틀 하나로 꾹꾹 찍어 낸다",
+          "channel": "지갑생존",
+          "subs": 10200,
+          "views": 16805,
+          "median": 2333,
+          "n": 35,
+          "multiple": 7.2,
+          "hours": 40,
+          "formulas": [],
+          "query": "해외 음식",
+          "url": "https://youtube.com/shorts/VV1efXT1C2M"
+        },
+        {
+          "id": "8PgdlrjJbXk",
+          "title": "\"다이어트 중에도 이건 참지 마세요\" 허각 픽 음식!",
+          "channel": "쇼곰 SHOW_GOM",
+          "subs": 8640,
+          "views": 11877,
+          "median": 2972,
+          "n": 46,
+          "multiple": 4.0,
+          "hours": 21,
+          "formulas": [
+            "경고·실수"
+          ],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/8PgdlrjJbXk"
+        }
+      ],
+      "leaders": [
+        {
+          "id": "YZhJnOL1dz0",
+          "title": "요즘 GS 편의점 신상 퀄리티ㄷㄷ",
+          "channel": "달몽",
+          "subs": 29500,
+          "views": 29645,
+          "median": 22204,
+          "n": 48,
+          "multiple": 1.3,
+          "hours": 19,
+          "formulas": [
+            "신상·한정",
+            "감탄·강조"
+          ],
+          "query": "편의점 신상",
+          "url": "https://youtube.com/shorts/YZhJnOL1dz0"
+        }
+      ],
       "stats": {
         "searched": 215,
         "shorts": 204,
