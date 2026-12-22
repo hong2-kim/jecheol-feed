@@ -1,0 +1,308 @@
+{
+ "kind": "소식",
+ "format": "cards",
+ "mode": "story",
+ "pill": "이슈",
+ "subject": "2026-12-23 이슈 · 한우 안심·등심 1년 새 23.9% 상승, 돼지·닭·계란은 안정",
+ "title": "한우 안심 23.9%·등심 23.1% 올랐는데 닭고기·계란은 내렸어요, 왜 한우만 비쌀까",
+ "summary": "축산물품질평가원에 따르면 12월 20일 한우 안심은 100g당 16,230원으로 1년 전보다 23.9%, 등심은 11,910원으로 23.1% 올랐어요. 삼겹살은 1.8% 오르는 데 그쳤고 육계와 계란은 내렸어요.",
+ "kicker": "12월 23일 수요일",
+ "meta": {
+  "angle": "역전·비교",
+  "fallback": "",
+  "click": "연말·설 앞두고 소고기값이 20%대 올랐는데 닭고기·계란은 내렸다는 대비가 놀라워 친구에게 보내고 싶은 20~40대",
+  "exclude": "장바구니 가격 비교가 다른 후보(연말 홈파티 할인 나열, 정책 소식)보다 구체적이고 여러 매체가 확인",
+  "others": [
+   {
+    "name": "충북도 농산물 수급관리 62억",
+    "click": "배추·무 값 안정 정책이 궁금해 누름",
+    "exclude": "정책 소식이라 클릭 이유가 약함"
+   },
+   {
+    "name": "편의점 4사 연말 홈파티 할인",
+    "click": "치킨·케이크 할인이 궁금해 누름",
+    "exclude": "할인 나열형이고 편의점 제품 사진 이용 조건 미확인"
+   },
+   {
+    "name": "이마트24 박은영 셰프 협업 3종",
+    "click": "셰프 협업 상품이 궁금해 누름",
+    "exclude": "회사 제품 사진 이용 조건 미확인"
+   }
+  ]
+ },
+ "thumb": {
+  "head": "한우 안심\n[[23.9%]] 올랐다",
+  "sub": "고깃값 [[왜 갈렸나]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1708388064378-fa23d208909b?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/KB2cHm0pZAU",
+   "credit": "사진: Daniel / Unsplash",
+   "shows": "불꽃이 튀는 구리 석쇠 위에서 집게로 소고기 구이를 굽는 모습(한우 등 소고기 구이 일반 사진, 한우 여부 알 수 없음)",
+   "match": "같은 종류",
+   "about": "소고기 구이 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-23",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   },
+   "fit": "cover"
+  }
+ },
+ "cover": {
+  "label": "오늘의 먹거리 이슈",
+  "title": "한우 안심 1년 새\n[[23.9% 올랐다고?]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1708388064378-fa23d208909b?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/KB2cHm0pZAU",
+   "credit": "사진: Daniel / Unsplash",
+   "shows": "불꽃이 튀는 구리 석쇠 위에서 집게로 소고기 구이를 굽는 모습(한우 등 소고기 구이 일반 사진, 한우 여부 알 수 없음)",
+   "match": "같은 종류",
+   "about": "소고기 구이 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-23",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   }
+  }
+ },
+ "cards": [
+  {
+   "tag": "가격",
+   "headline": "한우 안심\n[[1년 새 23.9%]] ↑",
+   "big": "23.9% ↑",
+   "why": [
+    "100g당 16,230원이에요",
+    "등심도 11,910원, 23.1% ↑"
+   ],
+   "src": "축산물품질평가원·농경연 · 12월 20일 기준(문화투데이 12월 22일)",
+   "basis": "12월 20일 소비자가 · 1년 전 같은 날 대비",
+   "q": "얼마나 올랐어?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1708388064672-6536507fdf6e?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/xk3er6C7oWM",
+    "credit": "사진: Daniel / Unsplash",
+    "shows": "구리 석쇠 위에서 소고기 한 덩이가 구워지고 반찬 그릇이 둘러선 한국식 고깃집 상차림(한우 등 소고기 구이 일반 사진, 한우 여부 알 수 없음)",
+    "match": "같은 종류",
+    "about": "소고기 구이 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-23",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "type": "chart",
+   "tag": "비교",
+   "headline": "돼지고기는\n[[1.8%만]] 올랐어요",
+   "chart": {
+    "unit": "% ↑",
+    "note": "1년 전 대비 소비자가 변화 (12월 20일)",
+    "bars": [
+     {
+      "label": "한우 안심",
+      "value": 23.9
+     },
+     {
+      "label": "한우 등심",
+      "value": 23.1
+     },
+     {
+      "label": "돼지 목심",
+      "value": 4.9
+     },
+     {
+      "label": "삼겹살",
+      "value": 1.8
+     }
+    ],
+    "hi": 0
+   },
+   "why": [
+    "돼지고기값은 전년과 비슷한 수준",
+    "내년 도축 마릿수도 올해와 비슷해요"
+   ],
+   "src": "축산물품질평가원·농경연 · 12월 20일 기준(문화투데이 12월 22일)",
+   "basis": "소비자가 · 1년 전 같은 날 대비",
+   "q": "돼지고기는?"
+  },
+  {
+   "type": "compare",
+   "tag": "비교",
+   "headline": "닭고기·계란은\n[[오히려 내렸어요]]",
+   "sides": [
+    {
+     "label": "육계",
+     "value": "11.9% ↓",
+     "note": "kg당 4,979원",
+     "photo": {
+      "url": "https://images.unsplash.com/photo-1624153064067-566cae78993d?w=2000&q=85&fm=jpg",
+      "page": "https://unsplash.com/photos/fried-chicken-v_JswZL-s3k",
+      "credit": "사진: Keriliwi / Unsplash",
+      "shows": "흰 종이 위에 놓인 양념 튀긴 닭날개 조각(닭고기 튀김 일반 사진, 계란 사진 아님)",
+      "match": "같은 종류",
+      "about": "닭고기 일반",
+      "general": true,
+      "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+      "terms": {
+       "url": "https://unsplash.com/license",
+       "checked": "2026-12-23",
+       "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+       "ok": true
+      }
+     }
+    },
+    {
+     "label": "계란",
+     "value": "1.3% ↓",
+     "note": "XL 한 판 6,918원",
+     "photo": {
+      "url": "https://images.unsplash.com/photo-1506976785307-8732e854ad03?w=2000&q=85&fm=jpg",
+      "page": "https://unsplash.com/photos/leOh1CzRZVQ",
+      "credit": "사진: Erol Ahmed / Unsplash",
+      "shows": "종이 달걀판에 담긴 갈색 달걀(계란 일반 사진, 닭고기 사진 아님)",
+      "match": "같은 종류",
+      "about": "계란 일반",
+      "general": true,
+      "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+      "terms": {
+       "url": "https://unsplash.com/license",
+       "checked": "2026-12-23",
+       "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+       "ok": true
+      }
+     }
+    }
+   ],
+   "arrow": false,
+   "hi": 0,
+   "why": [
+    "육계는 도축 마릿수가 늘었고",
+    "계란은 생산량이 늘어 안정세예요"
+   ],
+   "src": "축산물품질평가원·농경연 · 12월 20일 기준(문화투데이 12월 22일)",
+   "basis": "소비자가 · 1년 전 같은 날 대비",
+   "q": "닭·계란은?"
+  },
+  {
+   "tag": "까닭",
+   "headline": "내년 한우 도축\n[[4.1% 줄어요]]",
+   "big": "82.9만 마리",
+   "why": [
+    "2023년부터 값이 내려 사육이 줄었고",
+    "사료비 부담도 커졌어요"
+   ],
+   "src": "한국농촌경제연구원 전망 · 12월 22일 보도",
+   "basis": "내년 한우 도축 마릿수 전망 · 올해보다 4.1%, 평년보다 8.3% 감소",
+   "q": "왜 한우만?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1630828888865-e575232113df?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/dzEirdooEiM",
+    "credit": "사진: note thanun / Unsplash",
+    "shows": "철판 위에서 한입 크기로 썰어 구운 소고기 스테이크 조각들(한우 등 소고기 일반 사진, 한우 여부 알 수 없음)",
+    "match": "같은 종류",
+    "about": "소고기 구이 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-23",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "type": "summary",
+   "tag": "정리",
+   "headline": "한우만\n[[공급이 줄었어요]]",
+   "points": [
+    "안심 23.9%, 등심 23.1% ↑",
+    "내년 도매가 24,500원 안팎",
+    "설 성수기(1월 9일~2월 5일)도 오를 전망"
+   ],
+   "ask": "올겨울 고기는 뭘로 드세요?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1614597134736-a8e0616933d5?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/XRcwELmjLgs",
+    "credit": "사진: Vera Davidova / Unsplash",
+    "shows": "나무 도마 위에 썰어 낸 구운 소고기와 소스 세 종(한우 등 소고기 스테이크 일반 사진, 한우 여부 알 수 없음)",
+    "match": "같은 종류",
+    "about": "소고기 구이 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-23",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  }
+ ],
+ "caption": "한우 안심은 1년 새 23.9% 올랐는데 닭고기는 11.9% 내렸다니, 어떻게 이렇게 갈렸을까요?\n한우 가격 · 한우 안심 등심 · 고깃값, 12월 23일 먹거리 이슈\n\n한우: 축산물품질평가원에 따르면 12월 20일 기준 한우 안심 소비자가격은 100g당 16,230원으로 1년 전보다 23.9%, 등심은 11,910원으로 23.1% 올랐어요.\n\n다른 고기: 같은 날 삼겹살은 1.8%, 목심은 4.9% 오르는 데 그쳤어요. 육계는 kg당 4,979원으로 11.9% 내렸고, 계란은 XL 한 판 6,918원으로 1.3% 쌌어요.\n\n까닭: 한국농촌경제연구원은 2023년부터 한우 도매가격이 내리면서 사육 마릿수가 줄었고, 사료비 부담도 커졌다고 설명했어요. 내년 한우 도축 마릿수는 82만 9천 마리로 올해보다 4.1% 줄고, 도매가격은 kg당 24,500원 안팎으로 4.3% 오를 전망이에요. 설 성수기(1월 9일~2월 5일)에도 지난해·평년보다 오를 것으로 봤어요.\n\n값은 조사한 날 기준이라 지금과 다를 수 있어요.\n\n올겨울 고기는 뭘로 드세요?\n\n출처: 축산물품질평가원·한국농촌경제연구원(12월 22일 문화투데이), 이뉴스코리아·서울경제TV(12월 22일)",
+ "tags": [
+  "한우값",
+  "고깃값",
+  "설명절물가",
+  "오늘의뉴스"
+ ],
+ "sources": [
+  "https://www.munhwatoday.co.kr/news/article.html?no=180085"
+ ],
+ "credits": [
+  "사진: Daniel / Unsplash",
+  "사진: note thanun / Unsplash",
+  "사진: Vera Davidova / Unsplash",
+  "사진: Keriliwi / Unsplash",
+  "사진: Erol Ahmed / Unsplash"
+ ],
+ "yt_title": "한우값 안심 23.9% 올랐는데 닭고기는 11.9% 내렸어요, 왜 한우만?",
+ "yt_keyword": "한우값",
+ "yt_related": [
+  "한우 안심 가격",
+  "한우 등심 가격",
+  "설 한우 가격",
+  "닭고기 가격"
+ ],
+ "yt_tags": [
+  "한우값",
+  "한우 안심 가격",
+  "한우 등심",
+  "설 명절 물가",
+  "닭고기 가격",
+  "계란 가격"
+ ],
+ "yt_hashtags": [
+  "한우값",
+  "고깃값",
+  "먹거리뉴스"
+ ],
+ "yt_lead": "12월 20일 기준 한우 안심은 1년 전보다 23.9% 올랐는데 육계는 11.9% 내렸어요.",
+ "dates": {
+  "checked": "2026-12-23",
+  "sources": [
+   {
+    "url": "https://www.munhwatoday.co.kr/news/article.html?no=180085",
+    "published": "2026-12-22"
+   }
+  ],
+  "stat_period": "12월 20일 기준, 1년 전 같은 날 대비"
+ },
+ "followup": {
+  "of": "2026-10-27/10-voice",
+  "new": "12월 20일 기준 한우 안심 23.9%·등심 23.1% 상승과 내년 도축 4.1% 감소 전망"
+ },
+ "review": {
+  "photo_sheet": "8067f8344a29"
+ }
+}

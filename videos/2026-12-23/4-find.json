@@ -1,0 +1,256 @@
+{
+ "kind": "발견",
+ "subject": "귤 · 하얀 실(귤락)과 겨울 제철",
+ "plan_hook": {
+  "pick": "호기심",
+  "why": "겨울 귤을 까먹는 사람이 누구나 한 번쯤 궁금한 '하얀 실을 떼야 하나'로 연다. 근거는 농촌진흥청 '질문맛집' 영상(귤락·알베도, 펙틴, 100g 34kcal)과 12월 2일 제주 노지감귤 3차 관측. 최근 14일 귤 콘텐츠 없음",
+  "others": [
+   "가격",
+   "먹거리"
+  ]
+ },
+ "title": "귤 하얀 실 떼고 드세요? 농촌진흥청이 알려 준 정체",
+ "summary": "귤 알맹이를 감싼 하얀 실은 귤락(알베도)이라는 섬유질로, 농촌진흥청은 펙틴이 풍부하다고 설명해요. 귤 한 개는 100g에 34kcal이고, 올해 노지감귤 생산량은 43만t 안팎으로 전망돼요.",
+ "thumb": {
+  "head": "귤 하얀 실\n[[떼고 먹어?]]",
+  "sub": "이름이 [[따로]] 있어요",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1793261958381-1c5e898ff895?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/GfpFb3LmkJU",
+   "credit": "사진: An Shved / Unsplash",
+   "shows": "껍질을 벗겨 알맹이 겉에 하얀 실(귤락·알베도)이 붙어 있는 귤 한 개(귤 일반 사진)",
+   "match": "같은 종류",
+   "about": "귤",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-23",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   },
+   "fit": "cover"
+  }
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "dur": 2.2,
+   "general": true,
+   "about": "귤",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1703538724734-45250247b0f4?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/udDq27Vr-BU",
+    "credit": "사진: iridial / Unsplash",
+    "shows": "접시 위에서 손으로 귤 껍질을 까는 모습(귤류 일반 사진)",
+    "match": "같은 종류",
+    "about": "귤",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-23",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "kicker": "12월 제철",
+   "title": "귤 까다가\n[[이것]] 떼는 편?",
+   "size": 96
+  },
+  {
+   "type": "cover",
+   "dur": 2.2,
+   "general": true,
+   "about": "귤",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1765192570530-a3c526bfc205?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/m8TlqcWBjT0",
+    "credit": "사진: Ana Jovanovski / Unsplash",
+    "shows": "접시에 담긴 귤 여러 개와 벗긴 귤 한 개, 귤껍질 조각(귤 일반 사진)",
+    "match": "같은 종류",
+    "about": "귤",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-23",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "kicker": "떼야 하나, 그냥 먹나",
+   "title": "이거 [[이름]]\n따로 있대요",
+   "size": 92
+  },
+  {
+   "type": "cover",
+   "dur": 2.6,
+   "general": true,
+   "about": "귤",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1793261958381-1c5e898ff895?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/GfpFb3LmkJU",
+    "credit": "사진: An Shved / Unsplash",
+    "shows": "껍질을 벗겨 알맹이 겉에 하얀 실(귤락·알베도)이 붙어 있는 귤 한 개(귤 일반 사진)",
+    "match": "같은 종류",
+    "about": "귤",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-23",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "kicker": "그래서 찾아봤어요 · 귤",
+   "title": "하얀 실은\n[[귤락]]이래요",
+   "size": 104
+  },
+  {
+   "type": "card",
+   "dur": 3.2,
+   "general": true,
+   "about": "귤 하얀 실",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1793261958628-c09650f86402?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/942z7Ss7Oyk",
+    "credit": "사진: An Shved / Unsplash",
+    "shows": "껍질을 벗긴 귤 알맹이와 안쪽 하얀 실(귤락·알베도)이 보이는 껍질 조각(귤 일반 사진)",
+    "match": "같은 종류",
+    "about": "귤",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-23",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "chip": "정체",
+   "headline": "귤락, 영어론\n[[알베도]]",
+   "line": "펙틴이 풍부한 섬유질이래요"
+  },
+  {
+   "type": "card",
+   "dur": 3.3,
+   "general": true,
+   "about": "귤",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1764575344012-01fc9e1270c7?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/oxVjPq6nPkQ",
+    "credit": "사진: nilufar nattaq / Unsplash",
+    "shows": "나무 테이블 위 접시에 놓인 귤과 벗긴 귤 조각(귤 일반 사진)",
+    "match": "같은 종류",
+    "about": "귤",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-23",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "chip": "열량",
+   "headline": "귤 한 개\n[[100g에 34kcal]]",
+   "line": "하루 2~3개면 권장량 채워요"
+  },
+  {
+   "type": "card",
+   "dur": 3.3,
+   "general": true,
+   "about": "귤류 시장",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1637272413524-b72ebb263d0b?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/Igqr5Cq1gmg",
+    "credit": "사진: John Cameron / Unsplash",
+    "shows": "잎이 달린 귤류가 가득 쌓인 가판대, 가격표에 ITALIA 표기가 보여 한국 시장 아님(귤 일반 사진)",
+    "match": "같은 종류",
+    "about": "귤",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-23",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "chip": "왜 지금",
+   "headline": "올해 노지감귤\n[[43만t 안팎]]",
+   "line": "평균 당도 10.7브릭스로 전망돼요"
+  }
+ ],
+ "caption": "귤 까다가 하얀 실, 떼는 편이세요 그냥 드는 편이세요?\n귤 하얀 실 · 귤락 · 겨울 제철 귤, 12월 23일 제철 이야기\n\n하얀 실의 이름은 귤락(알베도)이에요. 농촌진흥청은 이 섬유질에 펙틴이 풍부하다고 설명해요. 떼고 먹어도, 같이 먹어도 되고, 어느 쪽이 정답이라고 못 박을 일은 아니에요.\n\n귤 한 개는 약 100g이고, 국가표준 식품성분표 기준 100g당 34kcal예요. 농촌진흥청은 하루 2~3개를 먹으면 비타민C 일일 권장량을 채울 수 있다고 소개했어요. 귤에도 당이 있으니 한 번에 여러 개씩 이어 먹기보다 나눠 드세요.\n\n올해는 제주도 3차 관측조사에서 노지감귤 생산량이 43만 4천t 안팎, 평균 당도 10.7브릭스로 전망됐어요(12월 2일 발표 기준). 사진은 귤 일반 사진이에요.\n\n귤 하얀 실, 여러분은 어느 쪽이에요?\n더 자세한 이야기는 프로필 링크의 블로그에 있어요.\n\n출처: 농촌진흥청 질문맛집(2021), 파이낸셜뉴스(12월 2일)",
+ "tags": [
+  "귤",
+  "귤락",
+  "겨울간식",
+  "제철과일"
+ ],
+ "sources": [
+  "https://www.nongsaro.go.kr/portal/ps/psb/psby/vodPlay.ps?mvpNo=2810",
+  "https://www.fnnews.com/news/202612020951445968"
+ ],
+ "credits": [
+  "사진: iridial / Unsplash",
+  "사진: Ana Jovanovski / Unsplash",
+  "사진: An Shved / Unsplash",
+  "사진: John Cameron / Unsplash",
+  "사진: nilufar nattaq / Unsplash"
+ ],
+ "yt_title": "귤 하얀 실 떼고 드세요? 이름은 귤락, 농촌진흥청 설명",
+ "yt_keyword": "귤 하얀 실",
+ "yt_related": [
+  "귤락",
+  "귤 알베도",
+  "귤 칼로리",
+  "겨울 제철 과일"
+ ],
+ "yt_tags": [
+  "귤 하얀 실",
+  "귤락",
+  "귤 알베도",
+  "귤 칼로리",
+  "귤 비타민C",
+  "겨울 제철 과일",
+  "제주 감귤"
+ ],
+ "yt_hashtags": [
+  "귤하얀실",
+  "귤락",
+  "겨울제철과일"
+ ],
+ "yt_lead": "귤 알맹이를 감싼 하얀 실의 이름은 귤락(알베도)이고, 농촌진흥청은 펙틴이 풍부하다고 설명해요.",
+ "title_pick": {
+  "candidates": [
+   "귤 하얀 실 떼고 드세요? 이름은 귤락, 농촌진흥청 설명",
+   "귤 하나 100g에 34kcal, 하루 몇 개면 비타민C 채울까",
+   "올겨울 노지감귤 43만t, 귤 하얀 실의 정체"
+  ],
+  "pick": "귤 하얀 실 떼고 드세요? 이름은 귤락, 농촌진흥청 설명",
+  "like": "2026-12-09 홍시·단감 차이(1,151회, 발견형 최고) 같은 '흔한 궁금증 + 이름의 정체' 꼴",
+  "sure": "낮음"
+ },
+ "dates": {
+  "checked": "2026-12-23",
+  "sources": [
+   {
+    "url": "https://www.nongsaro.go.kr/portal/ps/psb/psby/vodPlay.ps?mvpNo=2810",
+    "published": "2021-01-01"
+   },
+   {
+    "url": "https://www.fnnews.com/news/202612020951445968",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+   }
+  ],
+  "stat_period": "2026년 노지감귤 3차 관측조사(11월 13일 기준)"
+ },
+ "review": {
+  "photo_sheet": "e138ad51c171"
+ }
+}

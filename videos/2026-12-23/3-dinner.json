@@ -1,0 +1,229 @@
+{
+ "format": "voice",
+ "layout": "rec",
+ "kind": "저녁",
+ "intro": 7,
+ "length": [
+  20,
+  30
+ ],
+ "narrator": "achird",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "achird"
+  ],
+  "why": "추운 수요일 저녁, 친구에게 권하듯 친근하게 말하는 추천이라 Achird 솔로(어제 Aoede 와 다르게)"
+ },
+ "subject": "수요일 저녁 (장어구이·팟타이·해물찜·떡볶이)",
+ "title": "수요일 저녁 내가 골라 줄게, 장어구이·팟타이·해물찜·떡볶이",
+ "summary": "추운 수요일 저녁 메뉴로 장어구이·팟타이·해물찜·떡볶이 넷을 추천해요.",
+ "headline": "수요일 저녁\n[[내가 골라 줄게]]",
+ "small": "수요일 저녁, 오늘의 넷",
+ "thumb": {
+  "head": "수요일 저녁\n[[내가 골라 줄게]]",
+  "sub": "국물·구이·면 [[딱 넷]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1730900737734-f159ca5640c3?w=2000&q=85&fm=jpg",
+   "shows": "양념에 졸인 떡볶이 한 팬(파슬리를 올린 모습)",
+   "match": "같은 종류",
+   "about": "떡볶이",
+   "general": true,
+   "credit": "사진: Ömer Taha Çetin / Unsplash",
+   "page": "https://unsplash.com/photos/Kgmk9NYGxNQ",
+   "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)"
+  }
+ },
+ "yt_title": "수요일 저녁 메뉴 내가 골라 줄게, 장어구이·팟타이·해물찜·떡볶이 중에 뭐 먹을래?",
+ "yt_keyword": "수요일 저녁 메뉴",
+ "yt_related": [
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "추운 날 저녁 메뉴",
+  "장어구이",
+  "팟타이",
+  "떡볶이"
+ ],
+ "yt_tags": [
+  "수요일 저녁 메뉴",
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "추운 날 저녁 메뉴",
+  "장어구이",
+  "팟타이",
+  "해물찜",
+  "떡볶이"
+ ],
+ "yt_hashtags": [
+  "수요일저녁메뉴",
+  "오늘뭐먹지",
+  "저녁메뉴추천"
+ ],
+ "yt_lead": "수요일 저녁 메뉴 고민될 때, 장어구이·팟타이·해물찜·떡볶이 넷 중에 골라 줄게요.",
+ "caption": "수요일 저녁, 내가 골라 줄게요.\n\n노릇노릇 숯불 장어구이\n쫄깃한 면에 땅콩 솔솔 팟타이\n푸짐하게 쌓인 해물찜\n매콤달콤 떡볶이\n\n여러분은 오늘 어느 쪽이에요? 댓글로 알려 주세요.",
+ "tags": [
+  "수요일저녁메뉴",
+  "저녁메뉴추천",
+  "오늘뭐먹지",
+  "장어구이"
+ ],
+ "sources": [],
+ "credits": [
+  "사진: Kristijan Arsov / Unsplash",
+  "사진: John Aledia / Unsplash",
+  "사진: 大胡子 / Unsplash",
+  "사진: Ömer Taha Çetin / Unsplash"
+ ],
+ "menu_pick": {
+  "menus": [
+   "장어구이",
+   "팟타이",
+   "해물찜",
+   "떡볶이"
+  ],
+  "from": "dinner_pick(후보 18개 확인, 날씨 cold)",
+  "why": {
+   "장어구이": "31일 만, 겨울 기운 돋우는 구이 칸",
+   "팟타이": "35일 만, 면 칸을 동남아 메뉴로",
+   "해물찜": "푸짐한 제철 해물 칸",
+   "떡볶이": "추운 밤 매콤한 분식 칸"
+  }
+ },
+ "dates": {
+  "checked": "2026-12-23"
+ },
+ "title_pick": {
+  "candidates": [
+   "수요일 저녁 내가 골라 줄게, 장어구이·팟타이·해물찜·떡볶이",
+   "수요일 저녁 아직 못 골랐어? 장어구이·팟타이·해물찜·떡볶이"
+  ],
+  "pick": "수요일 저녁 내가 골라 줄게, 장어구이·팟타이·해물찜·떡볶이 중에 뭐 먹을래?",
+  "like": "일요일 저녁 내가 골라 줄게(786회, 저녁 최고)",
+  "sure": "낮음"
+ },
+ "lines": [
+  {
+   "say": "수요일 저녁, 내가 골라 줄게!",
+   "nosub": true,
+   "show": {
+    "thumb": true
+   }
+  },
+  {
+   "say": "오늘 후보는 이 넷이에요.",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "fade": 0.45,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1778327564817-410003989323?w=2000&q=85&fm=jpg",
+       "shows": "숯불 석쇠 위에서 노릇하게 구워지는 장어구이 두 점을 장갑 낀 손으로 다루는 모습",
+       "match": "같은 종류",
+       "about": "장어구이",
+       "general": true,
+       "credit": "사진: Kristijan Arsov / Unsplash",
+       "page": "https://unsplash.com/photos/91obdUygSmY",
+       "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1637806930600-37fa8892069d?w=2000&q=85&fm=jpg",
+       "shows": "숙주·부추·으깬 땅콩과 라임 조각을 곁들인 팟타이 한 접시",
+       "match": "같은 종류",
+       "about": "팟타이",
+       "general": true,
+       "credit": "사진: John Aledia / Unsplash",
+       "page": "https://unsplash.com/photos/a-plate-of-food-on-a-wooden-table-_wBJ0cvKhIE",
+       "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1698462297918-79ae9314e062?w=2000&q=85&fm=jpg",
+       "shows": "새우·조개·소라 등 해물이 수북이 쌓인 해물찜 한 냄비",
+       "match": "같은 종류",
+       "about": "해물찜",
+       "general": true,
+       "credit": "사진: 大胡子 / Unsplash",
+       "page": "https://unsplash.com/photos/hp8tMyyIWJ8",
+       "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1730900737734-f159ca5640c3?w=2000&q=85&fm=jpg",
+       "shows": "양념에 졸인 떡볶이 한 팬(파슬리를 올린 모습)",
+       "match": "같은 종류",
+       "about": "떡볶이",
+       "general": true,
+       "credit": "사진: Ömer Taha Çetin / Unsplash",
+       "page": "https://unsplash.com/photos/Kgmk9NYGxNQ",
+       "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "노릇노릇 숯불에 구운 장어구이, 어때요?",
+   "subs": [
+    "노릇노릇 숯불에 구운",
+    "장어구이, 어때요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 0
+   }
+  },
+  {
+   "say": "쫄깃한 면에 땅콩 솔솔, 팟타이!",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 1
+   }
+  },
+  {
+   "say": "푸짐하게 쌓인 해물찜으로 든든하게.",
+   "subs": [
+    "푸짐하게 쌓인 해물찜으로",
+    "든든하게."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 2
+   }
+  },
+  {
+   "say": "매콤달콤한 떡볶이로 마무리해 볼까요?",
+   "subs": [
+    "매콤달콤한 떡볶이로",
+    "마무리해 볼까요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 3
+   }
+  },
+  {
+   "say": "넷 중에 끌리는 건 뭐예요? 댓글로 남겨 주세요.",
+   "subs": [
+    "넷 중에 끌리는 건 뭐예요?",
+    "댓글로 남겨 주세요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true
+   }
+  }
+ ],
+ "review": {
+  "photo_sheet": "d48c1b746db6"
+ }
+}
