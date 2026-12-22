@@ -1,5 +1,111 @@
 [
   {
+    "id": "2026-12-23-4-find",
+    "date": "2026-12-23",
+    "kind": "발견",
+    "title": "귤 하얀 실 떼고 드세요? 농촌진흥청이 알려 준 정체",
+    "summary": "귤 알맹이를 감싼 하얀 실은 귤락(알베도)이라는 섬유질로, 농촌진흥청은 펙틴이 풍부하다고 설명해요. 귤 한 개는 100g에 34kcal이고, 올해 노지감귤 생산량은 43만t 안팎으로 전망돼요.",
+    "caption": "귤 까다가 하얀 실, 떼는 편이세요 그냥 드는 편이세요?\n귤 하얀 실 · 귤락 · 겨울 제철 귤, 12월 23일 제철 이야기\n\n하얀 실의 이름은 귤락(알베도)이에요. 농촌진흥청은 이 섬유질에 펙틴이 풍부하다고 설명해요. 떼고 먹어도, 같이 먹어도 되고, 어느 쪽이 정답이라고 못 박을 일은 아니에요.\n\n귤 한 개는 약 100g이고, 국가표준 식품성분표 기준 100g당 34kcal예요. 농촌진흥청은 하루 2~3개를 먹으면 비타민C 일일 권장량을 채울 수 있다고 소개했어요. 귤에도 당이 있으니 한 번에 여러 개씩 이어 먹기보다 나눠 드세요.\n\n올해는 제주도 3차 관측조사에서 노지감귤 생산량이 43만 4천t 안팎, 평균 당도 10.7브릭스로 전망됐어요(12월 2일 발표 기준). 사진은 귤 일반 사진이에요.\n\n귤 하얀 실, 여러분은 어느 쪽이에요?\n더 자세한 이야기는 프로필 링크의 블로그에 있어요.\n\n출처: 농촌진흥청 질문맛집(2021), 파이낸셜뉴스(12월 2일)",
+    "tags": [
+      "귤",
+      "귤락",
+      "겨울간식",
+      "제철과일",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://www.nongsaro.go.kr/portal/ps/psb/psby/vodPlay.ps?mvpNo=2810",
+      "https://www.fnnews.com/news/202612020951445968"
+    ],
+    "credits": [
+      "사진: iridial / Unsplash",
+      "사진: Ana Jovanovski / Unsplash",
+      "사진: An Shved / Unsplash",
+      "사진: John Cameron / Unsplash",
+      "사진: nilufar nattaq / Unsplash"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-23/2026-12-23-4-find.mp4",
+    "seconds": 19.2,
+    "size_mb": 4.4,
+    "yt_title": "귤 하얀 실 떼고 드세요? 이름은 귤락, 농촌진흥청 설명",
+    "sha256": "4b60e6f4b3f8d00af422190cd62ab79521411580c90bf3aec3187bc175183a3f"
+  },
+  {
+    "id": "2026-12-23-3-dinner",
+    "date": "2026-12-23",
+    "kind": "저녁",
+    "title": "수요일 저녁 내가 골라 줄게, 장어구이·팟타이·해물찜·떡볶이",
+    "summary": "추운 수요일 저녁 메뉴로 장어구이·팟타이·해물찜·떡볶이 넷을 추천해요.",
+    "caption": "수요일 저녁, 내가 골라 줄게요.\n\n노릇노릇 숯불 장어구이\n쫄깃한 면에 땅콩 솔솔 팟타이\n푸짐하게 쌓인 해물찜\n매콤달콤 떡볶이\n\n여러분은 오늘 어느 쪽이에요? 댓글로 알려 주세요.",
+    "tags": [
+      "수요일저녁메뉴",
+      "저녁메뉴추천",
+      "오늘뭐먹지",
+      "장어구이",
+      "먹고갈지도"
+    ],
+    "sources": [],
+    "credits": [
+      "사진: Kristijan Arsov / Unsplash",
+      "사진: John Aledia / Unsplash",
+      "사진: 大胡子 / Unsplash",
+      "사진: Ömer Taha Çetin / Unsplash"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-23/2026-12-23-3-dinner.mp4",
+    "seconds": 20.9,
+    "size_mb": 2.0,
+    "yt_title": "수요일 저녁 메뉴 내가 골라 줄게, 장어구이·팟타이·해물찜·떡볶이 중에 뭐 먹을래?",
+    "sha256": "7cce6d893a396c4ba63880a6a6a777886ff639098cf121c83bb33d55b04c49c0",
+    "held": "확인 필요"
+  },
+  {
+    "id": "2026-12-23-2-news",
+    "date": "2026-12-23",
+    "kind": "소식",
+    "title": "한우 안심 23.9%·등심 23.1% 올랐는데 닭고기·계란은 내렸어요, 왜 한우만 비쌀까",
+    "summary": "축산물품질평가원에 따르면 12월 20일 한우 안심은 100g당 16,230원으로 1년 전보다 23.9%, 등심은 11,910원으로 23.1% 올랐어요. 삼겹살은 1.8% 오르는 데 그쳤고 육계와 계란은 내렸어요.",
+    "caption": "한우 안심은 1년 새 23.9% 올랐는데 닭고기는 11.9% 내렸다니, 어떻게 이렇게 갈렸을까요?\n한우 가격 · 한우 안심 등심 · 고깃값, 12월 23일 먹거리 이슈\n\n한우: 축산물품질평가원에 따르면 12월 20일 기준 한우 안심 소비자가격은 100g당 16,230원으로 1년 전보다 23.9%, 등심은 11,910원으로 23.1% 올랐어요.\n\n다른 고기: 같은 날 삼겹살은 1.8%, 목심은 4.9% 오르는 데 그쳤어요. 육계는 kg당 4,979원으로 11.9% 내렸고, 계란은 XL 한 판 6,918원으로 1.3% 쌌어요.\n\n까닭: 한국농촌경제연구원은 2023년부터 한우 도매가격이 내리면서 사육 마릿수가 줄었고, 사료비 부담도 커졌다고 설명했어요. 내년 한우 도축 마릿수는 82만 9천 마리로 올해보다 4.1% 줄고, 도매가격은 kg당 24,500원 안팎으로 4.3% 오를 전망이에요. 설 성수기(1월 9일~2월 5일)에도 지난해·평년보다 오를 것으로 봤어요.\n\n값은 조사한 날 기준이라 지금과 다를 수 있어요.\n\n올겨울 고기는 뭘로 드세요?\n\n출처: 축산물품질평가원·한국농촌경제연구원(12월 22일 문화투데이), 이뉴스코리아·서울경제TV(12월 22일)",
+    "tags": [
+      "한우값",
+      "고깃값",
+      "설명절물가",
+      "오늘의뉴스",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://www.munhwatoday.co.kr/news/article.html?no=180085"
+    ],
+    "credits": [
+      "사진: Daniel / Unsplash",
+      "사진: note thanun / Unsplash",
+      "사진: Vera Davidova / Unsplash",
+      "사진: Keriliwi / Unsplash",
+      "사진: Erol Ahmed / Unsplash"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-23/2026-12-23-2-news-1.jpg",
+    "seconds": null,
+    "size_mb": 1.7,
+    "yt_title": "한우값 안심 23.9% 올랐는데 닭고기는 11.9% 내렸어요, 왜 한우만?",
+    "format": "cards",
+    "files": [
+      "2026-12-23-2-news-1.jpg",
+      "2026-12-23-2-news-2.jpg",
+      "2026-12-23-2-news-3.jpg",
+      "2026-12-23-2-news-4.jpg",
+      "2026-12-23-2-news-5.jpg",
+      "2026-12-23-2-news-6.jpg"
+    ],
+    "urls": [
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-23/2026-12-23-2-news-1.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-23/2026-12-23-2-news-2.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-23/2026-12-23-2-news-3.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-23/2026-12-23-2-news-4.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-23/2026-12-23-2-news-5.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-23/2026-12-23-2-news-6.jpg"
+    ],
+    "sha256": "ca8f4b67c604d5f714fd68c8c948fff7658039470fdfc98ec0eb69221ddbbf6a"
+  },
+  {
     "id": "2026-12-22-3-dinner",
     "date": "2026-12-22",
     "kind": "저녁",
