@@ -1,246 +1,4 @@
 {
-  "2026-12-12": {
-    "Tq7giTtWlpU": {
-      "title": "대파 무조건 이렇게 보관하세요※요리꿀팁/건강정보/음식/집...",
-      "channel": "건강과 삶",
-      "subs": 41000,
-      "views": 114422,
-      "median": 2738,
-      "multiple": 41.8,
-      "hours": 29,
-      "formulas": [
-        "방법·꿀팁"
-      ],
-      "query": "음식 꿀팁",
-      "url": "https://youtube.com/shorts/Tq7giTtWlpU",
-      "desc": "",
-      "tags": [],
-      "likes": 1626,
-      "comments": 2,
-      "auto": {
-        "rise": 25,
-        "size": 5.3,
-        "fresh": 6.0,
-        "sum": 36.3
-      },
-      "thumbs": {
-        "vertical": "https://i.ytimg.com/vi/Tq7giTtWlpU/oardefault.jpg",
-        "frames": [
-          "https://i.ytimg.com/vi/Tq7giTtWlpU/hq1.jpg",
-          "https://i.ytimg.com/vi/Tq7giTtWlpU/hq2.jpg",
-          "https://i.ytimg.com/vi/Tq7giTtWlpU/hq3.jpg"
-        ]
-      },
-      "top_comments": [
-        {
-          "t": "화면 안누러도 정답을 고개해 무슨 유투버 그만하세요",
-          "like": 2
-        },
-        {
-          "t": "나는대파 안묵는다",
-          "like": 0
-        }
-      ],
-      "video": {
-        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
-        "sec": 60
-      }
-    },
-    "rlB2t4WFDG0": {
-      "title": "구구콘 + 티라미수맛 그릭레시피",
-      "channel": "에이핏 맛있고 건강한 다이어트",
-      "subs": 20700,
-      "views": 16463,
-      "median": 2878,
-      "multiple": 5.7,
-      "hours": 44,
-      "formulas": [
-        "방법·꿀팁"
-      ],
-      "query": "다이어트 음식",
-      "url": "https://youtube.com/shorts/rlB2t4WFDG0",
-      "desc": "",
-      "tags": [],
-      "likes": 219,
-      "comments": 4,
-      "auto": {
-        "rise": 15.7,
-        "size": 1.1,
-        "fresh": 3.9,
-        "sum": 20.7
-      },
-      "thumbs": {
-        "vertical": "https://i.ytimg.com/vi/rlB2t4WFDG0/oardefault.jpg",
-        "frames": [
-          "https://i.ytimg.com/vi/rlB2t4WFDG0/hq1.jpg",
-          "https://i.ytimg.com/vi/rlB2t4WFDG0/hq2.jpg",
-          "https://i.ytimg.com/vi/rlB2t4WFDG0/hq3.jpg"
-        ]
-      },
-      "top_comments": [
-        {
-          "t": "손가락이 계속 화나있는 게 웃겨욬ㅋㅋㅋㅋ",
-          "like": 1
-        },
-        {
-          "t": "🩷프로필링크에서 1-2시간이면되는 초고속 그릭유청기+ MCT초코 최저가 공구중 🍫 꾸덕꾸덕 구구 티라미수 초코 그릭요거트 레시피 ⏱️ 1.8L 기준 / 유청 분리 총 2시간 🤎 재료 - 불가리스 플레인 요거트 1.8L - 보난자 커피 가루 4봉지 - ",
-          "like": 0
-        },
-        {
-          "t": "저도 요거트에 알룰로스 섞어서 유청뺄까 생각해봤는데 그러면 유청에 알룰로스도 같이 빠져나가지 않나요?",
-          "like": 0
-        },
-        {
-          "t": "어우 눈아퍼",
-          "like": 0
-        }
-      ],
-      "video": {
-        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
-        "sec": 60
-      }
-    },
-    "mfvO73fdT5w": {
-      "title": "대파 무조건 이렇게 보관하세요🍀요리꿀팁/건강정보/음식/집밥/건강한 밥상",
-      "channel": "식물조아~ ☘️",
-      "subs": 121000,
-      "views": 32766,
-      "median": 6182,
-      "multiple": 5.3,
-      "hours": 56,
-      "formulas": [
-        "방법·꿀팁"
-      ],
-      "query": "음식 꿀팁",
-      "url": "https://youtube.com/shorts/mfvO73fdT5w",
-      "desc": "",
-      "tags": [],
-      "likes": null,
-      "comments": null,
-      "auto": {
-        "rise": 15.0,
-        "size": 2.6,
-        "fresh": 2.2,
-        "sum": 19.8
-      },
-      "thumbs": {
-        "vertical": "https://i.ytimg.com/vi/mfvO73fdT5w/oardefault.jpg",
-        "frames": [
-          "https://i.ytimg.com/vi/mfvO73fdT5w/hq1.jpg",
-          "https://i.ytimg.com/vi/mfvO73fdT5w/hq2.jpg",
-          "https://i.ytimg.com/vi/mfvO73fdT5w/hq3.jpg"
-        ]
-      },
-      "top_comments": {
-        "off": "HTTP Error 403: Forbidden"
-      },
-      "video": {
-        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
-        "sec": 60
-      }
-    },
-    "fGPjDrvoN04": {
-      "title": "편의점 신상 스낵 3종 순위 맥이기🏅리뷰 전문 점주의 찐후기",
-      "channel": "일미남",
-      "subs": 7420,
-      "views": 10611,
-      "median": 1292,
-      "multiple": 8.2,
-      "hours": 69,
-      "formulas": [
-        "숫자·순위",
-        "신상·한정",
-        "경고·실수",
-        "직접 해 봄"
-      ],
-      "query": "편의점 신상",
-      "url": "https://youtube.com/shorts/fGPjDrvoN04",
-      "desc": "",
-      "tags": [],
-      "likes": 35,
-      "comments": 8,
-      "auto": {
-        "rise": 19.0,
-        "size": 0.1,
-        "fresh": 0.4,
-        "sum": 19.5
-      },
-      "thumbs": {
-        "vertical": "https://i.ytimg.com/vi/fGPjDrvoN04/oardefault.jpg",
-        "frames": [
-          "https://i.ytimg.com/vi/fGPjDrvoN04/hq1.jpg",
-          "https://i.ytimg.com/vi/fGPjDrvoN04/hq2.jpg",
-          "https://i.ytimg.com/vi/fGPjDrvoN04/hq3.jpg"
-        ]
-      },
-      "top_comments": [
-        {
-          "t": "일미남을 홍보 대사로 임명 합니다 ㅎㅎ 졔로 맥주 마시고싶다 ~~",
-          "like": 2
-        },
-        {
-          "t": "정말 열심히사시네요.😊 새로운 신상 알려주셔서 감사합니다. 가까우면 매상 올려드릴텐데 거리가 있네요.😅",
-          "like": 1
-        },
-        {
-          "t": "편의점. 대박나세요",
-          "like": 1
-        },
-        {
-          "t": "화이팅입니다.",
-          "like": 1
-        }
-      ],
-      "video": {
-        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
-        "sec": 60
-      }
-    },
-    "1-5ydRcNuLQ": {
-      "title": "저녁밥대신",
-      "channel": "요새피나🪴",
-      "subs": 86500,
-      "views": 16503,
-      "median": 5562,
-      "multiple": 3.0,
-      "hours": 58,
-      "formulas": [],
-      "query": "다이어트 음식",
-      "url": "https://youtube.com/shorts/1-5ydRcNuLQ",
-      "desc": "",
-      "tags": [],
-      "likes": 221,
-      "comments": 2,
-      "auto": {
-        "rise": 9.9,
-        "size": 1.1,
-        "fresh": 1.9,
-        "sum": 12.9
-      },
-      "thumbs": {
-        "vertical": "https://i.ytimg.com/vi/1-5ydRcNuLQ/oardefault.jpg",
-        "frames": [
-          "https://i.ytimg.com/vi/1-5ydRcNuLQ/hq1.jpg",
-          "https://i.ytimg.com/vi/1-5ydRcNuLQ/hq2.jpg",
-          "https://i.ytimg.com/vi/1-5ydRcNuLQ/hq3.jpg"
-        ]
-      },
-      "top_comments": [
-        {
-          "t": "팥시루떡 맛나죠",
-          "like": 0
-        },
-        {
-          "t": "팥시루떡 좋아요🎉🎉🎉",
-          "like": 0
-        }
-      ],
-      "video": {
-        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
-        "sec": 60
-      }
-    }
-  },
   "2026-12-13": {
     "zUwpYBmeb_U": {
       "title": "싱거운 김장김치 10초만에 맛 살리는 꿀팁 🍀요리꿀팁/건강정보/음식/집밥/건강한 밥상",
@@ -3296,6 +3054,481 @@
         {
           "t": "오예스 메도빅이 뭔가요?",
           "like": 1
+        }
+      ],
+      "video": {
+        "skipped": "점수 위 5개만 받아요"
+      }
+    }
+  },
+  "2026-12-23": {
+    "WeVMFtqs83k": {
+      "title": "다이어트 팽이버섯 치킨보다 더 맛있어요!",
+      "channel": "너를위한한끼",
+      "subs": 5380,
+      "views": 656269,
+      "median": 10863,
+      "multiple": 60.4,
+      "hours": 34,
+      "formulas": [],
+      "query": "다이어트 음식",
+      "url": "https://youtube.com/shorts/WeVMFtqs83k",
+      "desc": "치킨 생각날 때 죄책감 없이 즐기는 다이어트 팽이버섯 치킨튀김 레시피입니다! 칼로리 부담이 적은 팽이버섯을 결 살려 썰어 치킨튀김가루와 탄산수 반죽으로 바삭하게 구워내면, 겉은 바삭하고 속은 쫄깃해 치킨 대용 야식이나 다이어트 반찬·식단 관리 메뉴로 딱 좋아요. [레시피 한눈에 보기] 👉재료 팽이버섯 치킨튀김가루 종이컵 1컵 탄산수(반죽 농도 조절) 다이어트 팁: 기름은 팬에 얇게만 두르고, 키친타월로 기름기를 살짝 빼주면 훨씬 가볍고 바삭하게 즐길 수 있어요! 식감 포인트: 팽이버섯을 잘게 찢지 않고 옆으로 썰어 결을 살려야 치킨처럼 쫄깃한 식감이 살아납니다. 💬 다이어트 중 치킨 vs 팽이버섯 치킨튀김, 오늘 밤 야식으로 더 끌리는 쪽은 무엇인가요? 댓글로 남겨주세요! #다이어트요리 #팽이버섯다이어트 #다이어트야식 #저칼로리레시피 #팽이버섯튀김 #다이어트레시피 #팽이버섯요리",
+      "tags": [],
+      "likes": 5241,
+      "comments": 192,
+      "auto": {
+        "rise": 25,
+        "size": 9.1,
+        "fresh": 5.3,
+        "sum": 39.4
+      },
+      "thumbs": {
+        "vertical": "https://i.ytimg.com/vi/WeVMFtqs83k/oardefault.jpg",
+        "frames": [
+          "https://i.ytimg.com/vi/WeVMFtqs83k/hq1.jpg",
+          "https://i.ytimg.com/vi/WeVMFtqs83k/hq2.jpg",
+          "https://i.ytimg.com/vi/WeVMFtqs83k/hq3.jpg"
+        ]
+      },
+      "top_comments": [
+        {
+          "t": "팽입버섯 바닥부터 납작하게 자르고 치킨가루1컵, 탄산수 1컵 잘섞어 기름두른 팬에 튀김 옷 입힌 팽이버섯 앞뒤로 구움",
+          "like": 85
+        },
+        {
+          "t": "가루샀네요..이제 팽이버섯만 사면되요 세일하는 날 사려구요",
+          "like": 66
+        },
+        {
+          "t": "오늘도 영상 시청해 주셔서 감사합니다! 🫶 ❤️자세한 레시피는 제목을 눌러 확인하세요.👍 오늘 영상이 즐거우셨다면 좋아요와 구독으로 다음 레시피도 꼭 함께해 주세요 😍",
+          "like": 34
+        },
+        {
+          "t": "얼마전 새송이버섯 저리해먹어봤는데 꿀맛 팽이버섯도 저리 해먹어 봐야겠어요",
+          "like": 25
+        },
+        {
+          "t": "바로해먹어봤어요 간단하니 좋네요",
+          "like": 25
+        },
+        {
+          "t": "치킨 안시켜 먹고 만들어 봐야지",
+          "like": 25
+        }
+      ],
+      "video": {
+        "error": "yt-dlp: ERROR: [youtube] WeVMFtqs83k: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
+        "sec": 22
+      }
+    },
+    "3qXGs2__9Nc": {
+      "title": "오늘 출시한 프리미엄 딥 쇼콜라 와플와플 앞뒤로 진한 초코 코팅을 📍와플대학 프리미엄 딥 쇼콜라 와플",
+      "channel": "온순이",
+      "subs": 5980,
+      "views": 28274,
+      "median": 1370,
+      "multiple": 20.6,
+      "hours": 23,
+      "formulas": [
+        "신상·한정"
+      ],
+      "query": "디저트 신상",
+      "url": "https://youtube.com/shorts/3qXGs2__9Nc",
+      "desc": "",
+      "tags": [],
+      "likes": 162,
+      "comments": 3,
+      "auto": {
+        "rise": 25,
+        "size": 2.3,
+        "fresh": 6.8,
+        "sum": 34.1
+      },
+      "thumbs": {
+        "vertical": "https://i.ytimg.com/vi/3qXGs2__9Nc/oardefault.jpg",
+        "frames": [
+          "https://i.ytimg.com/vi/3qXGs2__9Nc/hq1.jpg",
+          "https://i.ytimg.com/vi/3qXGs2__9Nc/hq2.jpg",
+          "https://i.ytimg.com/vi/3qXGs2__9Nc/hq3.jpg"
+        ]
+      },
+      "top_comments": [
+        {
+          "t": "초코 와플 아이스크림이 생각나네요. 진짜 맛있어서 자주 생각났었는데",
+          "like": 1
+        },
+        {
+          "t": "Что😮",
+          "like": 1
+        },
+        {
+          "t": "와플대학에서 오늘 출시한 프리미엄 딥 쇼콜라 와플 와플 앞뒤로 진한 초코 코팅을 입혀놔서 한입 베어 물 때마다 빠삭빠삭한 식감이 미쳤음ㅋㅋㅋ 많이 달지도 않고 할미 입맛엔 이게 최고였땨 📍 와플대학 프리미엄 딥 쇼콜라 와플 #와플대학 #신상디저트 #프",
+          "like": 0
+        }
+      ],
+      "video": {
+        "error": "yt-dlp: ERROR: [youtube] 3qXGs2__9Nc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
+        "sec": 8
+      }
+    },
+    "fTLw6SmIjdI": {
+      "title": "동지팥죽 새알심 물로 반죽하지 마세요🍀요리꿀팁/건강정보/음식/집밥/건강한 밥상",
+      "channel": "식물조아~ ☘️",
+      "subs": 123000,
+      "views": 88649,
+      "median": 6349,
+      "multiple": 14.0,
+      "hours": 47,
+      "formulas": [
+        "경고·실수",
+        "방법·꿀팁"
+      ],
+      "query": "음식 꿀팁",
+      "url": "https://youtube.com/shorts/fTLw6SmIjdI",
+      "desc": "",
+      "tags": [],
+      "likes": null,
+      "comments": null,
+      "auto": {
+        "rise": 23.8,
+        "size": 4.7,
+        "fresh": 3.5,
+        "sum": 32.0
+      },
+      "thumbs": {
+        "vertical": "https://i.ytimg.com/vi/fTLw6SmIjdI/oardefault.jpg",
+        "frames": [
+          "https://i.ytimg.com/vi/fTLw6SmIjdI/hq1.jpg",
+          "https://i.ytimg.com/vi/fTLw6SmIjdI/hq2.jpg",
+          "https://i.ytimg.com/vi/fTLw6SmIjdI/hq3.jpg"
+        ]
+      },
+      "top_comments": {
+        "off": "HTTP Error 403: Forbidden"
+      },
+      "video": {
+        "error": "yt-dlp: ERROR: [youtube] fTLw6SmIjdI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
+        "sec": 42
+      }
+    },
+    "epID9bCATb0": {
+      "title": "양배추 이 비율 모르면 손해입니다",
+      "channel": "내딸 은희tv",
+      "subs": 103000,
+      "views": 36555,
+      "median": 1265,
+      "multiple": 28.9,
+      "hours": 71,
+      "formulas": [
+        "경고·실수"
+      ],
+      "query": "제철 음식",
+      "url": "https://youtube.com/shorts/epID9bCATb0",
+      "desc": "🥬​양배추 이 비율 모르면 손해입니다! 매일 먹어도 질리지 않는 양배추 레시피 정리해 드려요. ​📌 재료 & 비율 ​양배추 [ ]g (또는 [ ]컵) ​[양념/소스/드레싱 재료 1]: [ ] ​[양념/소스/드레싱 재료 2]: [ ] ​선택 추가: [ ] ​🍳 만드는 순서 ​1. 양배추를 [ ] 모양으로 썰고 [세척/물기 제거]합니다. ​2. [비율에 맞춘 소스/조리 과정]을 넣고 버무립니다. ​3. [마무리 팁·보관 기간]을 확인해 주세요. ​🛒 영상 속 제품 정보 ​화면의 쇼핑하기 아이콘에서 확인 가능(구성·옵션은 판매 페이지 기준) ​💡 안내 ​본 게시물에는 제휴 링크/쇼핑 태그가 포함되어 있으며, 구매 시 일정 수수료가 지급될 수 있습니다. ​자동 더빙이 적용된 영상일 수 있으니 자막·설명을 함께 참고해 주세요. ​#양배추레시피 #양배추요리 #다이어트식단 #자취요리 #초간단레시피 #손질양배추 #쇼츠레시피 ​",
+      "tags": [],
+      "likes": 576,
+      "comments": 18,
+      "auto": {
+        "rise": 25,
+        "size": 2.8,
+        "fresh": 0.1,
+        "sum": 28.0
+      },
+      "thumbs": {
+        "vertical": "https://i.ytimg.com/vi/epID9bCATb0/oardefault.jpg",
+        "frames": [
+          "https://i.ytimg.com/vi/epID9bCATb0/hq1.jpg",
+          "https://i.ytimg.com/vi/epID9bCATb0/hq2.jpg",
+          "https://i.ytimg.com/vi/epID9bCATb0/hq3.jpg"
+        ]
+      },
+      "top_comments": [
+        {
+          "t": "☘️​양배추 요리, 비율만 맞추면 식감이 완전히 달라져요! 🥬 ​핵심 비율: 양배추 [ ] : [재료A] [ ] : [재료B] [ ] ​손질 팁: 물기 [ ] 빼기 / [ ] 썰기 ​영상 속 채썰기·손질 양배추 상품은 왼쪽 ‘쇼핑하기’ 태그에서 바로 ",
+          "like": 13
+        },
+        {
+          "t": "양배추 레시피 고맙습니다",
+          "like": 8
+        },
+        {
+          "t": "늘 먹는 양배추도 황금비율이 있었군요 맛있게 먹는 비법 하나 배워 갑니다 오늘 저녁 반찬은 양배추로 정해야겠어요. 😋 유익한 레시피 감사드리고 행복한 휴일 마무리하세요❤️",
+          "like": 7
+        },
+        {
+          "t": "좋은정보입니디ㅣ😅잘알고 따라해볼께요🎉🎉🎉",
+          "like": 7
+        },
+        {
+          "t": "네 감사합니다",
+          "like": 7
+        },
+        {
+          "t": "Buona domenica",
+          "like": 6
+        }
+      ],
+      "video": {
+        "error": "yt-dlp: ERROR: [youtube] epID9bCATb0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
+        "sec": 22
+      }
+    },
+    "heJjXXEKbMY": {
+      "title": "\"이번주 작정했네?\" 12월 4주차 트레이더스 신상 9가지!",
+      "channel": "방구석마트모아",
+      "subs": 11400,
+      "views": 80703,
+      "median": 11481,
+      "multiple": 7.0,
+      "hours": 42,
+      "formulas": [
+        "숫자·순위",
+        "물음",
+        "신상·한정"
+      ],
+      "query": "편의점 신상",
+      "url": "https://youtube.com/shorts/heJjXXEKbMY",
+      "desc": "",
+      "tags": [
+        "트레이더스",
+        "이마트트레이더스",
+        "트레이더스신상",
+        "이마트트레이더스신상",
+        "트레이더스추천템",
+        "트레이더스추천"
+      ],
+      "likes": 210,
+      "comments": 11,
+      "auto": {
+        "rise": 17.5,
+        "size": 4.5,
+        "fresh": 4.2,
+        "sum": 26.2
+      },
+      "thumbs": {
+        "vertical": "https://i.ytimg.com/vi/heJjXXEKbMY/oardefault.jpg",
+        "frames": [
+          "https://i.ytimg.com/vi/heJjXXEKbMY/hq1.jpg",
+          "https://i.ytimg.com/vi/heJjXXEKbMY/hq2.jpg",
+          "https://i.ytimg.com/vi/heJjXXEKbMY/hq3.jpg"
+        ]
+      },
+      "top_comments": [
+        {
+          "t": "왜이런리뷰는 목소리가 다똑같은거같지 ai인가요??",
+          "like": 1
+        },
+        {
+          "t": "어머 찹쌀떡!! 사러가야겟어여",
+          "like": 1
+        },
+        {
+          "t": "음식들 리뷰가 궁금한데요",
+          "like": 1
+        },
+        {
+          "t": "점마다 물건 들어오는게 차이가 있을수는 있죠?",
+          "like": 0
+        },
+        {
+          "t": "트레이더스 일산점 기준입니다",
+          "like": 0
+        },
+        {
+          "t": "트레이더스 12월 4주차 신상 또 난리 났네요! 👀💛 아니, 이번 주는 먹거리 신상이 왜 이렇게 잘 나왔죠?! 쫀득쫀득한 찹쌀떡부터 스타벅스 프라푸치노 플레이트 기획세트까지! 😍 심지어 컵누들은 무려 30개입 대용량에 일본에서 인기 있는 돈베이 유부우",
+          "like": 0
+        }
+      ],
+      "video": {
+        "error": "yt-dlp: ERROR: [youtube] heJjXXEKbMY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
+        "sec": 47
+      }
+    },
+    "GKnjG_2EdN0": {
+      "title": "짐승 다이어트 114일 차",
+      "channel": "닌자너구리",
+      "subs": 5390,
+      "views": 25483,
+      "median": 5528,
+      "multiple": 4.6,
+      "hours": 41,
+      "formulas": [],
+      "query": "다이어트 음식",
+      "url": "https://youtube.com/shorts/GKnjG_2EdN0",
+      "desc": "#광고 연말 맞이 속세맛 디저트 식단관리 정식 2종 가져왔어욤!! (with 딱 일주일 간 !프로필 링크에서 룩트 요거트볼 세트 할인가 구매 가능!) 씹천사 여러분 그간 잘 지내셨나요?간혹 디저트 참는 방법을 물어봐주신 분들이 계셨는데 다이어트 중에도 먹을 수 있는 씹천사 디저트 지금 바로 공유드립니다. 🧀 먹는 즉시 승천 가능한 #천사정식 w황치즈 그래놀라 꼬릿꼬릿한 단짠 맛에 당류 단 1g, 바삭한 식감까지 완전 과자처럼 먹을 수 있어요 고단백 룩트 띠크 요거트에 곁들여서 먹어보면 완전 카페에서 먹는 황치즈 소보로 푸딩같아요! 생리 때 먹는 룩트 정식으로는 초코 그래놀라 완전 강추 드립니다 🍌 끼끼들을 위한 바나나 최강조합 #끼끼정식 w피스타치오 그래놀라 룩트에서 가장 인기 많은 소보로 그래놀라에 피스타치오 원물 그대로 들어간 피스타치오 그래놀라 과일, 그래놀라까지 토핑 많은 요거트볼 먹을 때에는 촉촉한 마일드 요거트에 곁들이면 굿 끼끼동지들에게는 바나나&피스타치오&소보로 그래놀라 조합 추천드려요 🦝댓글이벤트 안내 룩트 그래놀라가 궁금하신 분들은 댓글에 ‘끼끼’ 남겨주세요! 인스타+유튜브 합 10분을 뽑아 룩트 그래놀라 5종을 선물로 보내드립니다!🪽 (당",
+      "tags": [],
+      "likes": 562,
+      "comments": 229,
+      "auto": {
+        "rise": 13.8,
+        "size": 2.0,
+        "fresh": 4.3,
+        "sum": 20.1
+      },
+      "thumbs": {
+        "vertical": "https://i.ytimg.com/vi/GKnjG_2EdN0/oardefault.jpg",
+        "frames": [
+          "https://i.ytimg.com/vi/GKnjG_2EdN0/hq1.jpg",
+          "https://i.ytimg.com/vi/GKnjG_2EdN0/hq2.jpg",
+          "https://i.ytimg.com/vi/GKnjG_2EdN0/hq3.jpg"
+        ]
+      },
+      "top_comments": [
+        {
+          "t": "들어가보니 진짜 이름 천사정식 끼끼정식으로 붙인거 개쳐웃겨요 ㅠㅠㅜㅜㅠㅜ",
+          "like": 55
+        },
+        {
+          "t": "114일 차 운동: 운동 생략 안녕하세요.. 아직도 어안이 벙벙한데 감사하게도 룩트 광고를 받게 되었습니다.. 여러분들이 영상 재밌게 봐주신 덕분이에요 진짜죽도록감사합니다 앞으로 더 열심히 살게요 ㅠ.ㅠ 저 ㄹㅇ대딩 시절부터 룩트 그릭요거트 3만개 먹",
+          "like": 30
+        },
+        {
+          "t": "끼끼 (광고너무축하해요♡ 룩트꺼 맛있는거ㅇㅈ)",
+          "like": 27
+        },
+        {
+          "t": "끼끼로 2행시 고 끼:사랑해 끼:닌자너구리 끼끼🐒",
+          "like": 7
+        },
+        {
+          "t": "끼끼 ... 광고가 이러케 웃길슈 있따니 ㅜㅋㅋㅋㅋ 끼끼 이부분 진짜 감동 ..",
+          "like": 4
+        },
+        {
+          "t": "끼얏 닌굴님 광고 축하드려요!!🎉 끼끼정식 천사정식ㅋㅋㅋㅋㅋㅋㅋㅋ 상세페이지에 ㄹㅇ 저렇게 나와있는게 개웃기고 괜히 제가 다 자랑스럽네요 앞으로도 계속 광고 많이 받으셨으면 좋겠어요👍🏻 닌굴님이 드시는거 넘미 맛나보여서 맨날 손민수하게돼요",
+          "like": 3
+        }
+      ],
+      "video": {
+        "skipped": "점수 위 5개만 받아요"
+      }
+    },
+    "raC5ri_cw5Y": {
+      "title": "요즘 유행하는 젼언니 쪽파라면!!",
+      "channel": "지멋",
+      "subs": 120000,
+      "views": 150245,
+      "median": 106469,
+      "multiple": 1.4,
+      "hours": 41,
+      "formulas": [],
+      "query": "요즘 유행 음식",
+      "url": "https://youtube.com/shorts/raC5ri_cw5Y",
+      "desc": "#젼언니 #쪽파라면 #자취요리 #신라면 #유행",
+      "tags": [],
+      "likes": 1901,
+      "comments": 39,
+      "auto": {
+        "rise": 3.0,
+        "size": 5.9,
+        "fresh": 4.3,
+        "sum": 13.2
+      },
+      "thumbs": {
+        "vertical": "https://i.ytimg.com/vi/raC5ri_cw5Y/oardefault.jpg",
+        "frames": [
+          "https://i.ytimg.com/vi/raC5ri_cw5Y/hq1.jpg",
+          "https://i.ytimg.com/vi/raC5ri_cw5Y/hq2.jpg",
+          "https://i.ytimg.com/vi/raC5ri_cw5Y/hq3.jpg"
+        ]
+      },
+      "top_comments": [
+        {
+          "t": "알배추 아니에요?! 😂😂",
+          "like": 151
+        },
+        {
+          "t": "지멋님..! 알배추 스테이크 같아요..!(속닥속닥",
+          "like": 58
+        },
+        {
+          "t": "ㅋㅋㅋㅋㅋㅋㅋ여기 지금 트렌드가 다 있습니다!!!!!!!!!!",
+          "like": 8
+        },
+        {
+          "t": "이별하고 지멋으로 힐링하며 밤에 울지 않기 챌린지",
+          "like": 7
+        },
+        {
+          "t": "월욜도 마싯겟지멋🤩🤩 전 아침으론 갈비탕에 밥 말아먹고 점심은 파주쪽에 있는 중국집에서 삼선우동이랑 탕수육 먹고 저녁은 돼지 불고기에다 밥 볶아먹었지요~~ 냠냠냠냠^^ 오늘 하루도 최고였어😁😁",
+          "like": 4
+        },
+        {
+          "t": "어니 지멋 나랑 숏츠 알고리즘 똑같나뵈 ㄹㅇ 내가 해먹어보고싶었던것만 쏙쏙 골라먹네",
+          "like": 1
+        }
+      ],
+      "video": {
+        "skipped": "점수 위 5개만 받아요"
+      }
+    },
+    "cslc00DGOFs": {
+      "title": "추운 겨울 시카고 본가에 모인 미국 가족이 직접 한식을 만들어 먹는 따뜻한 저녁",
+      "channel": "감동안테나",
+      "subs": 6970,
+      "views": 63866,
+      "median": 35154,
+      "multiple": 1.8,
+      "hours": 66,
+      "formulas": [
+        "해외·여행"
+      ],
+      "query": "해외 음식",
+      "url": "https://youtube.com/shorts/cslc00DGOFs",
+      "desc": "추운 시카고에서 가족에게 따뜻한 한 끼를 차리려는 외국인이 한인마트로 향합니다. 자연스러운 한국어 장보기 대화에 이어, 집에서는 국물과 음식으로 가족 식탁을 채웁니다. 재미있게 보셨다면 구독과 좋아요로 함께해 주세요! #한인마트 #한식집밥 #가족식사 #한국어 #떡국",
+      "tags": [
+        "한인마트",
+        "한식집밥",
+        "가족식사",
+        "한국어",
+        "떡국",
+        "시카고한식",
+        "외국인먹방",
+        "해외반응",
+        "짜장떡볶이",
+        "아기이유식"
+      ],
+      "likes": 508,
+      "comments": 6,
+      "auto": {
+        "rise": 5.3,
+        "size": 4.0,
+        "fresh": 0.8,
+        "sum": 10.2
+      },
+      "thumbs": {
+        "vertical": "https://i.ytimg.com/vi/cslc00DGOFs/oardefault.jpg",
+        "frames": [
+          "https://i.ytimg.com/vi/cslc00DGOFs/hq1.jpg",
+          "https://i.ytimg.com/vi/cslc00DGOFs/hq2.jpg",
+          "https://i.ytimg.com/vi/cslc00DGOFs/hq3.jpg"
+        ]
+      },
+      "top_comments": [
+        {
+          "t": "미국에도 추운겨울이네요 한인마트에서 한국 채소 떡뽁이 한국음식 맛있게 드세요",
+          "like": 7
+        },
+        {
+          "t": "떡국에 떡볶이까지 한 상 잘 차리셨네요 😊",
+          "like": 5
+        },
+        {
+          "t": "외국인이 한식 만들어봤자 퓨전식으로 만들어서 뭔가 약간 이상한데, 음식 때깔 뭐야? 왜캐 잘 만들었어?",
+          "like": 2
+        },
+        {
+          "t": "건배히는 애기 구엽다 😂😂😂",
+          "like": 1
+        },
+        {
+          "t": "시카고에서 손님과 직원분이 한국말로 대화를 한다 +_+",
+          "like": 0
+        },
+        {
+          "t": "이 가족 풀영상 링크나 주소좀 올려주세요. ㅎ",
+          "like": 0
         }
       ],
       "video": {
