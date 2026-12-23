@@ -1,5 +1,148 @@
 [
   {
+    "id": "2026-12-24-7-local",
+    "date": "2026-12-24",
+    "kind": "지역",
+    "title": "통영 먹거리, 충무김밥과 겨울 굴",
+    "summary": "통영 충무김밥은 더운 바다에서 김밥이 쉽게 상하자 밥만 김에 싸고 무김치와 오징어 반찬을 따로 낸 데서 나왔다는 설이 대표적이에요. 겨울 통영에서는 굴전, 석화찜, 굴국밥으로 제철 굴을 먹어요.",
+    "caption": "겨울 통영엔 뭐가 있을까요? 충무김밥이랑 굴이요\n\n01 충무김밥\n김에 밥만 싸고 무김치와 매콤한 오징어 반찬을 따로 내는 통영 대표 먹거리예요. 더운 바다에서 김밥이 쉽게 상하자 밥과 반찬을 나눠 내면서 이런 모양이 됐다는 설이 대표적이에요. 통영의 옛 이름이 '충무'라 이름이 붙었고, 1981년 국풍81 행사를 계기로 전국에 알려졌다고 해요.\n02 겨울엔 굴\n겨울 통영에서는 굴전, 석화찜, 굴국밥처럼 굴 하나로 여러 가지를 즐길 수 있대요. 굴은 충분히 익혀 드세요.\n03 통영산 생굴\n수협중앙회는 12월 22일 겨울 제철 기획전에서 통영산 생굴 1kg을 20% 할인한다고 밝혔어요.\n\n충무김밥 이야기는 설이 여럿이에요. 여러분은 충무김밥, 좋아하세요?",
+    "tags": [
+      "통영먹거리",
+      "충무김밥",
+      "통영굴",
+      "통영여행",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://www.segye.com/newsView/20260819506361",
+      "https://thetravelnews.co.kr/2026/12/winter-tongyeong-travel-hansando-oysters/",
+      "https://www.thepublic.kr/news/articleView.html?idxno=332776"
+    ],
+    "credits": [
+      "by Junho Jung at Flickr from South Korea (CC BY 3.0) · commons.wikimedia.org/?curid=7806581",
+      "사진: Suzi Kim / Unsplash",
+      "사진: Mitili Mitili / Unsplash",
+      "사진: Anima Visual / Unsplash"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-24/2026-12-24-7-local.mp4",
+    "seconds": 12.4,
+    "size_mb": 3.1,
+    "yt_title": "충무김밥은 왜 속이 없을까? 겨울 통영 먹거리는 굴까지",
+    "sha256": "46e3598b2d6e72237536a72daa5d14f4bfbf1fbd870bc34adc9ce91e0c729256"
+  },
+  {
+    "id": "2026-12-24-3-dinner",
+    "date": "2026-12-24",
+    "kind": "저녁",
+    "title": "목요일 저녁 아직 못 골랐어? 탄탄멘·마르게리타피자·안심스테이크·샤브샤브",
+    "summary": "크리스마스이브 목요일 저녁 메뉴로 탄탄멘·마르게리타피자·안심스테이크·샤브샤브 넷을 추천해요.",
+    "caption": "목요일 저녁, 아직 못 골랐어요? 내가 골라 줄게요.\n\n진한 깨 국물 탄탄멘\n크리스마스이브엔 마르게리타피자\n분위기 내는 안심스테이크\n추운 밤엔 샤브샤브\n\n이브 저녁은 어느 쪽? 댓글로 기다릴게요.",
+    "tags": [
+      "목요일저녁메뉴",
+      "저녁메뉴추천",
+      "오늘뭐먹지",
+      "샤브샤브",
+      "먹고갈지도"
+    ],
+    "sources": [],
+    "credits": [
+      "사진: Brelyn Bashrum / Unsplash",
+      "사진: Cera / Unsplash",
+      "사진: Justus Menke / Unsplash",
+      "사진: Yuika Takamura / Unsplash"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-24/2026-12-24-3-dinner.mp4",
+    "seconds": 24.4,
+    "size_mb": 2.8,
+    "yt_title": "목요일 저녁 메뉴 아직 못 골랐어? 탄탄멘·마르게리타피자·안심스테이크·샤브샤브 중에 골라 줄게",
+    "sha256": "29a63247cadfecab9ff62b1b2c32062885ccb7010f643f6d3970b70c02944b2c",
+    "held": "확인 필요"
+  },
+  {
+    "id": "2026-12-24-2-news",
+    "date": "2026-12-24",
+    "kind": "소식",
+    "title": "가을배추 생산량 26.3% 늘었어요, 작년 값이 올라서 더 심은 걸까",
+    "summary": "국가데이터처에 따르면 올해 가을배추 생산량은 129만 3천 톤으로 작년보다 26.3% 늘어 4년 만에 증가했어요. 가을무는 16.4%, 사과는 10.9%, 배는 6.9% 늘었어요.",
+    "caption": "올해 가을배추가 작년보다 26.3%나 늘었다는데, 왜 이렇게 늘었을까요?\n가을배추 생산량 · 가을무 · 사과 배 작황, 12월 24일 먹거리 이슈\n\n배추: 국가데이터처가 12월 23일 발표한 조사에서 올해 가을배추 생산량은 129만 3천 톤으로 작년(102만 4천 톤)보다 26.3% 늘었어요. 3년 연속 줄다가 4년 만에 늘었고, 2022년 이후 가장 많아요.\n\n까닭: 작년 출하기 가격이 오르면서 재배면적이 늘었고 병충해 등 피해가 줄었다고 밝혔어요. 가을무도 파종기 가격이 오르며 면적이 늘어 43만 6천 톤으로 16.4% 늘었어요.\n\n과일: 사과는 49만 7천 톤으로 10.9%, 배는 21만 1천 톤으로 6.9% 늘었어요. 둘 다 2022년 이후 가장 많아요.\n\n이 조사는 생산량이고, 앞으로의 소비자 값을 말해 주는 건 아니에요.\n\n올해 김장 배추값, 작년보다 어땠어요?\n\n출처: 국가데이터처(12월 23일), 연합뉴스·매일경제·푸드투데이(12월 23일)",
+    "tags": [
+      "배추가격",
+      "김장",
+      "사과배",
+      "오늘의뉴스",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://stock.mk.co.kr/news/view/1222668",
+      "https://www.foodtoday.or.kr/news/article.html?no=210902"
+    ],
+    "credits": [
+      "사진: Jason Leung / Unsplash",
+      "사진: Jina Oh / Unsplash",
+      "사진: Julia Kicova / Unsplash",
+      "사진: Rafael Peier / Unsplash",
+      "사진: engin akyurt / Unsplash",
+      "사진: liam matthews / Unsplash"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-24/2026-12-24-2-news-1.jpg",
+    "seconds": null,
+    "size_mb": 1.7,
+    "yt_title": "가을배추 생산량 26.3% 늘었어요, 작년 값 때문에 더 심은 걸까",
+    "format": "cards",
+    "files": [
+      "2026-12-24-2-news-1.jpg",
+      "2026-12-24-2-news-2.jpg",
+      "2026-12-24-2-news-3.jpg",
+      "2026-12-24-2-news-4.jpg",
+      "2026-12-24-2-news-5.jpg",
+      "2026-12-24-2-news-6.jpg"
+    ],
+    "urls": [
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-24/2026-12-24-2-news-1.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-24/2026-12-24-2-news-2.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-24/2026-12-24-2-news-3.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-24/2026-12-24-2-news-4.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-24/2026-12-24-2-news-5.jpg",
+      "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-24/2026-12-24-2-news-6.jpg"
+    ],
+    "sha256": "117e3c26a9b58596045c69f48112418054c4b484a060b8b4d590fc9f7bb46be5",
+    "held": "차단"
+  },
+  {
+    "id": "2026-12-24-10-voice",
+    "date": "2026-12-24",
+    "kind": "해설",
+    "title": "탕수육 부먹 찍먹 논쟁, 과자까지 번졌어요",
+    "summary": "오리온은 소스에 찍어 먹는 찍먹 스낵 10종을 국내외에서 팔고, 베트남에서 지난 9월 현지 인플루언서 리뷰가 140만 건 조회수·좋아요를 기록했다고 12월 23일 밝혔어요.",
+    "caption": "탕수육, 부먹이세요 찍먹이세요? 이 논쟁이 과자까지 번졌어요.\n\n오리온은 12월 23일 소스에 찍어 먹는 '찍먹' 스낵을 국내외에서 팔고 있다고 밝혔어요. 2004년 오!감자 딥을 낸 데 이어 2017년부터 제품 이름에 '찍먹'을 넣었고, 오!감자·나쵸·예감·꼬북칩 등 10종을 팔고 있대요. 베트남에는 '무엇이든 찍어 먹어야 한다'는 뜻의 표현이 있을 정도라고 하고, 지난 9월 현지 인플루언서의 찍먹 스낵 리뷰 콘텐츠는 조회수와 좋아요가 합쳐 140만 건이었다고 해요. 중국에서는 올해 열대과일 맛과 훈제 바비큐 맛 소스를 담은 예감 한정판 2종도 냈어요. 모두 회사가 밝힌 내용이에요.\n\n탕수육은 부먹이세요, 찍먹이세요? 댓글로 알려 주세요.\n\n출처: 데일리인베스트(12월 23일), 뉴스웰(12월 23일)",
+    "tags": [
+      "찍먹",
+      "부먹",
+      "오리온",
+      "탕수육",
+      "먹고갈지도"
+    ],
+    "sources": [
+      "https://www.dailyinvest.kr/news/articleView.html?idxno=73128",
+      "https://www.newswell.co.kr/news/articleView.html?idxno=24773"
+    ],
+    "credits": [
+      "사진: Kateryna Hliznitsova / Unsplash",
+      "사진: Dan Michael Sinadjan / Unsplash",
+      "사진: Snappr / Unsplash",
+      "사진: Ashwini Chaudhary / Unsplash",
+      "사진: Emiliano Vittoriosi / Unsplash",
+      "사진: Hybrid Storytellers / Unsplash",
+      "영상: Pexels"
+    ],
+    "url": "https://github.com/hong2-kim/jecheol-feed/releases/download/v2026-12-24/2026-12-24-10-voice.mp4",
+    "seconds": 43.5,
+    "size_mb": 6.3,
+    "yt_title": "탕수육 부먹 찍먹 논쟁이 과자까지 번졌어요, 베트남 반응은",
+    "sha256": "237970c383322e52e7ea68d468c2188faea9064ee82f2b7681121bd32648b47d",
+    "held": "확인 필요"
+  },
+  {
     "id": "2026-12-23-4-find",
     "date": "2026-12-23",
     "kind": "발견",
