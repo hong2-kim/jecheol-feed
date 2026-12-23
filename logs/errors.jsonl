@@ -61,3 +61,7 @@
 {"time": "2026-12-15T23:56:28+09:00", "where": "fetch:news:\"푸드 인플루언서\" OR \"먹방 유튜버\" 협업", "message": "HTTP Error 429: Too Many Requests"}
 {"time": "2026-12-16T01:21:45+09:00", "where": "notify", "message": "2026-12-16 글이 없어요"}
 {"time": "2026-12-17T10:20:05+09:00", "where": "fetch:tat-th", "message": "<urlopen error [Errno 101] Network is unreachable>"}
+{"time": "2026-12-23T09:12:54+09:00", "where": "fetch:mfds-notice", "message": "<urlopen error timed out>"}
+{"time": "2026-12-23T09:12:54+09:00", "where": "fetch:cdc-food", "message": "no element found: line 1, column 0"}
+{"time": "2026-12-23T09:13:56+09:00", "where": "fetch:tat-th", "message": "<urlopen error [Errno 101] Network is unreachable>"}
+{"time": "2026-12-23T09:13:58+09:00", "where": "fetch:foodbank", "message": "no element found: line 1, column 0"}
