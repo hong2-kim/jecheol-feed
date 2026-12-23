@@ -1,0 +1,238 @@
+{
+ "plan_hook": {
+  "pick": "먹거리",
+  "why": "겨울 남해안 제철 굴과 충무김밥이 가장 직접적인 궁금증이라 첫 장면 뒤 바로 보여 줌",
+  "others": [
+   "호기심",
+   "유머"
+  ]
+ },
+ "title_pick": {
+  "candidates": [
+   "겨울 통영 가면 굴부터, 충무김밥은 왜 속이 없을까",
+   "통영 충무김밥 속이 없는 까닭, 겨울엔 굴까지",
+   "통영 가면 뭐 먹지? 충무김밥이랑 굴"
+  ],
+  "pick": "충무김밥은 왜 속이 없을까? 겨울 통영 먹거리는 굴까지",
+  "like": "태안 게국지(12-17 지역 쇼츠, 배수 미확인)",
+  "sure": "낮음"
+ },
+ "kind": "지역",
+ "subject": "통영 먹거리",
+ "title": "통영 먹거리, 충무김밥과 겨울 굴",
+ "yt_title": "충무김밥은 왜 속이 없을까? 겨울 통영 먹거리는 굴까지",
+ "yt_keyword": "통영 먹거리",
+ "yt_related": [
+  "충무김밥 이름",
+  "통영 굴",
+  "통영 여행",
+  "겨울 통영",
+  "통영 중앙시장"
+ ],
+ "yt_tags": [
+  "통영 먹거리",
+  "충무김밥 이름",
+  "통영 굴",
+  "겨울 통영 여행",
+  "통영 대표 음식",
+  "경남 통영",
+  "통영여행",
+  "굴 제철"
+ ],
+ "yt_hashtags": [
+  "통영먹거리",
+  "충무김밥",
+  "통영여행"
+ ],
+ "yt_lead": "충무김밥이 왜 속 없는 김밥인지, 겨울 통영 먹거리인 굴과 함께 알아봐요.",
+ "thumb": {
+  "head": "충무김밥\n[[속이 없는 까닭]]",
+  "sub": "겨울엔 [[굴]]까지",
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korea-Tongyeong%20food-Chungmu%20gimbap-01.jpg?width=1600",
+   "shows": "통영 한 식당 접시에 담긴 충무김밥(김에 밥만 만 작은 김밥)과 곁들인 무김치(위키미디어 제목 'Korea-Tongyeong food-Chungmu gimbap')",
+   "match": "정확",
+   "about": "충무김밥",
+   "rights": "위키미디어 공용 CC BY 3.0 · Junho Jung",
+   "credit": "by Junho Jung at Flickr from South Korea (CC BY 3.0) · commons.wikimedia.org/?curid=7806581",
+   "terms": {
+    "url": "https://commons.wikimedia.org/wiki/File:Korea-Tongyeong_food-Chungmu_gimbap-01.jpg",
+    "checked": "2026-12-24",
+    "scope": "CC BY 3.0, 저작자 표시",
+    "ok": true
+   },
+   "fit": "cover"
+  }
+ },
+ "summary": "통영 충무김밥은 더운 바다에서 김밥이 쉽게 상하자 밥만 김에 싸고 무김치와 오징어 반찬을 따로 낸 데서 나왔다는 설이 대표적이에요. 겨울 통영에서는 굴전, 석화찜, 굴국밥으로 제철 굴을 먹어요.",
+ "region": {
+  "title_scope": "통영",
+  "places": [
+   {
+    "name": "통영 중앙전통시장",
+    "address": "경상남도 통영시",
+    "admin": "경상남도 통영시",
+    "source": "여행레저신문 2026-12-16"
+   },
+   {
+    "name": "욕지도",
+    "address": "경상남도 통영시 욕지면",
+    "admin": "경상남도 통영시 욕지면",
+    "source": "Unsplash 사진 위치 표기"
+   }
+  ],
+  "foods": [
+   {
+    "name": "충무김밥",
+    "why": "통영의 어업과 뱃길 문화에서 나온 대표 먹거리예요. 통영의 옛 이름 '충무'에서 이름이 왔고 1981년 국풍81을 계기로 전국에 알려졌어요",
+    "source": "세계일보 2026-08-19, 한국민속대백과사전"
+   },
+   {
+    "name": "굴",
+    "why": "겨울 통영의 대표 제철 음식으로 굴전·석화찜·굴국밥으로 먹고, 수협은 통영산 생굴을 겨울 제철 기획전에서 소개했어요",
+    "source": "여행레저신문 2026-12-16, 더퍼블릭 2026-12-22"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "dur": 2.0,
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1606666476184-7d2940f2db90?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/05lt1ZQWymE",
+    "credit": "사진: Suzi Kim / Unsplash",
+    "shows": "경남 통영시 욕지면 바닷가 마을과 항구, 푸른 바다 위 작은 섬들(Unsplash 위치 표기 '통영시 경상남도')",
+    "match": "분위기",
+    "about": "통영 풍경",
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-24",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    },
+    "general": true,
+    "fit": "cover"
+   },
+   "kicker": "맛을 찾아 떠나는 여행 · 경남 통영",
+   "title": "겨울 남해 가면?\n[[먹고갈지도]]에서\n뭐 있나 구경할까?",
+   "size": 96
+  },
+  {
+   "type": "card",
+   "dur": 2.8,
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korea-Tongyeong%20food-Chungmu%20gimbap-01.jpg?width=1600",
+    "shows": "통영 한 식당 접시에 담긴 충무김밥(김에 밥만 만 작은 김밥)과 곁들인 무김치(위키미디어 제목 'Korea-Tongyeong food-Chungmu gimbap')",
+    "match": "정확",
+    "about": "충무김밥",
+    "rights": "위키미디어 공용 CC BY 3.0 · Junho Jung",
+    "credit": "by Junho Jung at Flickr from South Korea (CC BY 3.0) · commons.wikimedia.org/?curid=7806581",
+    "terms": {
+     "url": "https://commons.wikimedia.org/wiki/File:Korea-Tongyeong_food-Chungmu_gimbap-01.jpg",
+     "checked": "2026-12-24",
+     "scope": "CC BY 3.0, 저작자 표시",
+     "ok": true
+    }
+   },
+   "chip": "01 · 속 없는 김밥",
+   "headline": "통영\n[[충무김밥]]",
+   "line": "밥만 싸고 반찬은 따로 내요",
+   "about": "충무김밥"
+  },
+  {
+   "type": "card",
+   "dur": 2.8,
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1729269524124-1645db0b0ff5?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/TnZnJO4DSdQ",
+    "credit": "사진: Mitili Mitili / Unsplash",
+    "shows": "나무 탁자 위 접시에 얼음과 레몬 조각을 곁들여 담은 생굴(굴 일반 사진, 통영에서 찍은 사진은 아님)",
+    "match": "같은 종류",
+    "about": "굴 일반",
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-24",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    },
+    "general": true
+   },
+   "chip": "02 · 겨울 제철",
+   "headline": "겨울 통영\n[[굴]]부터",
+   "line": "굴전·석화찜·굴국밥이 있어요",
+   "general": true
+  },
+  {
+   "type": "card",
+   "dur": 2.4,
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1633321094192-388268512e0f?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/XaLh3Nakkz4",
+    "credit": "사진: Anima Visual / Unsplash",
+    "shows": "얼음 위에 올린 껍질째 생굴(굴 일반 사진, 통영에서 찍은 사진은 아님)",
+    "match": "같은 종류",
+    "about": "굴 일반",
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-24",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    },
+    "general": true
+   },
+   "chip": "03 · 수협도 소개",
+   "headline": "통영산\n[[생굴]]",
+   "line": "수협이 겨울 제철 기획전에 올렸어요",
+   "general": true
+  }
+ ],
+ "caption": "겨울 통영엔 뭐가 있을까요? 충무김밥이랑 굴이요\n\n01 충무김밥\n김에 밥만 싸고 무김치와 매콤한 오징어 반찬을 따로 내는 통영 대표 먹거리예요. 더운 바다에서 김밥이 쉽게 상하자 밥과 반찬을 나눠 내면서 이런 모양이 됐다는 설이 대표적이에요. 통영의 옛 이름이 '충무'라 이름이 붙었고, 1981년 국풍81 행사를 계기로 전국에 알려졌다고 해요.\n02 겨울엔 굴\n겨울 통영에서는 굴전, 석화찜, 굴국밥처럼 굴 하나로 여러 가지를 즐길 수 있대요. 굴은 충분히 익혀 드세요.\n03 통영산 생굴\n수협중앙회는 12월 22일 겨울 제철 기획전에서 통영산 생굴 1kg을 20% 할인한다고 밝혔어요.\n\n충무김밥 이야기는 설이 여럿이에요. 여러분은 충무김밥, 좋아하세요?",
+ "tags": [
+  "통영먹거리",
+  "충무김밥",
+  "통영굴",
+  "통영여행"
+ ],
+ "sources": [
+  "https://www.segye.com/newsView/20260819506361",
+  "https://thetravelnews.co.kr/2026/12/winter-tongyeong-travel-hansando-oysters/",
+  "https://www.thepublic.kr/news/articleView.html?idxno=332776"
+ ],
+ "credits": [
+  "by Junho Jung at Flickr from South Korea (CC BY 3.0) · commons.wikimedia.org/?curid=7806581",
+  "사진: Suzi Kim / Unsplash",
+  "사진: Mitili Mitili / Unsplash",
+  "사진: Anima Visual / Unsplash"
+ ],
+ "followup": {
+  "of": "2026-10-27/6-story-v4",
+  "new": "12월 22일 수협 겨울 제철 굴 소비 촉진, 통영산 생굴 20% 기획전과 겨울 통영 굴 요리"
+ },
+ "dates": {
+  "checked": "2026-12-24",
+  "sources": [
+   {
+    "url": "https://www.segye.com/newsView/20260819506361",
+    "published": "2026-08-19",
+    "modified": "2026-08-19"
+   },
+   {
+    "url": "https://thetravelnews.co.kr/2026/12/winter-tongyeong-travel-hansando-oysters/",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+   },
+   {
+    "url": "https://www.thepublic.kr/news/articleView.html?idxno=332776",
+    "published": "2026-12-22",
+    "modified": "2026-12-22"
+   }
+  ]
+ },
+ "review": {
+  "photo_sheet": "436f8f301203"
+ }
+}

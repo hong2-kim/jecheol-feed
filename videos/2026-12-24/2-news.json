@@ -1,0 +1,314 @@
+{
+ "kind": "소식",
+ "format": "cards",
+ "mode": "story",
+ "pill": "이슈",
+ "subject": "2026-12-24 이슈 · 가을배추 26.3%·가을무 16.4% 증가, 값이 오르면 이듬해 더 심는다",
+ "title": "가을배추 생산량 26.3% 늘었어요, 작년 값이 올라서 더 심은 걸까",
+ "summary": "국가데이터처에 따르면 올해 가을배추 생산량은 129만 3천 톤으로 작년보다 26.3% 늘어 4년 만에 증가했어요. 가을무는 16.4%, 사과는 10.9%, 배는 6.9% 늘었어요.",
+ "kicker": "12월 24일 목요일",
+ "meta": {
+  "angle": "시차·왜",
+  "fallback": "",
+  "click": "김장 끝낸 뒤에도 배추·무·사과값이 궁금한 20~40대가 '작년 값이 올라서 올해 더 심었다'는 시차의 까닭이 놀라워 눌러 볼 것",
+  "exclude": "통계 발표라 값 숫자는 없지만, 연말 할인 나열이나 연예인 소식보다 먹거리 사실이 분명하고 여러 매체가 확인",
+  "others": [
+   {
+    "name": "이마트·롯데마트 연말 홈파티 할인",
+    "click": "크리스마스 할인이 궁금해 누름",
+    "exclude": "할인 나열형이라 성적이 낮은 꼴, 지난 12-16 이마트 소식과 겹침"
+   },
+   {
+    "name": "아워홈 당면쏙어묵탕 출시",
+    "click": "신제품이 궁금해 누름",
+    "exclude": "회사 제품 사진 이용 조건 미확인"
+   }
+  ]
+ },
+ "thumb": {
+  "head": "배추 생산\n[[26.3%↑]]",
+  "sub": "작년 [[값 때문]]이었대요",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1779738192854-92a3daec9b45?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/BCXgdJJ5nPY",
+   "credit": "사진: Jason Leung / Unsplash",
+   "shows": "햇빛 아래 줄지어 놓인 배추 여러 포기(배추 일반 사진)",
+   "match": "같은 종류",
+   "about": "배추 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-24",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   },
+   "fit": "cover"
+  }
+ },
+ "cover": {
+  "label": "오늘의 먹거리 이슈",
+  "title": "올해 가을배추\n[[26.3% 늘었다고?]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1779738192854-92a3daec9b45?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/BCXgdJJ5nPY",
+   "credit": "사진: Jason Leung / Unsplash",
+   "shows": "햇빛 아래 줄지어 놓인 배추 여러 포기(배추 일반 사진)",
+   "match": "같은 종류",
+   "about": "배추 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-24",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   }
+  }
+ },
+ "cards": [
+  {
+   "tag": "생산",
+   "headline": "가을배추\n[[4년 만에 증가]]",
+   "big": "129만 3천 톤",
+   "why": [
+    "작년 102만 4천 톤보다 26.3% ↑",
+    "2022년 이후 가장 많아요"
+   ],
+   "src": "국가데이터처 · 12월 23일 발표(연합뉴스·매일경제 보도)",
+   "basis": "2026년 가을배추 생산량 · 작년 대비",
+   "q": "얼마나 늘었어?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1797173519299-b58ef7642e65?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/RygTnBxKbhI",
+    "credit": "사진: Rafael Peier / Unsplash",
+    "shows": "시장 나무 상자 위에 쌓인 배추 포기들(배추 일반 사진, 아래쪽에 콜리플라워가 조금 보임)",
+    "match": "같은 종류",
+    "about": "배추 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-24",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "tag": "까닭",
+   "headline": "배추·무 모두\n[[값 오른 뒤 늘었어요]]",
+   "big": "면적 ↑ 피해 ↓",
+   "why": [
+    "작년 출하기·파종기 값이 올라 면적이 늘고",
+    "병충해 등 피해도 줄었어요"
+   ],
+   "src": "국가데이터처 · 12월 23일 발표(연합뉴스·매일경제 보도)",
+   "basis": "국가데이터처가 밝힌 증가 까닭(가을배추·가을무)",
+   "q": "왜 늘었어?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1762710526515-b5c1f45d69ef?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/0BCwHPrs9hM",
+    "credit": "사진: liam matthews / Unsplash",
+    "shows": "상자에 담긴 흰 무 여러 개(아래쪽에 여주도 보임, 무 일반 사진)",
+    "match": "같은 종류",
+    "about": "무 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-24",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "type": "chart",
+   "tag": "비교",
+   "headline": "무·사과·배도\n[[다 늘었어요]]",
+   "chart": {
+    "unit": "% ↑",
+    "note": "2026년 생산량 · 작년 대비 증가율",
+    "bars": [
+     {
+      "label": "가을배추",
+      "value": 26.3
+     },
+     {
+      "label": "가을무",
+      "value": 16.4
+     },
+     {
+      "label": "사과",
+      "value": 10.9
+     },
+     {
+      "label": "배",
+      "value": 6.9
+     },
+     {
+      "label": "콩",
+      "value": 5.0
+     }
+    ],
+    "hi": 0
+   },
+   "why": [
+    "사과 49만 7천 톤, 배 21만 1천 톤",
+    "둘 다 2022년 이후 가장 많아요"
+   ],
+   "src": "국가데이터처 · 12월 23일 발표(연합뉴스·매일경제 보도)",
+   "basis": "생산량 · 작년 대비",
+   "q": "다른 건?"
+  },
+  {
+   "type": "compare",
+   "tag": "비교",
+   "headline": "사과와 배\n[[냉해 피해가 줄었어요]]",
+   "sides": [
+    {
+     "label": "사과",
+     "value": "10.9% ↑",
+     "note": "49만 7천 톤",
+     "photo": {
+      "url": "https://images.unsplash.com/photo-1636958925527-1c98a88458d2?w=2000&q=85&fm=jpg",
+      "page": "https://unsplash.com/photos/SQ5c4RZUKVE",
+      "credit": "사진: Julia Kicova / Unsplash",
+      "shows": "바구니에 가득 담긴 빨간 사과(사과 일반 사진)",
+      "match": "같은 종류",
+      "about": "사과 일반",
+      "general": true,
+      "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+      "terms": {
+       "url": "https://unsplash.com/license",
+       "checked": "2026-12-24",
+       "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+       "ok": true
+      }
+     }
+    },
+    {
+     "label": "배",
+     "value": "6.9% ↑",
+     "note": "21만 1천 톤",
+     "photo": {
+      "url": "https://images.unsplash.com/photo-1635843124409-4fa9fb5faa78?w=2000&q=85&fm=jpg",
+      "page": "https://unsplash.com/photos/b3x86Ga1pH8",
+      "credit": "사진: engin akyurt / Unsplash",
+      "shows": "노랗고 갈색 점이 있는 배 더미(배 일반 사진)",
+      "match": "같은 종류",
+      "about": "배 일반",
+      "general": true,
+      "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+      "terms": {
+       "url": "https://unsplash.com/license",
+       "checked": "2026-12-24",
+       "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+       "ok": true
+      }
+     }
+    }
+   ],
+   "arrow": false,
+   "hi": 0,
+   "why": [
+    "가격이 오르며 면적이 늘었고",
+    "냉해 등 피해가 줄었어요"
+   ],
+   "src": "국가데이터처 · 12월 23일 발표(연합뉴스·매일경제 보도)",
+   "basis": "생산량 · 작년 대비",
+   "q": "과일은?"
+  },
+  {
+   "type": "summary",
+   "tag": "정리",
+   "headline": "배추 생산량\n[[4년 만에 늘었어요]]",
+   "points": [
+    "가을배추 129만 3천 톤, 26.3% ↑",
+    "가을무 43만 6천 톤, 16.4% ↑",
+    "사과·배는 2022년 이후 최대"
+   ],
+   "ask": "올해 김장 배추값, 작년보다 어땠어요?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1784648340910-044f2312e030?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/nbV7Nj4xI3A",
+    "credit": "사진: Jina Oh / Unsplash",
+    "shows": "햇빛 드는 밭에서 자라는 푸른 배추들(배추 일반 사진)",
+    "match": "같은 종류",
+    "about": "배추 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-24",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  }
+ ],
+ "caption": "올해 가을배추가 작년보다 26.3%나 늘었다는데, 왜 이렇게 늘었을까요?\n가을배추 생산량 · 가을무 · 사과 배 작황, 12월 24일 먹거리 이슈\n\n배추: 국가데이터처가 12월 23일 발표한 조사에서 올해 가을배추 생산량은 129만 3천 톤으로 작년(102만 4천 톤)보다 26.3% 늘었어요. 3년 연속 줄다가 4년 만에 늘었고, 2022년 이후 가장 많아요.\n\n까닭: 작년 출하기 가격이 오르면서 재배면적이 늘었고 병충해 등 피해가 줄었다고 밝혔어요. 가을무도 파종기 가격이 오르며 면적이 늘어 43만 6천 톤으로 16.4% 늘었어요.\n\n과일: 사과는 49만 7천 톤으로 10.9%, 배는 21만 1천 톤으로 6.9% 늘었어요. 둘 다 2022년 이후 가장 많아요.\n\n이 조사는 생산량이고, 앞으로의 소비자 값을 말해 주는 건 아니에요.\n\n올해 김장 배추값, 작년보다 어땠어요?\n\n출처: 국가데이터처(12월 23일), 연합뉴스·매일경제·푸드투데이(12월 23일)",
+ "tags": [
+  "배추가격",
+  "김장",
+  "사과배",
+  "오늘의뉴스"
+ ],
+ "sources": [
+  "https://stock.mk.co.kr/news/view/1222668",
+  "https://www.foodtoday.or.kr/news/article.html?no=210902"
+ ],
+ "credits": [
+  "사진: Jason Leung / Unsplash",
+  "사진: Jina Oh / Unsplash",
+  "사진: Julia Kicova / Unsplash",
+  "사진: Rafael Peier / Unsplash",
+  "사진: engin akyurt / Unsplash",
+  "사진: liam matthews / Unsplash"
+ ],
+ "yt_title": "가을배추 생산량 26.3% 늘었어요, 작년 값 때문에 더 심은 걸까",
+ "yt_keyword": "가을배추 생산량",
+ "yt_related": [
+  "배추 가격",
+  "가을무 생산량",
+  "사과 생산량",
+  "김장 배추",
+  "농산물 가격"
+ ],
+ "yt_tags": [
+  "가을배추 생산량",
+  "배추 가격",
+  "가을무",
+  "사과 생산량",
+  "배 생산량",
+  "국가데이터처"
+ ],
+ "yt_hashtags": [
+  "배추가격",
+  "김장",
+  "먹거리뉴스"
+ ],
+ "yt_lead": "국가데이터처에 따르면 올해 가을배추 생산량은 작년보다 26.3% 늘어 4년 만에 증가했어요.",
+ "followup": {
+  "of": "2026-11-19/10-voice",
+  "new": "12월 23일 국가데이터처 확정 생산량: 가을배추 129만 3천 톤 26.3%↑, 가을무 16.4%↑, 사과 10.9%·배 6.9%↑"
+ },
+ "dates": {
+  "checked": "2026-12-24",
+  "sources": [
+   {
+    "url": "https://stock.mk.co.kr/news/view/1222668",
+    "published": "2026-12-23"
+   },
+   {
+    "url": "https://www.foodtoday.or.kr/news/article.html?no=210902",
+    "published": "2026-12-23"
+   }
+  ],
+  "stat_period": "2026년 생산량, 작년 대비"
+ },
+ "review": {
+  "photo_sheet": "881b6916561f"
+ }
+}

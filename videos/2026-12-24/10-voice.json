@@ -1,0 +1,286 @@
+{
+ "format": "voice",
+ "kind": "해설",
+ "subject": "탕수육 부먹 찍먹 논쟁 · 오리온 찍먹 스낵 해외 판매",
+ "plan_hook": {
+  "pick": "유머",
+  "why": "탕수육 부먹·찍먹 편 가르기 물음으로 열고 끝에서 다시 던져 댓글을 부른다. 해외 비교·편의점 과자 갈래, 터진 쇼츠 꼴(물음+의외의 해외 반응)",
+  "others": [
+   "호기심",
+   "먹거리"
+  ]
+ },
+ "title_pick": {
+  "candidates": [
+   "탕수육 부먹 찍먹 논쟁이 과자까지 번졌어요, 베트남 반응은",
+   "베트남엔 무엇이든 찍어 먹는다는 말이 있대요 오리온 찍먹 스낵",
+   "부먹이세요 찍먹이세요? 오리온이 찍먹 스낵을 해외에 판 이유"
+  ],
+  "pick": "탕수육 부먹 찍먹 논쟁이 과자까지 번졌어요, 베트남 반응은",
+  "like": "2026-11-10 한국 김 1등 손님은 일본일까(물음 꼴, 1천 회대), 해외 반응 꼴",
+  "sure": "낮음"
+ },
+ "title": "탕수육 부먹 찍먹 논쟁, 과자까지 번졌어요",
+ "yt_title": "탕수육 부먹 찍먹 논쟁이 과자까지 번졌어요, 베트남 반응은",
+ "headline": "탕수육 논쟁이\n[[과자까지?]]",
+ "thumb": {
+  "sub": "베트남은 [[140만 건]]",
+  "photo": {
+   "url": "vault:photos/ig-17858490511112483.jpg",
+   "shows": "부먹·찍먹 논쟁에 나오는 탕수육(위)과 짜장면(아래)이 담긴 접시 두 개(사용자가 직접 찍은 사진)",
+   "match": "정확",
+   "about": "탕수육",
+   "own": true
+  }
+ },
+ "narrator": "puck",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "puck"
+  ],
+  "why": "부먹·찍먹 편 가르기 농담으로 열고 해외 반응 숫자를 짚어 주는 경쾌한 이야기라 Puck 솔로(오늘 저녁 추천 Aoede 와 다르게)"
+ },
+ "script_check": {
+  "score": 8,
+  "fix": "첫 문장을 부먹 찍먹 편 가르기 물음으로 걸고, 2번 예고(해외 반응)를 7번 문장 전에 보여 줌. 회사 발표는 '오리온이 밝혔어요'로 출처를 밝힘"
+ },
+ "summary": "오리온은 소스에 찍어 먹는 찍먹 스낵 10종을 국내외에서 팔고, 베트남에서 지난 9월 현지 인플루언서 리뷰가 140만 건 조회수·좋아요를 기록했다고 12월 23일 밝혔어요.",
+ "lines": [
+  {
+   "say": "탕수육, [[부먹]]이세요 [[찍먹]]이세요?",
+   "photo": {
+    "url": "vault:photos/ig-17858490511112483.jpg",
+    "shows": "부먹·찍먹 논쟁에 나오는 탕수육(위)과 짜장면(아래)이 담긴 접시 두 개(사용자가 직접 찍은 사진)",
+    "match": "정확",
+    "about": "탕수육",
+    "own": true
+   },
+   "about": "탕수육"
+  },
+  {
+   "say": "끝까지 보면, [[해외 반응]]까지 알려 드려요.",
+   "chip": "끝까지 보면 해외 반응",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1685044158887-051e518c4410?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/lW_QTDpNR3w",
+    "credit": "사진: Kateryna Hliznitsova / Unsplash",
+    "shows": "주황 바탕 위 감자칩이 담긴 그릇과, 케첩 소스에 감자칩을 찍는 모습(소스에 찍어 먹는 찍먹 스낵 일반 사진, 오리온 제품 아님)",
+    "match": "같은 종류",
+    "about": "소스에 찍어 먹는 스낵",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-24",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "about": "소스에 찍어 먹는 스낵",
+   "general": true
+  },
+  {
+   "say": "이 싸움이 과자로도 번졌어요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1638992147673-691d43e64386?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/dvf3Lv_E-EU",
+    "credit": "사진: Hybrid Storytellers / Unsplash",
+    "shows": "손으로 나초 한 조각을 하얀 치즈 소스에 찍는 모습(찍어 먹는 과자와 소스 일반 사진)",
+    "match": "같은 종류",
+    "about": "소스에 찍어 먹는 과자",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-24",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "about": "소스에 찍어 먹는 과자",
+   "general": true
+  },
+  {
+   "say": "국내 한 과자 회사는, [[2004년]]에 소스에 찍어 먹는 과자를 처음 냈다고 해요.",
+   "chip": "2004년 과자 딥",
+   "video": {
+    "url": "https://www.pexels.com/download/video/6398850/",
+    "from": 0,
+    "page": "https://www.pexels.com/video/a-person-dipping-a-nacho-into-the-orange-sauce-6398850/",
+    "credit": "영상: Pexels",
+    "shows": "나초 한 조각을 주황·초록·붉은색 소스 그릇에 찍는 영상(칩 소스 찍먹 일반 영상)",
+    "rights": "Pexels 무료 라이선스(상업적 이용·수정 가능, 표기 의무 없음)",
+    "match": "같은 종류"
+   },
+   "about": "칩 소스 찍먹",
+   "general": true
+  },
+  {
+   "say": "그러다 [[2017년]]부터는, 제품 이름에 우리말을 넣었어요.",
+   "chip": "2017년 이름에 우리말",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1565685715002-ad8fb82681c1?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/tGsGXI-Qf8c",
+    "credit": "사진: Dan Michael Sinadjan / Unsplash",
+    "shows": "손으로 칩을 집어 컵에 담긴 소스에 찍는 모습(찍먹 칩과 찍먹 소스 일반 사진)",
+    "match": "같은 종류",
+    "about": "칩 소스 찍먹",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-24",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "about": "칩 소스 찍먹",
+   "general": true
+  },
+  {
+   "say": "지금은 인기 과자 [[열 종류]]를, 소스에 찍어 먹는 꼴로 팔고 있어요.",
+   "chip": "10종",
+   "video": {
+    "url": "https://www.pexels.com/download/video/7653241/",
+    "from": 0,
+    "page": "https://www.pexels.com/video/person-dipping-fries-in-ketchup-7653241/",
+    "credit": "영상: Pexels",
+    "shows": "케첩 그릇이 놓인 갓 튀긴 감자튀김 영상(소스 찍먹 스낵 일반 영상)",
+    "rights": "Pexels 무료 라이선스(상업적 이용·수정 가능, 표기 의무 없음)",
+    "match": "같은 종류"
+   },
+   "about": "소스 찍먹",
+   "general": true
+  },
+  {
+   "say": "베트남 젊은 층에는, 무엇이든 소스에 찍어야 한다는 말이 있대요.",
+   "chip": "베트남 소스 문화",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1734989435134-7e4885259231?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/RJEiGBWr5w8",
+    "credit": "사진: Snappr / Unsplash",
+    "shows": "나무 도마 위 작은 그릇 셋에 담긴 초록색·붉은색 소스(찍먹 소스 일반 사진)",
+    "match": "같은 종류",
+    "about": "여러 가지 소스",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-24",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "about": "여러 가지 소스",
+   "general": true
+  },
+  {
+   "say": "지난 9월, 현지 인플루언서의 리뷰는, 조회수와 좋아요가 [[140만 건]]이었어요.",
+   "chip": "리뷰 140만 건",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1788843303734-f0543a2e9839?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/a-ZPQ8UZxoU",
+    "credit": "사진: Ashwini Chaudhary / Unsplash",
+    "shows": "접시에 감자칩을 둘러놓고 가운데 작은 그릇에 연한 주황색 딥 소스를 담은 모습(찍먹 스낵 칩과 딥 일반 사진)",
+    "match": "같은 종류",
+    "about": "칩과 딥",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-24",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "about": "칩과 딥",
+   "general": true
+  },
+  {
+   "say": "중국에서는 올해, 열대과일 맛 소스를 담은 예감, 특별판 [[2종]]을 냈어요.",
+   "chip": "중국 특별판 2종",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1528751014936-863e6e7a319c?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/ONQ86GlHs3c",
+    "credit": "사진: Emiliano Vittoriosi / Unsplash",
+    "shows": "무늬 그릇에 담긴 감자칩(감자 스낵 칩 일반 사진)",
+    "match": "같은 종류",
+    "about": "감자칩",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-24",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "about": "감자칩",
+   "general": true
+  },
+  {
+   "say": "자, 탕수육은 부먹인가요? 아니면 찍먹인가요? 댓글로 편 갈라 주세요.",
+   "chip": "부먹 vs 찍먹"
+  }
+ ],
+ "caption": "탕수육, 부먹이세요 찍먹이세요? 이 논쟁이 과자까지 번졌어요.\n\n오리온은 12월 23일 소스에 찍어 먹는 '찍먹' 스낵을 국내외에서 팔고 있다고 밝혔어요. 2004년 오!감자 딥을 낸 데 이어 2017년부터 제품 이름에 '찍먹'을 넣었고, 오!감자·나쵸·예감·꼬북칩 등 10종을 팔고 있대요. 베트남에는 '무엇이든 찍어 먹어야 한다'는 뜻의 표현이 있을 정도라고 하고, 지난 9월 현지 인플루언서의 찍먹 스낵 리뷰 콘텐츠는 조회수와 좋아요가 합쳐 140만 건이었다고 해요. 중국에서는 올해 열대과일 맛과 훈제 바비큐 맛 소스를 담은 예감 한정판 2종도 냈어요. 모두 회사가 밝힌 내용이에요.\n\n탕수육은 부먹이세요, 찍먹이세요? 댓글로 알려 주세요.\n\n출처: 데일리인베스트(12월 23일), 뉴스웰(12월 23일)",
+ "tags": [
+  "찍먹",
+  "부먹",
+  "오리온",
+  "탕수육"
+ ],
+ "sources": [
+  "https://www.dailyinvest.kr/news/articleView.html?idxno=73128",
+  "https://www.newswell.co.kr/news/articleView.html?idxno=24773"
+ ],
+ "credits": [
+  "사진: Kateryna Hliznitsova / Unsplash",
+  "사진: Dan Michael Sinadjan / Unsplash",
+  "사진: Snappr / Unsplash",
+  "사진: Ashwini Chaudhary / Unsplash",
+  "사진: Emiliano Vittoriosi / Unsplash",
+  "사진: Hybrid Storytellers / Unsplash",
+  "영상: Pexels"
+ ],
+ "yt_keyword": "부먹 찍먹",
+ "yt_related": [
+  "탕수육 부먹 찍먹",
+  "오리온 찍먹 스낵",
+  "오!감자 찍먹",
+  "베트남 스낵",
+  "K스낵"
+ ],
+ "yt_tags": [
+  "부먹 찍먹",
+  "탕수육 부먹 찍먹",
+  "오리온 찍먹",
+  "오!감자",
+  "꼬북칩",
+  "K스낵 해외"
+ ],
+ "yt_hashtags": [
+  "부먹찍먹",
+  "오리온",
+  "K스낵"
+ ],
+ "yt_lead": "탕수육 부먹 찍먹 논쟁이 과자까지 번져, 오리온이 찍먹 스낵 10종을 국내외에서 팔고 있다고 밝혔어요.",
+ "dates": {
+  "checked": "2026-12-24",
+  "sources": [
+   {
+    "url": "https://www.dailyinvest.kr/news/articleView.html?idxno=73128",
+    "published": "2026-12-23"
+   },
+   {
+    "url": "https://www.newswell.co.kr/news/articleView.html?idxno=24773",
+    "published": "2026-12-23"
+   }
+  ],
+  "stat_period": "베트남 리뷰 조회수·좋아요 합계는 지난 9월 기준(오리온 발표)"
+ },
+ "review": {
+  "photo_sheet": "a1aa36183d59"
+ }
+}

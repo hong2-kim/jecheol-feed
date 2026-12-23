@@ -1,0 +1,234 @@
+{
+ "format": "voice",
+ "layout": "rec",
+ "kind": "저녁",
+ "intro": 7,
+ "length": [
+  20,
+  30
+ ],
+ "narrator": "aoede",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "aoede"
+  ],
+  "why": "크리스마스이브 저녁에 따뜻하게 권하는 추천이라 부드러운 Aoede 솔로(어제 Achird 와 다르게)"
+ },
+ "subject": "목요일 저녁 (탄탄멘·마르게리타피자·안심스테이크·샤브샤브)",
+ "title": "목요일 저녁 아직 못 골랐어? 탄탄멘·마르게리타피자·안심스테이크·샤브샤브",
+ "summary": "크리스마스이브 목요일 저녁 메뉴로 탄탄멘·마르게리타피자·안심스테이크·샤브샤브 넷을 추천해요.",
+ "headline": "목요일 저녁\n[[아직 못 골랐어?]]",
+ "small": "목요일 저녁, 오늘의 넷",
+ "thumb": {
+  "head": "목요일 저녁\n[[아직 못 골랐어?]]",
+  "sub": "이브에 [[딱 넷]]만 추천",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1772494047915-79042d21eb09?w=2000&q=85&fm=jpg",
+   "shows": "토마토와 바질이 올라간 마르게리타피자 한 판",
+   "match": "같은 종류",
+   "about": "마르게리타피자",
+   "general": true,
+   "credit": "사진: Brelyn Bashrum / Unsplash",
+   "page": "https://unsplash.com/photos/OHKYsQUnLwQ",
+   "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)"
+  }
+ },
+ "yt_title": "목요일 저녁 메뉴 아직 못 골랐어? 탄탄멘·마르게리타피자·안심스테이크·샤브샤브 중에 골라 줄게",
+ "yt_keyword": "목요일 저녁 메뉴",
+ "yt_related": [
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "크리스마스이브 저녁 메뉴",
+  "탄탄멘",
+  "샤브샤브",
+  "마르게리타피자"
+ ],
+ "yt_tags": [
+  "목요일 저녁 메뉴",
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "크리스마스이브 저녁",
+  "탄탄멘",
+  "마르게리타피자",
+  "안심스테이크",
+  "샤브샤브"
+ ],
+ "yt_hashtags": [
+  "목요일저녁메뉴",
+  "오늘뭐먹지",
+  "저녁메뉴추천"
+ ],
+ "yt_lead": "크리스마스이브 목요일 저녁 메뉴 고민될 때, 탄탄멘·마르게리타피자·안심스테이크·샤브샤브 넷 중에 골라 줄게요.",
+ "caption": "목요일 저녁, 아직 못 골랐어요? 내가 골라 줄게요.\n\n진한 깨 국물 탄탄멘\n크리스마스이브엔 마르게리타피자\n분위기 내는 안심스테이크\n추운 밤엔 샤브샤브\n\n이브 저녁은 어느 쪽? 댓글로 기다릴게요.",
+ "tags": [
+  "목요일저녁메뉴",
+  "저녁메뉴추천",
+  "오늘뭐먹지",
+  "샤브샤브"
+ ],
+ "sources": [],
+ "credits": [
+  "사진: Brelyn Bashrum / Unsplash",
+  "사진: Cera / Unsplash",
+  "사진: Justus Menke / Unsplash",
+  "사진: Yuika Takamura / Unsplash"
+ ],
+ "menu_pick": {
+  "menus": [
+   "탄탄멘",
+   "마르게리타피자",
+   "안심스테이크",
+   "샤브샤브"
+  ],
+  "from": "dinner_pick(후보 18개 확인, 날씨 cold)",
+  "why": {
+   "탄탄멘": "37일 만, 면 칸을 일본식 깨 국물로",
+   "마르게리타피자": "크리스마스이브, 양식 한 칸",
+   "안심스테이크": "이브 분위기 내는 구이 칸",
+   "샤브샤브": "추운 밤 국물 칸"
+  }
+ },
+ "dates": {
+  "checked": "2026-12-24"
+ },
+ "title_pick": {
+  "candidates": [
+   "목요일 저녁 아직 못 골랐어? 탄탄멘·마르게리타피자·안심스테이크·샤브샤브",
+   "목요일 저녁 내가 골라 줄게, 크리스마스이브 메뉴 넷"
+  ],
+  "pick": "목요일 저녁 메뉴 아직 못 골랐어? 탄탄멘·마르게리타피자·안심스테이크·샤브샤브 중에 골라 줄게",
+  "like": "화요일 저녁 아직 못 골랐어 꼴(저녁 추천 중앙값 178회, 어제 내가 골라 줄게와 번갈아)",
+  "sure": "낮음"
+ },
+ "lines": [
+  {
+   "say": "목요일 저녁, 아직 못 골랐어?",
+   "nosub": true,
+   "show": {
+    "thumb": true
+   }
+  },
+  {
+   "say": "내가 골라 줄게. 오늘은 이 넷!",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "fade": 0.45,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1657251261595-6ac234bca24e?w=2000&q=85&fm=jpg",
+       "shows": "다진 고기와 파, 반숙란, 붉은 고추기름이 올라간 하얀 깨 국물의 탄탄멘 한 그릇",
+       "match": "같은 종류",
+       "about": "탄탄멘",
+       "general": true,
+       "credit": "사진: Yuika Takamura / Unsplash",
+       "page": "https://unsplash.com/photos/vbx6QU249z8",
+       "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1772494047915-79042d21eb09?w=2000&q=85&fm=jpg",
+       "shows": "토마토와 바질이 올라간 마르게리타피자 한 판",
+       "match": "같은 종류",
+       "about": "마르게리타피자",
+       "general": true,
+       "credit": "사진: Brelyn Bashrum / Unsplash",
+       "page": "https://unsplash.com/photos/OHKYsQUnLwQ",
+       "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=2000&q=85&fm=jpg",
+       "shows": "겉을 노릇하게 구워 속이 분홍빛인 안심스테이크 같은 소고기 스테이크 조각(부위는 알 수 없음)",
+       "match": "같은 종류",
+       "about": "안심스테이크",
+       "general": true,
+       "credit": "사진: Justus Menke / Unsplash",
+       "page": "https://unsplash.com/photos/62XLglIrTJc",
+       "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1614104030967-5ca61a54247b?w=2000&q=85&fm=jpg",
+       "shows": "샤브샤브 냄비 가득 둘러놓은 채소와 얇게 썬 고기 접시가 있는 한 상",
+       "match": "같은 종류",
+       "about": "샤브샤브",
+       "general": true,
+       "credit": "사진: Cera / Unsplash",
+       "page": "https://unsplash.com/photos/muV_8wy4mzw",
+       "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "진한 깨 국물에 얼얼 매콤한 탄탄멘!",
+   "subs": [
+    "진한 깨 국물에",
+    "얼얼 매콤한 탄탄멘!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 0
+   }
+  },
+  {
+   "say": "크리스마스이브니까 바삭한 마르게리타피자!",
+   "subs": [
+    "크리스마스이브니까",
+    "바삭한 마르게리타피자!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 1
+   }
+  },
+  {
+   "say": "오늘은 분위기 좀 내볼까요? 육즙 가득 안심스테이크.",
+   "subs": [
+    "오늘은 분위기 좀 내볼까요?",
+    "육즙 가득 안심스테이크."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 2
+   }
+  },
+  {
+   "say": "추운 밤엔 샤브샤브 한 냄비 어때요?",
+   "read": "추운 밤에는 샤브샤브 한 냄비 어때요?",
+   "subs": [
+    "추운 밤엔",
+    "샤브샤브 한 냄비 어때요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 3
+   }
+  },
+  {
+   "say": "이브 저녁은 어느 쪽? 댓글로 기다릴게요.",
+   "subs": [
+    "이브 저녁은 어느 쪽?",
+    "댓글로 기다릴게요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true
+   }
+  }
+ ],
+ "review": {
+  "photo_sheet": "cd2e2c15944b"
+ }
+}
