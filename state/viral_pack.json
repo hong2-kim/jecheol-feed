@@ -3395,7 +3395,7 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] MBUgeNYm2GE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
+        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
         "sec": 60
       }
     },
@@ -3457,8 +3457,8 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] OL9EseFQ_ME: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
-        "sec": 43
+        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
+        "sec": 60
       }
     },
     "Xl74B69I0rc": {
@@ -3578,8 +3578,8 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] mJbTK3ziNxg: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
-        "sec": 7
+        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
+        "sec": 60
       }
     },
     "LdBTzSO3lYs": {
@@ -3622,8 +3622,8 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] LdBTzSO3lYs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
-        "sec": 20
+        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
+        "sec": 60
       }
     },
     "FzCSrUqnfOs": {
@@ -3673,8 +3673,8 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] FzCSrUqnfOs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
-        "sec": 82
+        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
+        "sec": 60
       }
     },
     "Cl0T36reDv0": {
