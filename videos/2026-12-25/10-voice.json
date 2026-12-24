@@ -1,0 +1,250 @@
+{
+ "format": "voice",
+ "kind": "해설",
+ "subject": "일본 크리스마스 치킨 예약 문화",
+ "plan_hook": {
+  "pick": "호기심",
+  "why": "크리스마스 당일이라 '일본은 왜 KFC?' 물음으로 열고 1970·1974·2,920엔·시즌 매출 10배 숫자로 잇는다. 국내외 비교+물음 꼴(우리 채널 해외 비교 ▲)",
+  "others": [
+   "유머",
+   "먹거리"
+  ]
+ },
+ "title_pick": {
+  "candidates": [
+   "일본 크리스마스 치킨, KFC 예약 안 하면 못 먹는 이야기",
+   "크리스마스 치킨, 일본에선 1974년부터 KFC가 시작했어요",
+   "일본 크리스마스 KFC 예약 전쟁, 시즌 매출이 월평균 10배"
+  ],
+  "pick": "일본 크리스마스 치킨, KFC 예약 안 하면 못 먹는 이야기",
+  "like": "2026-11-27 불닭볶음면 해외서 더 팔려?(2.7배, 해외 비교 물음), 2026-10-17 요즘 편의점 김밥 난리 난 이유(4.8배)",
+  "sure": "낮음"
+ },
+ "title": "일본은 크리스마스에 치킨? 예약 안 하면 못 먹어요",
+ "yt_title": "일본 크리스마스 치킨, KFC 예약 안 하면 못 먹는 이야기",
+ "headline": "일본 크리스마스\n[[왜 치킨?]]",
+ "thumb": {
+  "sub": "시즌 매출 [[10배]]",
+  "photo": {
+   "url": "vault:photos/ig-17844803954166573.jpg",
+   "shows": "나무 테이블 위 종이 바스켓에 담긴 프라이드치킨(사용자가 직접 찍은 사진, 일반 치킨 사진)",
+   "match": "같은 종류",
+   "about": "프라이드치킨 일반",
+   "general": true,
+   "own": true
+  }
+ },
+ "narrator": "achird",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "achird"
+  ],
+  "why": "크리스마스 날 친구에게 '일본은 이렇대' 하고 알려 주는 일반 음식 이야기라 친근한 Achird 솔로(어제 Puck 과 다르게)"
+ },
+ "script_check": {
+  "score": 8,
+  "fix": "첫 문장을 예약 못 하면 못 먹는다는 의외의 사실로 걸고, 2번 예고(시작된 사연)를 8·9번 문장에서 '여러 설'로 정직하게 풀었다. 숫자는 아시아경제·스미스소니언 출처, 매출 10배는 보도 기준임을 카드에 적음"
+ },
+ "lines": [
+  {
+   "say": "크리스마스에 치킨 드세요? 일본에선 예약 안 하면 [[못 먹는]] 치킨이에요.",
+   "video": {
+    "url": "https://www.pexels.com/download/video/36712863/",
+    "from": 0,
+    "page": "https://www.pexels.com/video/delicious-fried-chicken-platter-with-dip-36712863/",
+    "credit": "영상: Pexels",
+    "shows": "금속 트레이에 담긴 튀김옷 입힌 치킨 조각을 젓가락으로 집는 영상(일반 프라이드치킨 영상, KFC 제품 아님)",
+    "rights": "Pexels 무료 라이선스(상업적 이용·수정 가능, 표기 의무 없음)",
+    "match": "같은 종류"
+   },
+   "about": "프라이드치킨 일반",
+   "general": true
+  },
+  {
+   "say": "끝까지 보면, [[이 일이 시작된 사연]]까지 알려 드려요.",
+   "chip": "끝까지 보면 시작된 사연",
+   "photo": {
+    "url": "vault:photos/ig-17844803954166573.jpg",
+    "shows": "나무 테이블 위 종이 바스켓에 담긴 프라이드치킨(사용자가 직접 찍은 사진, 일반 치킨 사진)",
+    "match": "같은 종류",
+    "about": "프라이드치킨 일반",
+    "general": true,
+    "own": true
+   },
+   "about": "프라이드치킨 일반",
+   "general": true
+  },
+  {
+   "say": "주인공은 [[일본]] KFC예요.",
+   "video": {
+    "url": "https://www.pexels.com/download/video/35291926/",
+    "from": 0,
+    "page": "https://www.pexels.com/video/vibrant-nightlife-in-tokyo-s-shibuya-crossing-35291926/",
+    "credit": "영상: Pexels",
+    "shows": "밤 도쿄 시부야 교차로와 번화가 위에서 내려다본 영상(일본 도쿄 거리 분위기, KFC 매장 장면 아님)",
+    "rights": "Pexels 무료 라이선스(상업적 이용·수정 가능, 표기 의무 없음)",
+    "match": "같은 종류"
+   },
+   "about": "일본 도쿄 거리 분위기",
+   "general": true
+  },
+  {
+   "say": "일본 1호점은, [[1970년]] 나고야에 문을 열었어요.",
+   "chip": "1호점 1970년 나고야",
+   "photo": {
+    "url": "vault:photos/ig-17902837834018387.jpg",
+    "shows": "종이를 깐 바스켓에 수북이 담긴 양념·후라이드 치킨(사용자가 직접 찍은 사진, 일반 치킨 사진)",
+    "match": "같은 종류",
+    "about": "프라이드치킨 일반",
+    "general": true,
+    "own": true
+   },
+   "about": "프라이드치킨 일반",
+   "general": true
+  },
+  {
+   "say": "그리고 [[1974년]]부터, 전국 매장이 크리스마스 행사를 열었죠.",
+   "chip": "1974년 전 매장 행사",
+   "video": {
+    "url": "https://www.pexels.com/download/video/30488069/",
+    "from": 0,
+    "page": "https://www.pexels.com/video/bustling-nightlife-in-shinjuku-s-kabukicho-district-30488069/",
+    "credit": "영상: Pexels",
+    "shows": "비 오는 밤 도쿄 신주쿠 가부키초 간판 거리와 우산 쓴 사람들(일본 도쿄 거리 분위기, 크리스마스 행사 장면 아님)",
+    "rights": "Pexels 무료 라이선스(상업적 이용·수정 가능, 표기 의무 없음)",
+    "match": "같은 종류"
+   },
+   "about": "일본 도쿄 거리 분위기",
+   "general": true
+  },
+  {
+   "say": "첫 크리스마스 세트는 치킨과 와인, [[2,920엔]]이었대요.",
+   "chip": "첫 세트 2,920엔",
+   "photo": {
+    "url": "vault:photos/ig-17889011221139666.jpg",
+    "shows": "양념치킨과 감자튀김이 담긴 접시(사용자가 직접 찍은 사진, 일반 치킨 사진)",
+    "match": "같은 종류",
+    "about": "프라이드치킨 일반",
+    "general": true,
+    "own": true
+   },
+   "about": "프라이드치킨 일반",
+   "general": true,
+   "gap": 0.6,
+   "read": "첫 크리스마스 세트는 치킨과 와인, 이천구백이십 엔이었대요."
+  },
+  {
+   "say": "일부 매장은 이브에 문을 닫고, [[예약한 사람]] 몫만 팔았어요.",
+   "chip": "이브엔 예약분만",
+   "video": {
+    "url": "https://www.pexels.com/download/video/37303070/",
+    "from": 0,
+    "page": "https://www.pexels.com/video/crispy-fried-chicken-with-garlic-on-leaf-plate-37303070/",
+    "credit": "영상: Pexels",
+    "shows": "바나나잎 접시 위 마늘을 곁들인 바삭한 닭튀김(일반 프라이드치킨 영상)",
+    "rights": "Pexels 무료 라이선스(상업적 이용·수정 가능, 표기 의무 없음)",
+    "match": "같은 종류"
+   },
+   "about": "프라이드치킨 일반",
+   "general": true
+  },
+  {
+   "say": "크리스마스 시즌 매출은, 평소 한 달 평균의 [[10배]]라고 해요.",
+   "chip": "시즌 매출 월평균 10배",
+   "card": {
+    "type": "bars",
+    "title": "일본 KFC [[크리스마스 시즌]] 매출",
+    "sub": "월평균 매출을 100으로 봤을 때",
+    "rows": [
+     {
+      "name": "월평균",
+      "value": 100,
+      "label": "100"
+     },
+     {
+      "name": "크리스마스 시즌",
+      "value": 1000,
+      "label": "1000 · [[10배]]",
+      "hl": true
+     }
+    ],
+    "scale": 0.55,
+    "src": "아시아경제 2022년 12월 24일 보도"
+   }
+  },
+  {
+   "say": "한 점장의 아이디어라는 얘기가 가장 유명하지만, 시작엔 [[여러 설]]이 있어요.",
+   "chip": "시작은 여러 설",
+   "photo": {
+    "url": "vault:photos/ig-17896184177349288.jpg",
+    "shows": "상자에 담긴 간장 양념 치킨과 콜라(사용자가 직접 찍은 사진, 일반 치킨 사진)",
+    "match": "같은 종류",
+    "about": "프라이드치킨 일반",
+    "general": true,
+    "own": true
+   },
+   "about": "프라이드치킨 일반",
+   "general": true
+  },
+  {
+   "say": "자, 크리스마스엔 [[치킨]]이세요? 아니면 [[케이크]]세요? 댓글로 알려 주세요.",
+   "chip": "치킨 vs 케이크"
+  }
+ ],
+ "summary": "일본에선 1974년부터 KFC 전 매장이 크리스마스 행사를 열었고, 크리스마스 시즌 매출이 월평균의 10배라고 보도됐어요.",
+ "caption": "크리스마스에 치킨 드세요? 일본에선 이게 예약 안 하면 못 먹는 치킨이에요.\n\n아시아경제 보도에 따르면 일본 KFC 1호점은 1970년 나고야에 열었고, 1974년부터 전 매장이 크리스마스 행사를 열었어요. 첫 크리스마스 세트는 치킨과 와인 2,920엔이었다고 미국 스미스소니언 매거진이 전했어요. 2022년에는 일부 매장이 이브에 문을 닫고 예약분만 팔았고, 크리스마스 시즌 매출이 월평균의 10배라고 해요. 시작에 대해서는 한 점장의 마케팅이라는 이야기를 비롯해 여러 설이 있어요.\n\n크리스마스엔 치킨이세요, 케이크세요? 댓글로 알려 주세요.\n\n출처: 아시아경제(2022년 12월 24일), 스미스소니언 매거진(2012년 12월 14일)",
+ "tags": [
+  "크리스마스치킨",
+  "일본KFC",
+  "크리스마스음식",
+  "치킨"
+ ],
+ "sources": [
+  "https://view.asiae.co.kr/article/2022122313344230639",
+  "https://www.smithsonianmag.com/arts-culture/why-japan-is-obsessed-with-kentucky-fried-chicken-on-christmas-1-161666960"
+ ],
+ "credits": [
+  "영상: Pexels"
+ ],
+ "yt_keyword": "일본 크리스마스 치킨",
+ "yt_related": [
+  "일본 KFC 크리스마스",
+  "크리스마스 치킨",
+  "KFC 예약",
+  "크리스마스 음식",
+  "일본 크리스마스"
+ ],
+ "yt_tags": [
+  "일본 크리스마스 치킨",
+  "일본 KFC 크리스마스",
+  "크리스마스 치킨",
+  "크리스마스 음식",
+  "KFC 예약",
+  "일본 문화"
+ ],
+ "yt_hashtags": [
+  "일본크리스마스",
+  "크리스마스치킨",
+  "KFC"
+ ],
+ "yt_lead": "일본 크리스마스 치킨 문화, KFC가 1974년부터 크리스마스 행사를 연 이야기와 시즌 매출 10배 보도를 정리했어요.",
+ "dates": {
+  "checked": "2026-12-25",
+  "sources": [
+   {
+    "url": "https://view.asiae.co.kr/article/2022122313344230639",
+    "published": "2022-12-24",
+    "modified": "2022-12-25"
+   },
+   {
+    "url": "https://www.smithsonianmag.com/arts-culture/why-japan-is-obsessed-with-kentucky-fried-chicken-on-christmas-1-161666960",
+    "published": "2012-12-14"
+   }
+  ],
+  "stat_period": "매출 10배는 2022년 12월 아시아경제 보도 기준, 첫 세트 가격은 1974년"
+ },
+ "review": {
+  "photo_sheet": "4b059ab16045"
+ }
+}

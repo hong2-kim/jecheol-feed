@@ -1,0 +1,319 @@
+{
+ "kind": "소식",
+ "format": "cards",
+ "mode": "story",
+ "pill": "이슈",
+ "subject": "2026-12-25 이슈 · 배추값 변화와 농가 걱정",
+ "title": "배추 도매값 작년의 절반, 값 싸졌는데 농민은 왜 울상일까",
+ "summary": "12월 가락시장 배추 도매값은 10kg 5,524원으로 작년 12월(10,811원)의 절반 수준이에요. 올해 김장배추 수요는 9.1% 줄 것으로 보이고, 정부는 더 사들이는 중이에요.",
+ "kicker": "12월 25일 금요일",
+ "meta": {
+  "angle": "변화 크기",
+  "fallback": "",
+  "click": "김장 끝낸 20~40대가 '배추값 반값'인데 소매 한 포기는 3천 원대인 까닭과, 싼 값이 내년 값을 흔든다는 말에 눌러 보고 가족에게 보냄",
+  "exclude": "어제(12-24) 배추 생산량 카드의 후속이라 겹칠 수 있음, 값·수급 새 숫자(도매 반값, 수요 9.1%↓, 정부 비축)로 다른 물음을 던짐",
+  "others": [
+   {
+    "name": "연말 홈파티 먹거리 할인(이마트·롯데마트)",
+    "click": "크리스마스 장보기 할인이 궁금해 누름",
+    "exclude": "할인 나열형이라 성적이 낮은 꼴, 12-16 이마트 소식과 겹침"
+   },
+   {
+    "name": "사과·배 생산량 증가",
+    "click": "과일값 궁금해 누름",
+    "exclude": "어제 카드에서 이미 다룸"
+   }
+  ]
+ },
+ "thumb": {
+  "head": "배추 도매값\n[[작년의 절반]]",
+  "sub": "그런데 [[농민은 울상]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1797173519299-b58ef7642e65?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/RygTnBxKbhI",
+   "credit": "사진: Rafael Peier / Unsplash",
+   "shows": "시장 나무 상자 위에 쌓인 배추 여러 포기(배추 일반 사진, 옆에 콜리플라워)",
+   "match": "같은 종류",
+   "about": "배추 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-25",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   },
+   "fit": "cover"
+  }
+ },
+ "cover": {
+  "label": "오늘의 먹거리 이슈",
+  "title": "배추 도매값 절반\n[[농민은 왜 울상?]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1797173519299-b58ef7642e65?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/RygTnBxKbhI",
+   "credit": "사진: Rafael Peier / Unsplash",
+   "shows": "시장 나무 상자 위에 쌓인 배추 여러 포기(배추 일반 사진, 옆에 콜리플라워)",
+   "match": "같은 종류",
+   "about": "배추 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-25",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   }
+  }
+ },
+ "cards": [
+  {
+   "type": "compare",
+   "tag": "가격",
+   "headline": "배추 도매값\n[[작년의 절반]]",
+   "sides": [
+    {
+     "label": "작년 12월",
+     "value": "10,811원",
+     "note": "10kg"
+    },
+    {
+     "label": "올해 12월",
+     "value": "5,524원",
+     "note": "10kg"
+    }
+   ],
+   "arrow": true,
+   "hi": 1,
+   "why": [
+    "서울 가락시장 12월 평균 도매값이에요",
+    "12월 15일까지 거래 기준이에요"
+   ],
+   "src": "한국농촌경제연구원 · 12월 15일 기준(중앙일보 보도)",
+   "basis": "가락시장 배추 도매 10kg · 작년 12월 대비",
+   "q": "얼마나 쌌어?"
+  },
+  {
+   "tag": "까닭",
+   "headline": "공급은 늘고\n[[김장은 줄었어요]]",
+   "big": "수요 9.1% ↓",
+   "why": [
+    "올해 김장배추 수요는 58만 3천 톤,",
+    "작년보다 9.1% 줄 걸로 봐요"
+   ],
+   "src": "한국농촌경제연구원 추산 · 12월 24일(머니투데이 보도)",
+   "basis": "김장배추 수요 추산 · 전년 대비",
+   "q": "왜 이렇게 쌌어?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1792939423835-b5426cd4fb2a?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/nCAsAt_rdvE",
+    "credit": "사진: Jimmy Liu / Unsplash",
+    "shows": "정원에서 자라는 배추 한 포기(배추 일반 사진)",
+    "match": "같은 종류",
+    "about": "배추 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-25",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "type": "compare",
+   "tag": "수급",
+   "headline": "채소 받는 값은 ↓\n[[비료값은 올랐어요]]",
+   "sides": [
+    {
+     "label": "채소 판매값",
+     "value": "7.5% ↓",
+     "note": "농가판매가격"
+    },
+    {
+     "label": "비료비",
+     "value": "36.2% ↑",
+     "note": "농가 부담"
+    }
+   ],
+   "arrow": false,
+   "hi": 1,
+   "why": [
+    "올해 3분기, 작년 같은 때와 견줬어요"
+   ],
+   "src": "한국농촌경제연구원 · 12월 15일(중앙일보 보도)",
+   "basis": "올해 3분기 · 작년 같은 기간 대비",
+   "q": "농가는 괜찮아?"
+  },
+  {
+   "tag": "수급",
+   "headline": "값이 떨어지면\n[[재배가 줄어요]]",
+   "big": "양파 7.5% ↓",
+   "why": [
+    "내년산 양파 재배의향 면적이",
+    "올해보다 7.5% 줄었어요"
+   ],
+   "src": "한국농촌경제연구원 · 12월 15일 기준(중앙일보 보도)",
+   "basis": "내년산 양파 재배의향면적 · 올해 대비",
+   "q": "내년엔 어떨까?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1757813027601-49030d3162ae?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/r1ju831CZ8M",
+    "credit": "사진: Jim Petkiewicz / Unsplash",
+    "shows": "노랗고 흰 양파 더미(양파 일반 사진)",
+    "match": "같은 종류",
+    "about": "양파 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-25",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "type": "compare",
+   "tag": "수급",
+   "headline": "배추는 사들이고\n마늘은 [[들여와요]]",
+   "sides": [
+    {
+     "label": "배추",
+     "value": "3만 톤",
+     "note": "시장격리 + 1만 톤 비축",
+     "photo": {
+      "url": "https://images.unsplash.com/photo-1779738192854-92a3daec9b45?w=2000&q=85&fm=jpg",
+      "page": "https://unsplash.com/photos/BCXgdJJ5nPY",
+      "credit": "사진: Jason Leung / Unsplash",
+      "shows": "햇빛 아래 줄지어 놓인 배추 여러 포기(배추 일반 사진)",
+      "match": "같은 종류",
+      "about": "배추 일반",
+      "general": true,
+      "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+      "terms": {
+       "url": "https://unsplash.com/license",
+       "checked": "2026-12-25",
+       "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+       "ok": true
+      }
+     }
+    },
+    {
+     "label": "마늘",
+     "value": "2,000톤",
+     "note": "저율관세 물량 먼저 도입",
+     "photo": {
+      "url": "https://images.unsplash.com/photo-1540148426945-6cf22a6b2383?w=2000&q=85&fm=jpg",
+      "page": "https://unsplash.com/photos/vIiye0QDryo",
+      "credit": "사진: team voyas / Unsplash",
+      "shows": "수북이 쌓인 마늘 통(마늘 일반 사진)",
+      "match": "같은 종류",
+      "about": "마늘 일반",
+      "general": true,
+      "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+      "terms": {
+       "url": "https://unsplash.com/license",
+       "checked": "2026-12-25",
+       "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+       "ok": true
+      }
+     }
+    }
+   ],
+   "arrow": false,
+   "hi": 0,
+   "why": [
+    "배추는 겨울배추도 더 사들일 계획이에요",
+    "마늘은 작년보다 생산이 줄었어요"
+   ],
+   "src": "농림축산식품부 · 12월 18일 수급조절위(한국영농신문 보도)",
+   "basis": "마늘 생산 4%·저장 9.8% 감소 · 작년 대비",
+   "q": "정부는 뭘 해?"
+  },
+  {
+   "type": "summary",
+   "tag": "정리",
+   "headline": "배추는 반값,\n[[걱정은 내년]]",
+   "points": [
+    "도매 10kg 5,524원, 작년의 절반",
+    "소매 한 포기 3,107원(12/24)",
+    "김장배추 수요 9.1% ↓"
+   ],
+   "ask": "올해 김장, 직접 하셨어요 사 드셨어요?"
+  }
+ ],
+ "caption": "배추 도매값이 작년의 절반인데, 농민은 왜 울상일까요?\n배추값 · 김장 · 농산물가격, 12월 25일 먹거리 이슈\n\n값: 한국농촌경제연구원 자료로 12월 서울 가락시장 배추 도매값(10kg)은 5,524원이에요. 작년 12월은 10,811원이었어요(12월 15일 기준). 지금 소매 한 포기는 3,107원이에요(aT KAMIS, 12월 24일, 상품 전국 평균).\n\n까닭: 올해 김장배추 수요는 58만 3천 톤으로 작년보다 9.1% 줄 걸로 추산돼요(12월 24일 보도). 정부는 김장배추 약 3만 톤 시장격리와 1만 톤 수매비축에 더해 겨울배추도 더 사들일 계획이에요.\n\n농가 사정: 올해 3분기 채소 농가판매가격은 7.5% 내렸는데 비료비는 36.2% 올랐어요. 내년산 양파 재배의향 면적은 올해보다 7.5% 줄었어요.\n\n배추와 달리 마늘은 올해 생산이 4%, 저장량이 9.8% 줄어 정부가 저율관세 물량 2,000톤을 먼저 들여오기로 했어요.\n\n값은 조사한 날 기준이라 지금과 다를 수 있어요. 도매값과 소매값은 기준이 달라 바로 견줄 수 없어요.\n\n올해 김장, 직접 하셨어요 사 드셨어요? 댓글로 알려 주세요.\n\n출처: 한국농촌경제연구원(12월 15·24일), 중앙일보(12월 16일), 머니투데이(12월 24일), 한국영농신문(12월 23일), aT 농산물유통정보 KAMIS(12월 24일)",
+ "tags": [
+  "배추값",
+  "농산물가격",
+  "장바구니물가",
+  "오늘의뉴스"
+ ],
+ "sources": [
+  "https://www.joongang.co.kr/article/25487862",
+  "https://www.mt.co.kr/economy/2026/12/24/2026122415323271013",
+  "https://www.youngnong.co.kr/news/articleView.html?idxno=73008",
+  "https://www.kamis.or.kr/customer/info/retail/period.do"
+ ],
+ "credits": [
+  "사진: Rafael Peier / Unsplash",
+  "사진: Jimmy Liu / Unsplash",
+  "사진: Jim Petkiewicz / Unsplash",
+  "사진: Jason Leung / Unsplash",
+  "사진: team voyas / Unsplash"
+ ],
+ "yt_title": "배추 가격, 도매값 작년의 절반인데 농민은 왜 울상일까",
+ "yt_keyword": "배추 가격",
+ "yt_related": [
+  "배춧값",
+  "배추 도매가격",
+  "배추 소매가격",
+  "농산물 수급",
+  "마늘 수급"
+ ],
+ "yt_tags": [
+  "배추 가격",
+  "배춧값",
+  "배추 도매가격",
+  "농산물 가격",
+  "수급 안정"
+ ],
+ "yt_hashtags": [
+  "배추가격",
+  "배춧값",
+  "농산물가격"
+ ],
+ "yt_lead": "12월 배추 도매값이 작년의 절반 수준이에요, 값은 싸졌는데 농민이 걱정하는 까닭을 정리했어요.",
+ "followup": {
+  "of": "2026-12-24/2-news",
+  "new": "배추 도매값 작년 12월의 절반(5,524원 vs 10,811원), 김장배추 수요 9.1% 감소 추산, 정부 추가 수매비축(12-24 TF)"
+ },
+ "dates": {
+  "checked": "2026-12-25",
+  "sources": [
+   {
+    "url": "https://www.joongang.co.kr/article/25487862",
+    "published": "2026-12-16"
+   },
+   {
+    "url": "https://www.mt.co.kr/economy/2026/12/24/2026122415323271013",
+    "published": "2026-12-24"
+   },
+   {
+    "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=73008",
+    "published": "2026-12-23"
+   },
+   {
+    "url": "https://www.kamis.or.kr/customer/info/retail/period.do",
+    "published": "2026-12-24",
+    "modified": "2026-12-24"
+   }
+  ],
+  "stat_period": "배추 도매값 2026년 12월(15일 기준)·작년 12월, 소매 12월 24일"
+ },
+ "review": {
+  "photo_sheet": "6897bcebb451"
+ }
+}
