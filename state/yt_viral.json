@@ -1,77 +1,5 @@
 {
   "days": {
-    "2026-11-23": {
-      "picks": [
-        {
-          "id": "arTkufDHj0M",
-          "title": "실패 없는 김치 보관법, 지금 확인하세요",
-          "channel": "시니어살림연구소",
-          "subs": 65000,
-          "views": 72207,
-          "median": 6136,
-          "n": 36,
-          "multiple": 11.8,
-          "hours": 40,
-          "formulas": [],
-          "query": "음식 꿀팁",
-          "url": "https://youtube.com/shorts/arTkufDHj0M"
-        },
-        {
-          "id": "TnHq1mvrJ2M",
-          "title": "맛잘알 까르보불닭 꿀팁!",
-          "channel": "주안상 Liquor Table (Bites & Booze)",
-          "subs": 9830,
-          "views": 12688,
-          "median": 1449,
-          "n": 45,
-          "multiple": 8.8,
-          "hours": 52,
-          "formulas": [
-            "방법·꿀팁"
-          ],
-          "query": "음식 꿀팁",
-          "url": "https://youtube.com/shorts/TnHq1mvrJ2M"
-        },
-        {
-          "id": "UiJqN2XC1I0",
-          "title": "이런 레시피는 첨봤다 .알배추 한통 순삭하는 다이어트레시피",
-          "channel": "엄마의 주방",
-          "subs": 86900,
-          "views": 113719,
-          "median": 34759,
-          "n": 47,
-          "multiple": 3.3,
-          "hours": 67,
-          "formulas": [
-            "방법·꿀팁"
-          ],
-          "query": "다이어트 음식",
-          "url": "https://youtube.com/shorts/UiJqN2XC1I0"
-        }
-      ],
-      "leaders": [
-        {
-          "id": "cheUzxfXQ-c",
-          "title": "고달픈 유학생 달래주는 따뜻한 K-제육볶음 백반 한 상",
-          "channel": "감동안테나",
-          "subs": 5640,
-          "views": 71834,
-          "median": 48333,
-          "n": 38,
-          "multiple": 1.5,
-          "hours": 51,
-          "formulas": [],
-          "query": "해외 음식",
-          "url": "https://youtube.com/shorts/cheUzxfXQ-c"
-        }
-      ],
-      "stats": {
-        "searched": 212,
-        "shorts": 199,
-        "channels": 120,
-        "thin": 3
-      }
-    },
     "2026-11-24": {
       "picks": [
         {
@@ -2919,6 +2847,122 @@
         "shorts": 200,
         "channels": 120,
         "thin": 5
+      }
+    },
+    "2026-12-25": {
+      "picks": [
+        {
+          "id": "3a-TbnJVqgA",
+          "title": "양배추 샐러드.마요네즈 넣으면 손해예요!",
+          "channel": "내딸 은희tv",
+          "subs": 103000,
+          "views": 48945,
+          "median": 1693,
+          "n": 32,
+          "multiple": 28.9,
+          "hours": 64,
+          "formulas": [],
+          "query": "제철 음식",
+          "url": "https://youtube.com/shorts/3a-TbnJVqgA"
+        },
+        {
+          "id": "7NxcYHBjsEM",
+          "title": "해외에서 화제라는 한국인의 기묘한 식사법",
+          "channel": "감동인",
+          "subs": 12900,
+          "views": 466007,
+          "median": 18198,
+          "n": 28,
+          "multiple": 25.6,
+          "hours": 48,
+          "formulas": [
+            "해외·여행"
+          ],
+          "query": "해외 음식",
+          "url": "https://youtube.com/shorts/7NxcYHBjsEM"
+        },
+        {
+          "id": "2Yzqi37wsXY",
+          "title": "아침 식사로 최악의 음식 요리",
+          "channel": "동백나무",
+          "subs": 40100,
+          "views": 22173,
+          "median": 2009,
+          "n": 24,
+          "multiple": 11.0,
+          "hours": 46,
+          "formulas": [],
+          "query": "제철 음식",
+          "url": "https://youtube.com/shorts/2Yzqi37wsXY"
+        },
+        {
+          "id": "5IwqWoQNCk0",
+          "title": "밀가루 없이 오트밀과 토마토로 만드는 바삭한 건강 크래커!",
+          "channel": "온꾸리마더",
+          "subs": 18600,
+          "views": 46204,
+          "median": 4773,
+          "n": 48,
+          "multiple": 9.7,
+          "hours": 19,
+          "formulas": [],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/5IwqWoQNCk0"
+        },
+        {
+          "id": "C9mu5O81jIM",
+          "title": "다이어트 식품인데 입에 달면 끝입니다",
+          "channel": "썰닥",
+          "subs": 256000,
+          "views": 34627,
+          "median": 4524,
+          "n": 34,
+          "multiple": 7.7,
+          "hours": 44,
+          "formulas": [],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/C9mu5O81jIM"
+        },
+        {
+          "id": "gkmJ3I0Mox8",
+          "title": "요즘 이렇게 떡볶이 만드는게 유행인 초간단 간장 떡볶이!",
+          "channel": "한끼집 HANKKI ZIP",
+          "subs": 9840,
+          "views": 15962,
+          "median": 5161,
+          "n": 41,
+          "multiple": 3.1,
+          "hours": 52,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "요즘 유행 음식",
+          "url": "https://youtube.com/shorts/gkmJ3I0Mox8"
+        }
+      ],
+      "leaders": [
+        {
+          "id": "dtrbB8wJ3E4",
+          "title": "세상에서 제일 귀엽게 수박 먹는 방법",
+          "channel": "썰국수",
+          "subs": 57900,
+          "views": 102295,
+          "median": 75299,
+          "n": 44,
+          "multiple": 1.4,
+          "hours": 17,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "먹방 쇼츠",
+          "url": "https://youtube.com/shorts/dtrbB8wJ3E4"
+        }
+      ],
+      "stats": {
+        "searched": 214,
+        "shorts": 198,
+        "channels": 120,
+        "thin": 6
       }
     }
   }
