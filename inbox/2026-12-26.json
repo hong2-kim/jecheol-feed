@@ -1,0 +1,462 @@
+[
+  {
+    "source": "cdc-food",
+    "source_name": "미국 CDC 식품 안전",
+    "use": "식품 안전(미국)",
+    "group": "공공·해외",
+    "title": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
+    "link": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=316422&c=767352",
+    "date": "Thu, 03 Dec 2026 19:04:00 GMT",
+    "published": "2026-12-04 04:04"
+  },
+  {
+    "source": "maff-jp",
+    "source_name": "일본 농림수산성 보도자료",
+    "use": "해외 제철(일본)",
+    "group": "공공·해외",
+    "title": "令和8年11月の米穀流通の動向（集荷、販売、民間在庫）",
+    "link": "https://www.maff.go.jp/j/press/nousan/kikaku/261225.html",
+    "date": "Fri, 25 Dec 2026 08:00:00 GMT",
+    "published": "2026-12-25 17:00"
+  },
+  {
+    "source": "maff-jp",
+    "source_name": "일본 농림수산성 보도자료",
+    "use": "해외 제철(일본)",
+    "group": "공공·해외",
+    "title": "日本農林規格等に関する法律に基づく登録認証機関である公益財団法人日本合板検査会に対する認証に関する業務の方法の改善及び停止命令について",
+    "link": "https://www.maff.go.jp/j/press/shokuhin/ninsyo/261225.html",
+    "date": "Fri, 25 Dec 2026 08:00:00 GMT",
+    "published": "2026-12-25 17:00"
+  },
+  {
+    "source": "maff-jp",
+    "source_name": "일본 농림수산성 보도자료",
+    "use": "해외 제철(일본)",
+    "group": "공공·해외",
+    "title": "日本農林規格等に関する法律に基づく認証品質取扱業者である株式会社中東に対する集成材及び直交集成板の格付の表示の除去又は抹消について",
+    "link": "https://www.maff.go.jp/j/press/shokuhin/ninsyo/261225_1.html",
+    "date": "Fri, 25 Dec 2026 08:00:00 GMT",
+    "published": "2026-12-25 17:00"
+  },
+  {
+    "source": "maff-jp",
+    "source_name": "일본 농림수산성 보도자료",
+    "use": "해외 제철(일본)",
+    "group": "공공·해외",
+    "title": "「令和8年度食品表示ミス防止・食品トレーサビリティに関するセミナー」の開催について",
+    "link": "https://www.maff.go.jp/j/press/syouan/hyoji/261225.html",
+    "date": "Fri, 25 Dec 2026 07:00:00 GMT",
+    "published": "2026-12-25 16:00"
+  },
+  {
+    "source": "maff-jp",
+    "source_name": "일본 농림수산성 보도자료",
+    "use": "해외 제철(일본)",
+    "group": "공공·해외",
+    "title": "「日ロ漁業委員会第43回会議(日ロ地先沖合漁業交渉)」について",
+    "link": "https://www.jfa.maff.go.jp/j/press/kokusai/261225.html",
+    "date": "Fri, 25 Dec 2026 07:00:00 GMT",
+    "published": "2026-12-25 16:00"
+  },
+  {
+    "source": "maff-jp",
+    "source_name": "일본 농림수산성 보도자료",
+    "use": "해외 제철(일본)",
+    "group": "공공·해외",
+    "title": "令和7年の農用地区域内の農地面積について",
+    "link": "https://www.maff.go.jp/j/press/nousin/noukei/261225_1.html",
+    "date": "Fri, 25 Dec 2026 07:00:00 GMT",
+    "published": "2026-12-25 16:00"
+  },
+  {
+    "source": "maff-jp",
+    "source_name": "일본 농림수산성 보도자료",
+    "use": "해외 제철(일본)",
+    "group": "공공·해외",
+    "title": "「農業の生産性の向上のためのスマート農業技術の活用の促進に関する法律」に基づき開発供給実施計画を認定しました",
+    "link": "https://www.affrc.maff.go.jp/docs/press/261225.html",
+    "date": "Fri, 25 Dec 2026 05:00:00 GMT",
+    "published": "2026-12-25 14:00"
+  },
+  {
+    "source": "maff-jp",
+    "source_name": "일본 농림수산성 보도자료",
+    "use": "해외 제철(일본)",
+    "group": "공공·해외",
+    "title": "令和8年熊本地震を受けた食品表示法に基づく 食品表示基準の弾力的運用の終了について",
+    "link": "https://www.maff.go.jp/j/press/syouan/kansa/261225.html",
+    "date": "Fri, 25 Dec 2026 05:00:00 GMT",
+    "published": "2026-12-25 14:00"
+  },
+  {
+    "source": "maff-jp",
+    "source_name": "일본 농림수산성 보도자료",
+    "use": "해외 제철(일본)",
+    "group": "공공·해외",
+    "title": "第4回海業推進全国協議会の開催及び参加者の募集について",
+    "link": "https://www.jfa.maff.go.jp/j/press/keikaku/261225.html",
+    "date": "Fri, 25 Dec 2026 05:00:00 GMT",
+    "published": "2026-12-25 14:00"
+  },
+  {
+    "source": "maff-jp",
+    "source_name": "일본 농림수산성 보도자료",
+    "use": "해외 제철(일본)",
+    "group": "공공·해외",
+    "title": "野菜の生育状況及び価格見通し（令和9年1月）について",
+    "link": "https://www.maff.go.jp/j/press/nousan/engei/261225.html",
+    "date": "Fri, 25 Dec 2026 05:00:00 GMT",
+    "published": "2026-12-25 14:00"
+  },
+  {
+    "source": "maff-jp",
+    "source_name": "일본 농림수산성 보도자료",
+    "use": "해외 제철(일본)",
+    "group": "공공·해외",
+    "title": "飲食料品消費税率の臨時的な引下げに伴う食品事業者及び外食事業者への支援策に関する地方説明会の開催について",
+    "link": "https://www.maff.go.jp/j/press/shokuhin/kikaku/261225.html",
+    "date": "Fri, 25 Dec 2026 05:00:00 GMT",
+    "published": "2026-12-25 14:00"
+  },
+  {
+    "source": "maff-jp",
+    "source_name": "일본 농림수산성 보도자료",
+    "use": "해외 제철(일본)",
+    "group": "공공·해외",
+    "title": "埼玉県杉戸町で発生した高病原性鳥インフルエンザ（国内6例目）に係る移動制限の解除について",
+    "link": "https://www.maff.go.jp/j/press/syouan/douei/261225.html",
+    "date": "Fri, 25 Dec 2026 01:00:00 GMT",
+    "published": "2026-12-25 10:00"
+  },
+  {
+    "source": "maff-jp",
+    "source_name": "일본 농림수산성 보도자료",
+    "use": "해외 제철(일본)",
+    "group": "공공·해외",
+    "title": "令和9年度機構・定員について",
+    "link": "https://www.maff.go.jp/j/press/kanbo/hisyo/261225.html",
+    "date": "Fri, 25 Dec 2026 00:23:00 GMT",
+    "published": "2026-12-25 09:23"
+  },
+  {
+    "source": "maff-jp",
+    "source_name": "일본 농림수산성 보도자료",
+    "use": "해외 제철(일본)",
+    "group": "공공·해외",
+    "title": "令和9年度税制改正の大綱における農林水産関係事項について",
+    "link": "https://www.maff.go.jp/j/press/keiei/tyosei/261225.html",
+    "date": "Fri, 25 Dec 2026 00:23:00 GMT",
+    "published": "2026-12-25 09:23"
+  },
+  {
+    "source": "maff-jp",
+    "source_name": "일본 농림수산성 보도자료",
+    "use": "해외 제철(일본)",
+    "group": "공공·해외",
+    "title": "令和9年度農林水産関係予算概算決定について",
+    "link": "https://www.maff.go.jp/j/press/kanbo/yosan/261225_1.html",
+    "date": "Fri, 25 Dec 2026 00:22:00 GMT",
+    "published": "2026-12-25 09:22"
+  },
+  {
+    "source": "maff-jp",
+    "source_name": "일본 농림수산성 보도자료",
+    "use": "해외 제철(일본)",
+    "group": "공공·해외",
+    "title": "令和8年度農林水産関係第2次補正予算について",
+    "link": "https://www.maff.go.jp/j/press/kanbo/yosan/261225.html",
+    "date": "Fri, 25 Dec 2026 05:06:00 GMT",
+    "published": "2026-12-25 14:06"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "マイナポータルの一部機能の停止に伴う厚生労働省関係の手続等について",
+    "link": "https://www.mhlw.go.jp/stf/newpage_78404.html",
+    "date": "2026-12-25T21:10:00+09:00",
+    "published": "2026-12-25 21:10"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "がん検診ポータルサイトを新設しました",
+    "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059490.html",
+    "date": "2026-12-25T19:50:00+09:00",
+    "published": "2026-12-25 19:50"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "職業紹介事業における職種別手数料、離職状況について",
+    "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/newpage_68032.html",
+    "date": "2026-12-25T18:00:00+09:00",
+    "published": "2026-12-25 18:00"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "令和８年度（令和７年度からの繰越分）医療施設等施設整備費補助金の交付額について（５回目内示）",
+    "link": "https://www.mhlw.go.jp/stf/newpage_78369.html",
+    "date": "2026-12-25T15:00:00+09:00",
+    "published": "2026-12-25 15:00"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "令和８年度（令和７年度からの繰越分）医療提供体制施設整備交付金（３次募集）の交付額の内示について",
+    "link": "https://www.mhlw.go.jp/stf/newpage_78362.html",
+    "date": "2026-12-25T15:00:00+09:00",
+    "published": "2026-12-25 15:00"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "介護職員数の推移の更新（令和７年分）について",
+    "link": "https://www.mhlw.go.jp/stf/newpage_78204.html",
+    "date": "2026-12-25T14:30:00+09:00",
+    "published": "2026-12-25 14:30"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "MCM戦略を踏まえた必要な支援・法制度等の在り方について",
+    "link": "https://www.mhlw.go.jp/stf/newpage_20261225.html",
+    "date": "2026-12-25T14:00:00+09:00",
+    "published": "2026-12-25 14:00"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "2025年度「家庭用品に係る健康被害の</br>年次とりまとめ報告」を公表します",
+    "link": "https://www.mhlw.go.jp/stf/newpage_78350.html",
+    "date": "2026-12-25T14:00:00+09:00",
+    "published": "2026-12-25 14:00"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "家庭用冷蔵庫の部品の自主回収のお知らせ（第２報）",
+    "link": "https://www.mhlw.go.jp/stf/newpage_78339.html",
+    "date": "2026-12-25T14:00:00+09:00",
+    "published": "2026-12-25 14:00"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "医療施設動態調査（令和8(2026)年10月末概数）",
+    "link": "https://www.mhlw.go.jp/toukei/saikin/hw/iryosd/m26/is2610.html",
+    "date": "2026-12-25T14:00:00+09:00",
+    "published": "2026-12-25 14:00"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "最近の調剤医療費（電算処理分）の動向　令和8年度8月号",
+    "link": "https://www.mhlw.go.jp/topics/medias/c-med/2026/08/",
+    "date": "2026-12-25T14:00:00+09:00",
+    "published": "2026-12-25 14:00"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "最近の歯科医療費（電算処理分）の動向　令和8年度8月号",
+    "link": "https://www.mhlw.go.jp/topics/medias/shika_iryou/2026/08/",
+    "date": "2026-12-25T14:00:00+09:00",
+    "published": "2026-12-25 14:00"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "最近の医科医療費（電算処理分）の動向　令和8年度8月号",
+    "link": "https://www.mhlw.go.jp/topics/medias/ika_iryou/2026/08/",
+    "date": "2026-12-25T14:00:00+09:00",
+    "published": "2026-12-25 14:00"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "最近の医療費の動向-MEDIAS-令和8年度8月号",
+    "link": "https://www.mhlw.go.jp/topics/medias/month/26/08.html",
+    "date": "2026-12-25T14:00:00+09:00",
+    "published": "2026-12-25 14:00"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "第45回労働政策審議会労働政策基本部会を開催します",
+    "link": "https://www.mhlw.go.jp/stf/newpage_78262.html",
+    "date": "2026-12-25T14:00:00+09:00",
+    "published": "2026-12-25 14:00"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "「キャリアコンサルタント講習の見直しに関する報告書」を公表します",
+    "link": "https://www.mhlw.go.jp/stf/newpage_78244.html",
+    "date": "2026-12-25T14:00:00+09:00",
+    "published": "2026-12-25 14:00"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "「長生炭鉱における潜水・発掘調査の安全性に係る報告書」について",
+    "link": "https://www.mhlw.go.jp/stf/newpage_78219.html",
+    "date": "2026-12-25T14:00:00+09:00",
+    "published": "2026-12-25 14:00"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "建設業の人材確保・育成に向けた取組を進めていきます～厚生労働省・国土交通省の令和９年度予算案の概要～",
+    "link": "https://www.mhlw.go.jp/stf/newpage_78157.html",
+    "date": "2026-12-25T14:00:00+09:00",
+    "published": "2026-12-25 14:00"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "第１回医師手当事業に関するワーキンググループ",
+    "link": "https://www.mhlw.go.jp/stf/newpage_78075.html",
+    "date": "2026-12-25T14:00:00+09:00",
+    "published": "2026-12-25 14:00"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "令和７（2025）年介護サービス施設・事業所調査の概況",
+    "link": "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/service25/index.html",
+    "date": "2026-12-25T14:00:00+09:00",
+    "published": "2026-12-25 14:00"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "令和９年度厚生労働省関係税制改正について",
+    "link": "https://www.mhlw.go.jp/stf/newpage_78365.html",
+    "date": "2026-12-25T12:00:00+09:00",
+    "published": "2026-12-25 12:00"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "令和９年度　厚生労働省機構・定員査定について",
+    "link": "https://www.mhlw.go.jp/stf/newpage_78322.html",
+    "date": "2026-12-25T10:45:00+09:00",
+    "published": "2026-12-25 10:45"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "令和９年度厚生労働省所管予算案関係",
+    "link": "https://www.mhlw.go.jp/wp/yosan/yosan/27syokanyosan/index.html",
+    "date": "2026-12-25T09:50:00+09:00",
+    "published": "2026-12-25 09:50"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "令和８年度厚生労働省第二次補正予算案の概要",
+    "link": "https://www.mhlw.go.jp/wp/yosan/yosan/26hosei/index.html",
+    "date": "2026-12-25T09:50:00+09:00",
+    "published": "2026-12-25 09:50"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "令和９年度厚生労働科学研究費補助金（食品の安全確保推進研究推進事業）の公募について",
+    "link": "https://www.mhlw.go.jp/stf/newpage_78355.html",
+    "date": "2026-12-25T09:00:00+09:00",
+    "published": "2026-12-25 09:00"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "令和9年度　厚生労働科学研究費補助金公募要項（1次）",
+    "link": "https://www.mhlw.go.jp/stf/newpage_78226.html",
+    "date": "2026-12-25T09:00:00+09:00",
+    "published": "2026-12-25 09:00"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "採用情報（期間業務職員（健康・生活衛生局）募集情報）",
+    "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-kenkou_seikatueiseikyoku01.html",
+    "date": "2026-12-25T09:00:00+09:00",
+    "published": "2026-12-25 09:00"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "UHCハイレベルフォーラム2025",
+    "link": "https://www.mhlw.go.jp/stf/newpage_78317.html",
+    "date": "2026-12-23T15:46:00+09:00",
+    "published": "2026-12-23 15:46"
+  },
+  {
+    "source": "mhlw-jp",
+    "source_name": "일본 후생노동성 새 소식",
+    "use": "식품 안전(일본)",
+    "group": "공공·해외",
+    "title": "UHCハイレベルフォーラム2026",
+    "link": "https://www.mhlw.go.jp/stf/newpage_78315.html",
+    "date": "2026-12-23T15:29:00+09:00",
+    "published": "2026-12-23 15:29"
+  }
+]
