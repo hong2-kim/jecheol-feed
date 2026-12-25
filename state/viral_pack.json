@@ -3500,8 +3500,8 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] 7NxcYHBjsEM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
-        "sec": 38
+        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
+        "sec": 60
       }
     },
     "5IwqWoQNCk0": {
@@ -3559,8 +3559,8 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] 5IwqWoQNCk0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
-        "sec": 53
+        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
+        "sec": 60
       }
     },
     "3a-TbnJVqgA": {
@@ -3619,8 +3619,8 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] 3a-TbnJVqgA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
-        "sec": 29
+        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
+        "sec": 60
       }
     },
     "2Yzqi37wsXY": {
@@ -3654,8 +3654,8 @@
       },
       "top_comments": [],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] 2Yzqi37wsXY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
-        "sec": 15
+        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
+        "sec": 60
       }
     },
     "C9mu5O81jIM": {
@@ -3725,8 +3725,8 @@
         }
       ],
       "video": {
-        "error": "yt-dlp: ERROR: [youtube] C9mu5O81jIM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-",
-        "sec": 50
+        "error": "yt-dlp: C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: No module named yt_dlp",
+        "sec": 60
       }
     },
     "dtrbB8wJ3E4": {
