@@ -1,0 +1,340 @@
+{
+ "format": "voice",
+ "kind": "해설",
+ "subject": "떡볶이 · 원래 안 빨갰던 이야기",
+ "inspired": {
+  "from": "yt_viral 2026-12-25",
+  "id": "gkmJ3I0Mox8",
+  "food": "떡볶이(간장 떡볶이)"
+ },
+ "plan_hook": {
+  "pick": "호기심",
+  "why": "간장 떡볶이가 '요즘 유행'이라는 화제에서 음식만 가져와, 빨간 떡볶이가 오히려 젊은 음식이라는 반전 물음으로 연다. 누구나 먹는 대중 음식+상식 뒤집기 꼴(우리 채널 ▲)",
+  "others": [
+   "유머",
+   "먹거리"
+  ]
+ },
+ "title_pick": {
+  "candidates": [
+   "떡볶이 원래 안 매웠다? 빨간 떡볶이는 1960년대 후반에 퍼졌어요",
+   "간장 떡볶이가 원조? 1936년 재료표엔 고추장이 없었어요",
+   "떡볶이, 원래부터 빨간 줄 알았죠? 알고 보니 간장이었어요"
+  ],
+  "pick": "떡볶이 유래, 원래 안 매웠다? 빨간 떡볶이는 1960년대 후반에 퍼졌어요",
+  "like": "2026-10-18 계란 난각번호 읽는 법(3.2배, 생활 상식), 2026-10-31 말짱 도루묵? 반전(3.0배, 물음+반전)",
+  "sure": "낮음"
+ },
+ "title": "떡볶이, 원래부터 빨갰다고 알고 계세요?",
+ "yt_title": "떡볶이 유래, 원래 안 매웠다? 빨간 떡볶이는 1960년대 후반에 퍼졌어요",
+ "headline": "떡볶이 원래\n[[안 빨갰다고?]]",
+ "thumb": {
+  "sub": "1936년 재료표엔 [[고추장 없음]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1747228469541-f0e7f56e7ec7?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/Uf2O1CnIpkY",
+   "credit": "사진: lee seunghyub / Unsplash",
+   "shows": "빨간 양념에 끓는 떡볶이 떡을 가까이서 찍은 사진(떡볶이 일반 사진)",
+   "match": "같은 종류",
+   "about": "떡볶이 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-26",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   }
+  }
+ },
+ "narrator": "aoede",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "aoede"
+  ],
+  "why": "유래·역사 이야기를 차분하게 풀어 주는 해설이라 부드러운 Aoede 솔로(어제 Achird 와 다르게)"
+ },
+ "script_check": {
+  "score": 8,
+  "fix": "첫 문장을 '원래부터 빨갰다고 알고 계세요?'로 걸고 2번에서 예고한 '퍼진 때'를 8번(1960년대 후반)에서 실제로 답함. 1953년 설은 '설'로, 출처가 한 곳인 연대는 보도 기준임을 밝힘. 모든 숫자·연도는 sources 에서 확인"
+ },
+ "summary": "떡볶이는 1936년 동아일보 조선요리 재료표에 고추장 없이 간장·참기름이 적혔고, 빨간 고추장 떡볶이가 학교 앞에 퍼진 건 1960년대 후반이라는 연구가 있어요.",
+ "lines": [
+  {
+   "say": "떡볶이 원래부터 [[빨갰다고]] 알고 계세요?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1747228469541-f0e7f56e7ec7?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/Uf2O1CnIpkY",
+    "credit": "사진: lee seunghyub / Unsplash",
+    "shows": "빨간 양념에 끓는 떡볶이 떡을 가까이서 찍은 사진(떡볶이 일반 사진)",
+    "match": "같은 종류",
+    "about": "떡볶이 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-26",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "chip": "원래 빨갰을까?",
+   "about": "떡볶이 일반",
+   "general": true
+  },
+  {
+   "say": "끝까지 보면, [[언제부터 빨개졌는지]] 알려 드려요.",
+   "chip": "끝까지 보면 빨개진 때",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1730900737734-f159ca5640c3?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/Kgmk9NYGxNQ",
+    "credit": "사진: Ömer Taha Çetin / Unsplash",
+    "shows": "검은 팬에 담긴 주황빛 국물의 떡 요리와 젓가락(빨간 떡볶이는 아님, 떡볶이 일반 사진)",
+    "match": "같은 종류",
+    "about": "떡볶이 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-26",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "about": "떡볶이 일반",
+   "general": true
+  },
+  {
+   "say": "1936년 동아일보 재료표엔, 떡과 쇠고기에 [[간장·참기름]]만 있고 고추장은 없었어요.",
+   "chip": "1936년 재료표 고추장 없음",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1635363638580-c2809d049eee?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/w_2vlvTgk7E",
+    "credit": "사진: Marcin Skalij / Unsplash",
+    "shows": "검은 그릇에 담긴 붉지 않은 갈색 양념에 파를 올린 떡 요리(간장 양념인지는 알 수 없음, 떡볶이 일반 사진)",
+    "match": "같은 종류",
+    "about": "떡볶이 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-26",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "about": "떡볶이 일반",
+   "general": true,
+   "read": "천구백삼십육 년 동아일보 재료표엔, 떡과 쇠고기에 간장, 참기름만 있고, 고추장은 없었어요."
+  },
+  {
+   "say": "1950년대 기록도, 기름에 볶아 [[간장]]으로 간을 한, 맵지 않은 반찬이었어요.",
+   "chip": "기름 볶음 · 간장 간",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1679581083578-94eae6e8d7a4?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/HzmeZP0rMRw",
+    "credit": "사진: Sanju Pandita / Unsplash",
+    "shows": "검은 접시 위 윤기 나는 양념을 바른 가래떡 떡볶이 세 줄(간장 양념인지는 알 수 없음, 떡볶이 일반 사진)",
+    "match": "같은 종류",
+    "about": "떡볶이 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-26",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "about": "떡볶이 일반",
+   "general": true
+  },
+  {
+   "say": "빨간 떡볶이는 [[1953년]] 신당동, 마복림 할머니 설이 유명해요.",
+   "chip": "1953년 신당동 설",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1747228469055-b1967b6250e6?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/HuFL7Kq-1Ow",
+    "credit": "사진: lee seunghyub / Unsplash",
+    "shows": "노점 철판에서 끓는 빨간 떡볶이와 옆의 튀김(서울 신당동 아님, 떡볶이 일반 사진)",
+    "match": "같은 종류",
+    "about": "떡볶이 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-26",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "about": "떡볶이 일반",
+   "general": true,
+   "read": "빨간 떡볶이는 천구백오십삼 년 신당동, 마복림 할머니 설이 유명해요."
+  },
+  {
+   "say": "그런데 그때 빨간 떡볶이를 먹은 기억은 드물어요.",
+   "chip": "1950년대엔 드문 기억",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1580651315530-69c8e0026377?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/n-E0XNnGc-Q",
+    "credit": "사진: Markus Winkler / Unsplash",
+    "shows": "빨간 국물에 라면 사리와 삶은 달걀이 올라간 떡볶이 한 그릇(빨간 떡볶이 일반 사진)",
+    "match": "같은 종류",
+    "about": "떡볶이 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-26",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "about": "떡볶이 일반",
+   "general": true
+  },
+  {
+   "say": "학교 앞에 나타난 건 [[1960년대 후반]], 여러 곳에서 동시에였어요.",
+   "chip": "1960년대 후반 학교 앞",
+   "video": {
+    "url": "https://www.pexels.com/download/video/40352939/",
+    "from": 0,
+    "page": "https://www.pexels.com/video/exploring-korean-street-food-delights-40352939/",
+    "credit": "영상: Pexels",
+    "shows": "거리에서 어묵 꼬치를 먹는 사람들(서울 길거리 간식 분위기, 떡볶이 장면 아님)",
+    "rights": "Pexels 무료 라이선스(상업적 이용·수정 가능, 표기 의무 없음)",
+    "match": "같은 종류"
+   },
+   "about": "길거리 간식 분위기",
+   "general": true,
+   "read": "학교 앞에 나타난 건 천구백육십 년대 후반, 여러 곳에서 동시에였어요."
+  },
+  {
+   "say": "연구자는 공장 [[고추장]]이 퍼진 걸 까닭으로 꼽아요.",
+   "chip": "공장 고추장 보급",
+   "video": {
+    "url": "https://www.pexels.com/download/video/40033216/",
+    "from": 0,
+    "page": "https://www.pexels.com/video/busy-korean-street-market-with-crowd-40033216/",
+    "credit": "영상: Pexels",
+    "shows": "사람 많은 서울 명동 거리 시장 풍경(한국 길거리 분위기, 신당동 아님)",
+    "rights": "Pexels 무료 라이선스(상업적 이용·수정 가능, 표기 의무 없음)",
+    "match": "같은 종류"
+   },
+   "about": "한국 길거리 분위기",
+   "general": true,
+   "gap": 0.6
+  },
+  {
+   "say": "매운 떡볶이는 의외로 젊고, 간장이 [[옛날 방식]]이에요.",
+   "chip": "간장이 옛날 방식",
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1750548006629-16f691ff97f6?w=2000&q=85&fm=jpg",
+     "page": "https://unsplash.com/photos/HVoXZIKCJ6I",
+     "credit": "사진: Rosalind Chang / Unsplash",
+     "shows": "호일 위에 꼬치로 꽂아 구운 양념 떡꼬치(떡볶이 일반 사진은 아님, 길거리 떡 간식 분위기)",
+     "match": "같은 종류",
+     "about": "길거리 떡 간식",
+     "general": true,
+     "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+     "terms": {
+      "url": "https://unsplash.com/license",
+      "checked": "2026-12-26",
+      "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+      "ok": true
+     }
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1768006240774-1e40deba1598?w=2000&q=85&fm=jpg",
+     "page": "https://unsplash.com/photos/ODStmTaiKw8",
+     "credit": "사진: zero take / Unsplash",
+     "shows": "분식 노점 진열대의 어묵·떡 간식과 가격표 안내판(분식 노점 분위기, 특정 장소 아님, 간장 떡볶이 사진은 아님)",
+     "match": "같은 종류",
+     "about": "분식 노점 분위기",
+     "general": true,
+     "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+     "terms": {
+      "url": "https://unsplash.com/license",
+      "checked": "2026-12-26",
+      "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+      "ok": true
+     }
+    }
+   ],
+   "about": "길거리 간식 분위기",
+   "general": true
+  },
+  {
+   "say": "여러분은 [[빨간 떡볶이파]]예요? 아니면 [[간장 떡볶이파]]예요? 댓글로 알려 주세요.",
+   "chip": "빨간 vs 간장"
+  }
+ ],
+ "caption": "떡볶이, 원래부터 빨갰다고 알고 계세요?\n\n서울대 문정훈 교수가 코리아중앙데일리에 쓴 글에 따르면 1936년 1월 11일 동아일보에 실린 조선요리 재료표에는 떡과 쇠고기, 버섯, 달걀과 함께 간장·참기름이 적혀 있고 고추장은 없었어요. 1950년대와 60년대 초 기록도 기름에 볶아 간장으로 간을 한 맵지 않은 요리였대요. 빨간 떡볶이는 1953년 신당동 마복림 할머니가 시작했다는 설이 가장 많이 알려져 있지만, 그 시절에 먹었다는 기억은 드물고 학교 앞에 나타난 건 1960년대 후반이라고 해요. 여러 지역에서 거의 동시에 나타난 데는 공장에서 만든 고추장이 퍼진 것도 한 까닭으로 꼽혀요. 시작에 대해서는 자료마다 말이 달라요.\n\n여러분은 빨간 떡볶이파예요, 간장 떡볶이파예요? 댓글로 알려 주세요.\n\n출처: 코리아중앙데일리(2026년 3월 19일), 위키트리(2025년 2월 8일)",
+ "tags": [
+  "떡볶이",
+  "간장떡볶이",
+  "궁중떡볶이",
+  "먹거리상식"
+ ],
+ "sources": [
+  "https://www.koreajoongangdaily.com/opinion/how-spicy-red-tteokbokki-became-a-national-street-food/12531324",
+  "https://www.wikitree.co.kr/articles/1024018",
+  "https://mediahub.seoul.go.kr/archives/2013732"
+ ],
+ "credits": [
+  "사진: lee seunghyub / Unsplash",
+  "사진: Ömer Taha Çetin / Unsplash",
+  "사진: Marcin Skalij / Unsplash",
+  "사진: Markus Winkler / Unsplash",
+  "사진: Sanju Pandita / Unsplash",
+  "사진: Rosalind Chang / Unsplash",
+  "사진: zero take / Unsplash",
+  "영상: Pexels"
+ ],
+ "yt_keyword": "떡볶이 유래",
+ "yt_related": [
+  "간장 떡볶이",
+  "궁중떡볶이",
+  "빨간 떡볶이",
+  "신당동 떡볶이",
+  "떡볶이 역사"
+ ],
+ "yt_tags": [
+  "떡볶이 유래",
+  "간장 떡볶이",
+  "궁중떡볶이",
+  "빨간 떡볶이 역사",
+  "신당동 떡볶이",
+  "떡볶이"
+ ],
+ "yt_hashtags": [
+  "떡볶이",
+  "간장떡볶이",
+  "먹거리상식"
+ ],
+ "yt_lead": "떡볶이 유래, 원래는 간장으로 볶았고 빨간 떡볶이는 1960년대 후반에 퍼졌다는 이야기를 정리했어요.",
+ "dates": {
+  "checked": "2026-12-26",
+  "sources": [
+   {
+    "url": "https://www.koreajoongangdaily.com/opinion/how-spicy-red-tteokbokki-became-a-national-street-food/12531324",
+    "published": "2026-03-19"
+   },
+   {
+    "url": "https://www.wikitree.co.kr/articles/1024018",
+    "published": "2025-02-08"
+   },
+   {
+    "url": "https://mediahub.seoul.go.kr/archives/2013732",
+    "published": "2025-01-01"
+   }
+  ],
+  "stat_period": "1936년·1953년·1960년대 후반은 연구·보도 기준"
+ },
+ "review": {
+  "photo_sheet": "255d6fdae774"
+ }
+}

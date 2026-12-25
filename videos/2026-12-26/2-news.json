@@ -1,0 +1,234 @@
+{
+ "kind": "소식",
+ "format": "cards",
+ "mode": "story",
+ "pill": "이슈",
+ "subject": "2026-12-26 이슈 · 전남광주산 전복 수출 8.2% 증가",
+ "title": "한국 전복, 올해 수출 2,550톤으로 8.2% 늘었어요, 나라마다 찾는 전복이 달랐어요",
+ "summary": "전남광주산 전복 1~11월 수출량은 2,550톤으로 작년 같은 기간보다 8.2% 늘었어요. 일본이 1,996톤이고, 중국은 39톤에서 112톤으로 늘었어요.",
+ "kicker": "12월 26일 토요일",
+ "meta": {
+  "angle": "세계",
+  "fallback": "",
+  "click": "연말 홈파티 장보기 소식만 가득한 날, 전복이 나라마다 어떻게 팔리는지(미국 냉동 특대, 중국 활전복) 궁금한 20~40대가 K푸드 소식으로 눌러 봄",
+  "exclude": "수출 통계라 내 지갑과 거리가 있음, 대신 나라별 선호 차이를 물음으로 던짐",
+  "others": [
+   {
+    "name": "연말 홈파티 먹거리 할인",
+    "click": "크리스마스 장보기 할인",
+    "exclude": "할인 나열형, 12-14·12-16 겹침"
+   },
+   {
+    "name": "예산 로컬푸드 15억 돌파",
+    "click": "로컬푸드 궁금",
+    "exclude": "전국 관심 작음"
+   }
+  ]
+ },
+ "thumb": {
+  "head": "전복 수출\n[[8.2% 늘었어요]]",
+  "sub": "나라마다 [[찾는 전복]]이 달라요",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1754291819770-0ca4471ee82f?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/P01fgRw_3Hc",
+   "credit": "사진: Tadahiro Higuchi / Unsplash",
+   "shows": "뚝배기에 전복 한 마리와 가지·채소를 끓이는 전복 요리(전복 일반 사진, 오늘의 먹거리 이슈 표지용)",
+   "match": "같은 종류",
+   "about": "전복 요리",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-26",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   },
+   "fit": "cover"
+  }
+ },
+ "cover": {
+  "label": "오늘의 먹거리 이슈",
+  "title": "K전복 수출 8.2% ↑\n[[나라마다 뭘 찾을까?]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1754291819770-0ca4471ee82f?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/P01fgRw_3Hc",
+   "credit": "사진: Tadahiro Higuchi / Unsplash",
+   "shows": "뚝배기에 전복 한 마리와 가지·채소를 끓이는 전복 요리(전복 일반 사진, 오늘의 먹거리 이슈 표지용)",
+   "match": "같은 종류",
+   "about": "전복 요리",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-26",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   }
+  }
+ },
+ "cards": [
+  {
+   "tag": "수출",
+   "headline": "올해 전복 수출\n[[8.2% 늘었어요]]",
+   "big": "2,550톤",
+   "why": [
+    "1~11월 전남광주산 전복이에요",
+    "작년보다 192톤 늘었어요"
+   ],
+   "src": "전남광주통합특별시 · 12월 24일(서울신문 보도)",
+   "basis": "전남광주산 전복 수출량 · 2026년 1~11월, 작년 같은 기간 대비",
+   "q": "얼마나 늘었어?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1775883375112-64fe8e37a9e1?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/3JiQYHSQvGs",
+    "credit": "사진: note thanun / Unsplash",
+    "shows": "전복을 얇게 썰어 얹고 노른자를 올린 전복죽 한 그릇(전복 일반 사진)",
+    "match": "같은 종류",
+    "about": "전복 요리",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-26",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "type": "compare",
+   "tag": "수출",
+   "headline": "일본은 [[1,996톤]]\n중국은 [[3배 가까이]]",
+   "sides": [
+    {
+     "label": "일본",
+     "value": "7% ↑",
+     "note": "1,996톤"
+    },
+    {
+     "label": "중국",
+     "value": "187% ↑",
+     "note": "39톤 → 112톤"
+    }
+   ],
+   "arrow": false,
+   "hi": 1,
+   "why": [
+    "작년 같은 기간과 견준 수출량이에요"
+   ],
+   "src": "전남광주통합특별시 · 12월 24일(서울신문 보도)",
+   "basis": "2026년 1~11월 수출량 · 작년 같은 기간 대비",
+   "q": "어디로 갔어?"
+  },
+  {
+   "tag": "미국",
+   "headline": "미국은 [[특대 전복]]\n가공품은 매장에서",
+   "big": "11~13마리",
+   "why": [
+    "미국 주력 규격은 1kg에 11~13마리",
+    "특대 전복이에요"
+   ],
+   "src": "전남광주통합특별시 · 12월 24일(서울신문 보도)",
+   "basis": "미국 주력 판매 규격 · 1kg 기준",
+   "q": "나라별로 뭐가 달라?",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/03/2814603.jpg",
+    "credit": "ⓒ한국관광공사 포토코리아-김지호",
+    "shows": "철판 위에서 버터에 구운 전복 두 마리(전복 일반 사진)",
+    "match": "같은 종류",
+    "about": "전복 요리",
+    "general": true,
+    "rights": "한국관광공사 포토코리아 공공누리 1유형"
+   }
+  },
+  {
+   "tag": "판촉",
+   "headline": "유럽은 [[손질·위생]]\n중국은 [[활전복]]",
+   "big": "4개국 5개 도시",
+   "why": [
+    "10~12월 빈·프랑크푸르트·LA·",
+    "항저우·하얼빈에서 판촉했어요"
+   ],
+   "src": "전남광주통합특별시 · 12월 24일(서울신문 보도)",
+   "basis": "2026년 10~12월 해외 판촉 행사",
+   "q": "어떻게 팔았어?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1754291819770-0ca4471ee82f?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/P01fgRw_3Hc",
+    "credit": "사진: Tadahiro Higuchi / Unsplash",
+    "shows": "뚝배기에 전복 한 마리와 가지·채소를 끓이는 전복 요리(전복 일반 사진, 오늘의 먹거리 이슈 표지용)",
+    "match": "같은 종류",
+    "about": "전복 요리",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-26",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "type": "summary",
+   "tag": "정리",
+   "headline": "K전복,\n[[일본이 가장 큰 손님]]",
+   "points": [
+    "1~11월 수출 2,550톤, 8.2% ↑",
+    "일본 1,996톤, 중국 39→112톤",
+    "나라마다 찾는 전복이 달라요"
+   ],
+   "ask": "전복은 죽으로 드세요, 구이로 드세요?"
+  }
+ ],
+ "caption": "한국 전복 수출이 8.2% 늘었다는데, 나라마다 찾는 전복이 어떻게 다를까요?\n전복수출 · 전복 · K푸드, 12월 26일 먹거리 이슈\n\n수출량: 전남광주통합특별시는 올해 1~11월 전남광주산 전복 수출량이 2,550톤으로 작년 같은 기간보다 192톤(8.2%) 늘었다고 밝혔어요(12월 24일).\n\n나라별: 일본은 1,996톤으로 7% 늘었고, 중국은 39톤에서 112톤으로 187% 늘었어요. 미국에서는 1kg에 11~13마리인 특대 냉동 전복이 주력 규격이고, 유럽은 손질 상태와 위생 관리를, 중국은 활전복의 신선도와 탄력을 좋게 봤다고 해요.\n\n판촉: 10~12월 오스트리아 빈, 독일 프랑크푸르트, 미국 로스앤젤레스, 중국 항저우·하얼빈 등 4개국 5개 도시에서 활전복과 냉동 전복 판촉 행사를 열어 2억 9,652만 원의 수출 성과를 냈다고 해요.\n\n수출량은 조사 기간 기준이라 이후와 다를 수 있어요. 일본이 가장 큰 시장이라는 말은 위 수치로 본 것이에요.\n\n전복은 죽으로 드세요, 구이로 드세요? 댓글로 알려 주세요.\n\n출처: 전남광주통합특별시(12월 24일), 서울신문(12월 25일), 국제일보(12월 24일)",
+ "tags": [
+  "전복",
+  "전복수출",
+  "K푸드",
+  "오늘의뉴스"
+ ],
+ "sources": [
+  "https://amp.seoul.co.kr/go/20261225019003"
+ ],
+ "credits": [
+  "사진: Tadahiro Higuchi / Unsplash",
+  "사진: note thanun / Unsplash",
+  "ⓒ한국관광공사 포토코리아-김지호"
+ ],
+ "yt_title": "전복 수출, 올해 8.2% 늘어 2,550톤 나라마다 찾는 전복이 달랐어요",
+ "yt_keyword": "전복 수출",
+ "yt_related": [
+  "K푸드 수출",
+  "전복 일본 수출",
+  "전복 중국 수출",
+  "활전복",
+  "냉동 전복"
+ ],
+ "yt_tags": [
+  "전복 수출",
+  "K푸드",
+  "전복",
+  "전남 전복",
+  "수산물 수출"
+ ],
+ "yt_hashtags": [
+  "전복수출",
+  "K푸드",
+  "전복"
+ ],
+ "yt_lead": "올해 전남광주산 전복 수출이 8.2% 늘었어요, 나라마다 어떤 전복을 찾는지 정리했어요.",
+ "dates": {
+  "checked": "2026-12-26",
+  "sources": [
+   {
+    "url": "https://amp.seoul.co.kr/go/20261225019003",
+    "published": "2026-12-24"
+   }
+  ],
+  "stat_period": "2026년 1~11월·작년 같은 기간, 판촉 10~12월"
+ },
+ "review": {
+  "photo_sheet": "2eb5b753f939"
+ }
+}
