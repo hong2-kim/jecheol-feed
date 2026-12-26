@@ -1,0 +1,243 @@
+{
+ "format": "voice",
+ "layout": "rec",
+ "kind": "저녁",
+ "intro": 7,
+ "length": [
+  20,
+  30
+ ],
+ "narrator": "achird",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "achird"
+  ],
+  "why": "일요일 저녁 메뉴를 친구에게 권하듯 알려 주는 추천이라 친근한 Achird 솔로(어제 Puck 과 다르게)"
+ },
+ "subject": "일요일 저녁 (샤브샤브·연어덮밥·탕수육·돼지갈비)",
+ "title": "일요일 저녁 내가 골라 줄게, 샤브샤브·연어덮밥·탕수육·돼지갈비",
+ "summary": "추운 일요일 저녁 메뉴로 샤브샤브·연어덮밥·탕수육·돼지갈비 넷을 추천해요.",
+ "headline": "일요일 저녁\n[[내가 골라 줄게]]",
+ "small": "일요일 저녁, 오늘의 넷",
+ "thumb": {
+  "head": "일요일 저녁\n[[내가 골라 줄게]]",
+  "sub": "국물·덮밥·튀김·구이 [[딱 넷]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1773969416268-aa4c032d8de2?w=2000&q=85&fm=jpg",
+   "shows": "뚝배기 냄비에 얇게 썬 돼지고기와 채소를 올려 끓이는 샤브샤브 전골",
+   "match": "정확",
+   "about": "샤브샤브",
+   "credit": "사진: MChe Lee / Unsplash",
+   "page": "https://unsplash.com/photos/m9I_lyi-v-8",
+   "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-27",
+    "scope": "Unsplash 무료 라이선스",
+    "ok": true
+   }
+  }
+ },
+ "yt_title": "일요일 저녁 메뉴 내가 골라 줄게, 샤브샤브·연어덮밥·탕수육·돼지갈비 중에 뭐 먹을래?",
+ "yt_keyword": "일요일 저녁 메뉴",
+ "yt_related": [
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "겨울 저녁 메뉴",
+  "샤브샤브",
+  "연어덮밥",
+  "탕수육"
+ ],
+ "yt_tags": [
+  "일요일 저녁 메뉴",
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "겨울 저녁 메뉴",
+  "샤브샤브",
+  "연어덮밥",
+  "탕수육",
+  "돼지갈비"
+ ],
+ "yt_hashtags": [
+  "일요일저녁메뉴",
+  "오늘뭐먹지",
+  "저녁메뉴추천"
+ ],
+ "yt_lead": "일요일 저녁 메뉴 고민될 때, 샤브샤브·연어덮밥·탕수육·돼지갈비 넷 중에 골라 봐요.",
+ "caption": "일요일 저녁, 내가 골라 줄게!\n\n보글보글 따끈한 샤브샤브\n밥 위에 연어 듬뿍 연어덮밥\n바삭한 튀김에 새콤달콤 탕수육\n지글지글 구운 돼지갈비\n\n넷 중에 오늘은 어느 쪽? 댓글로 알려 주세요.",
+ "tags": [
+  "일요일저녁메뉴",
+  "저녁메뉴추천",
+  "오늘뭐먹지",
+  "샤브샤브"
+ ],
+ "sources": [],
+ "credits": [
+  "사진: MChe Lee / Unsplash",
+  "사진: Jay / Unsplash",
+  "ⓒ한국관광공사 포토코리아-프레임스튜디오, 부산관광공사"
+ ],
+ "menu_pick": {
+  "menus": [
+   "샤브샤브",
+   "연어덮밥",
+   "탕수육",
+   "돼지갈비"
+  ],
+  "from": "dinner_pick(후보 18개 확인, 날씨 cold, --check 겹침 없음)",
+  "why": {
+   "샤브샤브": "38일 만, 추운 날 따끈한 국물 칸",
+   "연어덮밥": "40일 만, 예전 반응이 좋았던 가벼운 밥 칸",
+   "탕수육": "40일 만, 바삭한 튀김 칸",
+   "돼지갈비": "37일 만, 주말 저녁 구이 칸"
+  }
+ },
+ "dates": {
+  "checked": "2026-12-27"
+ },
+ "title_pick": {
+  "candidates": [
+   "일요일 저녁 내가 골라 줄게, 겨울 메뉴 넷",
+   "일요일 저녁 메뉴 내가 골라 줄게, 샤브샤브·연어덮밥·탕수육·돼지갈비 중에 뭐 먹을래?"
+  ],
+  "pick": "일요일 저녁 메뉴 내가 골라 줄게, 샤브샤브·연어덮밥·탕수육·돼지갈비 중에 뭐 먹을래?",
+  "like": "어제(아직 못 골랐어)와 번갈아 내가 골라 줄게 꼴",
+  "sure": "낮음"
+ },
+ "lines": [
+  {
+   "say": "일요일 저녁, 내가 골라 줄게!",
+   "nosub": true,
+   "show": {
+    "thumb": true
+   }
+  },
+  {
+   "say": "오늘 후보는 이 넷이에요.",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "grid": [
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1773969416268-aa4c032d8de2?w=2000&q=85&fm=jpg",
+       "shows": "뚝배기 냄비에 얇게 썬 돼지고기와 채소를 올려 끓이는 샤브샤브 전골",
+       "match": "정확",
+       "about": "샤브샤브",
+       "credit": "사진: MChe Lee / Unsplash",
+       "page": "https://unsplash.com/photos/m9I_lyi-v-8",
+       "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)",
+       "terms": {
+        "url": "https://unsplash.com/license",
+        "checked": "2026-12-27",
+        "scope": "Unsplash 무료 라이선스",
+        "ok": true
+       }
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1775889184907-36742cafb945?w=2000&q=85&fm=jpg",
+       "shows": "밥 위에 연어 회와 와사비를 올린 연어덮밥 한 그릇",
+       "match": "정확",
+       "about": "연어덮밥",
+       "credit": "사진: Jay / Unsplash",
+       "page": "https://unsplash.com/photos/HitrB0EjKYE",
+       "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)",
+       "terms": {
+        "url": "https://unsplash.com/license",
+        "checked": "2026-12-27",
+        "scope": "Unsplash 무료 라이선스",
+        "ok": true
+       }
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/86/1826286.jpg",
+       "shows": "하얀 접시에 담긴 소스 얹은 탕수육(양파·오이·당근 곁들임)",
+       "match": "정확",
+       "about": "탕수육",
+       "credit": "ⓒ한국관광공사 포토코리아-프레임스튜디오",
+       "rights": "한국관광공사 공공누리 1유형(출처표시)"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://tong.visitkorea.or.kr/cms2/website/88/2927788.jpg",
+       "shows": "호일 위 양념 돼지갈비 구이와 반찬 한 상",
+       "match": "정확",
+       "about": "돼지갈비",
+       "credit": "ⓒ한국관광공사 포토코리아-부산관광공사",
+       "rights": "한국관광공사 공공누리 1유형(출처표시)"
+      }
+     }
+    ],
+    "fade": 0.45
+   }
+  },
+  {
+   "say": "보글보글 끓는 샤브샤브, 따끈하게 어때요?",
+   "subs": [
+    "보글보글 끓는 샤브샤브,",
+    "따끈하게 어때요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 0
+   }
+  },
+  {
+   "say": "밥 위에 연어 듬뿍, 연어덮밥은 가볍게 한 끼!",
+   "subs": [
+    "밥 위에 연어 듬뿍,",
+    "연어덮밥은 가볍게 한 끼!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 1
+   }
+  },
+  {
+   "say": "바삭한 튀김에 새콤달콤 소스를 부은 탕수육!",
+   "subs": [
+    "바삭한 튀김에",
+    "새콤달콤 소스를 부은 탕수육!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 2
+   }
+  },
+  {
+   "say": "불판에 지글지글 구운 돼지갈비로 든든하게!",
+   "subs": [
+    "불판에 지글지글 구운",
+    "돼지갈비로 든든하게!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 3
+   }
+  },
+  {
+   "say": "오늘 저녁은 넷 중 어느 쪽이에요? 댓글로 알려 주세요.",
+   "subs": [
+    "오늘 저녁은 넷 중 어느 쪽이에요?",
+    "댓글로 알려 주세요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true
+   }
+  }
+ ],
+ "review": {
+  "photo_sheet": "9564cef003a8"
+ }
+}
