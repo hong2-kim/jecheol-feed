@@ -150,3 +150,5 @@
 {"time": "2026-12-26T08:53:48+09:00", "where": "fetch:news:농식품부 OR aT 농산물 수급", "message": "HTTP Error 503: Service Unavailable"}
 {"time": "2026-12-26T08:53:57+09:00", "where": "fetch:news:소비자원 식품 가격 조사", "message": "HTTP Error 503: Service Unavailable"}
 {"time": "2026-12-26T08:53:57+09:00", "where": "fetch:weather", "message": "HTTP Error 429: Too Many Requests"}
+{"time": "2026-12-27T08:25:52+09:00", "where": "fetch:caa-jp", "message": "not well-formed (invalid token): line 82, column 42"}
+{"time": "2026-12-27T08:26:00+09:00", "where": "fetch:spc-magazine", "message": "not well-formed (invalid token): line 1, column 569"}

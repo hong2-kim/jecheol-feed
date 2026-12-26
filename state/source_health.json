@@ -1,78 +1,76 @@
 {
   "mfds-notice": {
-    "last_ok": "2026-12-25",
-    "fails": 1,
-    "last_error": "<urlopen error timed out>"
+    "last_ok": "2026-12-27",
+    "fails": 0
   },
   "efsa": {
-    "last_ok": "2026-12-26",
+    "last_ok": "2026-12-27",
     "fails": 0
   },
   "cdc-food": {
-    "last_ok": "2026-12-26",
+    "last_ok": "2026-12-27",
     "fails": 0
   },
   "maff-jp": {
-    "last_ok": "2026-12-26",
+    "last_ok": "2026-12-27",
     "fails": 0
   },
   "mhlw-jp": {
-    "last_ok": "2026-12-26",
+    "last_ok": "2026-12-27",
     "fails": 0
   },
   "caa-jp": {
     "last_ok": "2026-12-25",
-    "fails": 1,
+    "fails": 2,
     "last_error": "not well-formed (invalid token): line 82, column 42"
   },
   "tat-th": {
-    "last_ok": "2026-12-25",
-    "fails": 1,
-    "last_error": "<urlopen error [Errno 101] Network is unreachable>"
+    "last_ok": "2026-12-27",
+    "fails": 0
   },
   "thinkfood": {
-    "last_ok": "2026-12-26",
+    "last_ok": "2026-12-27",
     "fails": 0
   },
   "foodbank": {
-    "last_ok": "2026-12-26",
+    "last_ok": "2026-12-27",
     "fails": 0
   },
   "foodnews": {
-    "last_ok": "2026-12-26",
+    "last_ok": "2026-12-27",
     "fails": 0
   },
   "cj-newsroom": {
-    "last_ok": "2026-12-26",
+    "last_ok": "2026-12-27",
     "fails": 0
   },
   "spc-magazine": {
     "last_ok": "2026-12-23",
-    "fails": 3,
+    "fails": 4,
     "last_error": "not well-formed (invalid token): line 1, column 569"
   },
   "newswire-food": {
-    "last_ok": "2026-12-26",
+    "last_ok": "2026-12-27",
     "fails": 0
   },
   "newswire-restaurant": {
-    "last_ok": "2026-12-26",
+    "last_ok": "2026-12-27",
     "fails": 0
   },
   "newswire-liquor": {
-    "last_ok": "2026-12-26",
+    "last_ok": "2026-12-27",
     "fails": 0
   },
   "newswire-mart": {
-    "last_ok": "2026-12-26",
+    "last_ok": "2026-12-27",
     "fails": 0
   },
   "newswire-farm": {
-    "last_ok": "2026-12-26",
+    "last_ok": "2026-12-27",
     "fails": 0
   },
   "newswire-sea": {
-    "last_ok": "2026-12-26",
+    "last_ok": "2026-12-27",
     "fails": 0
   }
 }
