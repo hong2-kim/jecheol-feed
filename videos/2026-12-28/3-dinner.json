@@ -1,0 +1,226 @@
+{
+ "format": "voice",
+ "layout": "rec",
+ "kind": "저녁",
+ "intro": 7,
+ "length": [
+  20,
+  30
+ ],
+ "narrator": "puck",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "puck"
+  ],
+  "why": "월요일 퇴근길 메뉴를 경쾌하게 권하는 추천이라 Puck 솔로(어제 Achird 와 다르게)"
+ },
+ "subject": "월요일 저녁 (조개구이·팟타이·피자·비빔국수)",
+ "title": "월요일 저녁 아직 못 골랐어? 조개구이·팟타이·피자·비빔국수 중에 골라 줄게",
+ "summary": "추운 월요일 저녁 메뉴로 조개구이·팟타이·피자·비빔국수 넷을 추천해요.",
+ "headline": "월요일 저녁\n[[아직 못 골랐어?]]",
+ "small": "월요일 저녁, 오늘의 넷",
+ "thumb": {
+  "head": "월요일 저녁\n[[아직 못 골랐어?]]",
+  "sub": "구이·면 [[딱 넷]]만 추천",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1746973645769-c11eb0a81025?w=2000&q=85&fm=jpg",
+   "shows": "검은 접시에 담긴 팟타이: 쌀국수에 튀긴 양파·고수·라임 조각·부추를 올린 모습",
+   "match": "정확",
+   "about": "팟타이",
+   "credit": "사진: Busy Bee and Green Tea / Unsplash",
+   "page": "https://unsplash.com/photos/EDoy1yjPLV0",
+   "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-28",
+    "scope": "Unsplash 무료 라이선스",
+    "ok": true
+   }
+  }
+ },
+ "yt_title": "월요일 저녁 아직 못 골랐어? 조개구이·팟타이·피자·비빔국수 중에 골라 줄게",
+ "yt_keyword": "월요일 저녁 메뉴",
+ "yt_related": [
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "월요일 퇴근 저녁",
+  "조개구이",
+  "팟타이",
+  "비빔국수"
+ ],
+ "yt_tags": [
+  "월요일 저녁 메뉴",
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "조개구이",
+  "팟타이",
+  "피자",
+  "비빔국수"
+ ],
+ "yt_hashtags": [
+  "월요일저녁메뉴",
+  "오늘뭐먹지",
+  "저녁메뉴추천"
+ ],
+ "yt_lead": "월요일 저녁 메뉴 고민될 때, 조개구이·팟타이·피자·비빔국수 넷 중에 골라 봐요.",
+ "caption": "월요일 저녁, 아직 못 골랐어?\n\n지글지글 조개구이\n새콤달콤 볶은 면 팟타이\n쭉 늘어나는 치즈 피자\n매콤하게 쓱쓱 비빔국수\n\n넷 중에 오늘은 어느 쪽? 댓글로 알려 주세요.",
+ "tags": [
+  "월요일저녁메뉴",
+  "저녁메뉴추천",
+  "오늘뭐먹지",
+  "조개구이"
+ ],
+ "sources": [],
+ "credits": [
+  "사진: Busy Bee and Green Tea / Unsplash"
+ ],
+ "menu_pick": {
+  "menus": [
+   "조개구이",
+   "팟타이",
+   "피자",
+   "비빔국수"
+  ],
+  "from": "dinner_pick(후보 18개 확인, 날씨 cold, --check 겹침 없음; 족발은 8일 전이라 뺌)",
+  "why": {
+   "조개구이": "추운 날 조개 한 판 구이 칸",
+   "팟타이": "40일 만, 예전 반응이 좋았던 면 칸",
+   "피자": "한 판 나눠 먹는 월요일 퇴근길 칸",
+   "비빔국수": "50일 만, 매콤한 면 칸"
+  }
+ },
+ "dates": {
+  "checked": "2026-12-28"
+ },
+ "title_pick": {
+  "candidates": [
+   "월요일 저녁 아직 못 골랐어? 구이·면·피자 넷",
+   "월요일 저녁 아직 못 골랐어? 조개구이·팟타이·피자·비빔국수 중에 골라 줄게"
+  ],
+  "pick": "월요일 저녁 아직 못 골랐어? 조개구이·팟타이·피자·비빔국수 중에 골라 줄게",
+  "like": "어제(내가 골라 줄게)와 번갈아 아직 못 골랐어 꼴",
+  "sure": "낮음"
+ },
+ "lines": [
+  {
+   "say": "월요일 저녁, 아직 못 골랐어?",
+   "nosub": true,
+   "show": {
+    "thumb": true
+   }
+  },
+  {
+   "say": "내가 골라 줄게. 오늘은 이 넷!",
+   "show": {
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17889256423041122.jpg",
+       "shows": "불판 옆에 쌓인 조개와 불판 위에서 굽는 가리비가 보이는 조개구이",
+       "match": "정확",
+       "about": "조개구이",
+       "rights": "사용자가 직접 찍은 사진(비공개 보관함)"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1746973645769-c11eb0a81025?w=2000&q=85&fm=jpg",
+       "shows": "검은 접시에 담긴 팟타이: 쌀국수에 튀긴 양파·고수·라임 조각·부추를 올린 모습",
+       "match": "정확",
+       "about": "팟타이",
+       "credit": "사진: Busy Bee and Green Tea / Unsplash",
+       "page": "https://unsplash.com/photos/EDoy1yjPLV0",
+       "rights": "Unsplash 무료 라이선스(상업적 이용·수정 가능)",
+       "terms": {
+        "url": "https://unsplash.com/license",
+        "checked": "2026-12-28",
+        "scope": "Unsplash 무료 라이선스",
+        "ok": true
+       }
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17977142743075612.jpg",
+       "shows": "접시에 놓인 토핑(페퍼로니·피망·버섯·양파) 올린 피자 한 조각",
+       "match": "정확",
+       "about": "피자",
+       "rights": "사용자가 직접 찍은 사진(비공개 보관함)"
+      }
+     },
+     {
+      "photo": {
+       "url": "vault:photos/ig-17882873899124890.jpg",
+       "shows": "노란 쟁반에 수북이 담긴 빨간 양념 비빔국수와 곁들임",
+       "match": "정확",
+       "about": "비빔국수",
+       "rights": "사용자가 직접 찍은 사진(비공개 보관함)"
+      }
+     }
+    ],
+    "dir": "2x2",
+    "own": true,
+    "fade": 0.45
+   }
+  },
+  {
+   "say": "김 나는 조개구이, 한 판이면 든든해요.",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 0
+   },
+   "subs": [
+    "김 나는 조개구이,",
+    "한 판이면 든든해요."
+   ]
+  },
+  {
+   "say": "새콤달콤 팟타이, 어때요?",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 1
+   }
+  },
+  {
+   "say": "치즈 쭉 늘어나는 피자, 한 판 시켜 볼까요?",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 2
+   },
+   "subs": [
+    "치즈 쭉 늘어나는 피자,",
+    "한 판 시켜 볼까요?"
+   ]
+  },
+  {
+   "say": "매콤하게 쓱쓱 비빔국수 한 그릇!",
+   "show": {
+    "dir": "2x2",
+    "own": true,
+    "hl": 3
+   },
+   "subs": [
+    "매콤하게 쓱쓱",
+    "비빔국수 한 그릇!"
+   ]
+  },
+  {
+   "say": "오늘은 넷 중 어느 쪽? 댓글로 알려 주세요.",
+   "subs": [
+    "오늘은 넷 중 어느 쪽?",
+    "댓글로 알려 주세요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "own": true
+   }
+  }
+ ],
+ "review": {
+  "photo_sheet": "1e444a4dfe1a"
+ }
+}
