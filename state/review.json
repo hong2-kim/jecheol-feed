@@ -2078,5 +2078,27 @@
     "hash": "738c85bcf23d",
     "approved": false,
     "reasons": []
+  },
+  "2026-12-28-2-news": {
+    "verdict": "통과",
+    "hash": "e620baac9bd5",
+    "approved": false,
+    "reasons": []
+  },
+  "2026-12-28-3-dinner": {
+    "verdict": "확인 필요",
+    "hash": "e2c89df58b51",
+    "approved": false,
+    "reasons": [
+      "[확인] 제작: 음악을 줄여도 안 들린 낱말: '새콤달콤 팟타이, 어때요?…' (팟타이,)"
+    ],
+    "noticed": "확인 필요:e2c89df58b51",
+    "ask_msg": 2261
+  },
+  "2026-12-28-4-find": {
+    "verdict": "통과",
+    "hash": "bc5d6017cad9",
+    "approved": false,
+    "reasons": []
   }
 }
