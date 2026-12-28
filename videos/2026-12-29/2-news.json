@@ -1,0 +1,226 @@
+{
+ "kind": "소식",
+ "format": "cards",
+ "mode": "story",
+ "pill": "이슈",
+ "subject": "2026-12-29 이슈 · 수산물 안전성조사 2027 검사항목 272개",
+ "title": "내년 수산물 안전성조사 22,500건, 검사 항목 272개로 늘어요",
+ "summary": "해양수산부가 2027년 수산물 안전성조사를 22,500건 하고 검사 항목을 2026년보다 39% 늘린 272개로 확대한다고 12월 28일 밝혔어요.",
+ "kicker": "12월 29일 화요일",
+ "meta": {
+  "angle": "변화 크기",
+  "fallback": "",
+  "click": "설 앞두고 굴·조개 사 먹는 30~40대가 '내가 먹는 수산물 검사 제대로 하나' 궁금해서 눌러 봄",
+  "exclude": "해태 허니버터칩·세븐 딸기스무디는 제품 사진 이용 조건 미확인이라 카드에서 뺌",
+  "others": [
+   {
+    "name": "허니버터칩 청양트러플맛 한 달 36억 원",
+    "click": "품절 화제",
+    "exclude": "해태 제품 사진 권리 미확인, 소식 글로 보냄"
+   },
+   {
+    "name": "중국산 데침 고사리 카드뮴 회수",
+    "click": "냉장고 확인",
+    "exclude": "회수 대상 한정 소식이라 소식 글로 보냄"
+   }
+  ]
+ },
+ "thumb": {
+  "head": "수산물 검사\n[[272개로 확대]]",
+  "sub": "내년 [[22,500건]] 조사",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1777274124929-c3a170ada31a?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/eFUFrA88RXM",
+   "credit": "사진: Ice Family / Unsplash",
+   "shows": "청록색 접시 위 얼음에 올린 굴(껍데기째) 여러 개, 하나는 열려 있음(수산물 굴 일반 사진, 검사 장면 아님)",
+   "match": "같은 종류",
+   "about": "수산물 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-29",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   },
+   "fit": "cover"
+  }
+ },
+ "cover": {
+  "label": "오늘의 먹거리 이슈",
+  "title": "내년엔 수산물\n[[검사 39% 늘어?]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1777274124929-c3a170ada31a?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/eFUFrA88RXM",
+   "credit": "사진: Ice Family / Unsplash",
+   "shows": "청록색 접시 위 얼음에 올린 굴(껍데기째) 여러 개, 하나는 열려 있음(수산물 굴 일반 사진, 검사 장면 아님)",
+   "match": "같은 종류",
+   "about": "수산물 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-29",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   }
+  }
+ },
+ "cards": [
+  {
+   "tag": "규모",
+   "headline": "내년 수산물 검사\n[[22,500건]]",
+   "big": "22,500건",
+   "why": [
+    "국내 생산 수산물을 대상으로 해요",
+    "제철·명절 앞 수산물은 기획 조사도 해요"
+   ],
+   "src": "해양수산부 · 연합뉴스 12월 28일",
+   "basis": "2027년도 수산물 안전성조사 계획 · 국내 생산 수산물",
+   "q": "얼마나 해?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1761634731495-f8ff62712b97?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/MbPBe9x9aug",
+    "credit": "사진: Nuno Alves / Unsplash",
+    "shows": "생선·새우가 진열된 수산시장 매대를 위에서 본 모습(수산물 일반 사진, 검사 장면 아님)",
+    "match": "같은 종류",
+    "about": "수산물 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-29",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "tag": "항목",
+   "headline": "검사 항목\n[[272개로 늘어요]]",
+   "big": "39% ↑",
+   "why": [
+    "2026년보다 39% 늘린 272개예요",
+    "중금속·동물용 의약품·패류독소·방사능 등"
+   ],
+   "src": "해양수산부 · 연합뉴스 12월 28일",
+   "basis": "검사 항목 수 · 2026년 대비",
+   "q": "뭘 더 봐?"
+  },
+  {
+   "type": "compare",
+   "tag": "까닭",
+   "headline": "패류독소가\n[[더 일찍 나와요]]",
+   "sides": [
+    {
+     "label": "2020년",
+     "value": "3월 2일",
+     "note": "마비성 패류독소 최초 검출"
+    },
+    {
+     "label": "2026년",
+     "value": "1월 29일",
+     "note": "마비성 패류독소 최초 검출"
+    }
+   ],
+   "arrow": true,
+   "hi": 1,
+   "why": [
+    "해양환경 변화로 더 빨라질 수 있다고 봤어요"
+   ],
+   "src": "해양수산부 · 연합뉴스 12월 28일",
+   "basis": "마비성 패류독소 최초 검출 시기",
+   "q": "왜 늘려?"
+  },
+  {
+   "tag": "대응",
+   "headline": "AI가 위험 해역\n[[미리 예측해요]]",
+   "big": "AI 시범",
+   "why": [
+    "내년부터 위험 해역 사전 예측 시범",
+    "조사 해역도 추가해요"
+   ],
+   "src": "해양수산부 · 연합뉴스 12월 28일",
+   "basis": "2027년 수산물 안전성조사 계획",
+   "q": "어떻게 막아?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1763575392558-7a83929678fd?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/xKJFrXdlaqo",
+    "credit": "사진: Bob Nease / Unsplash",
+    "shows": "껍데기째 쌓인 조개 한 무더기(조개 일반 사진)",
+    "match": "같은 종류",
+    "about": "패류 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-29",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "type": "summary",
+   "tag": "정리",
+   "headline": "검사는 늘고,\n[[예측도 들어와요]]",
+   "points": [
+    "검사 22,500건 · 항목 272개(39% ↑)",
+    "패류독소 최초 검출 3월 2일 → 1월 29일",
+    "원양산 수산물은 매건 방사능 검사"
+   ],
+   "ask": "설 수산물, 뭐 사 드세요?"
+  }
+ ],
+ "caption": "내년엔 수산물 검사가 얼마나 늘어날까요?\n수산물 안전성조사 · 검사 항목, 12월 29일 먹거리 이슈\n\n해양수산부는 2027년 국내 생산 수산물 안전성조사를 22,500건 하고, 검사 항목을 2026년보다 39% 늘린 272개로 확대한다고 12월 28일 밝혔어요. 항목은 중금속, 동물용 의약품, 패류독소, 방사능, 금지 물질 등이에요.\n\n마비성 패류독소가 처음 검출된 시기가 2020년 3월 2일에서 2026년 1월 29일로 앞당겨져, 조사 해역을 늘리고 내년부터 AI로 기준치 초과 해역을 미리 예측하는 시범사업도 해요. 태평양에서 들어오는 원양산 수산물은 매건 방사능 검사를 한대요.\n\n해수부 계획 발표라 실제 결과와는 다를 수 있어요.\n\n설 수산물, 뭐 사 드세요? 댓글로 알려 주세요.\n\n출처: 해양수산부 발표를 보도한 연합뉴스(12월 28일)",
+ "tags": [
+  "수산물",
+  "수산물안전",
+  "굴",
+  "설선물"
+ ],
+ "sources": [
+  "https://www.yna.co.kr/view/AKR20261228053500030"
+ ],
+ "credits": [
+  "사진: Ice Family / Unsplash",
+  "사진: Nuno Alves / Unsplash",
+  "사진: Bob Nease / Unsplash"
+ ],
+ "yt_title": "수산물 안전성조사, 내년 검사 항목 272개로 늘어요",
+ "yt_keyword": "수산물 안전성조사",
+ "yt_related": [
+  "해양수산부",
+  "패류독소",
+  "수산물 방사능 검사",
+  "굴",
+  "설 수산물"
+ ],
+ "yt_tags": [
+  "수산물 안전성조사",
+  "패류독소",
+  "수산물 방사능",
+  "해양수산부",
+  "굴",
+  "조개"
+ ],
+ "yt_hashtags": [
+  "수산물안전",
+  "패류독소",
+  "해양수산부"
+ ],
+ "yt_lead": "수산물 안전성조사 검사 항목이 272개로 늘어요, 숫자로 정리했어요.",
+ "dates": {
+  "checked": "2026-12-29",
+  "sources": [
+   {
+    "url": "https://www.yna.co.kr/view/AKR20261228053500030",
+    "published": "2026-12-28"
+   }
+  ],
+  "stat_period": "2027년도 계획, 2026년1월 29일 패류독소 검출"
+ },
+ "review": {
+  "photo_sheet": "aa9e82ad5454"
+ }
+}

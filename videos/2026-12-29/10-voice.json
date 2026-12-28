@@ -1,0 +1,290 @@
+{
+ "format": "voice",
+ "kind": "해설",
+ "subject": "멸치 크기별 칼슘 · 잔멸치 vs 중멸치",
+ "plan_hook": {
+  "pick": "호기심",
+  "why": "흔한 믿음(작을수록 칼슘 많다)을 공식 성분표 숫자로 뒤집는 물음형. 근거는 해수부 4월의 수산물 자료의 국가표준성분표 값",
+  "others": [
+   "가격",
+   "유머"
+  ]
+ },
+ "inspired": {
+  "from": "yt_viral 2026-12-28",
+  "id": "QSUvchfxDZo",
+  "food": "잔멸치"
+ },
+ "title_pick": {
+  "candidates": [
+   "멸치는 작을수록 칼슘이 많을까? 잔멸치 vs 중멸치",
+   "잔멸치보다 중멸치 칼슘이 4배? 100g당 숫자",
+   "멸치 한 해 15만 톤, 그런데 칼슘은 어느 크기?"
+  ],
+  "pick": "멸치는 작을수록 칼슘이 많을까? 잔멸치 vs 중멸치",
+  "like": "2026-11-10 한국 김 1등 손님 물음형(성적 미확인)",
+  "sure": "낮음"
+ },
+ "script_check": {
+  "score": 8,
+  "fix": "1번 물음 → 3번에서 뒤집고 4~6번 숫자로 증명, 2번 예고(지난해 어획량)는 8~9번에서 답함. 숫자는 해수부 자료·연합 보도에서만"
+ },
+ "title": "멸치는 작을수록 칼슘이 많을까요? 잔멸치와 중멸치의 반전",
+ "yt_title": "멸치 칼슘, 잔멸치 vs 중멸치 100g당 4배 차이? 지난해 15만 톤",
+ "headline": "멸치는 작을수록\n[[칼슘 많을까?]]",
+ "thumb": {
+  "sub": "중멸치가 잔멸치의 [[약 4배]]",
+  "photo": {
+   "url": "https://tong.visitkorea.or.kr/cms2/website/77/2670677.jpg",
+   "credit": "ⓒ한국관광공사 포토코리아-알렉스 분도",
+   "shows": "접시에 담긴 잔멸치볶음 세로 사진(잔멸치 일반 사진)",
+   "match": "같은 종류",
+   "about": "잔멸치볶음",
+   "general": true,
+   "rights": "한국관광공사 포토코리아 공공누리 1유형"
+  }
+ },
+ "narrator": "aoede",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "aoede"
+  ],
+  "why": "어제 charon 과 다르게, 부드러운 aoede 로 음식 상식 반전을 친근하게 전함"
+ },
+ "lines": [
+  {
+   "say": "멸치는 작을수록, [[칼슘이 더 많을까요?]]",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/76/2670676.jpg",
+    "credit": "ⓒ한국관광공사 포토코리아-알렉스 분도",
+    "shows": "갈색 그릇에 담긴 잔멸치볶음(잔멸치 일반 사진), 칼슘 수치와 무관한 멸치 요리 일반 사진",
+    "match": "같은 종류",
+    "about": "잔멸치볶음",
+    "general": true,
+    "rights": "한국관광공사 포토코리아 공공누리 1유형"
+   },
+   "about": "잔멸치볶음",
+   "general": true,
+   "chip": "작을수록 칼슘↑?"
+  },
+  {
+   "say": "끝까지 보면, [[멸치가 지난해 몇 톤 잡혔는지]] 알려 드려요.",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/74/2928474.jpg",
+    "credit": "ⓒ한국관광공사 포토코리아-부산관광공사",
+    "shows": "손에 깻잎 쌈을 들고 멸치 무침을 올린 모습(멸치쌈밥 사진)",
+    "match": "같은 종류",
+    "about": "멸치 요리 일반",
+    "general": true,
+    "rights": "한국관광공사 포토코리아 공공누리 1유형"
+   },
+   "about": "멸치 요리 일반",
+   "general": true,
+   "chip": "끝까지 보면 지난해 어획량"
+  },
+  {
+   "say": "정답은 반대예요. [[클수록]] 칼슘이 많아요.",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/76/2928476.jpg",
+    "credit": "ⓒ한국관광공사 포토코리아-부산관광공사",
+    "shows": "무쇠 팬에 담긴 통멸치 구이·조림에 파를 올린 모습(부산 기장 멸치 요리 사진), 칼슘 수치와 무관한 멸치 요리 일반 사진",
+    "match": "같은 종류",
+    "about": "멸치 요리 일반",
+    "general": true,
+    "rights": "한국관광공사 포토코리아 공공누리 1유형"
+   },
+   "about": "멸치 요리 일반",
+   "general": true,
+   "chip": "클수록 칼슘 많아요"
+  },
+  {
+   "say": "국가표준성분표로 보면, 100g당 잔멸치는 [[620mg]]이에요.",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/77/2670677.jpg",
+    "credit": "ⓒ한국관광공사 포토코리아-알렉스 분도",
+    "shows": "접시에 담긴 잔멸치볶음 세로 사진(잔멸치 일반 사진)",
+    "match": "같은 종류",
+    "about": "잔멸치볶음",
+    "general": true,
+    "rights": "한국관광공사 포토코리아 공공누리 1유형"
+   },
+   "about": "잔멸치볶음",
+   "general": true,
+   "chip": "잔멸치 620mg",
+   "read": "국가표준성분표로 보면, 백 그램당 잔멸치는 육백이십 밀리그램이에요."
+  },
+  {
+   "say": "중멸치는 [[2,486mg]], 대멸치는 [[2,088mg]]이에요.",
+   "read": "중멸치는 이천사백팔십육 밀리그램, 대멸치는 이천팔십팔 밀리그램이에요.",
+   "card": {
+    "type": "bars",
+    "title": "멸치 [[100g당 칼슘]]",
+    "sub": "국가표준성분표 기준 · 단위: mg",
+    "rows": [
+     {
+      "name": "잔멸치",
+      "value": 620,
+      "label": "620"
+     },
+     {
+      "name": "대멸치",
+      "value": 2088,
+      "label": "2,088"
+     },
+     {
+      "name": "중멸치",
+      "value": 2486,
+      "label": "2,486 · [[약 4배]]",
+      "hl": true
+     }
+    ],
+    "scale": 0.55,
+    "src": "해양수산부 4월의 수산물 · 국가표준성분표"
+   }
+  },
+  {
+   "say": "잔멸치보다 중멸치가, [[약 4배]] 많은 거죠.",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/88/2928488.jpg",
+    "credit": "ⓒ한국관광공사 포토코리아-부산관광공사",
+    "shows": "젓가락으로 통멸치 한 마리를 집어 올린 모습(멸치 요리 사진)",
+    "match": "같은 종류",
+    "about": "멸치 요리 일반",
+    "general": true,
+    "rights": "한국관광공사 포토코리아 공공누리 1유형"
+   },
+   "about": "멸치 요리 일반",
+   "general": true,
+   "chip": "중멸치는 잔멸치의 약 4배"
+  },
+  {
+   "say": "물론 잔멸치도 같은 멸치예요. 볶음 반찬으로는 가장 익숙하죠.",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/69/2928469.jpg",
+    "credit": "ⓒ한국관광공사 포토코리아-부산관광공사",
+    "shows": "멸치회무침을 접시에 수북이 담은 한 상(부산 기장 멸치쌈밥 사진)",
+    "match": "같은 종류",
+    "about": "멸치 요리 일반",
+    "general": true,
+    "rights": "한국관광공사 포토코리아 공공누리 1유형"
+   },
+   "about": "멸치 요리 일반",
+   "general": true
+  },
+  {
+   "say": "그럼 멸치는, 한 해에 얼마나 잡힐까요? 지난해 [[15만 톤]]이에요.",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/85/2928485.jpg",
+    "credit": "ⓒ한국관광공사 포토코리아-부산관광공사",
+    "shows": "멸치회무침과 여러 반찬이 놓인 한 상(멸치쌈밥 사진)",
+    "match": "같은 종류",
+    "about": "멸치 요리 일반",
+    "general": true,
+    "rights": "한국관광공사 포토코리아 공공누리 1유형"
+   },
+   "about": "멸치 요리 일반",
+   "general": true,
+   "chip": "지난해 15만 톤",
+   "read": "그럼 멸치는, 한 해에 얼마나 잡힐까요? 지난해 십오만 톤이에요."
+  },
+  {
+   "say": "전년보다 [[25%]] 늘어난 양이에요.",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/88/2932988.jpg",
+    "credit": "ⓒ한국관광공사 포토코리아-부산관광공사",
+    "shows": "젓가락으로 멸치회무침을 집어 올린 모습(멸치쌈밥 사진)",
+    "match": "같은 종류",
+    "about": "멸치 요리 일반",
+    "general": true,
+    "rights": "한국관광공사 포토코리아 공공누리 1유형"
+   },
+   "about": "멸치 요리 일반",
+   "general": true,
+   "chip": "전년 대비 25%↑",
+   "read": "전년보다 이십오 퍼센트 늘어난 양이에요."
+  },
+  {
+   "say": "해양수산부는 멸치를, 지난해 4월의 수산물로 뽑았어요.",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/75/2670675.jpg",
+    "credit": "ⓒ한국관광공사 포토코리아-알렉스 분도",
+    "shows": "잔멸치볶음을 담은 그릇 세로 사진(잔멸치 일반 사진)",
+    "match": "같은 종류",
+    "about": "잔멸치볶음",
+    "general": true,
+    "rights": "한국관광공사 포토코리아 공공누리 1유형"
+   },
+   "about": "잔멸치볶음",
+   "general": true
+  },
+  {
+   "say": "여러분은 볶음 멸치, 잔멸치파예요, 중멸치파예요?",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/80/2928480.jpg",
+    "credit": "ⓒ한국관광공사 포토코리아-부산관광공사",
+    "shows": "멸치쌈밥 상차림 한 컷(멸치 요리 일반 사진)",
+    "match": "같은 종류",
+    "about": "멸치 요리 일반",
+    "general": true,
+    "rights": "한국관광공사 포토코리아 공공누리 1유형"
+   },
+   "about": "멸치 요리 일반",
+   "general": true
+  }
+ ],
+ "summary": "국가표준성분표 기준 멸치 100g당 칼슘은 잔멸치 620mg, 중멸치 2,486mg, 대멸치 2,088mg이에요(해양수산부 4월의 수산물 자료). 지난해 멸치 어획량은 15만 톤으로 전년보다 25% 늘었어요.",
+ "caption": "멸치는 작을수록 칼슘이 많을까요? 반대예요.\n\n해양수산부가 2025년 4월의 수산물로 멸치를 뽑으며 밝힌 국가표준성분표 값으로, 100g당 칼슘은 잔멸치 620mg, 중멸치 2,486mg, 대멸치 2,088mg이에요. 중멸치가 잔멸치의 약 4배예요.\n\n지난해 멸치 어획량은 15만 톤으로 전년보다 25% 늘었다고 해수부 통계를 보도한 연합 기사 등이 전했어요.\n\n영상 속 사진은 멸치 요리 일반 사진이에요.\n\n여러분은 볶음 멸치, 잔멸치파예요 중멸치파예요? 댓글로 알려 주세요.\n\n출처: 해양수산부(소셜타임스 2025년 4월 3일), 부산일보(2026년 2월 26일)",
+ "tags": [
+  "멸치",
+  "잔멸치",
+  "멸치볶음",
+  "오늘뭐먹지"
+ ],
+ "sources": [
+  "https://www.esocialtimes.com/news/articleView.html?idxno=39708",
+  "https://www.busan.com/view/busan/view.php?code=2026022617511602089"
+ ],
+ "credits": [
+  "ⓒ한국관광공사 포토코리아-알렉스 분도, 부산관광공사"
+ ],
+ "yt_keyword": "멸치 칼슘",
+ "yt_related": [
+  "잔멸치",
+  "중멸치",
+  "대멸치",
+  "멸치볶음",
+  "멸치 어획량"
+ ],
+ "yt_tags": [
+  "멸치 칼슘",
+  "잔멸치",
+  "중멸치",
+  "대멸치",
+  "멸치볶음",
+  "멸치 어획량"
+ ],
+ "yt_hashtags": [
+  "멸치",
+  "잔멸치",
+  "칼슘"
+ ],
+ "yt_lead": "멸치 칼슘, 잔멸치와 중멸치 100g당 숫자를 정리했어요.",
+ "dates": {
+  "checked": "2026-12-29",
+  "sources": [
+   {
+    "url": "https://www.esocialtimes.com/news/articleView.html?idxno=39708",
+    "published": "2025-04-03"
+   },
+   {
+    "url": "https://www.busan.com/view/busan/view.php?code=2026022617511602089",
+    "published": "2026-02-26"
+   }
+  ],
+  "stat_period": "국가표준성분표 100g 기준, 어획량은 2025년"
+ },
+ "review": {
+  "photo_sheet": "71fc63206125"
+ }
+}

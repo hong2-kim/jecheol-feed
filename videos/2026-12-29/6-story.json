@@ -1,0 +1,201 @@
+{
+ "kind": "이야기",
+ "subject": "한라봉·천혜향·레드향 · 상품명과 품종명",
+ "title": "한라봉·천혜향·레드향, 이름이 다 품종은 아니라고?",
+ "yt_title": "한라봉 천혜향 레드향 차이, 품종 이름은 따로 있어요",
+ "plan_hook": {
+  "pick": "호기심",
+  "why": "12월 말부터 마트에 나오는 만감류 세 이름이 상품명이고 품종명은 따로 있다는 점은 장바구니에서 바로 궁금한 물음이고 농진청 구분으로 받쳐진다",
+  "others": [
+   "제철",
+   "가격"
+  ]
+ },
+ "summary": "농촌진흥청 국립원예특작과학원은 한라봉을 부지화, 천혜향을 세토카, 레드향을 감평으로 구분해요. 셋 다 만다린과 오렌지를 교잡해 만든 만감류예요.",
+ "scenes": [
+  {
+   "type": "cover",
+   "dur": 2.0,
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1607595213051-227632ba53f8?w=1600&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/68nqzSvJ490",
+    "credit": "사진: KWON JUNHO / Unsplash",
+    "shows": "꼭지 쪽이 볼록한 주황색 감귤류가 수북이 쌓인 모습(한라봉·천혜향·레드향 같은 만감류 일반 사진, 품종 확정 못 함)",
+    "match": "같은 종류",
+    "about": "만감류 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-29",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "kicker": "맛의 이야기 · 만감류",
+   "title": "한라봉·천혜향·레드향\n이름이 [[품종 아니야?]]\n[[먹고갈지도]]에서 볼까?",
+   "size": 84
+  },
+  {
+   "type": "card",
+   "dur": 2.8,
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/87/2003487.jpg",
+    "credit": "ⓒ한국관광공사 포토코리아-김지호",
+    "shows": "상품명·품종명 중 가게 이름표인 상품명: 서귀포 매일올레시장 가판에 '레드향 1K 7,000원'·'천혜향 1Kg 7,000' 표지판과 함께 쌓인 감귤류",
+    "match": "정확",
+    "about": "시장 표지판의 레드향·천혜향 상품명",
+    "rights": "한국관광공사 포토코리아 공공누리 1유형",
+    "shot": "201503"
+   },
+   "chip": "시장 표지판 속 이름",
+   "headline": "가게 이름표는\n[[상품명]]이에요",
+   "line": "품종 이름은 따로 있다고 해요"
+  },
+  {
+   "type": "card",
+   "dur": 2.8,
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeju%20hallabong.jpg?width=1600",
+    "page": "https://commons.wikimedia.org/wiki/File:Jeju_hallabong.jpg",
+    "credit": "Matt Kieffer (CC BY-SA 2.0) · commons.wikimedia.org/wiki/File:Jeju_hallabong.jpg",
+    "license": "CC BY-SA 2.0",
+    "shows": "부지화(한라봉) 나무: 가지에 꼭지 쪽이 볼록한 주황색 열매가 주렁주렁 달린 제주 한라봉 나무(파일 이름 'Jeju hallabong')",
+    "match": "정확",
+    "about": "한라봉",
+    "rights": "Wikimedia Commons CC BY-SA 2.0, 핵심 장면에 맞는 다른 한라봉 사진이 없어 사용"
+   },
+   "chip": "한라봉",
+   "headline": "한라봉의 품종명은\n[[부지화]]",
+   "line": "꼭지가 볼록한 모양이 특징이에요"
+  },
+  {
+   "type": "card",
+   "dur": 2.8,
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Setoka%20for%20sale%202025%20Feb%201.jpeg?width=1600",
+    "page": "https://commons.wikimedia.org/wiki/File:Setoka_for_sale_2025_Feb_1.jpeg",
+    "credit": "Matt Kieffer (CC BY-SA 2.0) · commons.wikimedia.org/?curid=89600190",
+    "license": "CC BY 4.0",
+    "shows": "세토카(천혜향 품종): 일본 매장에서 'せとか(세토카)' 스티커·가격표가 붙어 랩으로 포장된 주황색 감귤 두 팩(천혜향과 같은 품종, 일본 판매 사진)",
+    "match": "정확",
+    "about": "세토카(천혜향 품종)",
+    "rights": "Wikimedia Commons CC BY 4.0"
+   },
+   "chip": "천혜향",
+   "headline": "천혜향의 품종명은\n[[세토카]]",
+   "line": "일본에서 1998년에 육성됐어요"
+  },
+  {
+   "type": "card",
+   "dur": 3.0,
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1740760839414-7886a40c552d?w=1600&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/OiCQPQ7fEPU",
+    "credit": "사진: Zoshua Colah / Unsplash",
+    "shows": "감평(레드향 품종명) 설명용 만감류 일반: 꼭지가 볼록하게 솟은 주황색 감귤류가 쌓인 모습(레드향 확정 못 함, 작은 스티커가 하나 보임)",
+    "match": "같은 종류",
+    "about": "만감류 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-29",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "chip": "레드향",
+   "headline": "레드향의 품종명은\n[[감평]]",
+   "line": "당도 높고 산 함량 낮은 편이에요"
+  }
+ ],
+ "caption": "한라봉·천혜향·레드향, 셋 다 품종 이름인 줄 알았죠?\n\n제주교통복지신문이 9월 25일 전한 내용에 따르면 농촌진흥청 국립원예특작과학원은 한라봉을 부지화, 천혜향을 세토카, 레드향을 감평으로 구분해요. 천혜향과 레드향은 상품명이고 세토카와 감평이 원래 품종명이라는 설명이에요. 셋 다 만다린과 오렌지를 교잡해 만든 만감류로 소개돼요.\n\n특징은 제주도농업기술원 자료를 인용해, 한라봉은 꼭지가 볼록하고 진한 감귤 맛과 향에 아삭한 식감, 천혜향은 독특한 맛과 향에 부드러운 과육, 레드향은 당도가 높고 산 함량이 낮으며 아삭하면서 부드러운 과육이라고 해요. 천혜향(세토카)은 위키백과에 일본 농림수산성이 1998년 육성했고 제주에는 2000년대 초 도입됐다고 나와요. 자료마다 계보나 연도는 조금씩 달라서 세부 수치는 참고만 해 주세요.\n\n여러분은 셋 중 어느 쪽이 제일 좋아요?",
+ "tags": [
+  "한라봉",
+  "천혜향",
+  "레드향",
+  "12월제철과일"
+ ],
+ "sources": [
+  "https://www.jejutwn.com/news/article.html?no=459512",
+  "https://ko.wikipedia.org/wiki/천혜향"
+ ],
+ "credits": [
+  "ⓒ한국관광공사 포토코리아-김지호",
+  "Matt Kieffer (CC BY-SA 2.0) · commons.wikimedia.org/?curid=89600190",
+  "Nesnad (CC BY 4.0) · commons.wikimedia.org/?curid=158899082",
+  "사진: KWON JUNHO / Unsplash",
+  "사진: Zoshua Colah / Unsplash"
+ ],
+ "yt_keyword": "한라봉 천혜향 레드향 차이",
+ "yt_related": [
+  "한라봉 품종",
+  "천혜향 세토카",
+  "레드향 감평",
+  "만감류",
+  "12월 제철 과일"
+ ],
+ "yt_tags": [
+  "한라봉 천혜향 레드향 차이",
+  "한라봉 품종",
+  "천혜향 세토카",
+  "레드향 감평",
+  "만감류",
+  "부지화",
+  "12월 제철 과일"
+ ],
+ "yt_hashtags": [
+  "한라봉",
+  "천혜향",
+  "레드향"
+ ],
+ "yt_lead": "한라봉·천혜향·레드향 차이, 품종 이름은 부지화·세토카·감평으로 따로 있어요.",
+ "dates": {
+  "checked": "2026-12-29",
+  "sources": [
+   {
+    "url": "https://www.jejutwn.com/news/article.html?no=459512",
+    "published": "2026-09-25"
+   },
+   {
+    "url": "https://ko.wikipedia.org/wiki/천혜향",
+    "published": "2026-12-29"
+   }
+  ]
+ },
+ "thumb": {
+  "head": "한라봉 천혜향\n[[레드향 정체]]",
+  "sub": "이름표 속 [[진짜 품종명]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1607595213051-227632ba53f8?w=1600&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/68nqzSvJ490",
+   "credit": "사진: KWON JUNHO / Unsplash",
+   "shows": "꼭지 쪽이 볼록한 주황색 감귤류가 수북이 쌓인 모습(한라봉·천혜향·레드향 같은 만감류 일반 사진, 품종 확정 못 함)",
+   "match": "같은 종류",
+   "about": "만감류 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2026-12-29",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   },
+   "fit": "cover"
+  }
+ },
+ "title_pick": {
+  "candidates": [
+   "한라봉 천혜향 레드향 차이, 품종 이름은 따로 있어요",
+   "천혜향 레드향 한라봉, 이름이 품종이 아니라고?",
+   "마트 만감류 이름표의 비밀"
+  ],
+  "pick": "한라봉 천혜향 레드향 차이, 품종 이름은 따로 있어요",
+  "like": "겨울 시금치 12-15, 귤 하얀 실 12-23 같은 겨울 과채 물음형(배수 미확인)",
+  "sure": "낮음"
+ },
+ "review": {
+  "photo_sheet": "3183d0543bcb"
+ }
+}
