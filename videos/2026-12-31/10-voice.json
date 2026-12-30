@@ -1,0 +1,257 @@
+{
+ "format": "voice",
+ "kind": "해설",
+ "subject": "햇반 30곡밥 완판",
+ "title": "한 달 만에 14만 4천 개가 사라진 밥, 뭘까?",
+ "yt_title": "햇반 30곡밥 완판, 신제품 평균보다 3.3배 팔렸대요",
+ "headline": "한 달 만에\n[[14만 개 완판]]",
+ "narrator": "charon",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "charon"
+  ],
+  "why": "판매 숫자와 비교가 중심이라 차분하고 정확한 Charon 솔로(저녁 Achird 와 다르게)"
+ },
+ "script_check": {
+  "score": 8,
+  "fix": "첫 문장은 물음으로, 숫자는 3번 문장부터, 2번 예고(몇 배)를 9번 문장 막대로 보여 줌"
+ },
+ "plan_hook": {
+  "pick": "호기심",
+  "why": "한 달 만에 14만 개가 사라진 밥이라는 물음이 가장 직접적이고 숫자가 받쳐 줘요",
+  "others": [
+   "가격",
+   "먹거리"
+  ]
+ },
+ "title_pick": {
+  "candidates": [
+   "한 달 만에 14만 4천 개가 사라진 밥, 뭘까?",
+   "햇반 30곡밥 완판, 신제품 평균보다 3.3배 팔렸대요",
+   "햇반이 서른 살이 되자 생긴 일"
+  ],
+  "pick": "햇반 30곡밥 완판, 신제품 평균보다 3.3배 팔렸대요",
+  "like": "편의점 김밥 난리(1,759회, 숫자·화제형)",
+  "sure": "낮음"
+ },
+ "lines": [
+  {
+   "say": "한 달 만에 [[14만 4천 개]]가 사라진 밥이 있대요, 뭘까요?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1680137248876-6ad53db8caef?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/qM8PlclZGg4",
+    "credit": "사진: Seiya Maeda / Unsplash",
+    "shows": "나무 탁자 위 흰 그릇에 담긴 잡곡 섞인 밥 한 그릇(밥 일반 사진, 햇반 제품 아님)",
+    "match": "같은 종류",
+    "about": "밥 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-31",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "chip": "4주 만에 다 팔림"
+  },
+  {
+   "say": "끝까지 보면, [[몇 배]] 팔렸는지 알려 드려요.",
+   "chip": "끝까지 보면 몇 배 팔렸는지"
+  },
+  {
+   "say": "정답은 햇반 30주년 한정판, [[햇반 30곡밥]]이에요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1673158190693-d1bd10414338?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/K_HC3yLgjkc",
+    "credit": "사진: Second Breakfast / Unsplash",
+    "shows": "현미와 흑미 낟알이 섞인 모습(잡곡 일반 사진, 햇반 한정판 제품 사진 아님)",
+    "match": "같은 종류",
+    "about": "잡곡 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-31",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "chip": "햇반 30곡밥"
+  },
+  {
+   "say": "햇반은 1996년 12월에 처음 나왔고, 올해로 30년째예요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/xmuIgjuQG0M",
+    "credit": "사진: Pille R. Priske / Unsplash",
+    "shows": "흰 그릇에 담긴 흰 쌀밥(밥 일반 사진, 햇반 같은 한국 즉석밥 제품 아님)",
+    "match": "같은 종류",
+    "about": "밥 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-31",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "chip": "1996년 12월 출시"
+  },
+  {
+   "say": "현미, 찹쌀, 흑미, 귀리 같은 곡물 [[30가지]]를 섞었어요.",
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1673158191698-f1550a68c422?w=2000&q=85&fm=jpg",
+     "page": "https://unsplash.com/photos/BSl-vH1B5yU",
+     "credit": "사진: Second Breakfast / Unsplash",
+     "shows": "나무 그릇에 담긴 현미 낟알(현미 일반 사진)",
+     "match": "같은 종류",
+     "about": "현미 일반",
+     "general": true,
+     "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+     "terms": {
+      "url": "https://unsplash.com/license",
+      "checked": "2026-12-31",
+      "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+      "ok": true
+     }
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1623691307892-d6de6dfb2a8a?w=2000&q=85&fm=jpg",
+     "page": "https://unsplash.com/photos/BGtUBzQE4Rc",
+     "credit": "사진: Sanjoy Sadhukhan / Unsplash",
+     "shows": "키 모양 쟁반에 담긴 검은 쌀알(흑미 일반 사진)",
+     "match": "같은 종류",
+     "about": "흑미 일반",
+     "general": true,
+     "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+     "terms": {
+      "url": "https://unsplash.com/license",
+      "checked": "2026-12-31",
+      "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+      "ok": true
+     }
+    }
+   ],
+   "chip": "곡물 30가지"
+  },
+  {
+   "say": "곡물마다 물에 불리는 시간을 달리해서, 거친 식감을 줄였대요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1584353781226-579f0ab7c770?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/pcW5bR7gSJ4",
+    "credit": "사진: Lutz Wernitz / Unsplash",
+    "shows": "낟알 곡물이 가득 쌓인 모습(보리·밀류로 보이는 곡물 일반 사진)",
+    "match": "같은 종류",
+    "about": "곡물 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2026-12-31",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "say": "올해 신제품 다섯 개는, 첫 4주에 평균 [[4만 4천 개]]씩 팔렸어요.",
+   "chip": "신제품 평균 약 4만 4천 개"
+  },
+  {
+   "say": "30곡밥은 그 [[3.3배]]예요. 자사몰 한 곳에서만 팔고도요.",
+   "card": {
+    "type": "bars",
+    "title": "첫 4주 판매량 [[비교]]",
+    "sub": "신제품 평균 vs 30곡밥(자사몰 한 곳)",
+    "rows": [
+     {
+      "name": "신제품 평균",
+      "value": 44,
+      "label": "4만 4천 개"
+     },
+     {
+      "name": "30곡밥",
+      "value": 144,
+      "label": "14만 4천 개 · [[3.3배]]",
+      "hl": true
+     }
+    ],
+    "scale": 0.55,
+    "src": "CJ제일제당 발표 · 12월 30일"
+   }
+  },
+  {
+   "say": "여러분은 잡곡밥파예요, 아니면 흰쌀밥파예요? [[댓글]]로 알려 주세요."
+  }
+ ],
+ "caption": "한 달 만에 14만 4천 개가 사라진 밥이 있대요, 뭘까요?\n\n정답은 CJ제일제당이 햇반 출시 30주년에 낸 한정판 '햇반 30곡밥'이에요. 12월 1일부터 자사몰 CJ더마켓에서만 판 14만 4천 개(6천 박스)가 4주 만에 다 팔렸다고 회사가 12월 30일 밝혔어요.\n\n올해 나온 햇반 신제품 5종의 첫 4주 제품당 평균 판매량(약 4만 4천 개)의 3.3배예요. 현미·찹쌀·흑미·귀리·보리·호밀·기장 등 곡물 30가지를 섞고, 곡물마다 불리는 시간을 달리했대요.\n\n회사가 밝힌 숫자예요. 광고나 협찬이 아니에요.\n\n여러분은 잡곡밥파예요, 흰쌀밥파예요? 댓글로 알려 주세요.\n\n출처: 뉴스인사이드(12월 30일), 뉴스핌(12월 30일)",
+ "tags": [
+  "햇반",
+  "잡곡밥",
+  "즉석밥",
+  "오늘의먹거리"
+ ],
+ "sources": [
+  "https://www.newsinside.kr/news/articleView.html?idxno=5082775",
+  "https://www.newspim.com/news/view/20261230000284"
+ ],
+ "credits": [
+  "사진: Seiya Maeda / Unsplash",
+  "사진: Pille R. Priske / Unsplash",
+  "사진: Second Breakfast / Unsplash",
+  "사진: Sanjoy Sadhukhan / Unsplash",
+  "사진: Lutz Wernitz / Unsplash"
+ ],
+ "yt_keyword": "햇반 30곡밥",
+ "yt_related": [
+  "햇반 30주년",
+  "잡곡밥",
+  "즉석밥",
+  "CJ더마켓",
+  "완판"
+ ],
+ "yt_tags": [
+  "햇반 30곡밥",
+  "햇반 30주년",
+  "즉석밥",
+  "잡곡밥",
+  "CJ제일제당",
+  "한정판 완판"
+ ],
+ "yt_hashtags": [
+  "햇반30곡밥",
+  "햇반",
+  "즉석밥"
+ ],
+ "yt_lead": "햇반 30곡밥이 4주 만에 14만 4천 개 완판된 이야기를 숫자로 정리했어요.",
+ "dates": {
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://www.newsinside.kr/news/articleView.html?idxno=5082775",
+    "published": "2026-12-30"
+   },
+   {
+    "url": "https://www.newspim.com/news/view/20261230000284",
+    "published": "2026-12-30"
+   }
+  ],
+  "released": {
+   "name": "햇반 30곡밥",
+   "date": "2026-12-01",
+   "state": "판매 끝"
+  },
+  "stat_period": "2026년 12월 1일부터 4주"
+ },
+ "followup": {
+  "of": "2026-12-16/10-voice",
+  "new": "햇반 30주년 한정판 30곡밥이 12월 1일 판매 4주 만에 14만 4천 개 완판, 신제품 평균의 3.3배(12월 30일 발표)"
+ },
+ "review": {
+  "photo_sheet": "da593ef8bc4c"
+ }
+}

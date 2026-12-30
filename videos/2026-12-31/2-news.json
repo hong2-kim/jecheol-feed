@@ -1,0 +1,226 @@
+{
+ "kind": "소식",
+ "format": "cards",
+ "mode": "story",
+ "pill": "이슈",
+ "subject": "2026-12-31 이슈 · 새해 첫 마트 할인전 한우",
+ "title": "새해 첫 마트 할인전, 이마트는 한우 등심 18톤을 풀어요",
+ "summary": "이마트와 롯데마트가 12월 31일부터 1월 3일까지 새해 첫 할인 행사를 열고, 이마트는 한우 등심 약 18톤을 준비했어요.",
+ "kicker": "12월 31일 목요일",
+ "meta": {
+  "angle": "내 지갑",
+  "fallback": "",
+  "click": "새해 첫 장보기를 앞둔 20~40대가 한우·계란값을 미리 보고 친구에게 보냄",
+  "exclude": "햇반 30곡밥 완판은 CJ 사진 권리 때문에 소식 글 후보로 남김",
+  "others": [
+   {
+    "name": "햇반 30곡밥 14만 4천 개 완판",
+    "click": "한정판 완판",
+    "exclude": "제품 사진 이용 조건 미확인"
+   },
+   {
+    "name": "군위 해맞이 축제",
+    "click": "1월 1일 행사",
+    "exclude": "먹거리 비중 낮음"
+   }
+  ]
+ },
+ "thumb": {
+  "head": "한우 등심\n[[18톤 푼다]]",
+  "sub": "새해 첫 [[한우 할인]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1709433420574-7e8b97952eed?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/uRrKbxHiazE",
+   "credit": "사진: Daniel / Unsplash",
+   "shows": "한우 등심과 같은 종류의 소고기 일반 사진(한우 여부 확인 불가, 행사 상품 아님): 불판 위에서 집게로 굽는 소고기 두 덩이",
+   "match": "같은 종류",
+   "about": "한우 등심 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스",
+   "pos": "50% 50%",
+   "fit": "cover"
+  }
+ },
+ "cover": {
+  "label": "오늘의 먹거리 이슈",
+  "title": "새해 첫 장보기,\n[[한우 18톤이\n풀린다고?]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1709433420444-0535a5f616b9?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/jPW0VFLAhMg",
+   "credit": "사진: Daniel / Unsplash",
+   "shows": "한우 등심과 같은 종류의 소고기 일반 사진(한우 여부 확인 불가, 행사 상품 아님): 검은 철판 위 마블링 있는 생 소고기 두 점과 반찬",
+   "match": "같은 종류",
+   "about": "한우 등심 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스",
+   "pos": "50% 40%"
+  }
+ },
+ "cards": [
+  {
+   "tag": "물량",
+   "headline": "한우 등심\n[[평시의 9배]]",
+   "big": "약 18톤",
+   "why": [
+    "이마트가 1월 1~2일 행사용으로",
+    "확보한 한우 등심 물량이에요"
+   ],
+   "src": "이마트 발표 · 메가경제 12월 30일",
+   "basis": "평시 주말 판매량 대비 9배 이상",
+   "q": "얼마나 풀어?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1773903390615-06e8fb34247e?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/1ok-cifMvg0",
+    "credit": "사진: You Le / Unsplash",
+    "shows": "한우 등심과 같은 종류의 소고기 일반 사진(한우 여부 확인 불가, 행사 상품 아님): 석쇠 위에서 익는 소고기 큐브",
+    "match": "같은 종류",
+    "about": "소고기 구이 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스"
+   }
+  },
+  {
+   "type": "compare",
+   "tag": "할인",
+   "headline": "한우 행사,\n[[두 마트 방식은?]]",
+   "sides": [
+    {
+     "label": "이마트",
+     "value": "18톤",
+     "note": "1월 1~2일 등심"
+    },
+    {
+     "label": "롯데마트",
+     "value": "50%",
+     "note": "행사카드 결제 시"
+    }
+   ],
+   "hi": 1,
+   "why": [
+    "롯데마트는 1등급 한우 등심 기준이에요"
+   ],
+   "src": "이마트·롯데마트 발표 · 12월 30일",
+   "q": "롯데마트는?"
+  },
+  {
+   "tag": "과일",
+   "headline": "선물세트에서 빠진\n[[사과 20만봉]]",
+   "big": "20만 봉",
+   "why": [
+    "외관 때문에 선물세트에서 빠진 사과를",
+    "당도 선별해 가정용으로 팔아요"
+   ],
+   "src": "이마트 발표 · 메가경제 12월 30일",
+   "basis": "가정용 사과 준비 물량",
+   "q": "사과는 왜?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1636958925527-1c98a88458d2?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/SQ5c4RZUKVE",
+    "credit": "사진: Julia Kicova / Unsplash",
+    "shows": "바구니에 가득 담긴 빨간 사과(사과 일반 사진, 행사 상품 아님)",
+    "match": "같은 종류",
+    "about": "사과 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스",
+    "pos": "50% 40%"
+   }
+  },
+  {
+   "tag": "장바구니",
+   "headline": "계란 30구\n[[4,990원]]",
+   "big": "4,990원",
+   "why": [
+    "롯데마트 엘포인트 회원 혜택과",
+    "행사카드 할인을 적용한 값이에요"
+   ],
+   "src": "롯데마트 발표 · 전자신문 12월 30일",
+   "basis": "계란 30구 · 12월 31일~1월 3일",
+   "q": "계란값은?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1641999161954-f6a92e137b84?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/d6oEre5qMkQ",
+    "credit": "사진: Peter Werkman / Unsplash",
+    "shows": "판에 가득 담긴 갈색 달걀(계란 일반 사진, 행사 상품 아님)",
+    "match": "같은 종류",
+    "about": "계란 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스"
+   }
+  },
+  {
+   "type": "summary",
+   "tag": "정리",
+   "headline": "31일부터 나흘,\n[[새해 첫 할인전]]",
+   "points": [
+    "이마트·롯데마트 12월 31일~1월 3일",
+    "이마트 한우 등심 18톤은 1월 1~2일",
+    "계란 30구 4,990원 · 조건 확인"
+   ],
+   "ask": "새해 첫 장보기, 뭐부터 담으실래요?"
+  }
+ ],
+ "caption": "새해 첫 장보기, 한우 18톤이 풀린다고?\n새해 마트 할인전 · 한우 등심 · 계란 30구 · 12월 31일 먹거리 이슈\n\n이마트는 12월 31일부터 1월 3일까지 '고래잇 페스타'를 열어요. 1월 1~2일 한우 등심 행사를 위해 약 18톤을 확보했고, 평시 주말 판매량의 9배 이상이라고 회사가 밝혔어요. 외관 때문에 선물세트에서 빠진 사과 20만 봉도 당도 선별해 가정용으로 내놓는대요.\n\n롯데마트도 같은 기간 '통큰데이'를 열어요. 1등급 한우 등심과 러시아산 킹크랩은 행사카드로 결제하면 50% 할인이고, 계란 30구는 엘포인트 회원 혜택과 행사카드 할인을 적용해 4,990원이에요.\n\n모두 회사가 밝힌 내용이라 물량·가격은 매장마다 다를 수 있어요. 광고나 협찬이 아니에요.\n\n새해 첫 장보기, 뭐부터 담으실래요? 댓글로 알려 주세요.\n\n출처: 전자신문(12월 30일), 메가경제(12월 30일)",
+ "tags": [
+  "새해할인",
+  "한우",
+  "계란값",
+  "장바구니물가"
+ ],
+ "sources": [
+  "https://www.etnews.com/20261230000071",
+  "https://m.megaeconomy.co.kr/news/amp.html?ncode=1065604660797997"
+ ],
+ "credits": [
+  "사진: Daniel / Unsplash",
+  "사진: You Le / Unsplash",
+  "사진: Julia Kicova / Unsplash",
+  "사진: Peter Werkman / Unsplash"
+ ],
+ "yt_title": "새해 마트 할인전, 한우 등심 18톤 푼다 · 계란 30구 4,990원",
+ "yt_keyword": "새해 마트 할인",
+ "yt_related": [
+  "이마트 고래잇 페스타",
+  "롯데마트 통큰데이",
+  "한우 등심",
+  "계란 30구",
+  "사과"
+ ],
+ "yt_tags": [
+  "새해 마트 할인",
+  "고래잇 페스타",
+  "통큰데이",
+  "한우 등심 할인",
+  "계란 30구"
+ ],
+ "yt_hashtags": [
+  "새해할인",
+  "한우",
+  "통큰데이"
+ ],
+ "yt_lead": "새해 마트 할인전, 12월 31일부터 1월 3일까지 한우와 계란 소식을 정리했어요.",
+ "dates": {
+  "checked": "2026-12-31",
+  "sources": [
+   {
+    "url": "https://www.etnews.com/20261230000071",
+    "published": "2026-12-30"
+   },
+   {
+    "url": "https://m.megaeconomy.co.kr/news/amp.html?ncode=1065604660797997",
+    "published": "2026-12-30"
+   }
+  ],
+  "event": {
+   "name": "이마트 고래잇 페스타·롯데마트 통큰데이",
+   "start": "2026-12-31",
+   "end": "2027-01-03"
+  }
+ },
+ "followup": {
+  "of": "2026-12-23/2-news",
+  "new": "12월 31일~1월 3일 새해 첫 행사: 이마트 한우 등심 18톤(평시 9배), 롯데마트 계란 30구 4,990원"
+ },
+ "review": {
+  "photo_sheet": "607cd46fe951"
+ }
+}

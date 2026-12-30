@@ -1,0 +1,44 @@
+{
+ "category": "해외 제철",
+ "country": "태국",
+ "region": "태국 전역",
+ "season": "2027년 1월",
+ "subject": "태국 관광청 2027년 1월 행사 달력, 수코타이 야자 설탕 시장",
+ "angle": "태국관광청이 1월 행사 달력을 내며 로컬 맛 행사를 소개",
+ "length_sec": 30,
+ "title": "태국 1월 행사 달력에 야자 설탕 시장이 들어갔대요",
+ "summary": [
+  "태국관광청(TAT)은 12월 30일 2027년 1월 전국 행사·축제 달력을 소개했어요.",
+  "치앙라이에서는 12월 24일부터 1월 10일까지 단 것을 주제로 한 겨울 꽃·예술 축제 'Sensoria Sweet Garden'이 열려요.",
+  "방콕 태국 적십자 박람회와 수코타이 야자 설탕 시장이 지역의 맛과 공동체 유산을 보여 준다고 소개했어요."
+ ],
+ "facts": [
+  "치앙마이 우산 만들기 전통, 푸껫 국제 보트 쇼, 후아힌 트레일 러닝 같은 행사도 포함돼 있어요."
+ ],
+ "script": {
+  "hook": "태국 1월엔 야자 설탕 시장이 열린대요",
+  "flow": "TAT 1월 달력|치앙라이 Sweet Garden|수코타이 야자 설탕 시장",
+  "closing": "태국에서 먹고 싶은 건 뭐예요?"
+ },
+ "visuals": "태국 시장 일반 사진",
+ "cautions": [
+  "수코타이 야자 설탕 시장의 날짜·장소는 확인한 본문에 없어서 쓰지 않았어요. 가기 전 TAT 공지를 확인하세요."
+ ],
+ "sources": [
+  {
+   "name": "태국관광청 뉴스룸(TAT Newsroom)",
+   "url": "https://www.tatnews.org/2026/12/thailands-january-2027-calendar-blooms-with-culture-and-adventure/",
+   "official": true
+  }
+ ],
+ "date": "2026-12-31",
+ "checked": "2026-12-31",
+ "id": "2026-12-31-th-jan-2027-calendar",
+ "pairing": {
+  "drink": "",
+  "note": ""
+ },
+ "unverified": [
+  "수코타이 야자 설탕 시장의 날짜와 장소"
+ ]
+}
