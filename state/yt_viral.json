@@ -1,79 +1,5 @@
 {
   "days": {
-    "2026-11-27": {
-      "picks": [
-        {
-          "id": "4n5G01DpCSQ",
-          "title": "무나물 볶을때 이2가지만 넣으면 맛있어오",
-          "channel": "내딸 은희tv",
-          "subs": 101000,
-          "views": 16134,
-          "median": 1392,
-          "n": 29,
-          "multiple": 11.6,
-          "hours": 42,
-          "formulas": [
-            "숫자·순위"
-          ],
-          "query": "제철 음식",
-          "url": "https://youtube.com/shorts/4n5G01DpCSQ"
-        },
-        {
-          "id": "aPZFhwJrVxc",
-          "title": "평생 써먹는 살림 꿀팁 9가지 총정리 3탄",
-          "channel": "살림왕 석서방",
-          "subs": 66200,
-          "views": 54599,
-          "median": 8444,
-          "n": 42,
-          "multiple": 6.5,
-          "hours": 26,
-          "formulas": [
-            "숫자·순위",
-            "방법·꿀팁"
-          ],
-          "query": "음식 꿀팁",
-          "url": "https://youtube.com/shorts/aPZFhwJrVxc"
-        },
-        {
-          "id": "Jp6tZYgx7NI",
-          "title": "찐속세맛 다이어트 에그타르트 레시피❌밀가루 설탕 생크림❌…",
-          "channel": "빼이킹",
-          "subs": 17500,
-          "views": 10202,
-          "median": 3254,
-          "n": 33,
-          "multiple": 3.1,
-          "hours": 45,
-          "formulas": [
-            "방법·꿀팁"
-          ],
-          "query": "다이어트 음식",
-          "url": "https://youtube.com/shorts/Jp6tZYgx7NI"
-        },
-        {
-          "id": "3Z5_zIMdbas",
-          "title": "한식이 채식 천국이라며 좋아하다 자꾸만 함정에 빠지는 외국 비건들 근황ㅠㅠㅋㅋ",
-          "channel": "감동안테나",
-          "subs": 5800,
-          "views": 77913,
-          "median": 37386,
-          "n": 39,
-          "multiple": 2.1,
-          "hours": 48,
-          "formulas": [],
-          "query": "해외 음식",
-          "url": "https://youtube.com/shorts/3Z5_zIMdbas"
-        }
-      ],
-      "leaders": [],
-      "stats": {
-        "searched": 214,
-        "shorts": 205,
-        "channels": 120,
-        "thin": 5
-      }
-    },
     "2026-11-28": {
       "picks": [
         {
@@ -3116,6 +3042,111 @@
         "shorts": 205,
         "channels": 120,
         "thin": 7
+      }
+    },
+    "2026-12-30": {
+      "picks": [
+        {
+          "id": "5wGOkma_xIo",
+          "title": "화제가 된 요리 꿀팁들 랭킹 TOP7",
+          "channel": "비하인드유머",
+          "subs": 18800,
+          "views": 105576,
+          "median": 5855,
+          "n": 41,
+          "multiple": 18.0,
+          "hours": 67,
+          "formulas": [
+            "숫자·순위",
+            "방법·꿀팁"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/5wGOkma_xIo"
+        },
+        {
+          "id": "LVOkl0v7ha8",
+          "title": "솔비가 밥 안 굶고 유지하는 다이어트 김치치즈 주먹밥",
+          "channel": "셀럽모먼트",
+          "subs": 5040,
+          "views": 24252,
+          "median": 1654,
+          "n": 42,
+          "multiple": 14.7,
+          "hours": 64,
+          "formulas": [],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/LVOkl0v7ha8"
+        },
+        {
+          "id": "6mf_DYRqRI8",
+          "title": "전쟁 나면 라면부터 사지 마세요! 비상식량 꿀팁 10가지",
+          "channel": "살림왕 석서방",
+          "subs": 94700,
+          "views": 126028,
+          "median": 10074,
+          "n": 38,
+          "multiple": 12.5,
+          "hours": 16,
+          "formulas": [
+            "숫자·순위",
+            "경고·실수",
+            "방법·꿀팁"
+          ],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/6mf_DYRqRI8"
+        },
+        {
+          "id": "ZIa7TLPl5-8",
+          "title": "30kg 뺀 아줌마가 아직도 매일 먹는 ‘이것’",
+          "channel": "나의새벽",
+          "subs": 54800,
+          "views": 27280,
+          "median": 7904,
+          "n": 25,
+          "multiple": 3.5,
+          "hours": 24,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/ZIa7TLPl5-8"
+        }
+      ],
+      "leaders": [
+        {
+          "id": "eFOd6HXk5WA",
+          "title": "크리스마스 기념 야스먹방",
+          "channel": "금휘",
+          "subs": 248000,
+          "views": 235092,
+          "median": 167899,
+          "n": 35,
+          "multiple": 1.4,
+          "hours": 25,
+          "formulas": [],
+          "query": "먹방 쇼츠",
+          "url": "https://youtube.com/shorts/eFOd6HXk5WA"
+        },
+        {
+          "id": "I7W2kGjG4CU",
+          "title": "영국 런던에서 한국 치킨을 건네받은 우체부의 반응",
+          "channel": "감동안테나",
+          "subs": 7240,
+          "views": 44540,
+          "median": 34401,
+          "n": 40,
+          "multiple": 1.3,
+          "hours": 46,
+          "formulas": [],
+          "query": "해외 음식",
+          "url": "https://youtube.com/shorts/I7W2kGjG4CU"
+        }
+      ],
+      "stats": {
+        "searched": 213,
+        "shorts": 201,
+        "channels": 120,
+        "thin": 3
       }
     }
   }
