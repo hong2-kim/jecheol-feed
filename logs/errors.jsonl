@@ -166,3 +166,4 @@
 {"time": "2026-12-31T09:54:48+09:00", "where": "fetch:caa-jp", "message": "not well-formed (invalid token): line 118, column 42"}
 {"time": "2026-12-31T09:54:53+09:00", "where": "fetch:spc-magazine", "message": "not well-formed (invalid token): line 1, column 569"}
 {"time": "2026-12-31T09:55:08+09:00", "where": "fetch:news:먹방 화제 음식", "message": "HTTP Error 429: Too Many Requests"}
+{"time": "2027-01-01T06:14:19+09:00", "where": "notify_blog", "message": "<urlopen error [Errno 104] Connection reset by peer>"}
