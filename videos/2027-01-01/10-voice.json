@@ -1,0 +1,291 @@
+{
+ "format": "voice",
+ "kind": "해설",
+ "subject": "롯데웰푸드 가격 인상 · 꼬깔콘 마가렛트 자일리톨",
+ "title": "새해 과자 값, 롯데웰푸드가 평균 8.9% 올려요",
+ "yt_title": "롯데웰푸드 가격 인상, 마가렛트 7,200원·꼬깔콘 1,800원 1월 18일부터",
+ "headline": "새해 과자값\n[[평균 8.9%↑]]",
+ "narrator": "charon",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "charon"
+  ],
+  "why": "값과 인상 폭 숫자가 중심이라 차분하고 정확한 Charon 솔로(저녁 Puck 과 다르게)"
+ },
+ "script_check": {
+  "score": 8,
+  "fix": "첫 문장은 물음, 숫자는 3번 문장부터, 2번 예고(제품별 인상 폭)를 4번 막대 카드로 보여 줌"
+ },
+ "plan_hook": {
+  "pick": "가격",
+  "why": "1월 18일부터 과자 값이 오른다는 장바구니 소식이고 제품별 값이 공식 발표로 확인돼요",
+  "others": [
+   "호기심",
+   "먹거리"
+  ]
+ },
+ "title_pick": {
+  "candidates": [
+   "새해 과자 값, 롯데웰푸드가 평균 8.9% 올려요",
+   "롯데웰푸드 가격 인상, 마가렛트 7,200원·꼬깔콘 1,800원 1월 18일부터",
+   "꼬깔콘 1,800원, 내 과자 얼마나 오를까?"
+  ],
+  "pick": "롯데웰푸드 가격 인상, 마가렛트 7,200원·꼬깔콘 1,800원 1월 18일부터",
+  "like": "짜장면 가격 변천사(302회, 가격·숫자형)",
+  "sure": "낮음"
+ },
+ "lines": [
+  {
+   "say": "[[과자 값]]부터 오른대요, 얼마나 오를까요?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1528751014936-863e6e7a319c?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/ONQ86GlHs3c",
+    "credit": "사진: Emiliano Vittoriosi / Unsplash",
+    "shows": "무늬 그릇에 담긴 감자칩 과자(과자 일반 사진, 롯데 제품 아님)",
+    "match": "같은 종류",
+    "about": "과자 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2027-01-01",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "chip": "과자 값 얼마나?"
+  },
+  {
+   "say": "끝까지 보면, 어떤 과자가 [[얼마나]] 오르는지 알려 드려요.",
+   "chip": "끝까지 보면 제품별 값",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/kID9sxbJ3BQ",
+    "credit": "사진: Mae Mu / Unsplash",
+    "shows": "종이를 깐 바구니에 담긴 초콜릿칩 쿠키(쿠키 일반 사진, 롯데 제품 아님)",
+    "match": "같은 종류",
+    "about": "쿠키 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2027-01-01",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "say": "[[1월 18일]]부터, 롯데웰푸드가 과자류 값을 평균 [[8.9%]] 올린대요.",
+   "chip": "1월 18일 · 평균 8.9%",
+   "read": "1월 18일부터, 롯데웰푸드가 과자류 값을, 평균 8점 9퍼센트 올린대요."
+  },
+  {
+   "say": "마가렛트는 [[400원]], 자일리톨은 [[300원]], 꼬깔콘과 빵빠레는 [[100원]]씩 올라요.",
+   "card": {
+    "type": "bars",
+    "title": "제품별 [[인상 폭]]",
+    "sub": "롯데웰푸드 발표, 1월 18일부터",
+    "rows": [
+     {
+      "name": "마가렛트",
+      "value": 400,
+      "label": "[[400원]] · 7,200원",
+      "hl": true
+     },
+     {
+      "name": "자일리톨",
+      "value": 300,
+      "label": "300원 · 6,300원"
+     },
+     {
+      "name": "꼬깔콘",
+      "value": 100,
+      "label": "100원 · 1,800원"
+     },
+     {
+      "name": "빵빠레",
+      "value": 100,
+      "label": "100원 · 1,500원"
+     }
+    ],
+    "scale": 0.5,
+    "src": "롯데웰푸드 발표 · 12월 31일"
+   }
+  },
+  {
+   "say": "햄이나 만두 같은 푸드류는, [[3월 1일]]부터 평균 [[9.0%]] 올라요.",
+   "photos": [
+    {
+     "url": "https://images.unsplash.com/photo-1585325701165-351af916e581?w=2000&q=85&fm=jpg",
+     "page": "https://unsplash.com/photos/cSxpCQrRlo8",
+     "credit": "사진: LikeMeat / Unsplash",
+     "shows": "팬에 구운 소시지 세 개(소시지 일반 사진, 롯데햄 제품 아님)",
+     "match": "같은 종류",
+     "about": "소시지 일반",
+     "general": true,
+     "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+     "terms": {
+      "url": "https://unsplash.com/license",
+      "checked": "2027-01-01",
+      "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+      "ok": true
+     }
+    },
+    {
+     "url": "https://images.unsplash.com/photo-1638502338747-f7f368214cce?w=2000&q=85&fm=jpg",
+     "page": "https://unsplash.com/photos/vM9R9uu_BKY",
+     "credit": "사진: Huyen Bui / Unsplash",
+     "shows": "검은 접시에 담긴 군만두(만두 일반 사진, 쉐푸드 제품 아님)",
+     "match": "같은 종류",
+     "about": "만두 일반",
+     "general": true,
+     "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+     "terms": {
+      "url": "https://unsplash.com/license",
+      "checked": "2027-01-01",
+      "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+      "ok": true
+     }
+    }
+   ],
+   "chip": "푸드류 3월 1일 · 평균 9.0%",
+   "read": "햄이나 만두 같은 푸드류는, 3월 1일부터 평균 9점 0퍼센트 올라요."
+  },
+  {
+   "say": "왜 올랐을까요? 유지 원료 값이, 2년 새 [[49.2%]] 뛰었대요.",
+   "card": {
+    "type": "bars",
+    "title": "유지 원료 [[평균 단가]]",
+    "sub": "1kg당 · 롯데웰푸드 3분기 보고서",
+    "rows": [
+     {
+      "name": "2024년",
+      "value": 1548,
+      "label": "1,548원"
+     },
+     {
+      "name": "2026년 3분기",
+      "value": 2310,
+      "label": "2,310원 · [[49.2%↑]]",
+      "hl": true
+     }
+    ],
+    "scale": 0.55,
+    "src": "롯데웰푸드 3분기 보고서 · 청년일보 12월 31일"
+   },
+   "read": "왜 올랐을까요? 유지 원료 값이, 2년 새 49점 2퍼센트 뛰었대요."
+  },
+  {
+   "say": "유제품 원료인 가공버터와 분유는, [[20.8%]] 올랐어요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/094mP_CBdpM",
+    "credit": "사진: Sorin Gheorghita / Unsplash",
+    "shows": "종이 위에 잘라 놓은 버터 덩어리(유제품 원료 일반 사진)",
+    "match": "같은 종류",
+    "about": "버터 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2027-01-01",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "chip": "유제품 원료 20.8%↑",
+   "read": "유제품 원료인 가공버터와 분유는, 20점 8퍼센트 올랐어요."
+  },
+  {
+   "say": "값은 유통 채널마다 순차 적용돼서, 사는 곳마다 시기가 조금 달라요.",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1613919113640-25732ec5e61f?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/S4PC4SeKwKg",
+    "credit": "사진: Mustafa Bashari / Unsplash",
+    "shows": "노릇하게 튀긴 감자칩을 가까이서 찍은 모습(과자 일반 사진)",
+    "match": "같은 종류",
+    "about": "과자 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스(Unsplash+ 아님)",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2027-01-01",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "chip": "채널별 순차 적용"
+  },
+  {
+   "say": "여러분은 과자 값 얼마까지 오르면 안 사세요? [[댓글]]로 알려 주세요."
+  }
+ ],
+ "caption": "과자 값부터 오른대요, 얼마나 오를까요?\n\n롯데웰푸드가 12월 31일 밝힌 내용이에요. 1월 18일부터 제과류 가격을 평균 8.9%, 3월 1일부터 푸드류 가격을 평균 9.0% 올려요. 마가렛트는 6,800원에서 7,200원, 자일리톨은 6,000원에서 6,300원, 꼬깔콘은 1,700원에서 1,800원, 빵빠레는 1,400원에서 1,500원이 돼요. 인상 가격은 유통 채널별로 순차 적용돼요.\n\n회사는 유지 원료 평균 단가가 2024년 1kg당 1,548원에서 2026년 3분기 2,310원으로 49.2% 올랐고, 포장재 원료와 가공비도 올랐다고 설명했어요.\n\n값은 회사가 밝힌 인상 전후 가격(권장 기준)이고 매장마다 다를 수 있어요. 광고나 협찬이 아니에요.\n\n여러분은 과자 값 얼마까지 오르면 안 사세요? 댓글로 알려 주세요.\n\n출처: 청년일보(12월 31일), 한국경제(12월 31일)",
+ "tags": [
+  "과자값",
+  "롯데웰푸드",
+  "꼬깔콘",
+  "물가"
+ ],
+ "sources": [
+  "https://youthdaily.co.kr/news/article.html?no=231856",
+  "https://www.hankyung.com/article/202612313123i"
+ ],
+ "credits": [
+  "사진: Emiliano Vittoriosi / Unsplash",
+  "사진: Mae Mu / Unsplash",
+  "사진: LikeMeat / Unsplash",
+  "사진: Huyen Bui / Unsplash",
+  "사진: Sorin Gheorghita / Unsplash",
+  "사진: Mustafa Bashari / Unsplash"
+ ],
+ "yt_keyword": "롯데웰푸드 가격 인상",
+ "yt_related": [
+  "꼬깔콘 가격",
+  "마가렛트 가격",
+  "자일리톨 가격",
+  "과자값 인상",
+  "빵빠레 가격"
+ ],
+ "yt_tags": [
+  "롯데웰푸드 가격 인상",
+  "과자값 인상",
+  "꼬깔콘 가격",
+  "마가렛트 가격",
+  "자일리톨 가격",
+  "새해 물가"
+ ],
+ "yt_hashtags": [
+  "롯데웰푸드",
+  "과자값인상",
+  "꼬깔콘"
+ ],
+ "yt_lead": "롯데웰푸드 가격 인상, 1월 18일부터 과자류 평균 8.9% 오르는 제품별 값을 정리했어요.",
+ "dates": {
+  "checked": "2027-01-01",
+  "sources": [
+   {
+    "url": "https://youthdaily.co.kr/news/article.html?no=231856",
+    "published": "2026-12-31"
+   },
+   {
+    "url": "https://www.hankyung.com/article/202612313123i",
+    "published": "2026-12-31"
+   }
+  ],
+  "event": {
+   "name": "롯데웰푸드 제과류 가격 인상 적용",
+   "start": "2027-01-18"
+  },
+  "stat_period": "유지 원료 단가 2024년 대비 2026년 3분기"
+ },
+ "followup": {
+  "of": "2026-12-03/2-news",
+  "new": "롯데웰푸드 과자류 1월 18일·푸드류 3월 1일 인상 발표와 제품별 인상 전후 값, 원재료 단가"
+ },
+ "review": {
+  "photo_sheet": "2016a052e755"
+ }
+}

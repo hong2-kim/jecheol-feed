@@ -1,0 +1,441 @@
+{
+ "kind": "유행",
+ "format": "cards",
+ "subject": "2027-01-01 유행",
+ "kicker": "1월 1주차",
+ "title": "파리바게뜨 쫀득 츄러스 2종이 누적 1000만 개를 넘었어요, 삼립 '잘익은 이야기' 시리즈 올해 매출이 37% 늘었어요, 세븐일레븐 비빔밥 시리즈가 누적 100만 개를 넘었고 새해 한정 신제품은 양이 30% 많아요",
+ "summary": "파리바게뜨는 9월 낸 초코쫀득츄러스와 후속 제품 2종의 누적 판매가 1000만 개를 넘었다고 밝혔어요. 삼립은 쫀득한 식감의 '잘익은 이야기' 시리즈 올해 매출이 이달 누계 기준 지난해보다 37% 늘었다고 밝혔어요. 세븐일레븐은 12월 30일 새해 한정 비빔밥을 내놓았고 중량이 일반 비빔밥보다 약 30% 많다고 밝혔어요.",
+ "thumb": {
+  "head": "요즘 난리 난\n[[유행 음식 3]]",
+  "sub": "쫀득 츄러스 [[1000만 개]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1702896287488-0a83b9baaab9?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/ZO606MdzJi0",
+   "shows": "접시에 담긴 츄러스와 초콜릿 음료 한 잔 (스페인식 츄러스 일반 사진, 파리바게뜨 제품 아님)",
+   "match": "같은 종류",
+   "about": "츄러스 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스 · 사진: J Torres",
+   "credit": "사진: J Torres / Unsplash",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2027-01-01",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   },
+   "fit": "cover"
+  },
+  "list": [
+   "[[쫀득 츄러스]] 1000만 개 팔렸다고?",
+   "[[쫀득 디저트]] 매출 37% 늘었다고?",
+   "[[편의점 비빔밥]] 양이 30% 늘었다고?"
+  ],
+  "list_tag": "오늘의 먹거리 뉴스 3"
+ },
+ "cover": {
+  "title": "요즘 난리 난\n[[유행 음식 3]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1702896287488-0a83b9baaab9?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/ZO606MdzJi0",
+   "shows": "접시에 담긴 츄러스와 초콜릿 음료 한 잔 (스페인식 츄러스 일반 사진, 파리바게뜨 제품 아님)",
+   "match": "같은 종류",
+   "about": "츄러스 일반",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스 · 사진: J Torres",
+   "credit": "사진: J Torres / Unsplash",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2027-01-01",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   }
+  },
+  "items": [
+   "[[쫀득 츄러스]] 1000만 개?",
+   "[[쫀득 디저트]] 매출 37%↑?",
+   "[[편의점 비빔밥]] 양이 30% 늘었다고?"
+  ]
+ },
+ "caption_head": "요즘 난리 난 유행 음식 3, 몇 개나 먹어 봤어요?",
+ "caption_line": "",
+ "caption_ask": "셋 중에 뭐가 제일 궁금해요? 왜 떴는지는 내일 블로그에서 풀어요.\n매주 금요일마다 유행 음식 들고 와요. 늙크크 안 되려면 팔로우~\n판매량은 회사 발표, 광고 아니에요.",
+ "common_tags": [
+  "요즘유행"
+ ],
+ "common_yt_tags": [
+  "유행 음식",
+  "요즘 유행 음식"
+ ],
+ "common_yt_hashtags": [
+  "유행음식"
+ ],
+ "common_outlets": [],
+ "yt_title": "요즘 난리 난 유행 음식 3, 쫀득 츄러스가 1000만 개래ㅋㅋ",
+ "yt_keyword": "유행 음식",
+ "yt_lead": "요즘 뜨는 유행 음식 3가지, 쫀득 츄러스 1000만 개부터 쫀득 디저트 매출, 편의점 비빔밥까지 모았어요.",
+ "dates": {
+  "checked": "2027-01-01",
+  "sources": [
+   {
+    "url": "https://www.biztribune.co.kr/news/articleView.html?idxno=365403",
+    "published": "2026-12-31"
+   },
+   {
+    "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128110",
+    "published": "2026-12-31"
+   },
+   {
+    "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94651",
+    "published": "2026-12-30"
+   }
+  ],
+  "stat_period": "기간은 장마다 적었어요(회사 발표)",
+  "released": {
+   "name": "시경픽 의기양양참치야채비빔밥",
+   "date": "2026-12-30",
+   "state": "판매 중"
+  }
+ },
+ "music": "brand-horizon",
+ "cards": [
+  {
+   "tag": "디저트",
+   "news": 1,
+   "note": "쫀득 츄러스!",
+   "headline": "쫀득 츄러스\n[[1000만 개]]",
+   "fact": "츄러스 2종 누적 1000만 개",
+   "why": [
+    "9월 출시 제품과 후속 제품 합산이에요"
+   ],
+   "src": "파리바게뜨 발표 · 비즈트리뷴 12월 31일",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1702896287488-0a83b9baaab9?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/ZO606MdzJi0",
+    "shows": "접시에 담긴 츄러스와 초콜릿 음료 한 잔 (스페인식 츄러스 일반 사진, 파리바게뜨 제품 아님)",
+    "match": "같은 종류",
+    "about": "츄러스 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스 · 사진: J Torres",
+    "credit": "사진: J Torres / Unsplash",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2027-01-01",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "about": "츄러스 일반",
+   "general": true,
+   "basis": "9월 출시~12월 · 후속 제품 포함 누적 · 회사 발표"
+  },
+  {
+   "tag": "디저트",
+   "news": 2,
+   "note": "쫀득 폭신!",
+   "headline": "쫀득 디저트\n[[매출 37%↑]]",
+   "fact": "잘익은 이야기 매출 37% ↑",
+   "why": [
+    "이달 누계, 지난해보다 늘었어요"
+   ],
+   "src": "삼립 발표 · BBS 12월 31일",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1552962294-29d5f5a49ecb?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/t0R-Z7G19Ms",
+    "shows": "속을 드러낸 단호박 한 조각, 쫀득한 디저트 재료 일반 사진 (삼립 '잘익은 이야기' 제품 아님)",
+    "match": "같은 종류",
+    "about": "단호박 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스 · 사진: Mae Mu",
+    "credit": "사진: Mae Mu / Unsplash",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2027-01-01",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    },
+    "pos": "75% 80%"
+   },
+   "about": "단호박 일반",
+   "general": true,
+   "basis": "올해 이달 누계 · 전년 대비 · 회사 발표"
+  },
+  {
+   "tag": "편의점",
+   "news": 3,
+   "note": "양이 30%↑!",
+   "headline": "편의점 비빔밥\n[[양 30% 늘림]]",
+   "fact": "새해 한정 중량 약 30% ↑",
+   "why": [
+    "용기도 18cm에서 22cm로 키웠어요"
+   ],
+   "src": "세븐일레븐 발표 · 워크투데이 12월 30일",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1741295017668-c8132acd6fc0?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/SbHulgzS_eo",
+    "shows": "돌솥에 나물·당근·소고기·노른자를 올린 비빔밥과 반찬 (비빔밥 일반 사진, 세븐일레븐 제품 아님)",
+    "match": "같은 종류",
+    "about": "비빔밥 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스 · 사진: Dmitry Pavlovsky",
+    "credit": "사진: Dmitry Pavlovsky / Unsplash",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2027-01-01",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "about": "비빔밥 일반",
+   "general": true,
+   "basis": "12월 30일 출시 · 일반 비빔밥 대비 중량 · 회사 발표",
+   "followup": {
+    "of": "2026-11-16/4-find",
+    "new": "새해 한정 신제품은 중량 약 30%↑, 용기 18→22cm"
+   }
+  }
+ ],
+ "news": [
+  {
+   "id": 1,
+   "title": "파리바게뜨 쫀득 츄러스 2종이 누적 1000만 개를 넘었어요",
+   "summary": "파리바게뜨는 9월 낸 초코쫀득츄러스와 후속 제품 2종의 누적 판매가 1000만 개를 넘었다고 밝혔어요.",
+   "line": "쫀득 츄러스 누적 1000만 개",
+   "list": "[[쫀득 츄러스]] 1000만 개 팔렸다고?",
+   "caption": "파리바게뜨는 올해 베스트 제품을 발표하며 9월 출시한 초코쫀득츄러스가 후속 제품을 포함한 2종 합산 누적 판매 1000만 개를 넘었다고 밝혔어요. 피스타치오·카다이프·마시멜로를 조합한 두쫀타르트와 두쫀팝 케이크는 합산 200만 개가 팔렸어요(회사 발표).",
+   "outlets": [
+    "비즈트리뷴(12월 31일)"
+   ],
+   "tags": [
+    "쫀득츄러스"
+   ],
+   "yt_tags": [
+    "쫀득 츄러스",
+    "파리바게뜨 츄러스"
+   ],
+   "yt_hashtags": [
+    "쫀득츄러스"
+   ],
+   "yt_related": [
+    "파리바게뜨 베스트 제품"
+   ],
+   "sources": [
+    "https://www.biztribune.co.kr/news/articleView.html?idxno=365403"
+   ],
+   "credits": [
+    "사진: J Torres / Unsplash"
+   ],
+   "lead": {
+    "thumb": {
+     "head": "요즘 난리 난\n[[유행 음식 3]]",
+     "sub": "쫀득 츄러스 [[1000만 개]]",
+     "photo": {
+      "url": "https://images.unsplash.com/photo-1702896287488-0a83b9baaab9?w=2000&q=85&fm=jpg",
+      "page": "https://unsplash.com/photos/ZO606MdzJi0",
+      "shows": "접시에 담긴 츄러스와 초콜릿 음료 한 잔 (스페인식 츄러스 일반 사진, 파리바게뜨 제품 아님)",
+      "match": "같은 종류",
+      "about": "츄러스 일반",
+      "general": true,
+      "rights": "Unsplash 무료 라이선스 · 사진: J Torres",
+      "credit": "사진: J Torres / Unsplash",
+      "terms": {
+       "url": "https://unsplash.com/license",
+       "checked": "2027-01-01",
+       "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+       "ok": true
+      },
+      "fit": "cover"
+     }
+    },
+    "cover": {
+     "title": "요즘 난리 난\n[[유행 음식 3]]",
+     "photo": {
+      "url": "https://images.unsplash.com/photo-1702896287488-0a83b9baaab9?w=2000&q=85&fm=jpg",
+      "page": "https://unsplash.com/photos/ZO606MdzJi0",
+      "shows": "접시에 담긴 츄러스와 초콜릿 음료 한 잔 (스페인식 츄러스 일반 사진, 파리바게뜨 제품 아님)",
+      "match": "같은 종류",
+      "about": "츄러스 일반",
+      "general": true,
+      "rights": "Unsplash 무료 라이선스 · 사진: J Torres",
+      "credit": "사진: J Torres / Unsplash",
+      "terms": {
+       "url": "https://unsplash.com/license",
+       "checked": "2027-01-01",
+       "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+       "ok": true
+      }
+     }
+    },
+    "caption_head": "요즘 난리 난 유행 음식 3, 몇 개나 먹어 봤어요?",
+    "yt_title": "요즘 난리 난 유행 음식 3, 쫀득 츄러스가 1000만 개래ㅋㅋ",
+    "yt_keyword": "유행 음식",
+    "yt_lead": "요즘 뜨는 유행 음식 3가지, 쫀득 츄러스 1000만 개부터 쫀득 디저트 매출, 편의점 비빔밥까지 모았어요."
+   }
+  },
+  {
+   "id": 2,
+   "title": "삼립 '잘익은 이야기' 시리즈 올해 매출이 37% 늘었어요",
+   "summary": "삼립은 쫀득한 식감의 '잘익은 이야기' 시리즈 올해 매출이 이달 누계 기준 지난해보다 37% 늘었다고 밝혔어요.",
+   "line": "쫀득 디저트 매출 37%↑",
+   "list": "[[쫀득 디저트]] 매출 37% 늘었다고?",
+   "caption": "삼립은 '잘익은 이야기' 시리즈의 올해 매출이 이달 누계 기준 지난해보다 37% 늘었다고 12월 31일 밝혔어요. 같은 날 국내산 옥천 단호박을 쓴 새 맛도 내놨어요(회사 발표).",
+   "outlets": [
+    "BBS불교방송(12월 31일)"
+   ],
+   "tags": [
+    "쫀득디저트"
+   ],
+   "yt_tags": [
+    "잘익은 이야기",
+    "삼립 디저트"
+   ],
+   "yt_hashtags": [
+    "쫀득디저트"
+   ],
+   "yt_related": [
+    "삼립 신제품"
+   ],
+   "sources": [
+    "https://news.bbsi.co.kr/news/articleView.html?idxno=4128110"
+   ],
+   "credits": [
+    "사진: Mae Mu / Unsplash"
+   ],
+   "lead": {
+    "thumb": {
+     "head": "쫀득 디저트\n[[매출 37%↑]]",
+     "sub": "요즘 난리 난 [[유행 음식 3]]",
+     "photo": {
+      "url": "https://images.unsplash.com/photo-1552962294-29d5f5a49ecb?w=2000&q=85&fm=jpg",
+      "page": "https://unsplash.com/photos/t0R-Z7G19Ms",
+      "shows": "속을 드러낸 단호박 한 조각, 쫀득한 디저트 재료 일반 사진 (삼립 '잘익은 이야기' 제품 아님)",
+      "match": "같은 종류",
+      "about": "단호박 일반",
+      "general": true,
+      "rights": "Unsplash 무료 라이선스 · 사진: Mae Mu",
+      "credit": "사진: Mae Mu / Unsplash",
+      "terms": {
+       "url": "https://unsplash.com/license",
+       "checked": "2027-01-01",
+       "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+       "ok": true
+      },
+      "pos": "75% 80%",
+      "fit": "cover"
+     }
+    },
+    "cover": {
+     "title": "쫀득 디저트\n[[매출 37%↑]]?",
+     "photo": {
+      "url": "https://images.unsplash.com/photo-1552962294-29d5f5a49ecb?w=2000&q=85&fm=jpg",
+      "page": "https://unsplash.com/photos/t0R-Z7G19Ms",
+      "shows": "속을 드러낸 단호박 한 조각, 쫀득한 디저트 재료 일반 사진 (삼립 '잘익은 이야기' 제품 아님)",
+      "match": "같은 종류",
+      "about": "단호박 일반",
+      "general": true,
+      "rights": "Unsplash 무료 라이선스 · 사진: Mae Mu",
+      "credit": "사진: Mae Mu / Unsplash",
+      "terms": {
+       "url": "https://unsplash.com/license",
+       "checked": "2027-01-01",
+       "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+       "ok": true
+      },
+      "pos": "75% 80%"
+     }
+    },
+    "caption_head": "요즘 난리 난 유행 음식 3, 몇 개나 먹어 봤어요?",
+    "yt_title": "쫀득 디저트 매출 37% 늘었대, 요즘 난리 난 유행 음식 3ㅋㅋ",
+    "yt_keyword": "유행 음식",
+    "yt_lead": "쫀득 디저트 매출부터 쫀득 츄러스, 편의점 비빔밥까지 요즘 뜨는 유행 음식 3가지예요."
+   }
+  },
+  {
+   "id": 3,
+   "title": "세븐일레븐 비빔밥 시리즈가 누적 100만 개를 넘었고 새해 한정 신제품은 양이 30% 많아요",
+   "summary": "세븐일레븐은 12월 30일 새해 한정 비빔밥을 내놓았고 중량이 일반 비빔밥보다 약 30% 많다고 밝혔어요.",
+   "line": "편의점 비빔밥 양 30%↑",
+   "list": "[[편의점 비빔밥]] 양이 30% 늘었다고?",
+   "caption": "세븐일레븐은 12월 30일 새해 시즌 한정 신제품을 내놓았고, 중량이 일반 비빔밥보다 약 30% 많고 용기 지름은 18cm에서 22cm로 커졌다고 밝혔어요. '시경픽 제철 비빔밥' 시리즈는 누적 100만 개를 넘었어요(회사 발표).",
+   "outlets": [
+    "워크투데이(12월 30일)"
+   ],
+   "tags": [
+    "편의점비빔밥"
+   ],
+   "yt_tags": [
+    "편의점 비빔밥",
+    "세븐일레븐 신상"
+   ],
+   "yt_hashtags": [
+    "편의점비빔밥"
+   ],
+   "yt_related": [
+    "세븐일레븐 새해 신상"
+   ],
+   "sources": [
+    "http://www.worktoday.co.kr/news/articleView.html?idxno=94651"
+   ],
+   "credits": [
+    "사진: Dmitry Pavlovsky / Unsplash"
+   ],
+   "followup": {
+    "of": "2026-11-16/4-find",
+    "new": "새해 한정 신제품은 중량 약 30%↑, 용기 18→22cm"
+   }
+  }
+ ],
+ "title_pick": {
+  "candidates": [
+   "요즘 난리 난 유행 음식 3",
+   "쫀득 츄러스 1000만 개? 요즘 난리 난 유행 음식 3ㅋㅋ"
+  ],
+  "pick": "요즘 난리 난 유행 음식 3, 쫀득 츄러스가 1000만 개래ㅋㅋ",
+  "like": "12-25 유행 음식 3(어묵탕 65만 개) 꼴",
+  "sure": "낮음"
+ },
+ "caption": "요즘 난리 난 유행 음식 3, 몇 개나 먹어 봤어요?\n쫀득 츄러스 누적 1000만 개 · 쫀득 디저트 매출 37%↑ · 편의점 비빔밥 양 30%↑\n\n1. 파리바게뜨는 올해 베스트 제품을 발표하며 9월 출시한 초코쫀득츄러스가 후속 제품을 포함한 2종 합산 누적 판매 1000만 개를 넘었다고 밝혔어요. 피스타치오·카다이프·마시멜로를 조합한 두쫀타르트와 두쫀팝 케이크는 합산 200만 개가 팔렸어요(회사 발표).\n\n2. 삼립은 '잘익은 이야기' 시리즈의 올해 매출이 이달 누계 기준 지난해보다 37% 늘었다고 12월 31일 밝혔어요. 같은 날 국내산 옥천 단호박을 쓴 새 맛도 내놨어요(회사 발표).\n\n3. 세븐일레븐은 12월 30일 새해 시즌 한정 신제품을 내놓았고, 중량이 일반 비빔밥보다 약 30% 많고 용기 지름은 18cm에서 22cm로 커졌다고 밝혔어요. '시경픽 제철 비빔밥' 시리즈는 누적 100만 개를 넘었어요(회사 발표).\n\n셋 중에 뭐가 제일 궁금해요? 왜 떴는지는 내일 블로그에서 풀어요.\n매주 금요일마다 유행 음식 들고 와요. 늙크크 안 되려면 팔로우~\n판매량은 회사 발표, 광고 아니에요.\n\n출처: 비즈트리뷴(12월 31일), BBS불교방송(12월 31일), 워크투데이(12월 30일)",
+ "tags": [
+  "쫀득츄러스",
+  "쫀득디저트",
+  "편의점비빔밥",
+  "요즘유행"
+ ],
+ "yt_tags": [
+  "쫀득 츄러스",
+  "파리바게뜨 츄러스",
+  "잘익은 이야기",
+  "삼립 디저트",
+  "편의점 비빔밥",
+  "세븐일레븐 신상",
+  "유행 음식",
+  "요즘 유행 음식"
+ ],
+ "yt_hashtags": [
+  "쫀득츄러스",
+  "쫀득디저트",
+  "편의점비빔밥",
+  "유행음식"
+ ],
+ "yt_related": [
+  "파리바게뜨 베스트 제품",
+  "삼립 신제품",
+  "세븐일레븐 새해 신상"
+ ],
+ "sources": [
+  "https://www.biztribune.co.kr/news/articleView.html?idxno=365403",
+  "https://news.bbsi.co.kr/news/articleView.html?idxno=4128110",
+  "http://www.worktoday.co.kr/news/articleView.html?idxno=94651"
+ ],
+ "credits": [
+  "사진: J Torres / Unsplash",
+  "사진: Mae Mu / Unsplash",
+  "사진: Dmitry Pavlovsky / Unsplash"
+ ],
+ "followup": {
+  "of": "2026-11-05/10-voice",
+  "new": "초코 츄러스 500만 개 → 후속 제품 포함 2종 누적 1000만 개, 두쫀타르트·두쫀팝 200만 개"
+ },
+ "review": {
+  "photo_sheet": "66adc3a4379a"
+ }
+}

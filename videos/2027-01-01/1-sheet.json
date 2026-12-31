@@ -1,0 +1,132 @@
+{
+ "kind": "제철",
+ "sources": [
+  "https://www.hankyung.com/article/2025121700151",
+  "https://gqkorea.co.kr/2026/12/11/%eb%8c%80%ea%b2%8c%ec%99%80-%ea%b3%bc%eb%a9%94%ea%b8%b0-%eb%a8%b9%ec%9c%bc%eb%9f%ac-1%eb%b0%95-2%ec%9d%bc-%ea%b2%a8%ec%9a%b8-%eb%8f%99%ed%95%b4-%eb%af%b8%ec%8b%9d-%ec%97%ac%ed%96%89/",
+  "http://www.kfdn.co.kr/74123",
+  "https://www.incheon.go.kr/fish/FI020401/2229118"
+ ],
+ "dates": {
+  "checked": "2027-01-01",
+  "sources": [
+   {
+    "url": "https://www.hankyung.com/article/2025121700151",
+    "published": "2025-12-17"
+   },
+   {
+    "url": "https://gqkorea.co.kr/2026/12/11/%eb%8c%80%ea%b2%8c%ec%99%80-%ea%b3%bc%eb%a9%94%ea%b8%b0-%eb%a8%b9%ec%9c%bc%eb%9f%ac-1%eb%b0%95-2%ec%9d%bc-%ea%b2%a8%ec%9a%b8-%eb%8f%99%ed%95%b4-%eb%af%b8%ec%8b%9d-%ec%97%ac%ed%96%89/",
+    "published": "2026-12-11"
+   },
+   {
+    "url": "http://www.kfdn.co.kr/74123",
+    "published": "2026-11-30"
+   },
+   {
+    "url": "https://www.incheon.go.kr/fish/FI020401/2229118",
+    "published": "2025-01-03"
+   }
+  ]
+ },
+ "yt_keyword": "1월 제철 음식",
+ "yt_related": [
+  "1월 제철 수산물",
+  "대게찜",
+  "광어회",
+  "굴"
+ ],
+ "yt_tags": [
+  "1월 제철 음식",
+  "1월 제철 수산물",
+  "대게찜",
+  "광어회",
+  "굴"
+ ],
+ "yt_hashtags": [
+  "1월제철음식",
+  "대게찜",
+  "광어회"
+ ],
+ "credits": [],
+ "tags": [
+  "1월제철음식",
+  "대게",
+  "광어",
+  "굴"
+ ],
+ "subject": "2027-01 제철 한 장",
+ "title": "1월 제철 먹거리 요약표, 장 볼 때 꺼내 보세요",
+ "yt_title": "1월 제철 음식 한 장 정리, 언제가 맛있을까",
+ "yt_lead": "1월 제철 음식 세 가지, 제철 시기와 먹는 법을 한 장에 모았어요.",
+ "summary": "1월 제철 먹거리 3가지(대게·광어·굴)의 먹는 법과 제철 시기를 한 장에 모은 영상.",
+ "thumb": {
+  "head": "1월 제철 3\n[[한 장 정리]]",
+  "sub": "장 보기 전에 [[저장]]",
+  "photo": {
+   "url": "vault:photos/ig-17896472242071825.jpg",
+   "shows": "접시에 얇게 썬 흰살 광어회",
+   "match": "정확",
+   "about": "광어회",
+   "rights": "사용자가 직접 찍은 사진(비공개 보관함)",
+   "fit": "cover"
+  }
+ },
+ "scenes": [
+  {
+   "type": "sheet",
+   "dur": 8.5,
+   "kicker": "장 보기 전에 저장",
+   "title": "[[1월 제철]]\n한 장 정리",
+   "cols": [
+    "이름",
+    "언제가 제일",
+    "먹는 법"
+   ],
+   "rows": [
+    {
+     "name": "대게",
+     "sub": "대게찜",
+     "photo": {
+      "url": "vault:photos/ig-18184508989052604.jpg",
+      "shows": "스티로폼 상자에 담긴 쪄낸 대게 여러 마리",
+      "match": "정확",
+      "about": "대게",
+      "rights": "사용자가 직접 찍은 사진(비공개 보관함)"
+     },
+     "when": "12월~5월\n조업 이어져요",
+     "good": "찜으로 먹으면\n단맛이 살아요"
+    },
+    {
+     "name": "광어",
+     "sub": "광어회",
+     "photo": {
+      "url": "vault:photos/ig-17896472242071825.jpg",
+      "shows": "접시에 얇게 썬 흰살 광어회",
+      "match": "정확",
+      "about": "광어회",
+      "rights": "사용자가 직접 찍은 사진(비공개 보관함)"
+     },
+     "when": "11월~3월\n제철",
+     "good": "찬 수온에\n육질이 단단해요"
+    },
+    {
+     "name": "굴",
+     "sub": "생굴·석화",
+     "photo": {
+      "url": "vault:photos/ig-17920542376008622.jpg",
+      "shows": "석화(굴)와 가리비·전복·새우를 얼음 위에 올린 해산물 모둠 접시",
+      "match": "같은 종류",
+      "about": "굴·해산물 모둠",
+      "rights": "사용자가 직접 찍은 사진(비공개 보관함)"
+     },
+     "when": "겨울 내내\n제철",
+     "good": "익혀 먹으면\n더 안심이에요"
+    }
+   ],
+   "note": "출처: 한국경제 2025.12.17 · GQ코리아 2026.12.11 · 해양수산부 발표"
+  }
+ ],
+ "caption": "1월 제철 3가지 한 장 정리\n대게 · 광어 · 굴\n\n1. 대게: 조업은 12월부터 이듬해 5월까지, 찜으로 먹으면 단맛이 살아나요.\n2. 광어: 제철은 11월~3월, 수온이 낮아지면 육질이 단단해져요.\n3. 굴: 겨울 대표 제철 수산물, 위생 관리를 확인하고 익혀 먹으면 더 안심이에요.\n\n장 볼 때 꺼내 보게 저장해 두세요.",
+ "review": {
+  "photo_sheet": "40ba8e666301"
+ }
+}

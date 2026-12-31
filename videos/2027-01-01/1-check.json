@@ -1,0 +1,122 @@
+{
+ "kind": "제철",
+ "sources": [
+  "https://www.hankyung.com/article/2025121700151",
+  "https://gqkorea.co.kr/2026/12/11/%eb%8c%80%ea%b2%8c%ec%99%80-%ea%b3%bc%eb%a9%94%ea%b8%b0-%eb%a8%b9%ec%9c%bc%eb%9f%ac-1%eb%b0%95-2%ec%9d%bc-%ea%b2%a8%ec%9a%b8-%eb%8f%99%ed%95%b4-%eb%af%b8%ec%8b%9d-%ec%97%ac%ed%96%89/",
+  "http://www.kfdn.co.kr/74123",
+  "https://www.incheon.go.kr/fish/FI020401/2229118"
+ ],
+ "dates": {
+  "checked": "2027-01-01",
+  "sources": [
+   {
+    "url": "https://www.hankyung.com/article/2025121700151",
+    "published": "2025-12-17"
+   },
+   {
+    "url": "https://gqkorea.co.kr/2026/12/11/%eb%8c%80%ea%b2%8c%ec%99%80-%ea%b3%bc%eb%a9%94%ea%b8%b0-%eb%a8%b9%ec%9c%bc%eb%9f%ac-1%eb%b0%95-2%ec%9d%bc-%ea%b2%a8%ec%9a%b8-%eb%8f%99%ed%95%b4-%eb%af%b8%ec%8b%9d-%ec%97%ac%ed%96%89/",
+    "published": "2026-12-11"
+   },
+   {
+    "url": "http://www.kfdn.co.kr/74123",
+    "published": "2026-11-30"
+   },
+   {
+    "url": "https://www.incheon.go.kr/fish/FI020401/2229118",
+    "published": "2025-01-03"
+   }
+  ]
+ },
+ "yt_keyword": "1월 제철 음식",
+ "yt_related": [
+  "1월 제철 수산물",
+  "대게찜",
+  "광어회",
+  "굴"
+ ],
+ "yt_tags": [
+  "1월 제철 음식",
+  "1월 제철 수산물",
+  "대게찜",
+  "광어회",
+  "굴"
+ ],
+ "yt_hashtags": [
+  "1월제철음식",
+  "대게찜",
+  "광어회"
+ ],
+ "credits": [],
+ "tags": [
+  "1월제철음식",
+  "대게",
+  "광어",
+  "굴"
+ ],
+ "subject": "2027-01 제철 체크",
+ "title": "새해 첫 달, 먹어 본 제철은 몇 개?",
+ "yt_title": "1월 제철 음식 3가지, 몇 개 먹어 봤어요? 대게찜 광어회 굴",
+ "yt_lead": "1월 제철 음식 세 가지를 하나씩 짚어 보며 몇 개 먹어 봤는지 세어 보세요.",
+ "summary": "1월에 제철인 먹거리 3가지를 하나씩 짚어 보며 몇 개 먹어 봤는지 세어 보는 영상.",
+ "thumb": {
+  "head": "1월 제철 3\n[[몇 개 먹었어?]]",
+  "sub": "댓글에 [[숫자만]] 남겨 줘",
+  "photo": {
+   "url": "vault:photos/ig-18184508989052604.jpg",
+   "shows": "스티로폼 상자에 담긴 쪄낸 대게 여러 마리",
+   "match": "정확",
+   "about": "대게",
+   "rights": "사용자가 직접 찍은 사진(비공개 보관함)",
+   "fit": "cover"
+  }
+ },
+ "scenes": [
+  {
+   "type": "check",
+   "dur": 9.0,
+   "kicker": "1월 제철 3",
+   "title": "몇 개\n[[먹어 봤어요?]]",
+   "items": [
+    {
+     "name": "대게찜",
+     "photo": {
+      "url": "vault:photos/ig-17906131354116632.jpg",
+      "shows": "접시에 담긴 쪄낸 대게 다리와 게딱지 비빔·새우(대게찜 한 상)",
+      "match": "정확",
+      "about": "대게찜",
+      "rights": "사용자가 직접 찍은 사진(비공개 보관함)"
+     },
+     "line": "[[5월까지]] 이어지는 조업"
+    },
+    {
+     "name": "광어회",
+     "photo": {
+      "url": "vault:photos/ig-17963139289094279.jpg",
+      "shows": "큰 접시에 담긴 광어회 한 상과 쌈 채소·밑반찬",
+      "match": "정확",
+      "about": "광어회",
+      "rights": "사용자가 직접 찍은 사진(비공개 보관함)"
+     },
+     "line": "[[11~3월]] 제철이에요"
+    },
+    {
+     "name": "굴",
+     "photo": {
+      "url": "vault:photos/ig-17920542376008622.jpg",
+      "shows": "석화(굴)와 가리비·전복·새우를 얼음 위에 올린 해산물 모둠 접시",
+      "match": "같은 종류",
+      "about": "굴·해산물 모둠",
+      "rights": "사용자가 직접 찍은 사진(비공개 보관함)"
+     },
+     "line": "겨울 [[대표 제철]]"
+    }
+   ],
+   "end": "댓글에 숫자만 남겨 주세요",
+   "end_sub": "저장해 두고 하나씩 깨 보기"
+  }
+ ],
+ "caption": "1월 제철 3가지, 몇 개 먹어 봤어요?\n대게찜 · 광어회 · 굴, 1월 제철 음식\n\n1. 대게찜: 대게 조업은 12월부터 이듬해 5월까지 이어져요.\n2. 광어회: 제철은 11월부터 이듬해 3월까지예요.\n3. 굴: 겨울에 살이 오르는 대표 제철 수산물이에요.\n\n댓글에 숫자만 남겨 주세요. 다 먹어 봤다면 3!",
+ "review": {
+  "photo_sheet": "568603a0d79f"
+ }
+}
