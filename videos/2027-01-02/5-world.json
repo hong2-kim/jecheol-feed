@@ -1,0 +1,182 @@
+{
+ "kind": "세계",
+ "subject": "2027-02 세계 축제",
+ "title": "2월 일본·대만, 눈과 등불 행사 날짜 체크 3",
+ "yt_title": "2월 해외 축제 3곳, 삿포로 눈축제·요코테 가마쿠라·대만 등불축제",
+ "yt_keyword": "2월 해외 축제",
+ "yt_related": [
+  "삿포로 눈축제 2027",
+  "요코테 가마쿠라",
+  "대만 등불축제 2027",
+  "2월 일본 여행",
+  "2월 해외여행"
+ ],
+ "yt_tags": [
+  "2월 해외 축제",
+  "삿포로 눈축제 2027",
+  "삿포로 눈축제 날짜",
+  "요코테 가마쿠라",
+  "대만 등불축제 2027",
+  "묘율 등불축제",
+  "2월 일본 여행"
+ ],
+ "yt_hashtags": [
+  "2월해외여행",
+  "삿포로눈축제",
+  "대만등불축제"
+ ],
+ "yt_lead": "2027년 2월에 열리는 삿포로 눈축제, 요코테 가마쿠라, 대만 등불축제의 날짜와 장소를 정리했어요.",
+ "thumb": {
+  "head": "2월 일본·대만\n[[눈·등불 3곳]]",
+  "sub": "가기 전 [[일정]]부터",
+  "photo": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kamakura_at_Yokote_Castle_202402.jpg?width=1600",
+   "shows": "요코테 성을 뒤로 한 눈 오두막(가마쿠라) 두 개, 안에 사람이 앉아 있는 모습(2024년 2월 16일 촬영)",
+   "match": "정확",
+   "rights": "위키미디어 공용 CC0 · Rarisan",
+   "festival": 2024,
+   "fit": "cover"
+  }
+ },
+ "summary": "2027년 2월에 열리는 일본 삿포로 눈축제, 아키타 요코테 가마쿠라, 대만 등불축제의 날짜와 장소, 먹을 수 있는 것을 정리했어요.",
+ "scenes": [
+  {
+   "type": "cover",
+   "dur": 2.0,
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kamakura_at_Kidogorobe-mura_202402b.jpg?width=1600",
+    "shows": "요코테 기도고로베 마을 옛 저택 앞 눈 오두막 두 개에 불이 켜진 모습(2024년 2월 14일 촬영)",
+    "match": "정확",
+    "rights": "위키미디어 공용 CC0 · Rarisan",
+    "festival": 2024
+   },
+   "kicker": "1월 2일 토요일 · 2월 세계 축제 3",
+   "title": "2월에 해외 간다면?\n[[먹고갈지도]]에서\n어디 갈지 볼까?",
+   "size": 104
+  },
+  {
+   "type": "card",
+   "dur": 2.6,
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US_Navy_060209-N-7526R-205_Illuminated_trees_and_ice_sculptures_line_the_streets_leading_up_to_Sapporo%27s_TV_Tower_during_the_Sapporo_Ice_Festival.jpg?width=1600",
+    "shows": "삿포로 TV타워로 이어지는 거리에 불 켠 나무와 얼음 조각이 늘어선 모습(2006년 2월 눈축제 때 촬영)",
+    "match": "정확",
+    "rights": "위키미디어 공용 퍼블릭 도메인 · U.S. Navy photo by Journalist Seaman Marc Rockwell-Pate",
+    "festival": 2006
+   },
+   "chip": "01 · 일본 삿포로",
+   "headline": "삿포로 눈축제\n[[2월 4~11일]]",
+   "line": "오도리 공원, 먹거리 부스도"
+  },
+  {
+   "type": "duo",
+   "dur": 2.6,
+   "photo_top": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kamakura_at_Yokote_Castle_202402.jpg?width=1600",
+    "shows": "요코테 성을 뒤로 한 눈 오두막(가마쿠라) 두 개, 안에 사람이 앉아 있는 모습(2024년 2월 16일 촬영)",
+    "match": "정확",
+    "rights": "위키미디어 공용 CC0 · Rarisan",
+    "festival": 2024
+   },
+   "photo_bottom": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mini_Kamakura_at_Janosaki_riverbed_of_Yokote_River_202502.jpg?width=1600",
+    "shows": "요코테 강가 비탈에 촛불 켠 작은 눈 오두막 약 3,500개가 펼쳐진 모습(2025년 2월 16일 촬영)",
+    "match": "정확",
+    "rights": "위키미디어 공용 CC0 · Rarisan",
+    "festival": 2025
+   },
+   "no": "02 · 일본 아키타 요코테",
+   "title": "요코테 가마쿠라",
+   "sub": "[[2월 12~13일]] · 눈 오두막 안 감주·떡"
+  },
+  {
+   "type": "card",
+   "dur": 2.6,
+   "photo": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2024_Taiwanese_Lantern_Festival.jpg?width=1600",
+    "shows": "밤 골목 위에 색색 등이 잔뜩 걸린 2024년 대만 등불 축제 거리(개최지는 2027년 묘율과 다름)",
+    "match": "분위기",
+    "rights": "위키미디어 공용 CC BY 4.0 · GuardianH · commons.wikimedia.org/wiki/File:2024_Taiwanese_Lantern_Festival.jpg",
+    "festival": 2024
+   },
+   "chip": "03 · 대만 먀오리",
+   "headline": "대만 등불축제\n[[2.20~3.7]]",
+   "line": "후룽 고속철 특구, 농특산물관"
+  }
+ ],
+ "caption": "2월에 일본·대만 간다면, 이 축제 날짜부터 챙기세요.\n\n01 일본 삿포로, 삿포로 눈축제\n2월 4일~11일. 오도리 공원(1~12초메), 스스키노, 쓰도무 세 곳에서 열려요. 눈·얼음 조각은 해 질 녘부터 밤 10시까지 불이 켜져요. 지난해(2026년) 오도리 공원 먹거리 부스에는 징기스칸 덮밥, 소고기국, 우유 단팥죽, 치즈크림 고로케가 나왔어요. 올해 부스와 메뉴, 입장료는 공식 누리집(snowfes.com)에서 확인하세요.\n\n02 일본 아키타 요코테, 요코테 가마쿠라\n2월 12일(금)~13일(토) 예정(요코테시 관광협회 발표 기준). 약 450년 이어 온 눈 오두막 행사로, 눈 오두막 안에서 감주와 떡을 나누는 풍경으로 알려져 있어요. 같은 날 JR 요코테역 서쪽 출구 일대에서는 지역 음식과 술을 파는 포장마차가 들어서는 행사(유키응코 기즈나의 눈 나라 마쓰리)도 예정돼 있어요. 시간·장소·요금은 올해 공식 안내를 확인하세요.\n\n03 대만 먀오리, 2027 대만 등불축제\n2월 20일~3월 7일, 먀오리현 후룽 고속철 특구(고속철 먀오리역 근처). 20일 저녁 7시에 불을 켜요. 높이 23m 주등은 대만 산양 모양이에요. 먀오리현 전시 구역에는 지역 농특산물과 기념품을 파는 '풍미 먀오리관'이 들어서요. 입장료와 시간은 공식 발표를 확인하세요.\n\n여러분은 2월에 어디 가고 싶어요? 댓글로 알려 주세요.\n\n※ 사진은 지난 행사 사진이며 올해 현장과 다를 수 있어요. 일정은 주최 측 사정으로 바뀔 수 있어요.\n출처: 삿포로관광협회·홋카이도신문(2026), 요코테 키즈나 프로젝트 실행위원회(2026.12.29), 대만 교통부 관광서·중앙통신사(2026.12.23)",
+ "tags": [
+  "2월해외여행",
+  "삿포로눈축제",
+  "대만등불축제",
+  "2월축제"
+ ],
+ "sources": [
+  "https://www.sapporo.travel/en/event/winter/sapporo_snow_festival/",
+  "https://www.hokkaido-np.co.jp/snowfes2026/booth/",
+  "https://koubo.jp/press-release/prtimes/c33882_r156",
+  "https://pixidia.com/en/yokote-kamakura-2027-dates-and-travel/",
+  "https://www.taiwan.net.tw/m1.aspx?sNo=0044684",
+  "https://www.cna.com.tw/news/aloc/202612230240.aspx"
+ ],
+ "credits": [
+  "U.S. Navy photo by Journalist Seaman Marc Rockwell-Pate (Public domain) · commons.wikimedia.org",
+  "Rarisan (CC0) · commons.wikimedia.org",
+  "GuardianH (CC BY 4.0) · commons.wikimedia.org/wiki/File:2024_Taiwanese_Lantern_Festival.jpg"
+ ],
+ "photo_missing": [
+  {
+   "scene": "01 삿포로 눈축제 먹거리(징기스칸 등)·올해 현장",
+   "tried": [
+    "위키미디어 공용(429 제한으로 징기스칸·오도리 야경 사진을 내려받지 못함)",
+    "오픈버스(429)",
+    "Unsplash(jingisukan 검색에 관련 사진 없음)"
+   ]
+  },
+  {
+   "scene": "04 싱가포르 설 위생(유생) 장면",
+   "tried": [
+    "위키미디어 공용(429)",
+    "Unsplash(yusheng 결과 없음)"
+   ]
+  }
+ ],
+ "dates": {
+  "checked": "2027-01-02",
+  "sources": [
+   {
+    "url": "https://www.sapporo.travel/en/event/winter/sapporo_snow_festival/",
+    "published": "2027-01-02"
+   },
+   {
+    "url": "https://www.hokkaido-np.co.jp/snowfes2026/booth/",
+    "published": "2026-01-02",
+    "modified": "2026-01-02"
+   },
+   {
+    "url": "https://pixidia.com/en/yokote-kamakura-2027-dates-and-travel/",
+    "published": "2026-12-18"
+   },
+   {
+    "url": "https://koubo.jp/press-release/prtimes/c33882_r156",
+    "published": "2026-12-29"
+   },
+   {
+    "url": "https://www.cna.com.tw/news/aloc/202612230240.aspx",
+    "published": "2026-12-23"
+   },
+   {
+    "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0044684",
+    "published": "2026-12-11"
+   }
+  ],
+  "event": {
+   "name": "삿포로 눈축제",
+   "start": "2027-02-04",
+   "end": "2027-02-11"
+  }
+ },
+ "review": {
+  "photo_sheet": "02d8aa46a629"
+ }
+}

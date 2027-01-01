@@ -1,0 +1,441 @@
+{
+ "format": "voice",
+ "layout": "rec",
+ "kind": "저녁",
+ "intro": 7,
+ "length": [
+  20,
+  30
+ ],
+ "narrator": "achird",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "achird"
+  ],
+  "why": "토요일 저녁 메뉴를 친구에게 골라 주듯 권하는 친근한 Achird 솔로(어제 Puck 과 다르게)"
+ },
+ "subject": "토요일 저녁 (닭볶음탕·바비큐브리스킷·떡볶이·오징어볶음)",
+ "title": "토요일 저녁 내가 골라 줄게 닭볶음탕·바비큐브리스킷·떡볶이·오징어볶음",
+ "summary": "토요일 저녁 메뉴로 닭볶음탕·바비큐 브리스킷·떡볶이·오징어볶음 넷을 추천해요.",
+ "headline": "토요일 저녁\n[[내가 골라 줄게]]",
+ "small": "토요일 저녁, 오늘의 넷",
+ "thumb": {
+  "head": "토요일 저녁\n[[내가 골라 줄게]]",
+  "sub": "국물·고기·매콤 [[넷 다 한 끼]]",
+  "photo": {
+   "url": "vault:photos/ig-17847018019178018.jpg",
+   "shows": "감자와 닭 토막이 든 빨간 양념 닭볶음탕이 팬에서 끓는 모습",
+   "match": "정확",
+   "about": "닭볶음탕",
+   "rights": "사용자가 직접 찍은 사진(비공개 보관함)"
+  }
+ },
+ "yt_title": "토요일 저녁 메뉴 내가 골라 줄게, 닭볶음탕·바비큐브리스킷·떡볶이·오징어볶음",
+ "yt_keyword": "토요일 저녁 메뉴",
+ "yt_related": [
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "닭볶음탕",
+  "떡볶이",
+  "바비큐 브리스킷"
+ ],
+ "yt_tags": [
+  "토요일 저녁 메뉴",
+  "저녁 메뉴 추천",
+  "오늘 뭐 먹지",
+  "닭볶음탕",
+  "바비큐 브리스킷",
+  "떡볶이",
+  "오징어볶음"
+ ],
+ "yt_hashtags": [
+  "토요일저녁메뉴",
+  "오늘뭐먹지",
+  "저녁메뉴추천"
+ ],
+ "yt_lead": "토요일 저녁 메뉴 고민될 때, 닭볶음탕·브리스킷·떡볶이·오징어볶음 넷 중에 골라 봐요.",
+ "caption": "토요일 저녁, 내가 골라 줄게!\n\n감자 푹 익은 빨간 국물 닭볶음탕\n결대로 썰어 낸 바비큐 브리스킷\n매콤한 양념에 쫄깃한 떡볶이\n매콤하게 볶은 오징어볶음\n\n넷 중에 오늘 뭐 먹을래? 댓글로 알려 주세요.",
+ "tags": [
+  "토요일저녁메뉴",
+  "저녁메뉴추천",
+  "오늘뭐먹지",
+  "닭볶음탕"
+ ],
+ "sources": [],
+ "credits": [
+  "사진: Kris Tian / Unsplash",
+  "사진: lee seunghyub / Unsplash",
+  "사진: Khanh Nguyen / Unsplash"
+ ],
+ "menu_pick": {
+  "menus": [
+   "닭볶음탕",
+   "바비큐브리스킷",
+   "떡볶이",
+   "오징어볶음"
+  ],
+  "from": "dinner_pick(--weather cold 후보 2027-01-02, --check 겹침 없음)",
+  "why": {
+   "닭볶음탕": "32일 만, 추운 겨울 국물 칸",
+   "바비큐브리스킷": "새로운 메뉴 한 칸, 고기 칸",
+   "떡볶이": "31일 만, 익숙한 매콤 분식 칸",
+   "오징어볶음": "51일 만, 밥반찬 볶음 칸"
+  }
+ },
+ "dates": {
+  "checked": "2027-01-02"
+ },
+ "title_pick": {
+  "candidates": [
+   "토요일 저녁 아직 못 골랐어?",
+   "토요일 저녁 내가 골라 줄게"
+  ],
+  "pick": "토요일 저녁 내가 골라 줄게",
+  "like": "어제 '아직 못 골랐어?'와 번갈아",
+  "sure": "낮음"
+ },
+ "lines": [
+  {
+   "say": "토요일 저녁, 내가 골라 줄게!",
+   "nosub": true,
+   "show": {
+    "thumb": true
+   }
+  },
+  {
+   "say": "이 넷 중에 골라 봐요.",
+   "show": {
+    "dir": "2x2",
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17847018019178018.jpg",
+       "shows": "감자와 닭 토막이 든 빨간 양념 닭볶음탕이 팬에서 끓는 모습",
+       "match": "정확",
+       "about": "닭볶음탕",
+       "rights": "사용자가 직접 찍은 사진(비공개 보관함)"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1774923097632-c98e17b7e842?w=2000&q=85&fm=jpg",
+       "shows": "분홍 정육점 종이 위에 결대로 썰어 놓은 바비큐브리스킷(훈연 소고기)",
+       "match": "정확",
+       "about": "바비큐브리스킷",
+       "rights": "Unsplash 무료 라이선스 (Kris Tian)",
+       "page": "https://unsplash.com/photos/APGihs2AsjQ",
+       "credit": "사진: Kris Tian / Unsplash",
+       "pos": "50% 62%"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1747228469541-f0e7f56e7ec7?w=2000&q=85&fm=jpg",
+       "shows": "빨간 양념에 자작하게 끓는 가래떡 떡볶이",
+       "match": "정확",
+       "about": "떡볶이",
+       "rights": "Unsplash 무료 라이선스 (lee seunghyub)",
+       "page": "https://unsplash.com/photos/Uf2O1CnIpkY",
+       "credit": "사진: lee seunghyub / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1741243413751-e76e69f58d80?w=2000&q=85&fm=jpg",
+       "shows": "뜨거운 철판에 매콤하게 볶은 오징어볶음(오징어 링과 풋고추·양파 채소)",
+       "match": "정확",
+       "about": "오징어볶음",
+       "rights": "Unsplash 무료 라이선스 (Khanh Nguyen)",
+       "page": "https://unsplash.com/photos/K_jtqdOnkbw",
+       "credit": "사진: Khanh Nguyen / Unsplash"
+      }
+     }
+    ],
+    "fade": 0.45
+   }
+  },
+  {
+   "say": "감자 푹 익은 빨간 국물, 닭볶음탕이 제격이에요.",
+   "subs": [
+    "감자 푹 익은 빨간 국물,",
+    "닭볶음탕이 제격이에요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17847018019178018.jpg",
+       "shows": "감자와 닭 토막이 든 빨간 양념 닭볶음탕이 팬에서 끓는 모습",
+       "match": "정확",
+       "about": "닭볶음탕",
+       "rights": "사용자가 직접 찍은 사진(비공개 보관함)"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1774923097632-c98e17b7e842?w=2000&q=85&fm=jpg",
+       "shows": "분홍 정육점 종이 위에 결대로 썰어 놓은 바비큐브리스킷(훈연 소고기)",
+       "match": "정확",
+       "about": "바비큐브리스킷",
+       "rights": "Unsplash 무료 라이선스 (Kris Tian)",
+       "page": "https://unsplash.com/photos/APGihs2AsjQ",
+       "credit": "사진: Kris Tian / Unsplash",
+       "pos": "50% 62%"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1747228469541-f0e7f56e7ec7?w=2000&q=85&fm=jpg",
+       "shows": "빨간 양념에 자작하게 끓는 가래떡 떡볶이",
+       "match": "정확",
+       "about": "떡볶이",
+       "rights": "Unsplash 무료 라이선스 (lee seunghyub)",
+       "page": "https://unsplash.com/photos/Uf2O1CnIpkY",
+       "credit": "사진: lee seunghyub / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1741243413751-e76e69f58d80?w=2000&q=85&fm=jpg",
+       "shows": "뜨거운 철판에 매콤하게 볶은 오징어볶음(오징어 링과 풋고추·양파 채소)",
+       "match": "정확",
+       "about": "오징어볶음",
+       "rights": "Unsplash 무료 라이선스 (Khanh Nguyen)",
+       "page": "https://unsplash.com/photos/K_jtqdOnkbw",
+       "credit": "사진: Khanh Nguyen / Unsplash"
+      }
+     }
+    ],
+    "hl": 0
+   }
+  },
+  {
+   "say": "바비큐 브리스킷, 오늘은 이 맛이죠!",
+   "subs": [
+    "바비큐 브리스킷,",
+    "오늘은 이 맛이죠!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17847018019178018.jpg",
+       "shows": "감자와 닭 토막이 든 빨간 양념 닭볶음탕이 팬에서 끓는 모습",
+       "match": "정확",
+       "about": "닭볶음탕",
+       "rights": "사용자가 직접 찍은 사진(비공개 보관함)"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1774923097632-c98e17b7e842?w=2000&q=85&fm=jpg",
+       "shows": "분홍 정육점 종이 위에 결대로 썰어 놓은 바비큐브리스킷(훈연 소고기)",
+       "match": "정확",
+       "about": "바비큐브리스킷",
+       "rights": "Unsplash 무료 라이선스 (Kris Tian)",
+       "page": "https://unsplash.com/photos/APGihs2AsjQ",
+       "credit": "사진: Kris Tian / Unsplash",
+       "pos": "50% 62%"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1747228469541-f0e7f56e7ec7?w=2000&q=85&fm=jpg",
+       "shows": "빨간 양념에 자작하게 끓는 가래떡 떡볶이",
+       "match": "정확",
+       "about": "떡볶이",
+       "rights": "Unsplash 무료 라이선스 (lee seunghyub)",
+       "page": "https://unsplash.com/photos/Uf2O1CnIpkY",
+       "credit": "사진: lee seunghyub / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1741243413751-e76e69f58d80?w=2000&q=85&fm=jpg",
+       "shows": "뜨거운 철판에 매콤하게 볶은 오징어볶음(오징어 링과 풋고추·양파 채소)",
+       "match": "정확",
+       "about": "오징어볶음",
+       "rights": "Unsplash 무료 라이선스 (Khanh Nguyen)",
+       "page": "https://unsplash.com/photos/K_jtqdOnkbw",
+       "credit": "사진: Khanh Nguyen / Unsplash"
+      }
+     }
+    ],
+    "hl": 1
+   }
+  },
+  {
+   "say": "매콤한 양념 쫄깃한 떡, 떡볶이로 기분 전환!",
+   "subs": [
+    "매콤한 양념 쫄깃한 떡,",
+    "떡볶이로 기분 전환!"
+   ],
+   "show": {
+    "dir": "2x2",
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17847018019178018.jpg",
+       "shows": "감자와 닭 토막이 든 빨간 양념 닭볶음탕이 팬에서 끓는 모습",
+       "match": "정확",
+       "about": "닭볶음탕",
+       "rights": "사용자가 직접 찍은 사진(비공개 보관함)"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1774923097632-c98e17b7e842?w=2000&q=85&fm=jpg",
+       "shows": "분홍 정육점 종이 위에 결대로 썰어 놓은 바비큐브리스킷(훈연 소고기)",
+       "match": "정확",
+       "about": "바비큐브리스킷",
+       "rights": "Unsplash 무료 라이선스 (Kris Tian)",
+       "page": "https://unsplash.com/photos/APGihs2AsjQ",
+       "credit": "사진: Kris Tian / Unsplash",
+       "pos": "50% 62%"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1747228469541-f0e7f56e7ec7?w=2000&q=85&fm=jpg",
+       "shows": "빨간 양념에 자작하게 끓는 가래떡 떡볶이",
+       "match": "정확",
+       "about": "떡볶이",
+       "rights": "Unsplash 무료 라이선스 (lee seunghyub)",
+       "page": "https://unsplash.com/photos/Uf2O1CnIpkY",
+       "credit": "사진: lee seunghyub / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1741243413751-e76e69f58d80?w=2000&q=85&fm=jpg",
+       "shows": "뜨거운 철판에 매콤하게 볶은 오징어볶음(오징어 링과 풋고추·양파 채소)",
+       "match": "정확",
+       "about": "오징어볶음",
+       "rights": "Unsplash 무료 라이선스 (Khanh Nguyen)",
+       "page": "https://unsplash.com/photos/K_jtqdOnkbw",
+       "credit": "사진: Khanh Nguyen / Unsplash"
+      }
+     }
+    ],
+    "hl": 2
+   }
+  },
+  {
+   "say": "매콤하게 볶은 오징어볶음, 밥이랑 비벼 볼까요?",
+   "subs": [
+    "매콤하게 볶은 오징어볶음,",
+    "밥이랑 비벼 볼까요?"
+   ],
+   "show": {
+    "dir": "2x2",
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17847018019178018.jpg",
+       "shows": "감자와 닭 토막이 든 빨간 양념 닭볶음탕이 팬에서 끓는 모습",
+       "match": "정확",
+       "about": "닭볶음탕",
+       "rights": "사용자가 직접 찍은 사진(비공개 보관함)"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1774923097632-c98e17b7e842?w=2000&q=85&fm=jpg",
+       "shows": "분홍 정육점 종이 위에 결대로 썰어 놓은 바비큐브리스킷(훈연 소고기)",
+       "match": "정확",
+       "about": "바비큐브리스킷",
+       "rights": "Unsplash 무료 라이선스 (Kris Tian)",
+       "page": "https://unsplash.com/photos/APGihs2AsjQ",
+       "credit": "사진: Kris Tian / Unsplash",
+       "pos": "50% 62%"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1747228469541-f0e7f56e7ec7?w=2000&q=85&fm=jpg",
+       "shows": "빨간 양념에 자작하게 끓는 가래떡 떡볶이",
+       "match": "정확",
+       "about": "떡볶이",
+       "rights": "Unsplash 무료 라이선스 (lee seunghyub)",
+       "page": "https://unsplash.com/photos/Uf2O1CnIpkY",
+       "credit": "사진: lee seunghyub / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1741243413751-e76e69f58d80?w=2000&q=85&fm=jpg",
+       "shows": "뜨거운 철판에 매콤하게 볶은 오징어볶음(오징어 링과 풋고추·양파 채소)",
+       "match": "정확",
+       "about": "오징어볶음",
+       "rights": "Unsplash 무료 라이선스 (Khanh Nguyen)",
+       "page": "https://unsplash.com/photos/K_jtqdOnkbw",
+       "credit": "사진: Khanh Nguyen / Unsplash"
+      }
+     }
+    ],
+    "hl": 3
+   }
+  },
+  {
+   "say": "여러분은 어느 쪽이에요? 댓글로 알려 주세요.",
+   "subs": [
+    "여러분은 어느 쪽이에요?",
+    "댓글로 알려 주세요."
+   ],
+   "show": {
+    "dir": "2x2",
+    "grid": [
+     {
+      "photo": {
+       "url": "vault:photos/ig-17847018019178018.jpg",
+       "shows": "감자와 닭 토막이 든 빨간 양념 닭볶음탕이 팬에서 끓는 모습",
+       "match": "정확",
+       "about": "닭볶음탕",
+       "rights": "사용자가 직접 찍은 사진(비공개 보관함)"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1774923097632-c98e17b7e842?w=2000&q=85&fm=jpg",
+       "shows": "분홍 정육점 종이 위에 결대로 썰어 놓은 바비큐브리스킷(훈연 소고기)",
+       "match": "정확",
+       "about": "바비큐브리스킷",
+       "rights": "Unsplash 무료 라이선스 (Kris Tian)",
+       "page": "https://unsplash.com/photos/APGihs2AsjQ",
+       "credit": "사진: Kris Tian / Unsplash",
+       "pos": "50% 62%"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1747228469541-f0e7f56e7ec7?w=2000&q=85&fm=jpg",
+       "shows": "빨간 양념에 자작하게 끓는 가래떡 떡볶이",
+       "match": "정확",
+       "about": "떡볶이",
+       "rights": "Unsplash 무료 라이선스 (lee seunghyub)",
+       "page": "https://unsplash.com/photos/Uf2O1CnIpkY",
+       "credit": "사진: lee seunghyub / Unsplash"
+      }
+     },
+     {
+      "photo": {
+       "url": "https://images.unsplash.com/photo-1741243413751-e76e69f58d80?w=2000&q=85&fm=jpg",
+       "shows": "뜨거운 철판에 매콤하게 볶은 오징어볶음(오징어 링과 풋고추·양파 채소)",
+       "match": "정확",
+       "about": "오징어볶음",
+       "rights": "Unsplash 무료 라이선스 (Khanh Nguyen)",
+       "page": "https://unsplash.com/photos/K_jtqdOnkbw",
+       "credit": "사진: Khanh Nguyen / Unsplash"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "review": {
+  "photo_sheet": "48c21bb86721"
+ }
+}

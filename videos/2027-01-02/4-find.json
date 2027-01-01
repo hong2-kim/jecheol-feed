@@ -1,0 +1,264 @@
+{
+ "kind": "발견",
+ "subject": "쫀득 츄러스 · 1000만 개 후속",
+ "plan_hook": {
+  "pick": "호기심",
+  "why": "11월 4일 500만 개(첫 제품)였던 파리바게뜨 츄러스가 12월 31일 후속 포함 2종 1000만 개를 넘었다는 새 숫자를 '츄러스 앞에서 멈춘 적 있나요?' 공감 물음으로 연다",
+  "others": [
+   "먹거리",
+   "가격"
+  ]
+ },
+ "followup": {
+  "of": "2026-11-05/10-voice",
+  "new": "12월 31일 발표: 후속 제품 포함 2종 누적 1000만 개(11월 4일엔 첫 제품 500만 개)"
+ },
+ "title": "파리바게뜨 쫀득 츄러스 1000만 개, 먹어 본 사람?ㅋㅋ",
+ "summary": "파리바게뜨는 9월에 낸 초코쫀득츄러스와 후속 제품 2종의 누적 판매량이 1000만 개를 넘었다고 12월 31일 밝혔어요. 11월 4일에는 첫 제품이 500만 개를 넘었다고 했어요.",
+ "thumb": {
+  "head": "빵집 디저트\n[[1000만 개]]",
+  "sub": "먹어 본 [[사람?]]",
+  "photo": {
+   "url": "https://images.unsplash.com/photo-1702896287488-0a83b9baaab9?w=2000&q=85&fm=jpg",
+   "page": "https://unsplash.com/photos/a-plate-of-churros-next-to-a-cup-of-coffee-ZO606MdzJi0",
+   "shows": "접시에 담긴 츄러스와 커피 한 잔(일반 사진, 파리바게뜨 제품 아님)",
+   "match": "같은 종류",
+   "general": true,
+   "rights": "Unsplash 무료 라이선스 · 사진: J Torres",
+   "credit": "사진: J Torres / Unsplash",
+   "terms": {
+    "url": "https://unsplash.com/license",
+    "checked": "2027-01-02",
+    "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+    "ok": true
+   },
+   "fit": "cover",
+   "about": "튀김 디저트 일반"
+  }
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "dur": 2.4,
+   "general": true,
+   "about": "튀김 디저트 일반",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1505851498219-ee2449c18936?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/churros-on-chopping-board-ewylbQ9e6go",
+    "shows": "나무 도마 위 설탕 묻힌 츄러스와 꽈배기 모양 하나(츄러스 일반 사진)",
+    "match": "같은 종류",
+    "about": "튀김 디저트 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스 · 사진: WantTo Create",
+    "credit": "사진: WantTo Create / Unsplash",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2027-01-02",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "kicker": "빵집 앞에서",
+   "title": "길쭉하고 달콤한\n[[튀김 간식]] 앞에서\n멈춘 적 있나요?",
+   "size": 84
+  },
+  {
+   "type": "cover",
+   "dur": 2.4,
+   "general": true,
+   "about": "튀김 디저트 일반",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1779119512166-a3a01cd81a91?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/churros-with-hot-chocolate-on-a-marble-table-9dFHZATH2ns",
+    "shows": "대리석 테이블 위 츄러스와 초콜릿 소스 한 잔(츄러스 일반 사진)",
+    "match": "같은 종류",
+    "about": "튀김 디저트 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스 · 사진: tommao wang",
+    "credit": "사진: tommao wang / Unsplash",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2027-01-02",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "kicker": "1월 2일 토요일",
+   "title": "제가 지금\n[[설탕 묻은 간식]]\n앞이에요",
+   "size": 92
+  },
+  {
+   "type": "info",
+   "dur": 2.8,
+   "general": true,
+   "about": "튀김 디저트 일반",
+   "kicker": "그래서 찾아봤어요 · 빵집 디저트",
+   "title": "두 종류를\n합치면",
+   "big": "1000만 개",
+   "sub": "12월 31일 발표, 두 종류 합산",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1694495275309-269e3ea6f21e?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/a-close-up-of-some-food-on-a-plate-yVtDAPEG0rM",
+    "shows": "접시에 길게 놓인 설탕 묻힌 튀김 과자 여러 줄 클로즈업(일반 사진)",
+    "match": "같은 종류",
+    "about": "튀김 디저트 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스 · 사진: Diego Apolo",
+    "credit": "사진: Diego Apolo / Unsplash",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2027-01-02",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "photo_bottom": {
+    "url": "https://images.unsplash.com/photo-1624371414361-e670edf4898d?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/fried-fries-on-white-ceramic-bowl-d8R6skOYHUU",
+    "shows": "종이 위 설탕 묻힌 튀김 과자와 초콜릿 소스 한 그릇(일반 사진)",
+    "match": "같은 종류",
+    "about": "튀김 디저트 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스 · 사진: Foodie Flavours",
+    "credit": "사진: Foodie Flavours / Unsplash",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2027-01-02",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "type": "info",
+   "dur": 3.2,
+   "general": true,
+   "about": "튀김 디저트 일반",
+   "kicker": "그 전에는",
+   "title": "11월 4일엔\n첫 종류 기준",
+   "big": "500만 개",
+   "sub": "그날 새 종류가 나왔어요",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1734989771617-ead0d1e49639?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/a-stack-of-food-sitting-on-top-of-a-white-plate-5zKT5IEJ5SM",
+    "shows": "접시에 쌓아 올린 한입 크기 튀김 과자(일반 사진)",
+    "match": "같은 종류",
+    "about": "튀김 디저트 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스 · 사진: Snappr",
+    "credit": "사진: Snappr / Unsplash",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2027-01-02",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   },
+   "photo_bottom": {
+    "url": "https://images.unsplash.com/photo-1786420194794-095d83393326?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/churros-with-popcorn-and-coffee-E8-ZiHAHrwQ",
+    "shows": "쟁반 위 여러 종류 튀김 과자와 소스, 팝콘(일반 사진)",
+    "match": "같은 종류",
+    "about": "튀김 디저트 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스 · 사진: Bimda W",
+    "credit": "사진: Bimda W / Unsplash",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2027-01-02",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  },
+  {
+   "type": "card",
+   "dur": 3.2,
+   "general": true,
+   "about": "튀김 디저트 일반",
+   "chip": "한 겹 더",
+   "headline": "같은 발표에서\n[[200만 개]] 더",
+   "line": "피스타치오 디저트 2종 합산, 먹어 본 사람?",
+   "photo": {
+    "url": "https://images.unsplash.com/photo-1553697584-84c17c88a54c?w=2000&q=85&fm=jpg",
+    "page": "https://unsplash.com/photos/person-holding-teacup-and-churros-qw6qQQyYQpo",
+    "shows": "찻잔과 하트 모양 튀김 과자를 든 두 손(일반 사진)",
+    "match": "같은 종류",
+    "about": "튀김 디저트 일반",
+    "general": true,
+    "rights": "Unsplash 무료 라이선스 · 사진: Spencer Davis",
+    "credit": "사진: Spencer Davis / Unsplash",
+    "terms": {
+     "url": "https://unsplash.com/license",
+     "checked": "2027-01-02",
+     "scope": "Unsplash 무료 라이선스, 상업적 이용·수정 가능",
+     "ok": true
+    }
+   }
+  }
+ ],
+ "caption": "빵집 앞에서 쫀득한 디저트 앞에 멈춘 적 있나요? 요즘 난리 난 쫀득 츄러스 얘기예요.\n\n파리바게뜨는 12월 31일 올해 베스트 제품을 발표하면서, 9월에 낸 초코쫀득츄러스와 후속 제품을 합친 2종의 누적 판매량이 1000만 개를 넘었다고 밝혔어요(회사 발표). 11월 4일에는 첫 제품이 500만 개를 넘었다고 했고, 그날 길이를 늘리고 초콜릿 코팅을 더한 후속작 '롱롱! 초코 쫀득 츄러스'를 냈어요. 1000만 개는 두 제품 합산이라 500만 개와 곧바로 견줄 수는 없어요.\n\n같은 발표에서 피스타치오 페이스트·카다이프·마시멜로를 쓴 두쫀타르트와 두쫀팝 케이크는 합산 200만 개가 팔렸다고 해요.\n\n영상 속 사진은 일반 츄러스 사진이에요. 협찬이나 광고가 아니에요.\n\n여러분은 쫀득 츄러스, 먹어 보셨어요? 댓글로 알려 주세요.\n\n더 자세한 이야기는 프로필 링크의 블로그에 있어요.\n\n출처: 비즈트리뷴(12월 31일), 조세일보(11월 4일)",
+ "tags": [
+  "쫀득츄러스",
+  "파리바게뜨츄러스",
+  "파바신상",
+  "디저트"
+ ],
+ "sources": [
+  "https://www.biztribune.co.kr/news/articleView.html?idxno=365403",
+  "https://m.joseilbo.com/news/view.htm?newsid=578874"
+ ],
+ "credits": [
+  "사진: WantTo Create, tommao wang, J Torres, Diego Apolo, Foodie Flavours, Snappr, Bimda W, Spencer Davis / Unsplash"
+ ],
+ "yt_title": "파리바게뜨 츄러스 1000만 개, 쫀득 디저트 먹어 본 사람?ㅋㅋ",
+ "yt_keyword": "파리바게뜨 츄러스",
+ "yt_related": [
+  "쫀득 츄러스",
+  "초코쫀득츄러스",
+  "롱롱 초코 쫀득 츄러스",
+  "두쫀타르트",
+  "파리바게뜨 베스트 제품"
+ ],
+ "yt_tags": [
+  "파리바게뜨 츄러스",
+  "쫀득 츄러스",
+  "초코쫀득츄러스",
+  "두쫀타르트",
+  "파바 신상",
+  "디저트"
+ ],
+ "yt_hashtags": [
+  "파리바게뜨츄러스",
+  "쫀득츄러스",
+  "디저트"
+ ],
+ "yt_lead": "파리바게뜨 츄러스 2종이 누적 1000만 개를 넘었어요, 쫀득 츄러스 먹어 본 사람?",
+ "dates": {
+  "checked": "2027-01-02",
+  "sources": [
+   {
+    "url": "https://www.biztribune.co.kr/news/articleView.html?idxno=365403",
+    "published": "2026-12-31"
+   },
+   {
+    "url": "https://m.joseilbo.com/news/view.htm?newsid=578874",
+    "published": "2026-11-04"
+   }
+  ],
+  "stat_period": "9월 출시~12월 31일 누적(2종 합산, 회사 발표)"
+ },
+ "title_pick": {
+  "candidates": [
+   "파리바게뜨 쫀득 츄러스 1000만 개, 먹어 본 사람?ㅋㅋ",
+   "츄러스 1000만 개, 500만 개 뒤에 생긴 일",
+   "쫀득 츄러스가 계속 팔리는 이유"
+  ],
+  "pick": "파리바게뜨 쫀득 츄러스 1000만 개, 먹어 본 사람?ㅋㅋ",
+  "like": "2026-12-28 카페 전통차 21% ... 먹어 본 사람?ㅋㅋ 꼴(성적 미확인)",
+  "sure": "낮음"
+ },
+ "review": {
+  "photo_sheet": "a7ee7e525e55"
+ }
+}

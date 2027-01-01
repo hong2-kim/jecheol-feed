@@ -1,0 +1,270 @@
+{
+ "format": "voice",
+ "kind": "해설",
+ "subject": "미국 냉동만두 1위",
+ "plan_hook": {
+  "pick": "호기심",
+  "why": "'미국 마트 냉동만두 1등은 어느 나라?' 물음 뒤 한국(점유율 41%)으로 뒤집는 답. 최근 14일 우리 영상에 만두 없음(history.py 겹침 없음)",
+  "others": [
+   "가격",
+   "먹거리"
+  ]
+ },
+ "inspired": {
+  "from": "2027-01-01",
+  "id": "ioaMcOxsfWg",
+  "food": "물만두(만두)"
+ },
+ "script_check": {
+  "score": 8,
+  "fix": "숫자 41%·3배·5조 9천억은 리드경제(키움증권 보고서)·월요신문·데일리안 기사로 확인, 회사 설명은 '밝혔어요'로 출처 표시. 2번 예고(파는 곳)는 9번 문장에서 보여 줌"
+ },
+ "title_pick": {
+  "candidates": [
+   "미국 마트 냉동만두 1등은 어느 나라? 점유율 41%",
+   "미국 냉동만두 1위는 한국, 점유율 41% 2위의 3배",
+   "냉동만두 미국 1위, 덤플링 말고 '만두'로 팔았대요"
+  ],
+  "pick": "미국 마트 냉동만두 1등은 어느 나라? 점유율 41%",
+  "like": "2026-11-10 한국 김 1등 손님 일본일까(1,066회, 물음+1등 뒤집기)",
+  "sure": "낮음"
+ },
+ "title": "미국 마트 냉동만두 1등, 어느 나라 제품일까요?",
+ "yt_title": "미국 마트 냉동만두 1등은 어느 나라? 점유율 41%",
+ "headline": "미국 냉동만두\n[[1등은 한국?]]",
+ "thumb": {
+  "sub": "점유율 [[41%]], 2위의 3배"
+ },
+ "narrator": "achird",
+ "voice_pick": {
+  "mode": "solo",
+  "voices": [
+   "achird"
+  ],
+  "why": "마트에서 본 음식 이야기를 친구에게 알려 주는 일반 음식 발견 이야기라 친근한 Achird 솔로"
+ },
+ "summary": "키움증권 보고서에 따르면 CJ제일제당 비비고 만두는 북미 B2C 냉동만두 시장 점유율 41%로 1위이고 2위와 격차는 3배예요. 회사는 미국에서 2021년부터 1위이고 독일·네덜란드에서도 선두라고 밝혔어요.",
+ "lines": [
+  {
+   "say": "미국 마트 만두 코너 1등, 어느 나라 제품일까요?",
+   "video": {
+    "url": "https://www.pexels.com/download/video/7299351/",
+    "from": 0,
+    "page": "https://www.pexels.com/video/person-picking-dumpling-with-chopsticks-7299351/",
+    "credit": "영상: Pexels",
+    "shows": "접시에 둥글게 담긴 군만두에 젓가락이 오는 장면(일반 영상)",
+    "rights": "Pexels 무료 라이선스(상업적 이용·수정 가능, 표기 의무 없음)",
+    "match": "같은 종류"
+   },
+   "about": "만두 일반",
+   "general": true,
+   "chip": "미국 냉동만두 1위는?",
+   "gap": 0.5
+  },
+  {
+   "say": "끝까지 보면, [[파는 곳]]까지 알려 드려요.",
+   "chip": "끝까지 보면 미국 파는 곳",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/07/3467207.jpg",
+    "shows": "찜기 옆 접시에 놓인 만두와 간장 종지(일반 사진)",
+    "match": "같은 종류",
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · 토라이 리퍼블릭",
+    "credit": "ⓒ한국관광공사 포토코리아-토라이 리퍼블릭",
+    "general": true
+   },
+   "about": "만두 일반",
+   "general": true,
+   "read": "끝까지 보면, 파는 곳까지 알려 드려요."
+  },
+  {
+   "say": "정답은 한국! CJ제일제당 만두가 1위예요.",
+   "chip": "정답은 한국",
+   "video": {
+    "url": "https://www.pexels.com/download/video/7299442/",
+    "from": 0,
+    "page": "https://www.pexels.com/video/cooking-dumplings-7299442/",
+    "credit": "영상: Pexels",
+    "shows": "프라이팬에서 군만두를 굽는 장면(일반 영상)",
+    "rights": "Pexels 무료 라이선스(상업적 이용·수정 가능, 표기 의무 없음)",
+    "match": "같은 종류"
+   },
+   "about": "만두 일반",
+   "general": true
+  },
+  {
+   "say": "점유율은 [[41%]], 키움증권 보고서에 나온 숫자예요.",
+   "chip": "북미 냉동만두 점유율 41%",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/05/3467205.jpg",
+    "shows": "반으로 갈라 속이 보이는 만두(일반 사진)",
+    "match": "같은 종류",
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · 토라이 리퍼블릭",
+    "credit": "ⓒ한국관광공사 포토코리아-토라이 리퍼블릭",
+    "general": true
+   },
+   "about": "만두 일반",
+   "general": true
+  },
+  {
+   "say": "2위 회사와 격차가 [[3배]]나 된다고 해요.",
+   "chip": "2위와 격차 3배",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/06/3467206.jpg",
+    "shows": "속이 보이게 갈라 놓은 만두(일반 사진)",
+    "match": "같은 종류",
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · 토라이 리퍼블릭",
+    "credit": "ⓒ한국관광공사 포토코리아-토라이 리퍼블릭",
+    "general": true
+   },
+   "about": "만두 일반",
+   "general": true
+  },
+  {
+   "say": "회사는 '덤플링' 대신, [[만두]]라는 이름을 그대로 내세웠다고 밝혔어요.",
+   "chip": "덤플링 말고 '만두'",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/13/3467213.jpg",
+    "shows": "만두피에 소를 올려 빚는 장면(일반 사진)",
+    "match": "같은 종류",
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · 토라이 리퍼블릭",
+    "credit": "ⓒ한국관광공사 포토코리아-토라이 리퍼블릭",
+    "general": true
+   },
+   "about": "만두 일반",
+   "general": true
+  },
+  {
+   "say": "미국에서 5년째 1위, 독일과 네덜란드에서도 선두래요.",
+   "chip": "독일·네덜란드도 1위",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/08/3467208.jpg",
+    "shows": "찜기 뚜껑을 여는 장면(일반 사진)",
+    "match": "같은 종류",
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · 토라이 리퍼블릭",
+    "credit": "ⓒ한국관광공사 포토코리아-토라이 리퍼블릭",
+    "general": true
+   },
+   "about": "만두 일반",
+   "general": true
+  },
+  {
+   "say": "덕분에 지난해, 해외 식품 매출이 [[5조 9천억 원]]으로, 국내를 처음 넘어섰어요.",
+   "chip": "해외 매출 5조 9천억 원",
+   "read": "덕분에 지난해, 해외 식품 매출이 오조 구천억 원으로, 국내를 처음 넘어섰어요.",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/12/3467212.jpg",
+    "shows": "접시에 담긴 만두와 간장 종지를 위에서 본 모습(일반 사진)",
+    "match": "같은 종류",
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · 토라이 리퍼블릭",
+    "credit": "ⓒ한국관광공사 포토코리아-토라이 리퍼블릭",
+    "general": true
+   },
+   "about": "만두 일반",
+   "general": true
+  },
+  {
+   "say": "파는 곳은 월마트, 코스트코 같은 현지 대형마트예요.",
+   "chip": "월마트·코스트코",
+   "video": {
+    "url": "https://cdn.coverr.co/videos/coverr-shopping-for-frozen-food/1080p.mp4",
+    "from": 0,
+    "page": "https://coverr.co/videos/shopping-for-frozen-food",
+    "credit": "영상: Coverr",
+    "shows": "마트 냉동식품 진열대 통로를 걷는 뒷모습(분위기, 특정 마트 아님)",
+    "rights": "Coverr 무료 라이선스",
+    "match": "같은 종류",
+    "terms": {
+     "url": "https://coverr.co/license",
+     "checked": "2027-01-02",
+     "scope": "Coverr 무료 라이선스: 상업적 이용·수정 가능, 출처는 게시글 설명에 'Videos by Coverr (coverr.co)'",
+     "ok": true
+    }
+   },
+   "about": "마트 냉동 코너 분위기",
+   "general": true
+  },
+  {
+   "say": "여러분은 해외에서 한국 만두 보신 적 있어요? [[댓글]]로 알려 주세요.",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms2/website/11/3467211.jpg",
+    "shows": "손으로 집어 간장에 찍는 만두(일반 사진, 손만 보임)",
+    "match": "같은 종류",
+    "rights": "한국관광공사 포토코리아 공공누리 1유형 · 토라이 리퍼블릭",
+    "credit": "ⓒ한국관광공사 포토코리아-토라이 리퍼블릭",
+    "general": true
+   },
+   "about": "만두 일반",
+   "general": true
+  }
+ ],
+ "caption": "미국 마트 냉동만두 1등은 어느 나라 제품일까요? 정답은 한국이에요. 키움증권 보고서에 따르면 CJ제일제당의 비비고 만두가 북미 냉동만두(B2C) 시장에서 점유율 41%로 1위, 2위와 격차는 3배라고 해요.\n\nCJ제일제당은 미국에서 '덤플링'이나 '교자' 대신 '만두(Mandu)'라는 이름을 내세웠고, 월마트·코스트코 같은 대형마트에서 팔았다고 밝혔어요. 업계에 따르면 미국에서 2021년부터 1위를 지키고 독일·네덜란드에서도 선두에 올랐어요. CJ제일제당의 지난해 해외 식품 매출은 5조 9,247억 원으로 처음 국내 매출을 넘어섰어요.\n\n※ 점유율은 보고서 기준이고, 회사 설명은 회사가 밝힌 내용이에요. 협찬이나 광고가 아니에요.\n\n여러분은 해외에서 한국 만두 보신 적 있어요?\n\n출처: 리드경제(2026년 6월 15일), 데일리안(2026년 12월 10일), 월요신문(2026년 12월 31일)",
+ "tags": [
+  "냉동만두",
+  "비비고만두",
+  "K푸드",
+  "미국마트"
+ ],
+ "sources": [
+  "https://www.leadeconomy.co.kr/news/articleView.html?idxno=8088",
+  "https://www.dailian.co.kr/news/view/1725154",
+  "https://www.wolyo.co.kr/news/articleView.html?idxno=322989"
+ ],
+ "credits": [
+  "ⓒ한국관광공사 포토코리아-토라이 리퍼블릭",
+  "영상: Pexels",
+  "Videos by Coverr (coverr.co)"
+ ],
+ "yt_keyword": "냉동만두",
+ "yt_related": [
+  "미국 냉동만두",
+  "비비고 만두",
+  "만두 수출",
+  "K푸드",
+  "냉동만두 점유율"
+ ],
+ "yt_tags": [
+  "냉동만두",
+  "미국 냉동만두",
+  "비비고 만두",
+  "만두 수출",
+  "K푸드",
+  "냉동만두 1위",
+  "CJ제일제당",
+  "해외 반응"
+ ],
+ "yt_hashtags": [
+  "냉동만두",
+  "비비고만두",
+  "K푸드"
+ ],
+ "yt_lead": "미국 마트 냉동만두 1등은 한국 만두예요. 키움증권 보고서 기준 북미 점유율 41%, 2위의 3배라고 해요.",
+ "dates": {
+  "checked": "2027-01-02",
+  "sources": [
+   {
+    "url": "https://www.leadeconomy.co.kr/news/articleView.html?idxno=8088",
+    "published": "2026-06-15"
+   },
+   {
+    "url": "https://www.dailian.co.kr/news/view/1725154",
+    "published": "2026-12-10"
+   },
+   {
+    "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322989",
+    "published": "2026-12-31"
+   }
+  ],
+  "stat_period": "점유율·해외 매출은 2025년 기준(지난해)"
+ },
+ "unverified": [
+  "점유율 41%의 정확한 조사 기간·기준은 리드경제가 옮긴 키움증권 보고서 기준이고 보고서 원문은 못 열어 봤어요",
+  "'2021년부터 1위'와 독일·네덜란드 1위는 회사 설명(데일리안)이에요"
+ ],
+ "followup": {
+  "of": "2026-12-16/10-voice",
+  "new": "같은 CJ제일제당 해외 이야기지만 김이 아니라 만두: 북미 냉동만두 점유율 41%·2위의 3배·해외 식품 매출 5조 9천억 원(처음 국내 추월)은 새 숫자"
+ },
+ "review": {
+  "photo_sheet": "d639205079d8"
+ }
+}
