@@ -169,3 +169,6 @@
 {"time": "2027-01-01T06:14:19+09:00", "where": "notify_blog", "message": "<urlopen error [Errno 104] Connection reset by peer>"}
 {"time": "2027-01-01T10:13:59+09:00", "where": "fetch:caa-jp", "message": "not well-formed (invalid token): line 118, column 42"}
 {"time": "2027-01-01T10:14:11+09:00", "where": "fetch:spc-magazine", "message": "not well-formed (invalid token): line 1, column 569"}
+{"time": "2027-01-02T10:06:49+09:00", "where": "fetch:mfds-notice", "message": "<urlopen error timed out>"}
+{"time": "2027-01-02T10:06:51+09:00", "where": "fetch:caa-jp", "message": "not well-formed (invalid token): line 118, column 42"}
+{"time": "2027-01-02T10:06:56+09:00", "where": "fetch:spc-magazine", "message": "not well-formed (invalid token): line 1, column 569"}
