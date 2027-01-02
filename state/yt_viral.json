@@ -1,91 +1,5 @@
 {
   "days": {
-    "2026-11-30": {
-      "picks": [
-        {
-          "id": "RDNciTD5w9w",
-          "title": "무나물 볶을때 이 두가지만 넣으면 진짜 맛있어요.#",
-          "channel": "내딸 은희tv",
-          "subs": 101000,
-          "views": 20639,
-          "median": 1212,
-          "n": 31,
-          "multiple": 17.0,
-          "hours": 50,
-          "formulas": [],
-          "query": "제철 음식",
-          "url": "https://youtube.com/shorts/RDNciTD5w9w"
-        },
-        {
-          "id": "xO8HU3qjItc",
-          "title": "남대문 가서 이거 안 사 오면 손해 고소영 찐애정",
-          "channel": "후니지니 숏츠 나들이",
-          "subs": 7570,
-          "views": 21319,
-          "median": 1355,
-          "n": 45,
-          "multiple": 15.7,
-          "hours": 27,
-          "formulas": [],
-          "query": "먹방 쇼츠",
-          "url": "https://youtube.com/shorts/xO8HU3qjItc"
-        },
-        {
-          "id": "w37UTVFQnGs",
-          "title": "항산화 끝판왕 블루베리, 칼륨·단백질·항산화를 한 잔에. 눈 건강 챙기기.",
-          "channel": "리뷰지니",
-          "subs": 7690,
-          "views": 14006,
-          "median": 2015,
-          "n": 47,
-          "multiple": 7.0,
-          "hours": 64,
-          "formulas": [],
-          "query": "제철 음식",
-          "url": "https://youtube.com/shorts/w37UTVFQnGs"
-        },
-        {
-          "id": "mBDqn3optQU",
-          "title": "이게 정말 중국 음식이라고요?! 한국 짜장면과 탕수육에 깜짝 놀란 미국인",
-          "channel": "감동안테나",
-          "subs": 5930,
-          "views": 94699,
-          "median": 42863,
-          "n": 39,
-          "multiple": 2.2,
-          "hours": 47,
-          "formulas": [
-            "물음",
-            "해외·여행"
-          ],
-          "query": "해외 음식",
-          "url": "https://youtube.com/shorts/mBDqn3optQU"
-        },
-        {
-          "id": "42lQnhmpoXo",
-          "title": "똥배 쏙!👀 양념장 필요 없는 다이어트 무밥! 찬밥으로 만드는 초간단 원팬 레시피👏",
-          "channel": "온꾸리마더",
-          "subs": 17100,
-          "views": 10459,
-          "median": 4936,
-          "n": 49,
-          "multiple": 2.1,
-          "hours": 40,
-          "formulas": [
-            "방법·꿀팁"
-          ],
-          "query": "다이어트 음식",
-          "url": "https://youtube.com/shorts/42lQnhmpoXo"
-        }
-      ],
-      "leaders": [],
-      "stats": {
-        "searched": 214,
-        "shorts": 197,
-        "channels": 120,
-        "thin": 4
-      }
-    },
     "2026-12-01": {
       "picks": [
         {
@@ -3193,6 +3107,130 @@
       "stats": {
         "searched": 217,
         "shorts": 207,
+        "channels": 120,
+        "thin": 5
+      }
+    },
+    "2027-01-02": {
+      "picks": [
+        {
+          "id": "MK9zgDhO7Pg",
+          "title": "날것으로 먹으면 안 되는 음식들은 건강에 매우 위험합니다.",
+          "channel": "hoabachthuy",
+          "subs": 217000,
+          "views": 17769,
+          "median": 1566,
+          "n": 22,
+          "multiple": 11.3,
+          "hours": 51,
+          "formulas": [],
+          "query": "제철 음식",
+          "url": "https://youtube.com/shorts/MK9zgDhO7Pg"
+        },
+        {
+          "id": "-frkjQW4zpg",
+          "title": "쫄깃하게 끓이는법",
+          "channel": "율꽁주네🥦",
+          "subs": 5960,
+          "views": 48888,
+          "median": 4606,
+          "n": 42,
+          "multiple": 10.6,
+          "hours": 27,
+          "formulas": [],
+          "query": "음식 꿀팁",
+          "url": "https://youtube.com/shorts/-frkjQW4zpg"
+        },
+        {
+          "id": "KX65msCgcRk",
+          "title": "아침에 밀가루설탕빵말고 이것 드세요! 다이어트 혈당 걱정없는 사과당근빵 전자렌지 6분완성 정말 부드럽고 상큼하고 맛있어요!",
+          "channel": "랑이키친 rang2",
+          "subs": 14100,
+          "views": 16177,
+          "median": 1625,
+          "n": 44,
+          "multiple": 10.0,
+          "hours": 21,
+          "formulas": [
+            "비교",
+            "방법·꿀팁"
+          ],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/KX65msCgcRk"
+        },
+        {
+          "id": "B6mYN9uxIxQ",
+          "title": "간장게장보다 더 맛있는 꽈리고추송이버섯장! 다이어트 밥도둑 레시피",
+          "channel": "너를위한한끼",
+          "subs": 10800,
+          "views": 81773,
+          "median": 15316,
+          "n": 47,
+          "multiple": 5.3,
+          "hours": 13,
+          "formulas": [
+            "방법·꿀팁"
+          ],
+          "query": "다이어트 음식",
+          "url": "https://youtube.com/shorts/B6mYN9uxIxQ"
+        }
+      ],
+      "leaders": [
+        {
+          "id": "w8s5P-FDovI",
+          "title": "품절대란 리센느빵 포카 뜯어봤더니?!",
+          "channel": "오마이비키",
+          "subs": 306000,
+          "views": 26541,
+          "median": 14168,
+          "n": 24,
+          "multiple": 1.9,
+          "hours": 22,
+          "formulas": [
+            "물음",
+            "신상·한정",
+            "경고·실수"
+          ],
+          "query": "편의점 신상",
+          "url": "https://youtube.com/shorts/w8s5P-FDovI"
+        },
+        {
+          "id": "zMmtxetZJsI",
+          "title": "한국인 국민음식이 해외에서 만병통치약 된 이유",
+          "channel": "재미주의",
+          "subs": 461000,
+          "views": 40000,
+          "median": 30126,
+          "n": 29,
+          "multiple": 1.3,
+          "hours": 25,
+          "formulas": [
+            "몰랐던 사실",
+            "해외·여행"
+          ],
+          "query": "해외 음식",
+          "url": "https://youtube.com/shorts/zMmtxetZJsI"
+        },
+        {
+          "id": "Sapn1imH464",
+          "title": "베라 27년 신상이 나왔습니다",
+          "channel": "세계린린",
+          "subs": 57800,
+          "views": 312632,
+          "median": 168978,
+          "n": 46,
+          "multiple": 1.9,
+          "hours": 25,
+          "formulas": [
+            "신상·한정"
+          ],
+          "query": "디저트 신상",
+          "url": "https://youtube.com/shorts/Sapn1imH464"
+        }
+      ],
+      "stats": {
+        "searched": 221,
+        "shorts": 206,
         "channels": 120,
         "thin": 5
       }
